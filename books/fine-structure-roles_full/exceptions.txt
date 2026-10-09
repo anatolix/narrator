@@ -451,3 +451,5 @@
 # Oct 3: "(Жо)Зеф(ина) Берд" (translator name-annotation) read aloud as syllables "жо-зеф-ина" -> fixed to "Зеф Берд" (ch02:33). Lesson: parenthetical name-annotations from translation source must be unwrapped before synth.
 
 # 2026-10-08 исчерп+али: «обе лаборатории исчерпали свои финансы» (ch02:321). По решению Анатолия; было исч+ерпали.
+
+# 2026-10-09 «Изучать этот случай будут все, включая и вас» (ch08:159): вс+ё → вс+е. Решение Анатолия.
