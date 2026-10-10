@@ -28,7 +28,11 @@ merged = segs
 from collections import Counter
 print("roles:", dict(Counter(r for r, _ in segs)), "| segments:", len(segs), "| cast:", cast)
 if dry: sys.exit(0)
-KEY = subprocess.run(["assistant", "credentials", "reveal", "--service", "yandex", "--field", "api_key"], capture_output=True, text=True).stdout.strip()
+key_file = os.environ.get("YANDEX_API_KEY_FILE")
+if key_file:
+    with open(key_file, encoding="utf-8") as f: KEY = f.read().strip()
+else:
+    KEY = subprocess.run(["assistant", "credentials", "reveal", "--service", "yandex", "--field", "api_key"], capture_output=True, text=True).stdout.strip()
 if not KEY.startswith("AQVN"): print("no yandex/api_key"); sys.exit(1)
 work = os.path.dirname(os.path.abspath(out)) + "/.work-" + os.path.splitext(os.path.basename(out))[0]
 os.makedirs(work, exist_ok=True)
@@ -43,7 +47,6 @@ def synth(text, voice, emotion, speed, path):
         except urllib.error.URLError as e:
             if not isinstance(e, urllib.error.HTTPError):
                 print(f"net error, retry: {e.reason}"); time.sleep(5); continue
-            msg = e.read()[:300]
             msg = e.read()[:300]
             if b"Unsupported voice" in msg: print(f"voice {voice} unsupported -> jane"); voice, emotion = "jane", None; continue
             if b"emotion" in msg.lower() or b"unknown role" in msg.lower(): print(f"emotion {emotion} unsupported for {voice} -> none"); emotion = None; continue
@@ -97,6 +100,6 @@ with open(srt_path, "w", encoding="utf-8") as f:
             f.write(f"{n}\n{srt_ts(cursor)} --> {srt_ts(cursor + dur)}\n{r}: {t}\n\n")
         cursor += dur + gap
 print(f"SRT {srt_path} cues={n}")
-shutil.rmtree(work)
+if "--keep-work" not in sys.argv: shutil.rmtree(work)
 d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip()
 print(f"DONE {out} {float(d)/60:.1f} min")

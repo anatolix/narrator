@@ -1,0 +1,1191 @@
+{
+  "release": "cr-v1",
+  "scope": "audio",
+  "source_base_commit": "85f0f22970fffda30b202b1e9f65b31966fbcc0b",
+  "chapters": [
+    {
+      "chapter": 1,
+      "script": "roles_full-ch01.md",
+      "sha256": "fc249eaa59711510176af1f7c380481478aa72318ed1b74f33221a7720e37e53",
+      "segments": 484,
+      "characters": 61799,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЛИВИЯ": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ДАРИО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ВИТО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ДЖУСТО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "КЛАВДИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "АВРЕЛИЯ": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "АВРЕЛИО": [
+          "filipp",
+          "neutral",
+          1.1
+        ],
+        "ЛЮЦИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ЛЮЦИО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "АМАТА": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "АЗЕЛИО": [
+          "filipp",
+          "neutral",
+          1.1
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "АМАТО": [
+          "ermil",
+          "neutral",
+          1.05
+        ]
+      }
+    },
+    {
+      "chapter": 2,
+      "script": "roles_full-ch02.md",
+      "sha256": "94583096a9d160aa5c2f1d203b99df6e0579be796d6a03525e0c4272d0cf7fb3",
+      "segments": 316,
+      "characters": 35643,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЛЮЦИО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ДЖУСТО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ВИТО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "СИЛЬВАНА": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "КЛАВДИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ФУЛЬВИО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "АНЖЕЛО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "РОБЕРТО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "АВРЕЛИЯ": [
+          "alena",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 3,
+      "script": "roles_full-ch03.md",
+      "sha256": "4ce18533b7dae18922f13d7e3fdc2a7c8eb8cdd14aecadc502620675b670319a",
+      "segments": 382,
+      "characters": 63283,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЕВСЕБИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "НЕРЕО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "РУФИНО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ДЖОРДЖО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ЛЮДОВИКО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ТУЛЛИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ЛИДИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "АНТОНИЯ": [
+          "alena",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 4,
+      "script": "roles_full-ch04.md",
+      "sha256": "75c32eac1cfc0a106d165e4d2ebf7fd5c7a513b3fb1da047cd4bc97e20266ddf",
+      "segments": 214,
+      "characters": 24731,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ТУЛЛИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ЭПИЗОДНИК1": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "АНТОНИЯ": [
+          "alena",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 5,
+      "script": "roles_full-ch05.md",
+      "sha256": "89508420e90b423ca385ce0b86b49e9666f001a6b92c987fdf087255cd78b30c",
+      "segments": 121,
+      "characters": 43115,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ФОСКО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ЛЮДОВИКО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "РЕНАТО": [
+          "madirus",
+          "neutral",
+          1.1
+        ]
+      }
+    },
+    {
+      "chapter": 6,
+      "script": "roles_full-ch06.md",
+      "sha256": "51c2a11dbaf84c89ab002f7ab889edb4e5bc6fd5dac8458532574b33f457577e",
+      "segments": 124,
+      "characters": 17522,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ДЖОРДЖО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ]
+      }
+    },
+    {
+      "chapter": 7,
+      "script": "roles_full-ch07.md",
+      "sha256": "fe412a55dccfe3b25c33c7bb456057ed07e66ceb6e22b0f755fcd538ddf049d5",
+      "segments": 136,
+      "characters": 18715,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ТУЛЛИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "МОЛОДОЙ_ЧЕЛОВЕК": [
+          "zahar",
+          "neutral",
+          1.15
+        ],
+        "АНТОНИЯ": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ОФИЦЕР": [
+          "ermil",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 8,
+      "script": "roles_full-ch08.md",
+      "sha256": "b9da70b180c6a732924bd5044c7fea66ae97e8d04bc02bf7be5da114b5820588",
+      "segments": 319,
+      "characters": 48779,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ТУЛЛИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "СЕРЖАНТ": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ЭПИЗОДНИК2": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ЭПИЗОДНИК3": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ЭПИЗОДНИК4": [
+          "zahar",
+          "neutral",
+          1.15
+        ],
+        "ЕВСЕБИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ЭПИЗОДНИК5": [
+          "zahar",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 9,
+      "script": "roles_full-ch09.md",
+      "sha256": "38bb1633564b65ca79289c30f107e8687bcb6bd7bb99a5c3b664d91f28dc4f5a",
+      "segments": 469,
+      "characters": 43500,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "АДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ДЖУСТО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ЛЮЦИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "КОРНЕЛИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ЛИДИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ]
+      }
+    },
+    {
+      "chapter": 10,
+      "script": "roles_full-ch10.md",
+      "sha256": "6c693be3f297da06be8366f81d870011dc2a6bd0f71c3d81508875bd713a6582",
+      "segments": 376,
+      "characters": 48720,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЕВСЕБИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ВАЛЕРИЯ": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ЛИДИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "АМЕЛИО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ВАЛЕРИО": [
+          "ermil",
+          "neutral",
+          1.15
+        ],
+        "АМЕЛИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "АМАНДО": [
+          "zahar",
+          "neutral",
+          1.15
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ЛЮЦИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ]
+      }
+    },
+    {
+      "chapter": 11,
+      "script": "roles_full-ch11.md",
+      "sha256": "673d1f33c23777524f2a5b3281d65014023b6396b746cfa097cee4618bd7ebac",
+      "segments": 583,
+      "characters": 65981,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЭПИЗОДНИК6": [
+          "madirus",
+          "neutral",
+          1.0
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ДЖОРДЖО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ЛЮДОВИКО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "МОЛОДОЙ_ЧЕЛОВЕК": [
+          "zahar",
+          "neutral",
+          1.15
+        ],
+        "БЕНЕДЕТТА": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ЕВСЕБИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ДЖУЛИО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "НЕРЕО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ЭПИЗОДНИК7": [
+          "ermil",
+          "neutral",
+          1.15
+        ],
+        "ЭПИЗОДНИК1Ж": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ПАОЛО": [
+          "zahar",
+          "neutral",
+          1.15
+        ],
+        "ЛИДИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ]
+      }
+    },
+    {
+      "chapter": 12,
+      "script": "roles_full-ch12.md",
+      "sha256": "0bb84a9711d33bd6211f0052f619f1d8f3a4f10100ca716748560d2d4d72adf3",
+      "segments": 510,
+      "characters": 63884,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "НИНО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ДОРОТЕО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ЛЕОНИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "ЭРНЕСТО": [
+          "ermil",
+          "neutral",
+          1.15
+        ],
+        "БЕНЕДЕТТА": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "СЕРАФИНА": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ЭПИЗОДНИК2Ж": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "СИЛЬВИО": [
+          "filipp",
+          "neutral",
+          1.1
+        ],
+        "ВИТТОРИО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ЭРНЕСТА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЕВСЕБИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ]
+      }
+    },
+    {
+      "chapter": 13,
+      "script": "roles_full-ch13.md",
+      "sha256": "13eaed47eef92cc589fe77ec92cef4a9da43f4cbdb72f6feaaabb91056f7ea1f",
+      "segments": 316,
+      "characters": 38621,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЗОСИМО": [
+          "madirus",
+          "neutral",
+          1.0
+        ],
+        "ДАРИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЛИДИЯ": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "ВАЛЕРИЯ": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ДЖОРДЖО": [
+          "filipp",
+          "neutral",
+          1.0
+        ],
+        "ВАЛЕРИО": [
+          "ermil",
+          "neutral",
+          1.15
+        ],
+        "ЭПИЗОДНИК3Ж": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ЕВСЕБИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "МАКАРИО": [
+          "madirus",
+          "neutral",
+          1.0
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 14,
+      "script": "roles_full-ch14.md",
+      "sha256": "e28ec0135bfab9b581d037231749a6d0c7672771aca9626003dd301a41e220b5",
+      "segments": 367,
+      "characters": 55126,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "БАБИЛА": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "НИНО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ДЕЛЬФИНА": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "ЭПИЗОДНИК8": [
+          "filipp",
+          "neutral",
+          1.1
+        ],
+        "ПАЛЛАДИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ДЖОКОНДА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "КАЛОГЕРА": [
+          "alena",
+          "neutral",
+          1.05
+        ]
+      }
+    },
+    {
+      "chapter": 15,
+      "script": "roles_full-ch15.md",
+      "sha256": "c83d1631927da6a9a6de49c10a564e1da4a74021d4d07d02d5e6d58881efebc7",
+      "segments": 329,
+      "characters": 40176,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "СЕВЕРА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "НИНО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "БАБИЛА": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ДЕЛЬФИНА": [
+          "alena",
+          "neutral",
+          1.0
+        ],
+        "АВСИЛИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ПРОСПЕРА": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "АВСИЛИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ]
+      }
+    },
+    {
+      "chapter": 16,
+      "script": "roles_full-ch16.md",
+      "sha256": "cd3398def85cfa7831d713d5b11ae1c30970693b15d71825a0d418f139b7d65a",
+      "segments": 390,
+      "characters": 53131,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "БАБИЛА": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "НИНО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ИСИДОРА": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "САБИНО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ЛАВИНИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ДЕЛЬФИНА": [
+          "alena",
+          "neutral",
+          1.0
+        ]
+      }
+    },
+    {
+      "chapter": 17,
+      "script": "roles_full-ch17.md",
+      "sha256": "af7426310dae7da8c1d5d7759484c8f5198212c62dd4a836ddc9194fd25b7a3d",
+      "segments": 100,
+      "characters": 31871,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 18,
+      "script": "roles_full-ch18.md",
+      "sha256": "b54d3e479e3fd753c13c03777f78fcfe7e652e583032f55c81a32a4593820050",
+      "segments": 328,
+      "characters": 49039,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЛАВИНИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ЭПИЗОДНИК9": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "МАРЦИЯ": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ПАЛЛАДИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ПРОСПЕРА": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ЭРМИНИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ИСИДОРА": [
+          "omazh",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 19,
+      "script": "roles_full-ch19.md",
+      "sha256": "52d7ee481c8635c088edf1a0b492c6363a1efc2b21d603d5f7a944a78d731879",
+      "segments": 312,
+      "characters": 33750,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "АВСИЛИЯ": [
+          "omazh",
+          "neutral",
+          1.0
+        ],
+        "ПРОСПЕРА": [
+          "omazh",
+          "neutral",
+          1.1
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ],
+        "ДЖОКОНДО": [
+          "madirus",
+          "neutral",
+          1.0
+        ],
+        "ТАМАРА": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ЛАВИНИО": [
+          "zahar",
+          "neutral",
+          1.0
+        ],
+        "СЕФОРА": [
+          "omazh",
+          "neutral",
+          1.15
+        ],
+        "ФРИДО": [
+          "madirus",
+          "neutral",
+          1.1
+        ]
+      }
+    },
+    {
+      "chapter": 20,
+      "script": "roles_full-ch20.md",
+      "sha256": "1ed641ef96c3edbd4207da35338b43c1eef321362e59df9ed58d70dce40a9b8c",
+      "segments": 79,
+      "characters": 11720,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "НИНО": [
+          "ermil",
+          "neutral",
+          1.05
+        ],
+        "ЯЛДА": [
+          "alena",
+          "neutral",
+          1.05
+        ],
+        "ФАТИМА": [
+          "alena",
+          "neutral",
+          1.15
+        ]
+      }
+    },
+    {
+      "chapter": 21,
+      "script": "roles_full-ch21.md",
+      "sha256": "309abb34b9f54c8351b337a9a2ba3d337561759356f81890914353b33bd2e375",
+      "segments": 10,
+      "characters": 5394,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ]
+      }
+    },
+    {
+      "chapter": 22,
+      "script": "roles_full-ch22.md",
+      "sha256": "4c441e06556986540cf076fabd37430025a5cb6b4b367803ef4bf90e5c8eee55",
+      "segments": 42,
+      "characters": 5303,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ]
+      }
+    },
+    {
+      "chapter": 23,
+      "script": "roles_full-ch23.md",
+      "sha256": "48a86bedd6105cf983bbe93953b27879528aa0fb887d2bca59962e2930bd4920",
+      "segments": 26,
+      "characters": 9574,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ]
+      }
+    },
+    {
+      "chapter": 24,
+      "script": "roles_full-ch24.md",
+      "sha256": "0255a25f3b535388f0ebf6c4c3183d9af11a7a6059cdb18f9939f8e3b4593810",
+      "segments": 36,
+      "characters": 10095,
+      "cast": {
+        "ДИКТОР": [
+          "jane",
+          "neutral",
+          1.05
+        ],
+        "ГРЕГ_ИГАН": [
+          "ermil",
+          "neutral",
+          1.05
+        ]
+      }
+    }
+  ],
+  "total_segments": 6369,
+  "total_characters": 879472,
+  "engine_sha256": "5679fe34654051983a434573e553930a88f5e4db5c031faa8cff24b3746e0e2a"
+}

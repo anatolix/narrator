@@ -1,0 +1,25 @@
+{
+  "release": "cr-v1",
+  "version": "v1",
+  "book": "clockwork-rocket",
+  "status": "synthesizing",
+  "scope": "audio",
+  "expected_chapters": 24,
+  "expected_segments": 6369,
+  "narrator": {
+    "voice": "jane",
+    "emotion": "neutral",
+    "speed": 1.05
+  },
+  "yandex_disk_path": "/Juno/clockwork rocket v1",
+  "formula_policy": "Existing committed readings unchanged; unapproved formulas are not rewritten.",
+  "greg_egan_voice": "ermil/neutral/1.05 as in existing chapter 24 cast",
+  "shutdown_after_verified_delivery": true,
+  "source_base_commit": "85f0f22970fffda30b202b1e9f65b31966fbcc0b",
+  "input_manifest": "reports/clockwork-rocket-v1-input.json",
+  "vm_resources": {
+    "zone": "ru-central1-a",
+    "cores": 2,
+    "memory_gib": 16
+  }
+}
