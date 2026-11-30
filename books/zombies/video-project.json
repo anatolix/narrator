@@ -1,0 +1,18 @@
+{
+  "schema": "elevenlabs-video-v1",
+  "title": "Зомби — ElevenLabs v3 slideshow",
+  "script": "script-elevenlabs.json",
+  "cast": "../../../art/zombi-elevenlabs/audio-v3/cast.json",
+  "legacy_cache": "../../../art/zombi-elevenlabs/audio-v3/segments",
+  "utterance_cache": "../../../art/zombi-elevenlabs/video-v1/utterance-cache",
+  "master_audio": "../../../art/zombi-elevenlabs/audio-v3/zombies-elevenlabs-v3.mp3",
+  "timeline": "../../../art/zombi-elevenlabs/audio-v3/timeline.json",
+  "scenes": "../../../art/zombi-elevenlabs/illustrations-v1/scenes.json",
+  "images": "images",
+  "fps": 3,
+  "duration_seconds": 558.733061,
+  "output_format": "mp3_44100_128",
+  "voice_settings": {"stability": 0.5, "similarity_boost": 0.75},
+  "subtitle_note": "Estimated proportional phrase-level timing from utterance boundaries; not word-forced alignment.",
+  "gap_after_seconds_default_for_future_restitch": 0.22
+}
