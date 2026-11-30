@@ -1,0 +1,778 @@
+[
+  {
+    "id": 1,
+    "role": "N",
+    "voice": "George",
+    "start": 0.0,
+    "duration": 5.2,
+    "gap_after": 0.45
+  },
+  {
+    "id": 2,
+    "role": "N",
+    "voice": "George",
+    "start": 5.65,
+    "duration": 14.24,
+    "gap_after": 0.45
+  },
+  {
+    "id": 3,
+    "role": "N",
+    "voice": "George",
+    "start": 20.34,
+    "duration": 2.48,
+    "gap_after": 0.45
+  },
+  {
+    "id": 4,
+    "role": "N",
+    "voice": "George",
+    "start": 23.27,
+    "duration": 16.08,
+    "gap_after": 0.45
+  },
+  {
+    "id": 5,
+    "role": "N",
+    "voice": "George",
+    "start": 39.8,
+    "duration": 20.88,
+    "gap_after": 0.45
+  },
+  {
+    "id": 6,
+    "role": "N",
+    "voice": "George",
+    "start": 61.13,
+    "duration": 5.84,
+    "gap_after": 0.45
+  },
+  {
+    "id": 7,
+    "role": "N",
+    "voice": "George",
+    "start": 67.42,
+    "duration": 7.28,
+    "gap_after": 0.45
+  },
+  {
+    "id": 8,
+    "role": "N",
+    "voice": "George",
+    "start": 75.15,
+    "duration": 13.84,
+    "gap_after": 0.45
+  },
+  {
+    "id": 9,
+    "role": "N",
+    "voice": "George",
+    "start": 89.44,
+    "duration": 28.8,
+    "gap_after": 0.45
+  },
+  {
+    "id": 10,
+    "role": "N",
+    "voice": "George",
+    "start": 118.69,
+    "duration": 2.48,
+    "gap_after": 0.85
+  },
+  {
+    "id": 11,
+    "role": "N",
+    "voice": "George",
+    "start": 122.02,
+    "duration": 8.88,
+    "gap_after": 0.4
+  },
+  {
+    "id": 12,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 131.3,
+    "duration": 5.04,
+    "gap_after": 0.22
+  },
+  {
+    "id": 13,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 136.56,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 14,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 141.18,
+    "duration": 5.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 15,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 146.6,
+    "duration": 2.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 16,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 149.7,
+    "duration": 2.72,
+    "gap_after": 0.22
+  },
+  {
+    "id": 17,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 152.64,
+    "duration": 5.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 18,
+    "role": "N",
+    "voice": "George",
+    "start": 158.06,
+    "duration": 2.64,
+    "gap_after": 1.0
+  },
+  {
+    "id": 19,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 161.7,
+    "duration": 1.84,
+    "gap_after": 0.65
+  },
+  {
+    "id": 20,
+    "role": "N",
+    "voice": "George",
+    "start": 164.19,
+    "duration": 3.04,
+    "gap_after": 0.4
+  },
+  {
+    "id": 21,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 167.63,
+    "duration": 2.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 22,
+    "role": "N",
+    "voice": "George",
+    "start": 170.73,
+    "duration": 6.64,
+    "gap_after": 0.4
+  },
+  {
+    "id": 23,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 177.77,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 24,
+    "role": "N",
+    "voice": "George",
+    "start": 180.47,
+    "duration": 8.4,
+    "gap_after": 0.4
+  },
+  {
+    "id": 25,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 189.27,
+    "duration": 2.16,
+    "gap_after": 0.22
+  },
+  {
+    "id": 26,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 191.65,
+    "duration": 1.92,
+    "gap_after": 0.22
+  },
+  {
+    "id": 27,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 193.79,
+    "duration": 3.52,
+    "gap_after": 0.65
+  },
+  {
+    "id": 28,
+    "role": "N",
+    "voice": "George",
+    "start": 197.96,
+    "duration": 4.24,
+    "gap_after": 0.4
+  },
+  {
+    "id": 29,
+    "role": "SCI",
+    "voice": "Daniel",
+    "start": 202.6,
+    "duration": 22.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 30,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 224.82,
+    "duration": 1.36,
+    "gap_after": 0.22
+  },
+  {
+    "id": 31,
+    "role": "SCI",
+    "voice": "Daniel",
+    "start": 226.4,
+    "duration": 5.28,
+    "gap_after": 0.22
+  },
+  {
+    "id": 32,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 231.9,
+    "duration": 12.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 33,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 244.12,
+    "duration": 4.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 34,
+    "role": "SCI",
+    "voice": "Daniel",
+    "start": 249.22,
+    "duration": 4.64,
+    "gap_after": 0.22
+  },
+  {
+    "id": 35,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 254.08,
+    "duration": 2.08,
+    "gap_after": 0.22
+  },
+  {
+    "id": 36,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 256.38,
+    "duration": 4.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 37,
+    "role": "SCI",
+    "voice": "Daniel",
+    "start": 261.08,
+    "duration": 6.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 38,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 267.7,
+    "duration": 1.76,
+    "gap_after": 0.22
+  },
+  {
+    "id": 39,
+    "role": "SCI",
+    "voice": "Daniel",
+    "start": 269.68,
+    "duration": 3.36,
+    "gap_after": 0.22
+  },
+  {
+    "id": 40,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 273.26,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 41,
+    "role": "SCI",
+    "voice": "Daniel",
+    "start": 275.96,
+    "duration": 2.64,
+    "gap_after": 0.22
+  },
+  {
+    "id": 42,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 278.82,
+    "duration": 2.56,
+    "gap_after": 0.22
+  },
+  {
+    "id": 43,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 281.6,
+    "duration": 3.76,
+    "gap_after": 0.22
+  },
+  {
+    "id": 44,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 285.58,
+    "duration": 3.84,
+    "gap_after": 0.22
+  },
+  {
+    "id": 45,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 289.64,
+    "duration": 1.6,
+    "gap_after": 0.85
+  },
+  {
+    "id": 46,
+    "role": "N",
+    "voice": "George",
+    "start": 292.09,
+    "duration": 6.48,
+    "gap_after": 0.4
+  },
+  {
+    "id": 47,
+    "role": "DOC",
+    "voice": "Callum",
+    "start": 298.97,
+    "duration": 3.52,
+    "gap_after": 0.22
+  },
+  {
+    "id": 48,
+    "role": "CHAL",
+    "voice": "david chalmers parody",
+    "start": 302.71,
+    "duration": 1.52,
+    "gap_after": 0.22
+  },
+  {
+    "id": 49,
+    "role": "NURSE",
+    "voice": "Sarah",
+    "start": 304.45,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 50,
+    "role": "CHAL",
+    "voice": "david chalmers parody",
+    "start": 307.15,
+    "duration": 11.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 51,
+    "role": "N",
+    "voice": "George",
+    "start": 318.57,
+    "duration": 3.84,
+    "gap_after": 0.4
+  },
+  {
+    "id": 52,
+    "role": "DOC",
+    "voice": "Callum",
+    "start": 322.81,
+    "duration": 3.68,
+    "gap_after": 0.65
+  },
+  {
+    "id": 53,
+    "role": "CHAL",
+    "voice": "david chalmers parody",
+    "start": 327.14,
+    "duration": 6.96,
+    "gap_after": 0.22
+  },
+  {
+    "id": 54,
+    "role": "DOC",
+    "voice": "Callum",
+    "start": 334.32,
+    "duration": 1.28,
+    "gap_after": 0.22
+  },
+  {
+    "id": 55,
+    "role": "NURSE",
+    "voice": "Sarah",
+    "start": 335.82,
+    "duration": 1.84,
+    "gap_after": 0.22
+  },
+  {
+    "id": 56,
+    "role": "CHAL",
+    "voice": "david chalmers parody",
+    "start": 337.88,
+    "duration": 1.76,
+    "gap_after": 0.85
+  },
+  {
+    "id": 57,
+    "role": "N",
+    "voice": "George",
+    "start": 340.49,
+    "duration": 12.4,
+    "gap_after": 0.4
+  },
+  {
+    "id": 58,
+    "role": "OF1",
+    "voice": "Harry",
+    "start": 353.29,
+    "duration": 12.08,
+    "gap_after": 0.22
+  },
+  {
+    "id": 59,
+    "role": "OF2",
+    "voice": "Charlie",
+    "start": 365.59,
+    "duration": 2.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 60,
+    "role": "N",
+    "voice": "George",
+    "start": 367.81,
+    "duration": 20.72,
+    "gap_after": 0.4
+  },
+  {
+    "id": 61,
+    "role": "OF1",
+    "voice": "Harry",
+    "start": 388.93,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 62,
+    "role": "DENN",
+    "voice": "daniel dennet parody",
+    "start": 391.63,
+    "duration": 2.64,
+    "gap_after": 0.22
+  },
+  {
+    "id": 63,
+    "role": "OF2",
+    "voice": "Charlie",
+    "start": 394.49,
+    "duration": 2.8,
+    "gap_after": 0.22
+  },
+  {
+    "id": 64,
+    "role": "DENN",
+    "voice": "daniel dennet parody",
+    "start": 397.51,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 65,
+    "role": "OF1",
+    "voice": "Harry",
+    "start": 402.13,
+    "duration": 2.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 66,
+    "role": "DENN",
+    "voice": "daniel dennet parody",
+    "start": 405.23,
+    "duration": 1.36,
+    "gap_after": 0.22
+  },
+  {
+    "id": 67,
+    "role": "N",
+    "voice": "George",
+    "start": 406.81,
+    "duration": 4.88,
+    "gap_after": 0.4
+  },
+  {
+    "id": 68,
+    "role": "OF2",
+    "voice": "Charlie",
+    "start": 412.09,
+    "duration": 1.92,
+    "gap_after": 0.22
+  },
+  {
+    "id": 69,
+    "role": "OF1",
+    "voice": "Harry",
+    "start": 414.23,
+    "duration": 4.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 70,
+    "role": "OF2",
+    "voice": "Charlie",
+    "start": 418.45,
+    "duration": 3.04,
+    "gap_after": 0.22
+  },
+  {
+    "id": 71,
+    "role": "OF1",
+    "voice": "Harry",
+    "start": 421.71,
+    "duration": 3.28,
+    "gap_after": 0.22
+  },
+  {
+    "id": 72,
+    "role": "N",
+    "voice": "George",
+    "start": 425.21,
+    "duration": 3.6,
+    "gap_after": 1.0
+  },
+  {
+    "id": 73,
+    "role": "OF2",
+    "voice": "Charlie",
+    "start": 429.81,
+    "duration": 2.24,
+    "gap_after": 0.22
+  },
+  {
+    "id": 74,
+    "role": "OF1",
+    "voice": "Harry",
+    "start": 432.27,
+    "duration": 1.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 75,
+    "role": "DENN",
+    "voice": "daniel dennet parody",
+    "start": 433.69,
+    "duration": 2.32,
+    "gap_after": 0.65
+  },
+  {
+    "id": 76,
+    "role": "N",
+    "voice": "George",
+    "start": 436.66,
+    "duration": 16.4,
+    "gap_after": 0.4
+  },
+  {
+    "id": 77,
+    "role": "OF2",
+    "voice": "Charlie",
+    "start": 453.46,
+    "duration": 3.12,
+    "gap_after": 0.22
+  },
+  {
+    "id": 78,
+    "role": "DENN",
+    "voice": "daniel dennet parody",
+    "start": 456.8,
+    "duration": 2.32,
+    "gap_after": 0.22
+  },
+  {
+    "id": 79,
+    "role": "N",
+    "voice": "George",
+    "start": 459.34,
+    "duration": 9.36,
+    "gap_after": 0.4
+  },
+  {
+    "id": 80,
+    "role": "DENN",
+    "voice": "daniel dennet parody",
+    "start": 469.1,
+    "duration": 2.0,
+    "gap_after": 0.85
+  },
+  {
+    "id": 81,
+    "role": "N",
+    "voice": "George",
+    "start": 471.95,
+    "duration": 4.8,
+    "gap_after": 0.4
+  },
+  {
+    "id": 82,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 477.15,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 83,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 481.77,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 84,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 486.39,
+    "duration": 3.36,
+    "gap_after": 0.65
+  },
+  {
+    "id": 85,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 490.4,
+    "duration": 11.6,
+    "gap_after": 0.22
+  },
+  {
+    "id": 86,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 502.22,
+    "duration": 3.12,
+    "gap_after": 0.22
+  },
+  {
+    "id": 87,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 505.56,
+    "duration": 4.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 88,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 510.66,
+    "duration": 1.12,
+    "gap_after": 0.22
+  },
+  {
+    "id": 89,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 512.0,
+    "duration": 1.52,
+    "gap_after": 0.22
+  },
+  {
+    "id": 90,
+    "role": "N",
+    "voice": "George",
+    "start": 513.74,
+    "duration": 11.12,
+    "gap_after": 1.0
+  },
+  {
+    "id": 91,
+    "role": "MAD",
+    "voice": "Chris",
+    "start": 525.86,
+    "duration": 1.76,
+    "gap_after": 0.22
+  },
+  {
+    "id": 92,
+    "role": "FRED",
+    "voice": "Adam",
+    "start": 527.84,
+    "duration": 3.92,
+    "gap_after": 0.65
+  },
+  {
+    "id": 93,
+    "role": "N",
+    "voice": "George",
+    "start": 532.41,
+    "duration": 5.92,
+    "gap_after": 1.0
+  },
+  {
+    "id": 94,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 539.33,
+    "duration": 4.16,
+    "gap_after": 0.65
+  },
+  {
+    "id": 95,
+    "role": "N",
+    "voice": "George",
+    "start": 544.14,
+    "duration": 3.44,
+    "gap_after": 1.0
+  },
+  {
+    "id": 96,
+    "role": "TODD",
+    "voice": "Brian",
+    "start": 548.58,
+    "duration": 2.16,
+    "gap_after": 0.65
+  },
+  {
+    "id": 97,
+    "role": "N",
+    "voice": "George",
+    "start": 551.39,
+    "duration": 6.0,
+    "gap_after": 1.3
+  }
+]

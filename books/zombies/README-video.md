@@ -1,5 +1,9 @@
 # Zombies — ElevenLabs slideshow video
 
+[Architecture, historical pitfalls and cloud runbook](../../docs/elevenlabs-video-pipeline.md).
+
+Built on 2026-11-30 on `juno-ruaccent`: [verified build receipt](video-build-v1.json), 558.69 s, 1920×1080, 9 scenes, 183 switchable Russian captions, 23,719,127 bytes. Existing audio reused; zero synthesis requests. Voice cast, utterance timeline and scene anchors are preserved in `video-inputs/`; media/cache remain outside Git. Temporary signed download URLs are deliberately not committed.
+
 Standalone, cache-first pipeline: `narrator/src/elevenlabs_video.py`. It does not alter the existing Yandex/SpeechKit video pipelines. Python standard library plus `ffmpeg`/`ffprobe` are sufficient. The initial v3 build uses the already-mastered audio and its 97-entry proven timeline; it does not call ElevenLabs.
 
 ## Initial build (safe; no API or synthesis)

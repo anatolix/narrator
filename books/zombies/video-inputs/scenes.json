@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "start_segment": 1,
+    "title": "Вступление: сознание и обычный мир",
+    "folder": "01-prologue"
+  },
+  {
+    "id": 2,
+    "start_segment": 11,
+    "title": "Военное совещание",
+    "folder": "02-briefing"
+  },
+  {
+    "id": 3,
+    "start_segment": 20,
+    "title": "Никогда не видел ничего настолько обычного",
+    "folder": "03-normal-city"
+  },
+  {
+    "id": 4,
+    "start_segment": 28,
+    "title": "Доклад об эпифеноменальном вирусе",
+    "folder": "04-scientist"
+  },
+  {
+    "id": 5,
+    "start_segment": 46,
+    "title": "Чалмерс за бронебойным стеклом",
+    "folder": "05-chalmers"
+  },
+  {
+    "id": 6,
+    "start_segment": 57,
+    "title": "Деннетт прибывает к воротам",
+    "folder": "06-dennett-arrives"
+  },
+  {
+    "id": 7,
+    "start_segment": 76,
+    "title": "Я един с моим телом",
+    "folder": "07-dennett-action"
+  },
+  {
+    "id": 8,
+    "start_segment": 81,
+    "title": "Письмо: заражены мы",
+    "folder": "08-letter"
+  },
+  {
+    "id": 9,
+    "start_segment": 93,
+    "title": "Я ничего не чувствую",
+    "folder": "09-tear"
+  }
+]

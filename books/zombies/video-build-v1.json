@@ -1,0 +1,54 @@
+{
+  "video_sha256": "55e7affb5656de2a5c5b4a14d8491b4f7072a08c9676591b44b0de5ba3887acb",
+  "bytes": 23719127,
+  "duration": 558.69,
+  "video_duration": 558.666667,
+  "audio_duration": 558.69,
+  "width": 1920,
+  "height": 1080,
+  "fps": "3/1",
+  "frames": 1676,
+  "scenes": 9,
+  "subtitle_codec": "mov_text",
+  "subtitle_language": "rus",
+  "subtitle_cues": 183,
+  "subtitle_text_matches": true,
+  "master_audio_sha256": "8c51731385cff298ffdad40e8ec647da8af07253da536586300ce52e66257db5",
+  "technical_decode": "passed",
+  "human_full_review": "pending",
+  "new_tts_requests": 0,
+  "scene_frame_mae": [
+    2.8472840459463824,
+    4.280364280523256,
+    6.650977319525194,
+    4.028739199773902,
+    4.435819404069767,
+    5.3415634588985785,
+    5.427659934189276,
+    4.191045401324289,
+    3.491740855135659
+  ],
+  "audio_alignment_checks": [
+    {
+      "position_seconds": 0.0,
+      "lag_ms": 0,
+      "correlation": 0.9999823800661654
+    },
+    {
+      "position_seconds": 250.0,
+      "lag_ms": 0,
+      "correlation": 0.9999829329798249
+    },
+    {
+      "position_seconds": 538.696,
+      "lag_ms": 0,
+      "correlation": 0.9999711977726157
+    }
+  ],
+  "render_code_commit": "ce5d9d9fb70f8813bebb573aad200815e9593787",
+  "date": "2026-11-30",
+  "cloud_vm": "juno-ruaccent",
+  "storage_bucket": "juno-ruaccent-2027131566",
+  "storage_object": "zombies/2026-11-30/zombies-elevenlabs-v3.mp4",
+  "stored_object_sha256_verified": true
+}
