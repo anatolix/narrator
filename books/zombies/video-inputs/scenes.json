@@ -6,6 +6,24 @@
     "folder": "01-prologue"
   },
   {
+    "id": 11,
+    "start_segment": 4,
+    "title": "Философский зомби",
+    "folder": "intro-04-philosophical-zombie"
+  },
+  {
+    "id": 12,
+    "start_segment": 5,
+    "title": "Эпифеномен",
+    "folder": "intro-05-epiphenomenon"
+  },
+  {
+    "id": 13,
+    "start_segment": 6,
+    "title": "Квалиа",
+    "folder": "intro-06-qualia"
+  },
+  {
     "id": 14,
     "start_segment": 7,
     "title": "Дэвид Чалмерс — фотография",
@@ -16,6 +34,12 @@
     "start_segment": 8,
     "title": "Дэниел Деннетт — фотография",
     "folder": "intro-08-dennett-photo"
+  },
+  {
+    "id": 16,
+    "start_segment": 9,
+    "title": "Редукционизм",
+    "folder": "intro-09-reductionism"
   },
   {
     "id": 2,

@@ -35,13 +35,52 @@
 
 Примеча́ния для тех, кто не в те́ме.
 
+![Предисловие — Философский зомби](images/intro-04-philosophical-zombie.jpg)
+
+<details>
+<summary>Предисловие — Философский зомби · промпт иллюстрации</summary>
+
+**Не озвучивать.** Переключение в начале №004. Точный промпт:
+
+<pre>Cinematic philosophical science illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm amber practical light, subtle film grain. Use the attached illustration ONLY for palette and painted visual style. One coherent composition, no split panels, no collage, no captions, no lettering, no logos or watermarks. This is a conceptual metaphor, not supernatural horror. Two physically indistinguishable ordinary adult men sitting facing each other at a small cafe table, both making the same natural human conversational gesture, perfectly normal healthy faces, clothing and expressions, two identical cups of coffee. Neither looks robotic, vacant, undead or sinister. Their outward behavior gives no clue at all whether subjective experience is present. Show their full matching human appearance without thought bubbles, glowing heads or brains.</pre>
+
+Референс стиля: [вступительный кадр](images/01-prologue.jpg).
+
+</details>
+
 > 004 **РАССКАЗЧИК** · [explaining] /Внятно объяснять; противопоставить внешнее подобие и отсутствие субъективного опыта./
 
 Филосо́фский зо́мби — гипотети́ческое существо́, физи́чески и поведе́нчески во всём подо́бное челове́ку, но лишённое субъекти́вного о́пыта. Есте́ственно, ввиду́ поведе́нческого подо́бия челове́ку оно́ бу́дет утвержда́ть, что субъекти́вный о́пыт у него́ есть.
 
+![Предисловие — Эпифеномен](images/intro-05-epiphenomenon.jpg)
+
+<details>
+<summary>Предисловие — Эпифеномен · промпт иллюстрации</summary>
+
+**Не озвучивать.** Переключение в начале №005. Точный промпт:
+
+<pre>Cinematic philosophical science illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm amber practical light, subtle film grain. Use the attached illustration ONLY for palette and painted visual style. One coherent composition, no split panels, no collage, no captions, no lettering, no logos or watermarks. This is a conceptual metaphor, not supernatural horror. Close view of a large beautiful brass clockwork mechanism under a warm lamp casting a crisp intricate shadow on a cool teal wall. The gears visibly determine the shadow, but the shadow cannot push the physical gears back. Make this one-way causal relationship readable through physical composition alone, no arrows, no diagrams. Detailed interlocking gears in foreground, large corresponding immaterial shadow behind.</pre>
+
+Референс стиля: [вступительный кадр](images/01-prologue.jpg).
+
+</details>
+
 > 005 **РАССКАЗЧИК** · [explaining] /Размеренно; выделить отсутствие обратного влияния, затем вопрос о доказательстве./
 
 Эпифено́мен — явле́ние, подверга́ющееся возде́йствиям други́х явле́ний, но не ока́зывающее в отве́т на них никако́го влия́ния. Дискуссио́нным вопро́сом явля́ется, мо́жно ли тогда́ вообще́ доказа́ть существова́ние эпифено́мена. Не́которые сторо́нники конце́пции филосо́фского зо́мби предполага́ют эпифеномена́льность созна́ния.
+
+![Предисловие — Квалиа](images/intro-06-qualia.jpg)
+
+<details>
+<summary>Предисловие — Квалиа · промпт иллюстрации</summary>
+
+**Не озвучивать.** Переключение в начале №006. Точный промпт:
+
+<pre>Cinematic philosophical science illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm amber practical light, subtle film grain. Use the attached illustration ONLY for palette and painted visual style. One coherent composition, no split panels, no collage, no captions, no lettering, no logos or watermarks. This is a conceptual metaphor, not supernatural horror. Intimate first-person view across a wooden cafe table: one human hand holds a glossy vivid red apple, the other rests next to a steaming cup of black coffee. Strong tactile detail in the apple skin, human fingertips, warm ceramic and visible coffee steam, rich subjective sensory atmosphere. Red color and coffee flavor evoke qualities of lived experience. No brains, no labels, no symbols, no text.</pre>
+
+Референс стиля: [вступительный кадр](images/01-prologue.jpg).
+
+</details>
 
 > 006 **РАССКАЗЧИК** · [explaining] /Кратко и ясно; примеры боли, вкуса кофе и красного цвета./
 
@@ -62,6 +101,19 @@
 > 008 **РАССКАЗЧИК** · [matter-of-fact] /Та же спокойная справочная подача; подчеркнуть неотделимость сознания./
 
 Дэ́ниел Де́ннетт — фило́соф-редукциони́ст, счита́ющий поня́тия ква́лиа и филосо́фского зо́мби не осо́бо осмы́сленными в нау́чной пра́ктике и полага́ющий созна́ние неотдели́мым от физи́ческого поведе́ния те́ла и мо́зга.
+
+![Предисловие — Редукционизм](images/intro-09-reductionism.jpg)
+
+<details>
+<summary>Предисловие — Редукционизм · промпт иллюстрации</summary>
+
+**Не озвучивать.** Переключение в начале №009. Точный промпт:
+
+<pre>Cinematic philosophical science illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm amber practical light, subtle film grain. Use the attached illustration ONLY for palette and painted visual style. One coherent composition, no split panels, no collage, no captions, no lettering, no logos or watermarks. This is a conceptual metaphor, not supernatural horror. A single coherent scientific visualization: an ordinary ceramic coffee cup on a table, its left side realistically intact while its right edge smoothly reveals a magnified structure of tiny linked atoms and molecules, maintaining the overall shape and continuity of the cup. Everyday object and microscopic physical constituents are clearly the same thing at different scales, not an explosion, no magic. Restrained elegant educational visual metaphor, fine luminous molecular connections on a dark teal background, warm coffee light.</pre>
+
+Референс стиля: [вступительный кадр](images/01-prologue.jpg).
+
+</details>
 
 > 009 **РАССКАЗЧИК** · [explaining] /Не торопить определения; бытовые примеры легче, вывод отчётливее./
 
