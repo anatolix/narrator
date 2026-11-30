@@ -15,6 +15,19 @@
 
 Рядом `script-elevenlabs.json`: модель `eleven_v4`, язык `ru`. Для каждой реплики значение `segments[].text` — именно текст для поля `text` запроса TTS: теги и русские слова с Unicode-ударениями U+0301, без IPA. JSON-контейнер, номера, роли и эти пояснения в синтез не передавать. Голоса ещё не назначены: постоянный `voice_id` выбирается для каждой роли перед запуском; файл сам по себе не полный HTTP-запрос. Полная озвучка этой Unicode-версии не запускалась; ранее выданный MP3 v1 использует старую IPA-разметку.
 
+![Кадр 01 — Вступление: сознание и обычный мир](images/01-prologue.jpg)
+
+<details>
+<summary>Кадр 01 — Вступление: сознание и обычный мир · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. An elegant quiet still life on a desk overlooking an ordinary New York street at twilight: a red apple, white coffee cup, a small anatomically accurate brain model beside a normal mirror reflecting the apple. Philosophical visual metaphor for qualia and physical reality, not a scientific diagram. Everyday objects, grounded materials, deep perspective, evocative and mysterious but not horror. No people or philosophers in this establishing shot.</pre>
+
+Референсы: нет.
+
+</details>
+
 > 001 **РАССКАЗЧИК** · [measured] /Чётко объявить название и автора, без театрального нажима./
 
 Зо́мби. Расска́з Элие́зера Юдко́вски. Радиопостано́вка.
@@ -55,6 +68,19 @@
 
 Ита́к. Начина́ем.
 
+![Кадр 02 — Военное совещание](images/02-briefing.jpg)
+
+<details>
+<summary>Кадр 02 — Военное совещание · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller film still, landscape 16:9. Wide view of a windowless concrete military briefing room, cool teal shadows and warm desk lamps, subtle film grain, realistic painted graphic-novel finish. A heavyset older clean-shaven general with close-cropped silver hair sits at the head of a long dark table, olive green uniform and brass stars. At left a lean colonel with sandy short hair and a thin moustache in olive uniform looks deeply worried, at right a younger dark-haired clean-shaven captain in the same uniform looks puzzled. A slender bespectacled scientist with unruly grey hair and a white lab coat sits at the far end. Blank folders and coffee cups, large wall screen showing an ordinary peaceful New York street. They treat perfectly normal civilian life as a terrifying catastrophe. Believable anatomy, restrained serious acting, coherent faces, cinematic lighting, no zombies as monsters, no wounds, no gore, no captions, no text, no logos, no watermark. One single full-frame composition, not a collage. Establish the room and these four characters for reuse in later shots.</pre>
+
+Референсы: нет.
+
+</details>
+
 > 011 **РАССКАЗЧИК** · [serious] /Нарисовать строгую обстановку военного совещания./
 
 В ка́дре появля́ется гру́ппа серьёзных вое́нных офице́ров в унифо́рме. Во главе́ стола́ сиди́т ста́рший, гру́зный мужчи́на — генера́л Фред.
@@ -91,6 +117,19 @@
 
 Бо́же ми́лостивый.
 
+![Кадр 03 — Никогда не видел ничего настолько обычного](images/03-normal-city.jpg)
+
+<details>
+<summary>Кадр 03 — Никогда не видел ничего настолько обычного · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Use the attached illustration ONLY as a visual-style reference, not its military characters. Show a peaceful contemporary New York park and street in one wide plausible view: laughing university students on a bench, a couple holding hands walking past, pavement cafe diners and a garbage truck on the adjoining street. Absolutely ordinary life, no panic, no violence, no monsters, no soldiers. Afternoon sunshine with cool shadows. This is the supposedly terrifying evidence of an outbreak, but nothing visibly wrong is happening.</pre>
+
+Референс: `02-briefing/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
+
 > 020 **РАССКАЗЧИК** · [measured] /Нейтральная смена действия./
 
 Генера́л Фред подхо́дит к большо́му экра́ну.
@@ -122,6 +161,19 @@
 > 027 **ПОЛКОВНИК ТОДД** · [shaken] /Потрясённо, тише; «обычного» звучит как страшный диагноз./
 
 Никогда́ не ви́дел ничего́ насто́лько обы́чного.
+
+![Кадр 04 — Доклад об эпифеноменальном вирусе](images/04-scientist.jpg)
+
+<details>
+<summary>Кадр 04 — Доклад об эпифеноменальном вирусе · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Continue the exact same briefing room and four people from the attached image. Medium-wide shot: the same slender bespectacled grey-haired scientist in a white coat stands at the far end of the table, confidently presenting a completely blank evidence folder. The same heavyset silver-haired general listens intently; the sandy-haired thin-moustached colonel is worried, younger dark-haired clean-shaven captain raises a doubtful hand. The screen shows a normal unaltered brain scan with no writing. Dry absurdity: extraordinary certainty with zero evidence. Preserve face identities, costumes and room layout.</pre>
+
+Референс: `02-briefing/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
 
 > 028 **РАССКАЗЧИК** · [measured] /Спокойно представить следующего говорящего./
 
@@ -195,6 +247,20 @@
 
 О, нет.
 
+![Кадр 05 — Чалмерс за бронебойным стеклом](images/05-chalmers.jpg)
+
+<details>
+<summary>Кадр 05 — Чалмерс за бронебойным стеклом · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. First attached image is a real photographic facial reference for David Chalmers: preserve his recognizable face, hair and age. Second attachment is style reference only, do not bring military characters into this scene. Fictional satirical scene, not a documentary photograph. Chalmers, wearing a casual dark jacket and shirt, stands inside a large clear bulletproof-glass isolation enclosure in a concrete laboratory, insisting with open hands that he is perfectly fine; his expression mixes irritation and uncertainty. Outside the glass, a clean-shaven middle-aged doctor with dark hair, a white coat and blue shirt recoils in irrational horror; a short-haired woman nurse in pale blue scrubs looks resigned. Chalmers is healthy, alert and entirely human, no glowing eyes, no restraints, no blood. Eye-level medium-wide framing clearly showing the glass boundary and all three people.</pre>
+
+Референс: `references/chalmers.jpg` — фотография Дэвида Чалмерса; источник: https://consc.net/ (оригинал: https://consc.net/djc1.jpg).
+Референс: `02-briefing/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
+
 > 046 **РАССКАЗЧИК** · [serious] /Перенести действие в лабораторию; клетка и беспокойное хождение./
 
 Сце́на меня́ется. Ви́дно стекля́нную кле́тку, в кото́рой туда́-сюда́ хо́дит Дэ́вид Ча́лмерс.
@@ -238,6 +304,20 @@
 > 056 **ЧАЛМЕРС** · [hesitant] [uncertain] /Начать объяснение и растерянно замолчать: ответа нет./
 
 Потому́ что...
+
+![Кадр 06 — Деннетт прибывает к воротам](images/06-dennett-arrives.jpg)
+
+<details>
+<summary>Кадр 06 — Деннетт прибывает к воротам · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. First attached photo is the facial and body reference for Daniel Dennett: preserve his recognizable bald head, broad face, heavyset build and full white beard. Second attachment is overall illustrated style only. This is a fictional action-comedy parody, not an actual event. Wide low-angle shot on a dirty access road beside immense steel gates of a giant brutalist concrete complex, low hills behind. Dennett has just stopped a WHITE motorcycle, black sunglasses, a black LEATHER suit with a BLACK LEATHER NECKTIE, shiny SILVER METALLIC BOOTS, white beard lifted by the wind. Two different guards in dark navy police uniforms approach him: one older square-faced dark-haired guard, one younger slim fair-haired guard. Include small blank badge patches, no text. His posture is relaxed and self-assured, guards stern and suspicious. Clearly show the white motorcycle and silver boots.</pre>
+
+Референс: `references/dennett.jpg` — фотография Дэниела Деннетта; источник: https://now.tufts.edu/2024/05/14/sign-great-mentor-appreciation-daniel-dennett (оригинал: https://now.tufts.edu/sites/default/files/uploaded-assets/images/2024-05/240514_dennett_appreciation_lg.jpg; фото: Alonso Nichols (credited by Tufts Now).).
+Референс: `02-briefing/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
 
 > 057 **РАССКАЗЧИК** · [measured] /Новая сцена; описать тяжёлые ворота и полицейских./
 
@@ -315,6 +395,20 @@
 
 Я Дэ́ниел Де́ннетт, су́чечки.
 
+![Кадр 07 — Я един с моим телом](images/07-dennett-action.jpg)
+
+<details>
+<summary>Кадр 07 — Я един с моим телом · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. First photo anchors the real facial likeness of Daniel Dennett; second illustration anchors his exact fictional black leather suit and tie, silver boots, white motorcycle, the two guards and steel-gated concrete complex. New dynamic medium-wide action shot in that same location: the heavyset white-bearded Dennett in sunglasses has just used a sword to slice the younger fair-haired guard's pistol in two; broken metal gun pieces fall with small sparks, the guard recoils in disbelief. The older dark-haired guard stumbles away in the background. Dennett is calm, physically grounded, sword held with anatomically plausible hands. No bodily cutting, no injuries, no blood, no gore, no supernatural effects. Single frozen cinematic moment, not sequential panels. Preserve recognizable face, stocky body and black leather necktie, rather than replacing him with a young action hero.</pre>
+
+Референс: `references/dennett.jpg` — фотография Дэниела Деннетта; источник: https://now.tufts.edu/2024/05/14/sign-great-mentor-appreciation-daniel-dennett (оригинал: https://now.tufts.edu/sites/default/files/uploaded-assets/images/2024-05/240514_dennett_appreciation_lg.jpg; фото: Alonso Nichols (credited by Tufts Now).).
+Референс: `06-dennett-arrives/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
+
 > 076 **РАССКАЗЧИК** · [animated] /Быстро, но разборчиво описать удары; на отступлении темп слегка отпустить./
 
 Как бу́дто из ниотку́да Де́ннетт выта́скивает меч и рассека́ет пистоле́т второ́го офице́ра. Пе́рвый офице́р тя́нется за свои́м пистоле́том, но Де́ннетт уже́ стои́т за его́ спино́й и ре́зко бьёт его́ по ше́е. Пе́рвый офице́р па́дает на зе́млю. Второ́й испу́ганно отступа́ет.
@@ -334,6 +428,19 @@
 > 080 **ДЕННЕТТ** · [resolute] /Короткое и весомое убеждение, без иронии./
 
 Ло́жка существу́ет.
+
+![Кадр 08 — Письмо: заражены мы](images/08-letter.jpg)
+
+<details>
+<summary>Кадр 08 — Письмо: заражены мы · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Return to the exact four characters and concrete briefing room in the reference image, same faces, uniforms and seating relationships. The heavyset silver-haired general Fred has opened a sealed envelope and holds one sheet of paper, seen from its blank reverse, stunned into silence. The lean sandy-haired thin-moustached colonel Todd stares in dawning horror; the younger dark-haired captain Mad leans forward anxiously; grey-haired scientist quiet in the background. Envelope torn open on the dark table, neglected coffee, a normal peaceful city on the wall screen. Their world is collapsing only in their minds, no actual destruction. Tight ensemble framing, oppressive stillness, paper and faces are focal points.</pre>
+
+Референс: `02-briefing/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
 
 > 081 **РАССКАЗЧИК** · [serious] /Резкий возврат в тревожный штаб./
 
@@ -382,6 +489,19 @@
 > 092 **ГЕНЕРАЛ ФРЕД** · [shaken] [hesitant] /Трудно произнести смысл письма; выделить «мы», не кричать./
 
 Они́ говоря́т... что э́то мы поражены́ э́тим ви́русом.
+
+![Кадр 09 — Я ничего не чувствую](images/09-tear.jpg)
+
+<details>
+<summary>Кадр 09 — Я ничего не чувствую · промпт иллюстрации</summary>
+
+**Не озвучивать.** Точный промпт для генерации изображения:
+
+<pre>Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Final intimate close-up of the SAME lean colonel Todd from the briefing reference: sandy short hair, thin moustache, olive uniform. He raises his hands toward his eyes in panic turning to grief; one clear tear runs down his cheek. Human skin, weary eyes, entirely normal living person, not a robot. General Fred and captain Mad softly out of focus behind him in the same concrete room; muted screen light. Emotional contradiction: an obviously emotional man believes he feels nothing. Sincere sorrow, not exaggerated caricature, no text. Keep this colonel distinctly different from the heavyset silver-haired general.</pre>
+
+Референс: `02-briefing/image-1.png` — ранее созданная иллюстрация сцены (визуальный стиль/персонажи согласно промпту).
+
+</details>
 
 > 093 **РАССКАЗЧИК** · [quietly] /Тяжёлая тишина, медленное движение рук к глазам./
 
