@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "start_segment": 1,
+    "title": "Вступление: сознание и обычный мир",
+    "folder": "01-prologue",
+    "sources": [],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. An elegant quiet still life on a desk overlooking an ordinary New York street at twilight: a red apple, white coffee cup, a small anatomically accurate brain model beside a normal mirror reflecting the apple. Philosophical visual metaphor for qualia and physical reality, not a scientific diagram. Everyday objects, grounded materials, deep perspective, evocative and mysterious but not horror. No people or philosophers in this establishing shot.",
+    "model": "quality",
+    "start_seconds": 0.0
+  },
+  {
+    "id": 2,
+    "start_segment": 11,
+    "title": "Военное совещание",
+    "folder": "02-briefing",
+    "sources": [],
+    "prompt": "Cinematic satirical philosophical thriller film still, landscape 16:9. Wide view of a windowless concrete military briefing room, cool teal shadows and warm desk lamps, subtle film grain, realistic painted graphic-novel finish. A heavyset older clean-shaven general with close-cropped silver hair sits at the head of a long dark table, olive green uniform and brass stars. At left a lean colonel with sandy short hair and a thin moustache in olive uniform looks deeply worried, at right a younger dark-haired clean-shaven captain in the same uniform looks puzzled. A slender bespectacled scientist with unruly grey hair and a white lab coat sits at the far end. Blank folders and coffee cups, large wall screen showing an ordinary peaceful New York street. They treat perfectly normal civilian life as a terrifying catastrophe. Believable anatomy, restrained serious acting, coherent faces, cinematic lighting, no zombies as monsters, no wounds, no gore, no captions, no text, no logos, no watermark. One single full-frame composition, not a collage. Establish the room and these four characters for reuse in later shots.",
+    "model": "quality",
+    "start_seconds": 122.02
+  },
+  {
+    "id": 3,
+    "start_segment": 20,
+    "title": "Никогда не видел ничего настолько обычного",
+    "folder": "03-normal-city",
+    "sources": [
+      "02-briefing/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Use the attached illustration ONLY as a visual-style reference, not its military characters. Show a peaceful contemporary New York park and street in one wide plausible view: laughing university students on a bench, a couple holding hands walking past, pavement cafe diners and a garbage truck on the adjoining street. Absolutely ordinary life, no panic, no violence, no monsters, no soldiers. Afternoon sunshine with cool shadows. This is the supposedly terrifying evidence of an outbreak, but nothing visibly wrong is happening.",
+    "model": "quality",
+    "start_seconds": 164.19
+  },
+  {
+    "id": 4,
+    "start_segment": 28,
+    "title": "Доклад об эпифеноменальном вирусе",
+    "folder": "04-scientist",
+    "sources": [
+      "02-briefing/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Continue the exact same briefing room and four people from the attached image. Medium-wide shot: the same slender bespectacled grey-haired scientist in a white coat stands at the far end of the table, confidently presenting a completely blank evidence folder. The same heavyset silver-haired general listens intently; the sandy-haired thin-moustached colonel is worried, younger dark-haired clean-shaven captain raises a doubtful hand. The screen shows a normal unaltered brain scan with no writing. Dry absurdity: extraordinary certainty with zero evidence. Preserve face identities, costumes and room layout.",
+    "model": "quality",
+    "start_seconds": 197.96
+  },
+  {
+    "id": 5,
+    "start_segment": 46,
+    "title": "Чалмерс за бронебойным стеклом",
+    "folder": "05-chalmers",
+    "sources": [
+      "references/chalmers.jpg",
+      "02-briefing/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. First attached image is a real photographic facial reference for David Chalmers: preserve his recognizable face, hair and age. Second attachment is style reference only, do not bring military characters into this scene. Fictional satirical scene, not a documentary photograph. Chalmers, wearing a casual dark jacket and shirt, stands inside a large clear bulletproof-glass isolation enclosure in a concrete laboratory, insisting with open hands that he is perfectly fine; his expression mixes irritation and uncertainty. Outside the glass, a clean-shaven middle-aged doctor with dark hair, a white coat and blue shirt recoils in irrational horror; a short-haired woman nurse in pale blue scrubs looks resigned. Chalmers is healthy, alert and entirely human, no glowing eyes, no restraints, no blood. Eye-level medium-wide framing clearly showing the glass boundary and all three people.",
+    "model": "quality",
+    "start_seconds": 292.09
+  },
+  {
+    "id": 6,
+    "start_segment": 57,
+    "title": "Деннетт прибывает к воротам",
+    "folder": "06-dennett-arrives",
+    "sources": [
+      "references/dennett.jpg",
+      "02-briefing/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. First attached photo is the facial and body reference for Daniel Dennett: preserve his recognizable bald head, broad face, heavyset build and full white beard. Second attachment is overall illustrated style only. This is a fictional action-comedy parody, not an actual event. Wide low-angle shot on a dirty access road beside immense steel gates of a giant brutalist concrete complex, low hills behind. Dennett has just stopped a WHITE motorcycle, black sunglasses, a black LEATHER suit with a BLACK LEATHER NECKTIE, shiny SILVER METALLIC BOOTS, white beard lifted by the wind. Two different guards in dark navy police uniforms approach him: one older square-faced dark-haired guard, one younger slim fair-haired guard. Include small blank badge patches, no text. His posture is relaxed and self-assured, guards stern and suspicious. Clearly show the white motorcycle and silver boots.",
+    "model": "quality",
+    "start_seconds": 340.49
+  },
+  {
+    "id": 7,
+    "start_segment": 76,
+    "title": "Я един с моим телом",
+    "folder": "07-dennett-action",
+    "sources": [
+      "references/dennett.jpg",
+      "06-dennett-arrives/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. First photo anchors the real facial likeness of Daniel Dennett; second illustration anchors his exact fictional black leather suit and tie, silver boots, white motorcycle, the two guards and steel-gated concrete complex. New dynamic medium-wide action shot in that same location: the heavyset white-bearded Dennett in sunglasses has just used a sword to slice the younger fair-haired guard's pistol in two; broken metal gun pieces fall with small sparks, the guard recoils in disbelief. The older dark-haired guard stumbles away in the background. Dennett is calm, physically grounded, sword held with anatomically plausible hands. No bodily cutting, no injuries, no blood, no gore, no supernatural effects. Single frozen cinematic moment, not sequential panels. Preserve recognizable face, stocky body and black leather necktie, rather than replacing him with a young action hero.",
+    "model": "quality",
+    "start_seconds": 436.66
+  },
+  {
+    "id": 8,
+    "start_segment": 81,
+    "title": "Письмо: заражены мы",
+    "folder": "08-letter",
+    "sources": [
+      "02-briefing/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Return to the exact four characters and concrete briefing room in the reference image, same faces, uniforms and seating relationships. The heavyset silver-haired general Fred has opened a sealed envelope and holds one sheet of paper, seen from its blank reverse, stunned into silence. The lean sandy-haired thin-moustached colonel Todd stares in dawning horror; the younger dark-haired captain Mad leans forward anxiously; grey-haired scientist quiet in the background. Envelope torn open on the dark table, neglected coffee, a normal peaceful city on the wall screen. Their world is collapsing only in their minds, no actual destruction. Tight ensemble framing, oppressive stillness, paper and faces are focal points.",
+    "model": "quality",
+    "start_seconds": 471.95
+  },
+  {
+    "id": 9,
+    "start_segment": 93,
+    "title": "Я ничего не чувствую",
+    "folder": "09-tear",
+    "sources": [
+      "02-briefing/image-1.png"
+    ],
+    "prompt": "Cinematic satirical philosophical thriller illustration, landscape 16:9, realistic painted graphic-novel finish, cool teal shadows and warm practical lamps, subtle film grain, restrained serious acting. Single coherent full-frame composition, no collage, no captions, no lettering, no watermarks. All people look alive and ordinary: philosophical zombies are physically indistinguishable from normal humans. No gore, no undead makeup, no supernatural glow. Final intimate close-up of the SAME lean colonel Todd from the briefing reference: sandy short hair, thin moustache, olive uniform. He raises his hands toward his eyes in panic turning to grief; one clear tear runs down his cheek. Human skin, weary eyes, entirely normal living person, not a robot. General Fred and captain Mad softly out of focus behind him in the same concrete room; muted screen light. Emotional contradiction: an obviously emotional man believes he feels nothing. Sincere sorrow, not exaggerated caricature, no text. Keep this colonel distinctly different from the heavyset silver-haired general.",
+    "model": "quality",
+    "start_seconds": 532.41
+  }
+]

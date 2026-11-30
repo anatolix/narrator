@@ -105,6 +105,66 @@ def canonical(obj) -> bytes:
     return json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
 
+def load_scene_map(path: Path, segment_ids: set[int], images: Path) -> list[dict]:
+    """Load a project scene map and resolve its source images.
+
+    The map is deliberately validated before assemble looks up cache entries or
+    starts any ffmpeg work.  Its compact input shape is normalized to the
+    portable job shape used by render().
+    """
+    try:
+        raw_scenes = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"cannot read scene map {path}: {exc}") from exc
+    if not isinstance(raw_scenes, list) or not raw_scenes:
+        raise ValueError("scene map must be a non-empty JSON array")
+
+    scenes = []
+    seen_ids = set()
+    previous_start = None
+    for index, raw in enumerate(raw_scenes):
+        if not isinstance(raw, dict):
+            raise ValueError(f"scene map entry {index} must be an object")
+        missing = {"id", "start_segment", "title", "folder"} - raw.keys()
+        if missing:
+            raise ValueError(f"scene map entry {index} missing: {', '.join(sorted(missing))}")
+        try:
+            scene_id = int(raw["id"])
+            start_segment = int(raw["start_segment"])
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f"scene map entry {index} has non-integer id/start_segment") from exc
+        if scene_id in seen_ids:
+            raise ValueError(f"duplicate scene ID: {scene_id}")
+        if start_segment not in segment_ids:
+            raise ValueError(f"scene anchor {start_segment} missing from script")
+        if previous_start is not None and start_segment <= previous_start:
+            raise ValueError("scene anchors are not strictly increasing by segment order")
+        folder = raw["folder"]
+        if not isinstance(folder, str) or not folder or Path(folder).name != folder:
+            raise ValueError(f"scene map entry {index} has invalid image folder")
+        image = Path(images) / f"{folder}.jpg"
+        if not image.is_file():
+            raise ValueError(f"scene image missing: {image}")
+        image_sha256 = sha256_file(image)
+        expected_sha256 = raw.get("image_sha256")
+        if expected_sha256 is not None and expected_sha256 != image_sha256:
+            raise ValueError(f"scene image checksum mismatch: {image}")
+        scenes.append({
+            "scene_id": scene_id,
+            "start_segment": start_segment,
+            "title": raw["title"],
+            "folder": folder,
+            "image": f"images/{folder}.jpg",
+            "image_sha256": image_sha256,
+        })
+        seen_ids.add(scene_id)
+        previous_start = start_segment
+
+    if scenes[0]["start_segment"] != 1:
+        raise ValueError("first scene must anchor at segment 1")
+    return scenes
+
+
 def utterance_payload(text, voice_id, model="eleven_v4", language="ru", settings=None, output_format=DEFAULT_OUTPUT_FORMAT):
     return {"text": text, "voice_id": voice_id, "model_id": model, "language_code": language,
             "voice_settings": settings or DEFAULT_SETTINGS, "output_format": output_format}
@@ -355,7 +415,29 @@ def prepare(job: Path, ctx: dict):
     return manifest
 
 
-def render(job: Path, output: Path, fps=None):
+NARRATOR_WATERMARK = "https://github.com/anatolix/narrator/"
+
+
+def scene_video_filter(cfg: dict, watermark=False) -> str:
+    """The actual filter is included in each scene's cache key.
+
+    Contain/pad preserves authentic portrait photos; the historical cover/crop
+    behavior remains the default for old jobs. The optional fixed link matches
+    ~/vid/link_overlay.sh, restored on 2026-11-30.
+    """
+    width, height = int(cfg["width"]), int(cfg["height"])
+    if cfg.get("image_fit", "cover") == "contain":
+        vf = f"scale={width}:{height}:force_original_aspect_ratio=decrease,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1"
+    else:
+        vf = f"scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height},setsar=1"
+    if watermark or cfg.get("narrator_watermark", False):
+        escaped_link = NARRATOR_WATERMARK.replace(":", r"\:")
+        vf += (f",drawtext=text='{escaped_link}':fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+               ":fontsize=26:fontcolor=white@0.85:borderw=2:bordercolor=black@0.6:x=w-text_w-24:y=h-text_h-18")
+    return vf
+
+
+def render(job: Path, output: Path, fps=None, watermark=False):
     # Resolve to absolute paths up front: if `job` is relative, writing
     # relative paths into concat.txt would be resolved a second time by
     # ffmpeg's concat demuxer (relative to concat.txt's own directory),
@@ -369,7 +451,7 @@ def render(job: Path, output: Path, fps=None):
     if m["scenes"][0]["start"] != 0: raise ValueError("first frame must begin at t=0")
     cuts = [round(t * fps) for t in boundaries]
     if any(b <= a for a, b in zip(cuts, cuts[1:])): raise ValueError("scene has less than one frame")
-    scene_files = []; params = {"schema": SCHEMA, "fps": fps, "width": cfg["width"], "height": cfg["height"], "codec": cfg["codec"], "preset": cfg["preset"], "crf": cfg["crf"], "pixel_format": cfg["pixel_format"], "filter": "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1", "bf": 0, "gop": fps * 24}
+    scene_files = []; params = {"schema": SCHEMA, "fps": fps, "width": cfg["width"], "height": cfg["height"], "codec": cfg["codec"], "preset": cfg["preset"], "crf": cfg["crf"], "pixel_format": cfg["pixel_format"], "filter": scene_video_filter(cfg, watermark), "bf": 0, "gop": fps * 24}
     for idx, scene in enumerate(m["scenes"]):
         image = job / scene["image"]; digest = sha256_file(image)
         if digest != scene["image_sha256"]: raise ValueError(f"image checksum changed: {image}")
@@ -381,7 +463,7 @@ def render(job: Path, output: Path, fps=None):
             r = json.loads(receipt.read_text()); good = r.get("schema") == SCHEMA and r.get("key") == key and r.get("frames") == frames and r.get("params") == params and r.get("video_sha256") == sha256_file(seg)
         except (OSError, ValueError): pass
         if not good:
-            vf = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1"
+            vf = params["filter"]
             run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-loop", "1", "-i", str(image), "-vf", vf, "-an", "-r", str(fps), "-frames:v", str(frames), "-c:v", "libx264", "-preset", cfg["preset"], "-crf", str(cfg["crf"]), "-g", str(params["gop"]), "-bf", "0", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(seg)])
             receipt.write_text(json.dumps({"schema": SCHEMA, "key": key, "frames": frames, "params": params, "video_sha256": sha256_file(seg)}, indent=2) + "\n")
         scene_files.append((seg, frames))
@@ -440,7 +522,7 @@ def _audio_stream_duration(path: Path) -> float:
     return float(d)
 
 
-def assemble(script_path: Path, base_job: Path, out_job: Path, cache: Path, ctx: dict):
+def assemble(script_path: Path, base_job: Path, out_job: Path, cache: Path, ctx: dict, scene_map: "Path | None" = None):
     """Cache-only assembly for a *changed* script: no API calls, no video
     frame rendering. It looks up every segment's exact (text, voice, model,
     language, voice_settings, output_format) in the cache, refuses to
@@ -450,6 +532,17 @@ def assemble(script_path: Path, base_job: Path, out_job: Path, cache: Path, ctx:
     there), masters the result (loudnorm -16 LUFS / -1.5 dBTP / LRA 11,
     44100 Hz mono, MP3 192kbps), and regenerates the timeline, subtitles and
     scene anchors from the *actual* decoded durations.
+
+    By default scene anchors come only from `base_job`'s job.json, so new
+    images added to the project's scene map (e.g. `video-inputs/scenes.json`)
+    are silently ignored. Passing `scene_map` (a path to that same compact
+    `id`/`start_segment`/`title`/`folder` JSON array shape) overrides the
+    scene anchors with `ctx["images"]` as the source of each scene's `.jpg`.
+    The override is fully validated by `load_scene_map` (unique IDs, known
+    existing segment IDs, anchors increasing by segment order, image
+    existence/checksum) *before* any cache lookup or ffmpeg work below, so a
+    bad scene map fails fast and cheap. Without `scene_map`, behavior is
+    byte-for-byte unchanged from before this override existed.
     """
     base_job = Path(base_job).resolve(); out_job = Path(out_job).resolve()
     script = json.loads(Path(script_path).read_text(encoding="utf-8"))
@@ -457,12 +550,18 @@ def assemble(script_path: Path, base_job: Path, out_job: Path, cache: Path, ctx:
     cast = json.loads(ctx["cast"].read_text(encoding="utf-8"))
     base_manifest = json.loads((base_job / "job.json").read_text(encoding="utf-8"))
     gap_by_id = {int(r["id"]): float(r.get("gap_after", GAP_AFTER)) for r in base_manifest.get("segments", [])}
-    scenes_src = base_manifest["scenes"]
     if len({int(seg["id"]) for seg in segments}) != len(segments):
         raise ValueError("duplicate segment IDs")
     ids = {int(seg["id"]) for seg in segments}
-    if any(int(sc["start_segment"]) not in ids for sc in scenes_src):
-        raise ValueError("scene anchor missing from script")
+
+    scene_map_images_root = None
+    if scene_map is not None:
+        scene_map_images_root = Path(ctx["images"]).resolve()
+        scenes_src = load_scene_map(Path(scene_map), ids, scene_map_images_root)
+    else:
+        scenes_src = base_manifest["scenes"]
+        if any(int(sc["start_segment"]) not in ids for sc in scenes_src):
+            raise ValueError("scene anchor missing from script")
 
     looked_up = []
     for seg in segments:
@@ -516,7 +615,7 @@ def assemble(script_path: Path, base_job: Path, out_job: Path, cache: Path, ctx:
     for sc in scenes_src:
         sid = int(sc["start_segment"])
         if sid not in byid: raise ValueError(f"scene anchor {sid} missing from regenerated timeline")
-        image_src = base_job / sc["image"]
+        image_src = (scene_map_images_root / f"{sc['folder']}.jpg") if scene_map_images_root is not None else (base_job / sc["image"])
         if sha256_file(image_src) != sc["image_sha256"]:
             raise ValueError("base scene image checksum mismatch")
         target = out_job / sc["image"]
@@ -552,13 +651,14 @@ def main(argv=None):
     imp = sub.add_parser("import-cache", parents=[common], help="Import and validate all 97 existing audio clips without synthesis"); imp.add_argument("--cache", type=Path, default=None)
     prep = sub.add_parser("prepare", parents=[common], help="Prepare a portable render job from the mastered v3 audio"); prep.add_argument("--job", type=Path, default=None)
     rnd = sub.add_parser("render", help="Render a prepared job; run on the rendering VM (no workspace tree required)")
-    rnd.add_argument("--job", type=Path, default=Path("render-job")); rnd.add_argument("--output", type=Path); rnd.add_argument("--fps", type=int, choices=(2, 3))
+    rnd.add_argument("--watermark", action="store_true", help="Restore the fixed github.com/anatolix/narrator bottom-right mark"); rnd.add_argument("--job", type=Path, default=Path("render-job")); rnd.add_argument("--output", type=Path); rnd.add_argument("--fps", type=int, choices=(2, 3))
     syn = sub.add_parser("synthesize", parents=[common], help="Synthesize cache misses only; makes paid API calls"); syn.add_argument("--script", type=Path, default=None); syn.add_argument("--cache", type=Path, default=None); syn.add_argument("--allow-synthesis", action="store_true", help="required explicit opt-in for paid API calls")
     asm = sub.add_parser("assemble", parents=[common], help="Cache-only: assemble a changed script's audio/timeline/subtitles/scenes from already-cached clips; no API calls, no video render")
     asm.add_argument("--script", type=Path, required=True, help="Changed script JSON (same shape as script-elevenlabs.json)")
     asm.add_argument("--base-job", type=Path, required=True, help="A previously prepared job directory, used only to read each segment's existing gap_after policy")
     asm.add_argument("--job", type=Path, required=True, help="Output directory for the regenerated audio/timeline/subtitles/scenes")
     asm.add_argument("--cache", type=Path, default=None)
+    asm.add_argument("--scene-map", type=Path, default=None, help="Optional override scene map (same id/start_segment/title/folder JSON array shape as video-inputs/scenes.json); sources images from ctx['images'] instead of base_job. Validated before any cache lookup or ffmpeg work. Omit for unchanged behavior.")
     a = p.parse_args(argv)
     ctx = build_context(getattr(a, "project", None))
     if a.command == "import-cache":
@@ -568,10 +668,10 @@ def main(argv=None):
         job = a.job or ROOT / "art/zombi-elevenlabs/video-v1/render-job"
         print(json.dumps({"job": str(job), "segments": len(prepare(job, ctx)["segments"]), "scenes": 9, "duration": 558.733061}, indent=2))
     elif a.command == "render":
-        out = a.output or a.job / "zombies-elevenlabs-v3.mp4"; print(json.dumps(render(a.job, out, a.fps), indent=2))
+        out = a.output or a.job / "zombies-elevenlabs-v3.mp4"; print(json.dumps(render(a.job, out, a.fps, watermark=a.watermark), indent=2))
     elif a.command == "assemble":
         cache = a.cache or ctx["utterance_cache"]
-        m = assemble(a.script, a.base_job, a.job, cache, ctx)
+        m = assemble(a.script, a.base_job, a.job, cache, ctx, scene_map=getattr(a, "scene_map", None))
         print(json.dumps({"job": str(a.job), "segments": len(m["segments"]), "scenes": len(m["scenes"]), "duration": m["duration"]}, indent=2))
     else:
         cache = a.cache or ctx["utterance_cache"]; script_path = a.script or ctx["script"]

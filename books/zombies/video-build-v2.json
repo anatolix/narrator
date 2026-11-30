@@ -1,0 +1,162 @@
+{
+  "video_sha256": "8ea345c7085f665d33972fb5f9cfec6922d69403c2de1d6919f56ab4a2debecf",
+  "bytes": 24146326,
+  "duration": 551.334,
+  "width": 1920,
+  "height": 1080,
+  "fps": "3/1",
+  "scenes": 16,
+  "segments": 96,
+  "subtitle_codec": "mov_text",
+  "subtitle_language": "rus",
+  "subtitle_cues": 182,
+  "subtitle_text_matches": true,
+  "master_audio_sha256": "e03b277d584ae9fb8247891a62da21e93f7b5c10aa8423e2809d0b86fa9545ca",
+  "technical_decode": "passed",
+  "frames_qc": [
+    {
+      "start_segment": 1,
+      "time": 4.29,
+      "mae": 1.7613194444444444,
+      "image_sha256": "cbc77c425bfdbc5161caaa9afba962af01530dfefd12ff01405773e63a591986"
+    },
+    {
+      "start_segment": 4,
+      "time": 17.325,
+      "mae": 1.783929398148148,
+      "image_sha256": "8d42d4e9f46cc6970e9e801f8d7a4607fc8e3b816557610e442fda1afb712a98"
+    },
+    {
+      "start_segment": 5,
+      "time": 36.735,
+      "mae": 1.82484375,
+      "image_sha256": "e76b4f671ecaa02a7bfc2c7145e9b1b83828e2572309aeb369806a1c2e007271"
+    },
+    {
+      "start_segment": 6,
+      "time": 51.265,
+      "mae": 1.7828645833333334,
+      "image_sha256": "a5daecfb5afded11f97652706b8d53e11674b2dedcfba6e9ba67a13e99914235"
+    },
+    {
+      "start_segment": 7,
+      "time": 59.075,
+      "mae": 1.1729456018518518,
+      "image_sha256": "fa76aac80d6ec7c8cbbfcac25d6436bbb3794fb5bc8ac88e513616e423b266d9"
+    },
+    {
+      "start_segment": 8,
+      "time": 70.365,
+      "mae": 1.5516030092592592,
+      "image_sha256": "45a664815ce52b664adbdb1f3d74811e86196c3906b47bde7e7bb697d44d95c9"
+    },
+    {
+      "start_segment": 9,
+      "time": 94.0,
+      "mae": 1.8643113425925926,
+      "image_sha256": "91aac297c3830959f9abb76cf13230fd82f271622372c24d1ae4c6ebf43c5676"
+    },
+    {
+      "start_segment": 11,
+      "time": 131.375,
+      "mae": 1.828721064814815,
+      "image_sha256": "2f4f4427ff07fae9e845c7e2f7699926581b8a0ef7d331fba487f6bac87df1e4"
+    },
+    {
+      "start_segment": 20,
+      "time": 160.60000000000002,
+      "mae": 1.8167592592592592,
+      "image_sha256": "50b787612a724c596a1ef3026a08d12c79b8a1c039f6364f9edebff3fa5f000f"
+    },
+    {
+      "start_segment": 24,
+      "time": 178.325,
+      "mae": 1.8287037037037037,
+      "image_sha256": "8932253ab2ef5eed0d15bfa2e636058e2622d9699f5b2e5c9ca35d4b4d14f195"
+    },
+    {
+      "start_segment": 28,
+      "time": 235.135,
+      "mae": 1.822175925925926,
+      "image_sha256": "dd463cc041989c2625d47e682995a2b64319c96a763788992149f8f600813de7"
+    },
+    {
+      "start_segment": 46,
+      "time": 306.32,
+      "mae": 1.8388483796296295,
+      "image_sha256": "3bd1966e1707f77513f75618f4f84eda45539c40e40c1aa2ffb844d3564b4fdd"
+    },
+    {
+      "start_segment": 57,
+      "time": 379.565,
+      "mae": 1.8019328703703703,
+      "image_sha256": "4fb2658e4467de8ff579511c8bcf08aa32bb1772ebcfd00713357526087fd9d8"
+    },
+    {
+      "start_segment": 76,
+      "time": 446.535,
+      "mae": 1.805943287037037,
+      "image_sha256": "d37cfc9dd7c04b8247f89030b4cf39f3dbc36d6e6b88f93c266cfef56deeebb7"
+    },
+    {
+      "start_segment": 81,
+      "time": 494.49,
+      "mae": 1.8356770833333333,
+      "image_sha256": "b70cd52afaf336f29b5382ff10386d8e932820161112be2dc4ab87cd746a8d44"
+    },
+    {
+      "start_segment": 93,
+      "time": 538.037143,
+      "mae": 1.8281597222222221,
+      "image_sha256": "a2abce190198ea5b7bdee1a39ae991c7c75a1b3fbedbaae9f09955de75f51600"
+    }
+  ],
+  "audio_correlations": [
+    {
+      "time": 10,
+      "zero_lag_correlation": 0.9999312971413027
+    },
+    {
+      "time": 275.657143,
+      "zero_lag_correlation": 0.9999755886316464
+    },
+    {
+      "time": 541.314286,
+      "zero_lag_correlation": 0.9926936917416097
+    }
+  ],
+  "watermark": "https://github.com/anatolix/narrator/",
+  "human_full_review": "pending",
+  "new_tts_requests": 21,
+  "reused_segments": 75,
+  "audio_version": "ElevenLabs v4",
+  "video_version": "V2",
+  "s3_bucket": "juno-ruaccent-2027131566",
+  "s3_key": "zombies/2026-11-30/v2/zombies-v2.mp4",
+  "yandex_disk_path": "/Juno/zombies V2/Зомби — ElevenLabs.mp4",
+  "translation_commit": "fa276a93a76bd69860df7ea0fe3251c4f6c403ed",
+  "illustrations_commit": "a32654f",
+  "synthesized_ids": [
+    4,
+    6,
+    7,
+    8,
+    26,
+    27,
+    31,
+    37,
+    39,
+    40,
+    46,
+    50,
+    51,
+    52,
+    57,
+    58,
+    75,
+    80,
+    83,
+    85,
+    97
+  ]
+}

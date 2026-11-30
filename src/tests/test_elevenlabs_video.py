@@ -11,6 +11,18 @@ pipeline = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(pipeline)
 
 
+FROZEN_SOURCE_SCRIPT = pipeline.ROOT / "art/zombi-elevenlabs/audio-v3/source-script.json"
+FROZEN_SCENES = pipeline.ROOT / "art/zombi-elevenlabs/illustrations-v1/scenes.json"
+
+
+def frozen_context():
+    ctx = pipeline.build_context(None)
+    ctx["script"] = FROZEN_SOURCE_SCRIPT
+    ctx["source_script"] = FROZEN_SOURCE_SCRIPT
+    ctx["scenes"] = FROZEN_SCENES
+    return ctx
+
+
 class CacheTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -161,7 +173,7 @@ class RealLegacyDataTests(unittest.TestCase):
     script)."""
 
     def setUp(self):
-        self.ctx = pipeline.build_context(None)
+        self.ctx = frozen_context()
         if not self.ctx["script"].is_file() or not self.ctx["legacy_dir"].is_dir():
             self.skipTest("real art/zombi-elevenlabs tree not present")
 
@@ -223,7 +235,7 @@ class PrepareSceneTests(unittest.TestCase):
     def test_prepare_has_nine_anchored_scenes_covering_full_audio(self):
         with tempfile.TemporaryDirectory() as td:
             job = Path(td) / "job"
-            ctx = pipeline.build_context(None)
+            ctx = frozen_context()
             result = pipeline.prepare(job, ctx)
             m = json.loads((job / "job.json").read_text(encoding="utf-8"))
             self.assertEqual(len(m["segments"]), 97)
@@ -240,6 +252,15 @@ class PrepareSceneTests(unittest.TestCase):
                 image = job / scene["image"]
                 self.assertTrue(image.is_file())
                 self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), scene["image_sha256"])
+
+
+class InputSelectionTests(unittest.TestCase):
+    def test_current_revised96_script_is_rejected_by_load_inputs(self):
+        ctx = pipeline.build_context(None)
+        self.assertEqual(ctx["script"], pipeline.ROOT / "narrator/books/zombies/script-elevenlabs.json")
+        self.assertEqual(len(json.loads(ctx["script"].read_text(encoding="utf-8"))["segments"]), 96)
+        with self.assertRaisesRegex(ValueError, "source-script.json does not exactly match current dialogue segments"):
+            pipeline.load_inputs(ctx)
 
 
 class PortabilityTests(unittest.TestCase):
@@ -290,7 +311,7 @@ class RenderPortabilityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             job_name = "relative-job"
             job_abs = Path(td) / job_name
-            ctx = pipeline.build_context(None)
+            ctx = frozen_context()
             pipeline.prepare(job_abs, ctx)
             old_cwd = os.getcwd()
             os.chdir(td)

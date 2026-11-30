@@ -54,3 +54,11 @@
 Запустить тесты. Проверить 97 входных реплик, 9 картинок, хеши, первый кадр с нуля, число/длительности потоков ffprobe. Полностью декодировать финальный MP4 через ffmpeg. Извлечь SRT и сравнить текст с исходным. Проверить переключение сцен и отсутствие вшитых титров на выборочных кадрах. Повторный рендер должен переиспользовать сценовый кэш. Отдельно указать, что автоматическая проверка не заменяет просмотр/прослушивание человеком.
 
 Перед push: явно stage только файлы задачи, проверить staged diff и секреты. Не включать чужие правки `eternal-flame-roles/roles-ch01.md` и `arrows-of-time-roles/roles-ch01.md`.
+
+## V2 scene overrides and restored project mark (2026-11-30)
+
+- Updated scripts use 96 stable-ID segments (translator paragraph 002 removed), 21 changed utterances and 75 reusable clips. Do not feed revised text to the original-v3-only `prepare` command. Use cache-first synthesis followed by `assemble`.
+- `assemble --scene-map books/zombies/video-inputs/scenes.json` explicitly replaces the base job's scene list using project image files; otherwise the base job deliberately preserves its old scenes. V2 has 16 anchors: 1,4,5,6,7,8,9,11,20,24,28,46,57,76,81,93.
+- The historical mark was found on the rendering VM in `/home/ubuntu/vid/link_overlay.sh`; `/home/ubuntu/vid/link.txt` contains `https://github.com/anatolix/narrator/`. That pipeline stamped source JPGs. The portable pipeline now stamps rendered frames instead: `render --watermark`, with the same font/opacity/outline/offsets. Original images and photographic sources remain untouched.
+- For portraits set `render.image_fit` to `contain` in the portable job. The alternative/default `cover` may crop faces. `render.narrator_watermark=true` records the mark in the job itself. Both choices affect the actual filter and therefore the fragment cache key.
+- Keep video V1 and its audio v3 unchanged; deliver new video V2 and audio v4 into a separate Yandex Disk folder. Never commit API keys, upload URLs or presigned delivery URLs.
