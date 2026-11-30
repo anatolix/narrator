@@ -1,0 +1,866 @@
+[
+  {
+    "id": 1,
+    "role": "N",
+    "text": "[measured] Зо́мби. Расска́з Элие́зера Юдко́вски. Радиопостано́вка.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 0.0,
+    "duration": 5.2,
+    "gap_after": 0.45
+  },
+  {
+    "id": 3,
+    "role": "N",
+    "text": "[conversational] Примеча́ния для тех, кто не в те́ме.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 5.65,
+    "duration": 2.48,
+    "gap_after": 0.45
+  },
+  {
+    "id": 4,
+    "role": "N",
+    "text": "[explaining] Филосо́фский зо́мби — гипотети́ческое существо́, физи́чески и поведе́нчески во всём подо́бное челове́ку, но лишённое субъекти́вного о́пыта. Есте́ственно, ввиду́ поведе́нческого подо́бия челове́ку оно́ бу́дет утвержда́ть, что субъекти́вный о́пыт у него́ есть.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 8.58,
+    "duration": 17.04,
+    "gap_after": 0.45
+  },
+  {
+    "id": 5,
+    "role": "N",
+    "text": "[explaining] Эпифено́мен — явле́ние, подверга́ющееся возде́йствиям други́х явле́ний, но не ока́зывающее в отве́т на них никако́го влия́ния. Дискуссио́нным вопро́сом явля́ется, мо́жно ли тогда́ вообще́ доказа́ть существова́ние эпифено́мена. Не́которые сторо́нники конце́пции филосо́фского зо́мби предполага́ют эпифеномена́льность созна́ния.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 26.07,
+    "duration": 20.88,
+    "gap_after": 0.45
+  },
+  {
+    "id": 6,
+    "role": "N",
+    "text": "[explaining] Ква́лиа — субъекти́вные ка́чества пережива́ний: как ощуща́ется боль, вкус ко́фе и́ли кра́сный цвет.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 47.4,
+    "duration": 7.28,
+    "gap_after": 0.45
+  },
+  {
+    "id": 7,
+    "role": "N",
+    "text": "[matter-of-fact] Дэ́вид Ча́лмерс — фило́соф, отста́ивающий конце́пцию филосо́фского зо́мби и исследу́ющий пробле́му ква́лиа.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 55.13,
+    "duration": 7.44,
+    "gap_after": 0.45
+  },
+  {
+    "id": 8,
+    "role": "N",
+    "text": "[matter-of-fact] Дэ́ниел Де́ннетт — фило́соф-редукциони́ст, счита́ющий поня́тия ква́лиа и филосо́фского зо́мби не осо́бо осмы́сленными в нау́чной пра́ктике и полага́ющий созна́ние неотдели́мым от физи́ческого поведе́ния те́ла и мо́зга.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 63.02,
+    "duration": 14.24,
+    "gap_after": 0.45
+  },
+  {
+    "id": 9,
+    "role": "N",
+    "text": "[explaining] Редукциони́зм — филосо́фия, полага́ющая, что сло́жные поня́тия своди́мы к комбина́циям просты́х. Мы для бытово́й лёгкости говори́м о ча́шке ко́фе, облака́х, Интерне́те, поли́тике и́ли свобо́де, но в реа́льности э́то лишь комбина́ции ква́нтов и́ли отноше́ния ме́жду ни́ми. Как нетру́дно поня́ть, сторо́нники иде́и филосо́фского зо́мби не согла́сны с редукциони́змом, полага́я челове́ческое созна́ние чем-то отделённым от материа́льной де́ятельности мо́зга.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 77.71,
+    "duration": 28.8,
+    "gap_after": 0.45
+  },
+  {
+    "id": 10,
+    "role": "N",
+    "text": "[anticipatory] Ита́к. Начина́ем.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 106.96,
+    "duration": 1.68,
+    "gap_after": 0.85
+  },
+  {
+    "id": 11,
+    "role": "N",
+    "text": "[serious] В ка́дре появля́ется гру́ппа серьёзных вое́нных офице́ров в унифо́рме. Во главе́ стола́ сиди́т ста́рший, гру́зный мужчи́на — генера́л Фред.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 109.49,
+    "duration": 8.88,
+    "gap_after": 0.4
+  },
+  {
+    "id": 12,
+    "role": "FRED",
+    "text": "[grave] Сообще́ния подтвержда́ются. Нью-Йорк заполони́ли... зо́мби.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 118.77,
+    "duration": 5.04,
+    "gap_after": 0.22
+  },
+  {
+    "id": 13,
+    "role": "TODD",
+    "text": "[alarmed] Опя́ть? Но вторже́ние зо́мби уже́ бы́ло два́дцать во́семь дней наза́д!",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 124.03,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 14,
+    "role": "FRED",
+    "text": "[hesitant] [worried] Э́ти зо́мби... они́ други́е. Они́... филосо́фские зо́мби.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 128.65,
+    "duration": 5.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 15,
+    "role": "MAD",
+    "text": "[concerned] Они́ в я́рости на всех броса́ются и куса́ют?",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 134.07,
+    "duration": 2.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 16,
+    "role": "TODD",
+    "text": "[worried] Они́ потеря́ли спосо́бность рассужда́ть?",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 137.17,
+    "duration": 2.72,
+    "gap_after": 0.22
+  },
+  {
+    "id": 17,
+    "role": "FRED",
+    "text": "[grave] Нет. Они́ веду́т себя́ в то́чности как мы, но у них нет созна́ния.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 140.11,
+    "duration": 5.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 18,
+    "role": "N",
+    "text": "[quietly] Над столо́м воцаря́ется тишина́.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 145.53,
+    "duration": 2.64,
+    "gap_after": 1.0
+  },
+  {
+    "id": 19,
+    "role": "TODD",
+    "text": "[fearful] [whispers] Бо́же ми́лостивый.",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 149.17,
+    "duration": 1.84,
+    "gap_after": 0.65
+  },
+  {
+    "id": 20,
+    "role": "N",
+    "text": "[measured] Генера́л Фред подхо́дит к большо́му экра́ну.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 151.66,
+    "duration": 3.04,
+    "gap_after": 0.4
+  },
+  {
+    "id": 21,
+    "role": "FRED",
+    "text": "[serious] Таки́м был Нью-Йорк две неде́ли наза́д.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 155.1,
+    "duration": 2.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 22,
+    "role": "N",
+    "text": "[matter-of-fact] На экра́не ви́дно у́лицы с то́лпами люде́й: лю́ди сидя́т в рестора́нах, мусорово́з забира́ет му́сор.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 158.2,
+    "duration": 6.64,
+    "gap_after": 0.4
+  },
+  {
+    "id": 23,
+    "role": "FRED",
+    "text": "[grave] А э́то Нью-Йорк сейча́с.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 165.24,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 24,
+    "role": "N",
+    "text": "[matter-of-fact] Изображе́ние меня́ется, пока́зывая толпу́ в метрополите́не, смею́щихся студе́нтов в па́рке, па́ру, иду́щую держа́сь за ру́ки.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 167.94,
+    "duration": 8.4,
+    "gap_after": 0.4
+  },
+  {
+    "id": 25,
+    "role": "TODD",
+    "text": "[fearful] Э́то ху́же, чем я ду́мал.",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 176.74,
+    "duration": 2.16,
+    "gap_after": 0.22
+  },
+  {
+    "id": 26,
+    "role": "MAD",
+    "text": "[uncertain] А как и́менно вы э́то определи́ли?",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 179.12,
+    "duration": 2.72,
+    "gap_after": 0.22
+  },
+  {
+    "id": 27,
+    "role": "TODD",
+    "text": "[shaken] Никогда́ не ви́дел ничего́ насто́лько чудо́вищно обы́денного.",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 182.06,
+    "duration": 4.4,
+    "gap_after": 0.65
+  },
+  {
+    "id": 28,
+    "role": "N",
+    "text": "[measured] Оде́тый в лаборато́рный хала́т учёный встаёт в конце́ стола́.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 187.11,
+    "duration": 4.24,
+    "gap_after": 0.4
+  },
+  {
+    "id": 29,
+    "role": "SCI",
+    "text": "[explaining] Э́та боле́знь уничтожа́ет созна́ние без каки́х-ли́бо измене́ний в мо́зге. Мы попыта́лись разобра́ться в том, как передаётся заболева́ние. На́ше заключе́ние таково́: поско́льку боле́знь атаку́ет дуа́льные сво́йства обы́чной мате́рии, она́ должна́ де́йствовать вне на́шей вселе́нной. Мы име́ем де́ло с эпифеномена́льным ви́русом.",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "start": 191.75,
+    "duration": 22.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 30,
+    "role": "FRED",
+    "text": "[skeptical] Вы уве́рены?",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 213.97,
+    "duration": 1.36,
+    "gap_after": 0.22
+  },
+  {
+    "id": 31,
+    "role": "SCI",
+    "text": "[confident] Наско́лько вообще́ мо́жно быть уве́ренным при по́лном отсу́тствии доказа́тельств.",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "start": 215.55,
+    "duration": 4.72,
+    "gap_after": 0.22
+  },
+  {
+    "id": 32,
+    "role": "FRED",
+    "text": "[commanding] Отли́чно. Подгото́вьте докла́д о ка́ждом когда́-ли́бо наблюда́вшемся эпифено́мене. Что, где, кто. Мне ну́жен спи́сок всего́, что не происходи́ло за после́дние пятьдеся́т лет.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 220.49,
+    "duration": 12.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 33,
+    "role": "MAD",
+    "text": "[hesitant] [questioning] Е́сли ви́рус эпифеномена́льный, то отку́да мы зна́ем, что он существу́ет?",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 232.71,
+    "duration": 4.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 34,
+    "role": "SCI",
+    "text": "[confident] Отту́да же, отку́да мы зна́ем о том, что у нас есть созна́ние.",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "start": 237.81,
+    "duration": 4.64,
+    "gap_after": 0.22
+  },
+  {
+    "id": 35,
+    "role": "MAD",
+    "text": "[hesitant] А, оке́й.",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 242.67,
+    "duration": 2.08,
+    "gap_after": 0.22
+  },
+  {
+    "id": 36,
+    "role": "FRED",
+    "text": "[urgent] Как продвига́ются дела́ у на́ших враче́й в по́исках эпифеномена́льного лека́рства?",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 244.97,
+    "duration": 4.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 37,
+    "role": "SCI",
+    "text": "[disappointed] Они́ перепро́бовали все изве́стные плаце́бо. Без то́лку. Что бы они́ ни де́лали — всё даёт како́й-ни́будь эффе́кт.",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "start": 249.67,
+    "duration": 7.92,
+    "gap_after": 0.22
+  },
+  {
+    "id": 38,
+    "role": "FRED",
+    "text": "[questioning] Приглаша́ли гомеопа́тов?",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 257.81,
+    "duration": 1.76,
+    "gap_after": 0.22
+  },
+  {
+    "id": 39,
+    "role": "SCI",
+    "text": "[nervous] Пыта́лся, сэр! Ни одного́ не нашёл!",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "start": 259.79,
+    "duration": 2.96,
+    "gap_after": 0.22
+  },
+  {
+    "id": 40,
+    "role": "FRED",
+    "text": "[matter-of-fact] Чу́дненько. А дао́сы?",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 262.97,
+    "duration": 2.24,
+    "gap_after": 0.22
+  },
+  {
+    "id": 41,
+    "role": "SCI",
+    "text": "[resigned] Они́ отка́зываются что-ли́бо де́лать.",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "start": 265.43,
+    "duration": 2.64,
+    "gap_after": 0.22
+  },
+  {
+    "id": 42,
+    "role": "FRED",
+    "text": "[hopeful] Тогда́ мы ещё мо́жем быть спасены́.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 268.29,
+    "duration": 2.56,
+    "gap_after": 0.22
+  },
+  {
+    "id": 43,
+    "role": "TODD",
+    "text": "[hesitant] [hopeful] Как насчёт Дэ́вида Ча́лмерса? Мо́жет, вы́звать его́?",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 271.07,
+    "duration": 3.76,
+    "gap_after": 0.22
+  },
+  {
+    "id": 44,
+    "role": "FRED",
+    "text": "[somber] Ча́лмерс... он был одно́й из пе́рвых жертв.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 275.05,
+    "duration": 3.84,
+    "gap_after": 0.22
+  },
+  {
+    "id": 45,
+    "role": "TODD",
+    "text": "[fearful] О, нет.",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 279.11,
+    "duration": 1.6,
+    "gap_after": 0.85
+  },
+  {
+    "id": 46,
+    "role": "N",
+    "text": "[serious] Ка́мера со сте́нами из пуленепробива́емого стекла́. Внутри́ взад-вперёд хо́дит Дэ́вид Ча́лмерс.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 281.56,
+    "duration": 6.64,
+    "gap_after": 0.4
+  },
+  {
+    "id": 47,
+    "role": "DOC",
+    "text": "[urgent] Дэ́вид! Дэ́вид Ча́лмерс! Вы меня́ слы́шите?",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "start": 288.6,
+    "duration": 3.52,
+    "gap_after": 0.22
+  },
+  {
+    "id": 48,
+    "role": "CHAL",
+    "text": "[matter-of-fact] Да.",
+    "voice_id": "opWDKBTUvgReDodg7jzl",
+    "start": 292.34,
+    "duration": 0.67,
+    "gap_after": 0.22
+  },
+  {
+    "id": 49,
+    "role": "NURSE",
+    "text": "[resigned] Э́то бесполе́зно, до́ктор.",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "start": 293.23,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 50,
+    "role": "CHAL",
+    "text": "[insisting] Со мной всё в поря́дке. Я иссле́довал со́бственное созна́ние и не обнару́жил никаки́х измене́ний. [hesitant] Я зна́ю, что и́менно так я и до́лжен был бы отве́тить, но…",
+    "voice_id": "opWDKBTUvgReDodg7jzl",
+    "start": 295.93,
+    "duration": 10.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 51,
+    "role": "N",
+    "text": "[tense] До́ктор в у́жасе отвора́чивается от стекла́.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 307.03,
+    "duration": 3.36,
+    "gap_after": 0.4
+  },
+  {
+    "id": 52,
+    "role": "DOC",
+    "text": "[panicking] Его́ слова́… они́… они́ ничего́ не зна́чат.",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "start": 310.79,
+    "duration": 3.84,
+    "gap_after": 0.65
+  },
+  {
+    "id": 53,
+    "role": "CHAL",
+    "text": "[frustrated] Э́то како́е-то гроте́скное искаже́ние мои́х филосо́фских взгля́дов. Таки́е ве́щи не мо́гут происходи́ть в действи́тельности!",
+    "voice_id": "opWDKBTUvgReDodg7jzl",
+    "start": 315.28,
+    "duration": 6.96,
+    "gap_after": 0.22
+  },
+  {
+    "id": 54,
+    "role": "DOC",
+    "text": "[questioning] Почему́ нет?",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "start": 322.46,
+    "duration": 1.28,
+    "gap_after": 0.22
+  },
+  {
+    "id": 55,
+    "role": "NURSE",
+    "text": "[questioning] Да, почему́ нет?",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "start": 323.96,
+    "duration": 1.84,
+    "gap_after": 0.22
+  },
+  {
+    "id": 56,
+    "role": "CHAL",
+    "text": "[hesitant] [uncertain] Потому́ что...",
+    "voice_id": "opWDKBTUvgReDodg7jzl",
+    "start": 326.02,
+    "duration": 1.76,
+    "gap_after": 0.85
+  },
+  {
+    "id": 57,
+    "role": "N",
+    "text": "[measured] Сце́на меня́ется. Два офице́ра поли́ции охраня́ют гря́зный прое́зд к внуши́тельным стальны́м воро́там гига́нтского бето́нного ко́мплекса. На их унифо́рме — бе́йджи «Управле́ние по надзо́ру за психофизи́ческими зако́нами».",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 328.63,
+    "duration": 14.56,
+    "gap_after": 0.4
+  },
+  {
+    "id": 58,
+    "role": "OF1",
+    "text": "[stern] С э́тими хи́трыми ублю́дками на́до держа́ть у́хо востро́. Они́ вы́глядят как лю́ди. Они́ мо́гут разгова́ривать как лю́ди. Они́ иденти́чны лю́дям на атома́рном у́ровне. Но они́ не лю́ди.",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "start": 343.59,
+    "duration": 12.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 59,
+    "role": "OF2",
+    "text": "[disdainful] Гря́зные вы́родки.",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "start": 356.21,
+    "duration": 2.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 60,
+    "role": "N",
+    "text": "[storytelling] Над холма́ми раздаётся рёв дви́гателя. На бе́лом мотоци́кле е́дет мужчи́на: чёрные солнцезащи́тные очки́, чёрный ко́жаный костю́м с чёрным ко́жаным га́лстуком и сере́бряные металли́ческие боти́нки. Его́ бе́лая борода́ развева́ется на ветру́. Он тормози́т пе́ред воро́тами. Офице́ры бегу́т к мотоци́клу.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 358.43,
+    "duration": 20.72,
+    "gap_after": 0.4
+  },
+  {
+    "id": 61,
+    "role": "OF1",
+    "text": "[stern] Назови́те причи́ны своего́ визи́та.",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "start": 379.55,
+    "duration": 2.48,
+    "gap_after": 0.22
+  },
+  {
+    "id": 62,
+    "role": "DENN",
+    "text": "[calm] Вы де́ржите Дэ́вида Ча́лмерса здесь?",
+    "voice_id": "6F39JmZEBXR6uM4kCl9L",
+    "start": 382.25,
+    "duration": 2.64,
+    "gap_after": 0.22
+  },
+  {
+    "id": 63,
+    "role": "OF2",
+    "text": "[suspicious] Тебе́-то како́е де́ло? Ты его́ друг?",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "start": 385.11,
+    "duration": 2.8,
+    "gap_after": 0.22
+  },
+  {
+    "id": 64,
+    "role": "DENN",
+    "text": "[confident] Я бы не сказа́л. Но да́же у зо́мби есть права́.",
+    "voice_id": "6F39JmZEBXR6uM4kCl9L",
+    "start": 388.13,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 65,
+    "role": "OF1",
+    "text": "[commanding] Хорошо́, па́рень, покажи́-ка свои́ ква́лиа.",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "start": 392.75,
+    "duration": 2.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 66,
+    "role": "DENN",
+    "text": "[matter-of-fact] У меня́ их нет.",
+    "voice_id": "6F39JmZEBXR6uM4kCl9L",
+    "start": 395.85,
+    "duration": 1.36,
+    "gap_after": 0.22
+  },
+  {
+    "id": 67,
+    "role": "N",
+    "text": "[tense] Второ́й офице́р ре́зко выта́скивает пистоле́т и наставля́ет его́ на мужчи́ну.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 397.43,
+    "duration": 4.88,
+    "gap_after": 0.4
+  },
+  {
+    "id": 68,
+    "role": "OF2",
+    "text": "[alarmed] Ага́! Зо́мби!",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "start": 402.71,
+    "duration": 1.92,
+    "gap_after": 0.22
+  },
+  {
+    "id": 69,
+    "role": "OF1",
+    "text": "[correcting] Не. Зо́мби утвержда́ют, что у них ква́лиа есть.",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "start": 404.85,
+    "duration": 4.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 70,
+    "role": "OF2",
+    "text": "[uncertain] Так что, он просто́й челове́к?",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "start": 409.07,
+    "duration": 3.04,
+    "gap_after": 0.22
+  },
+  {
+    "id": 71,
+    "role": "OF1",
+    "text": "[hesitant] Не. Они́ утвержда́ют то же са́мое.",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "start": 412.33,
+    "duration": 3.28,
+    "gap_after": 0.22
+  },
+  {
+    "id": 72,
+    "role": "N",
+    "text": "[quietly] Офице́ры смо́трят на мужчи́ну, кото́рый мо́лча ждёт.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 415.83,
+    "duration": 3.6,
+    "gap_after": 1.0
+  },
+  {
+    "id": 73,
+    "role": "OF2",
+    "text": "[hesitant] Эмм...",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "start": 420.43,
+    "duration": 2.24,
+    "gap_after": 0.22
+  },
+  {
+    "id": 74,
+    "role": "OF1",
+    "text": "[uneasy] Ты кто?",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "start": 422.89,
+    "duration": 1.2,
+    "gap_after": 0.22
+  },
+  {
+    "id": 75,
+    "role": "DENN",
+    "text": "[confident] Я Дэ́ниел Де́ннетт, су́ки.",
+    "voice_id": "6F39JmZEBXR6uM4kCl9L",
+    "start": 424.31,
+    "duration": 2.24,
+    "gap_after": 0.65
+  },
+  {
+    "id": 76,
+    "role": "N",
+    "text": "[animated] Как бу́дто из ниотку́да Де́ннетт выта́скивает меч и рассека́ет пистоле́т второ́го офице́ра. Пе́рвый офице́р тя́нется за свои́м пистоле́том, но Де́ннетт уже́ стои́т за его́ спино́й и ре́зко бьёт его́ по ше́е. Пе́рвый офице́р па́дает на зе́млю. Второ́й испу́ганно отступа́ет.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 427.2,
+    "duration": 16.4,
+    "gap_after": 0.4
+  },
+  {
+    "id": 77,
+    "role": "OF2",
+    "text": "[panicking] Э́то невозмо́жно! Как ты сде́лал э́то?",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "start": 444.0,
+    "duration": 3.12,
+    "gap_after": 0.22
+  },
+  {
+    "id": 78,
+    "role": "DENN",
+    "text": "[calm] [confident] Я еди́н с мои́м те́лом.",
+    "voice_id": "6F39JmZEBXR6uM4kCl9L",
+    "start": 447.34,
+    "duration": 2.32,
+    "gap_after": 0.22
+  },
+  {
+    "id": 79,
+    "role": "N",
+    "text": "[serious] Де́ннетт роня́ет второ́го офице́ра ещё одни́м уда́ром и направля́ется к воро́там. Он смо́трит на гига́нтский бето́нный ко́мплекс и кре́пко сжима́ет свой меч.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 449.88,
+    "duration": 9.36,
+    "gap_after": 0.4
+  },
+  {
+    "id": 80,
+    "role": "DENN",
+    "text": "[quietly] Ло́жка существу́ет.",
+    "voice_id": "6F39JmZEBXR6uM4kCl9L",
+    "start": 459.64,
+    "duration": 2.08,
+    "gap_after": 0.85
+  },
+  {
+    "id": 81,
+    "role": "N",
+    "text": "[serious] Сце́на меня́ется. Сно́ва генера́л Фред и остальны́е вое́нные.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 462.57,
+    "duration": 4.8,
+    "gap_after": 0.4
+  },
+  {
+    "id": 82,
+    "role": "FRED",
+    "text": "[grave] Я то́лько что получи́л све́жую сво́дку. Мы потеря́ли Детро́йт.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 467.77,
+    "duration": 4.4,
+    "gap_after": 0.22
+  },
+  {
+    "id": 83,
+    "role": "MAD",
+    "text": "[hesitant] Не хо́чется говори́ть «ска́тертью доро́га», но…",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 472.39,
+    "duration": 4.0,
+    "gap_after": 0.22
+  },
+  {
+    "id": 84,
+    "role": "FRED",
+    "text": "[shaken] Австра́лию... редуци́ровали до а́томов.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 476.61,
+    "duration": 3.36,
+    "gap_after": 0.65
+  },
+  {
+    "id": 85,
+    "role": "TODD",
+    "text": "[worried] Эпифеномена́льный ви́рус распространя́ется всё быстре́е. [panicking] Всей челове́ческой цивилиза́ции грози́т растворе́ние в абсолю́тной норма́льности. Возмо́жно, мы наблюда́ем… середи́ну исто́рии челове́чества.",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 480.62,
+    "duration": 12.08,
+    "gap_after": 0.22
+  },
+  {
+    "id": 86,
+    "role": "MAD",
+    "text": "[hesitant] [worried] С зо́мби мо́жно вести́ перегово́ры?",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 492.92,
+    "duration": 3.12,
+    "gap_after": 0.22
+  },
+  {
+    "id": 87,
+    "role": "FRED",
+    "text": "[strained] Мы отпра́вили им не́сколько сообще́ний. И получи́ли оди́н отве́т.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 496.26,
+    "duration": 4.88,
+    "gap_after": 0.22
+  },
+  {
+    "id": 88,
+    "role": "MAD",
+    "text": "[anxious] Что там?",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 501.36,
+    "duration": 1.12,
+    "gap_after": 0.22
+  },
+  {
+    "id": 89,
+    "role": "FRED",
+    "text": "[serious] Сейча́с уви́дим.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 502.7,
+    "duration": 1.52,
+    "gap_after": 0.22
+  },
+  {
+    "id": 90,
+    "role": "N",
+    "text": "[tense] Ордина́рец передаёт в ру́ки генера́ла запеча́танный конве́рт. Генера́л вскрыва́ет конве́рт, выта́скивает лист бума́ги и чита́ет. В ко́мнате воцаря́ется тишина́.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 504.44,
+    "duration": 11.12,
+    "gap_after": 1.0
+  },
+  {
+    "id": 91,
+    "role": "MAD",
+    "text": "[nervous] Что они́ говоря́т?",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "start": 516.56,
+    "duration": 1.76,
+    "gap_after": 0.22
+  },
+  {
+    "id": 92,
+    "role": "FRED",
+    "text": "[shaken] [hesitant] Они́ говоря́т... что э́то мы поражены́ э́тим ви́русом.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "start": 518.54,
+    "duration": 3.92,
+    "gap_after": 0.65
+  },
+  {
+    "id": 93,
+    "role": "N",
+    "text": "[quietly] В ко́мнате воцаря́ется гробово́е молча́ние. Полко́вник Тодд поднима́ет ру́ки к глаза́м.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 523.11,
+    "duration": 5.92,
+    "gap_after": 1.0
+  },
+  {
+    "id": 94,
+    "role": "TODD",
+    "text": "[panicking] Бо́же мой, э́то пра́вда. Э́то пра́вда. Я...",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 530.03,
+    "duration": 4.16,
+    "gap_after": 0.65
+  },
+  {
+    "id": 95,
+    "role": "N",
+    "text": "[softly] Слеза́ ска́тывается по щеке́ полко́вника То́дда.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 534.84,
+    "duration": 3.44,
+    "gap_after": 1.0
+  },
+  {
+    "id": 96,
+    "role": "TODD",
+    "text": "[whispers] [devastated] Я ничего́ не чу́вствую.",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "start": 539.28,
+    "duration": 2.16,
+    "gap_after": 0.65
+  },
+  {
+    "id": 97,
+    "role": "N",
+    "text": "[measured] Экра́н черне́ет. Звук исчеза́ет. Фильм продолжа́ется в то́чности как пре́жде.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "start": 542.09,
+    "duration": 6.24,
+    "gap_after": 1.3
+  }
+]

@@ -3,7 +3,7 @@
   "model_id": "eleven_v4",
   "language_code": "ru",
   "voice_assignment": "REQUIRED: choose one consistent ElevenLabs voice_id for each role before synthesis",
-  "synthesis_status": "SYNTHESIZED_ELEVENLABS_AUDIO_V4_VIDEO_V2_2026_11_30",
+  "synthesis_status": "AUDIO_V4_1_VIDEO_V2_1_EDITED_DUPLICATES_2026_12_01_NO_NEW_TTS",
   "audio_verified": false,
   "source": "Russian adaptation based on https://samlib.ru/i/izgarshew_k_m/zombi.shtml (gest-hds), revised against https://www.lesswrong.com/posts/fsDz6HieZJBu54Yes/zombies-the-movie on 2026-11-30; first spoken translator paragraph removed; remaining segment IDs retained",
   "roles": {
@@ -503,5 +503,5 @@
   ],
   "pronunciation_format": "Russian Cyrillic with Unicode combining acute U+0301; no IPA or plus stress markers",
   "unicode_probe_verified_by_user": true,
-  "technical_audio_verification": "Full decode and video/master alignment passed; human listening review pending"
+  "technical_audio_verification": "Full decode and alignment passed; clips 10/48 duplicate words removed by editing and final video ASR checked; full human listening review pending"
 }

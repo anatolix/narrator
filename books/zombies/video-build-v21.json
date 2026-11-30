@@ -1,0 +1,185 @@
+{
+  "video_sha256": "eb3d3ba0955bb49f701c2fdfe615505dc34db09586d665dec1abc8b9ce53ccb0",
+  "bytes": 24097383,
+  "duration": 549.667,
+  "width": 1920,
+  "height": 1080,
+  "fps": "3/1",
+  "scenes": 16,
+  "segments": 96,
+  "subtitle_codec": "mov_text",
+  "subtitle_language": "rus",
+  "subtitle_cues": 182,
+  "subtitle_text_matches": true,
+  "master_audio_sha256": "45ad8524e0495478b089ea5eac9dcc9761b11c9234133af627ce438b08e23455",
+  "technical_decode": "passed",
+  "frames_qc": [
+    {
+      "start_segment": 1,
+      "time": 4.29,
+      "mae": 1.7613194444444444,
+      "image_sha256": "cbc77c425bfdbc5161caaa9afba962af01530dfefd12ff01405773e63a591986"
+    },
+    {
+      "start_segment": 4,
+      "time": 17.325,
+      "mae": 1.783929398148148,
+      "image_sha256": "8d42d4e9f46cc6970e9e801f8d7a4607fc8e3b816557610e442fda1afb712a98"
+    },
+    {
+      "start_segment": 5,
+      "time": 36.735,
+      "mae": 1.82484375,
+      "image_sha256": "e76b4f671ecaa02a7bfc2c7145e9b1b83828e2572309aeb369806a1c2e007271"
+    },
+    {
+      "start_segment": 6,
+      "time": 51.265,
+      "mae": 1.7828645833333334,
+      "image_sha256": "a5daecfb5afded11f97652706b8d53e11674b2dedcfba6e9ba67a13e99914235"
+    },
+    {
+      "start_segment": 7,
+      "time": 59.075,
+      "mae": 1.1729456018518518,
+      "image_sha256": "fa76aac80d6ec7c8cbbfcac25d6436bbb3794fb5bc8ac88e513616e423b266d9"
+    },
+    {
+      "start_segment": 8,
+      "time": 70.365,
+      "mae": 1.5516030092592592,
+      "image_sha256": "45a664815ce52b664adbdb1f3d74811e86196c3906b47bde7e7bb697d44d95c9"
+    },
+    {
+      "start_segment": 9,
+      "time": 93.6,
+      "mae": 1.8633333333333333,
+      "image_sha256": "91aac297c3830959f9abb76cf13230fd82f271622372c24d1ae4c6ebf43c5676"
+    },
+    {
+      "start_segment": 11,
+      "time": 130.575,
+      "mae": 1.828721064814815,
+      "image_sha256": "2f4f4427ff07fae9e845c7e2f7699926581b8a0ef7d331fba487f6bac87df1e4"
+    },
+    {
+      "start_segment": 20,
+      "time": 159.8,
+      "mae": 1.8167592592592592,
+      "image_sha256": "50b787612a724c596a1ef3026a08d12c79b8a1c039f6364f9edebff3fa5f000f"
+    },
+    {
+      "start_segment": 24,
+      "time": 177.525,
+      "mae": 1.8287037037037037,
+      "image_sha256": "8932253ab2ef5eed0d15bfa2e636058e2622d9699f5b2e5c9ca35d4b4d14f195"
+    },
+    {
+      "start_segment": 28,
+      "time": 234.335,
+      "mae": 1.8226041666666666,
+      "image_sha256": "dd463cc041989c2625d47e682995a2b64319c96a763788992149f8f600813de7"
+    },
+    {
+      "start_segment": 46,
+      "time": 305.095,
+      "mae": 1.8482118055555556,
+      "image_sha256": "3bd1966e1707f77513f75618f4f84eda45539c40e40c1aa2ffb844d3564b4fdd"
+    },
+    {
+      "start_segment": 57,
+      "time": 377.91499999999996,
+      "mae": 1.8019328703703703,
+      "image_sha256": "4fb2658e4467de8ff579511c8bcf08aa32bb1772ebcfd00713357526087fd9d8"
+    },
+    {
+      "start_segment": 76,
+      "time": 444.885,
+      "mae": 1.805943287037037,
+      "image_sha256": "d37cfc9dd7c04b8247f89030b4cf39f3dbc36d6e6b88f93c266cfef56deeebb7"
+    },
+    {
+      "start_segment": 81,
+      "time": 492.84000000000003,
+      "mae": 1.8356770833333333,
+      "image_sha256": "b70cd52afaf336f29b5382ff10386d8e932820161112be2dc4ab87cd746a8d44"
+    },
+    {
+      "start_segment": 93,
+      "time": 536.3892855,
+      "mae": 1.8281597222222221,
+      "image_sha256": "a2abce190198ea5b7bdee1a39ae991c7c75a1b3fbedbaae9f09955de75f51600"
+    }
+  ],
+  "audio_correlations": [
+    {
+      "time": 10,
+      "zero_lag_correlation": 0.9999312971413027
+    },
+    {
+      "time": 274.8342855,
+      "zero_lag_correlation": 0.9999833253512731
+    },
+    {
+      "time": 539.668571,
+      "zero_lag_correlation": 0.9924649042584153
+    }
+  ],
+  "watermark": "https://github.com/anatolix/narrator/",
+  "human_full_review": "pending",
+  "new_tts_requests": 0,
+  "reused_segments": 94,
+  "edited_segments": [
+    10,
+    48
+  ],
+  "version": "V2.1",
+  "base_version": "V2",
+  "repairs": [
+    {
+      "repair": "remove first duplicate word, retain second occurrence and remaining speech",
+      "trim_start_seconds": 0.8,
+      "original_sha256": "4474ac4f49dbb65470b910efd0e1b95b7ad81d50079b0280d31ef1d7401acb9b",
+      "segment_id": 10,
+      "new_tts_calls": 0,
+      "fixed_sha256": "f7b9f165ad5427a0caa3e147716c5165d10561f92086d89716298cd7ddf61f0e",
+      "key": "c636502a91bb46844e2ba0c2fd9d99a4ba430587434c1b6598ef298535ed5fed"
+    },
+    {
+      "repair": "remove first duplicate word, retain second occurrence and remaining speech",
+      "trim_start_seconds": 0.85,
+      "original_sha256": "c28c93c0a218722c3a0e7a3dbea03c960219b257d45ea1cfe3365e6bcd0a0290",
+      "segment_id": 48,
+      "new_tts_calls": 0,
+      "fixed_sha256": "92239ec5456c9e32e23bc84421d823e177cec85d7b8fe1f689eaf810fb47089b",
+      "key": "e2b09e4adcf3ff11b6b3d1612ccc7a0f6cee7fb574c4c2448d8b973ff193bce9"
+    }
+  ],
+  "delivery": {
+    "folder": "/Juno/zombies V2.1",
+    "files": [
+      {
+        "path": "/Juno/zombies V2.1/Зомби — ElevenLabs.mp4",
+        "bytes": 24097383,
+        "sha256": "eb3d3ba0955bb49f701c2fdfe615505dc34db09586d665dec1abc8b9ce53ccb0",
+        "s3_key": "zombies/2026-12-01/v2.1/zombies-v21.mp4"
+      },
+      {
+        "path": "/Juno/zombies V2.1/Зомби — ElevenLabs.mp3",
+        "bytes": 13192716,
+        "sha256": "45ad8524e0495478b089ea5eac9dcc9761b11c9234133af627ce438b08e23455",
+        "s3_key": "zombies/2026-12-01/v2.1/zombies-v21.mp3"
+      },
+      {
+        "path": "/Juno/zombies V2.1/Зомби.srt",
+        "bytes": 18284,
+        "sha256": "5973b48531888b0d8c5651de94909d730228939d229f55372634c9ddead16a4d",
+        "s3_key": "zombies/2026-12-01/v2.1/zombies-v21.srt"
+      }
+    ]
+  },
+  "word_verification": {
+    "010": "Итак, начинаем",
+    "048": "Да"
+  }
+}
