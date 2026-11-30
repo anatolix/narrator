@@ -18,6 +18,12 @@
     "folder": "03-normal-city"
   },
   {
+    "id": 10,
+    "start_segment": 24,
+    "title": "Нью-Йорк сейчас: всё так же обыденно",
+    "folder": "03b-normal-city-now"
+  },
+  {
     "id": 4,
     "start_segment": 28,
     "title": "Доклад об эпифеноменальном вирусе",

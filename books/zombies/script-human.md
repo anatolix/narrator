@@ -141,6 +141,19 @@
 
 А э́то Нью-Йорк сейча́с.
 
+![Кадр 03б — Нью-Йорк сейчас: всё так же обыденно](images/03b-normal-city-now.jpg)
+
+<details>
+<summary>Кадр 03б — Нью-Йорк сейчас · промпт иллюстрации</summary>
+
+**Не озвучивать.** Переключение в начале реплики №024 («Изображение меняется…»). Точный промпт:
+
+<pre>Create a second, VERY SIMILAR shot to the supplied New York illustration, as the next photograph in a satirical philosophical-zombie film. Preserve its exact visual style, palette, time of day, lighting, location, architecture, camera height and wide composition. This is the same perfectly ordinary city two weeks later, NOT a disaster. Keep the scene recognizably almost unchanged, but make it a genuinely different photograph: shift the pedestrians and their poses, show laughing university students near the park bench and a couple holding hands, and an ordinary small crowd entering a subway stairway at the street edge. Keep the pavement cafe and everyday traffic in the background. All people look alive, healthy and ordinary. No visible difference between humans and philosophical zombies: no undead faces, no blank robot expressions, no menace, no panic, no destruction, no military. Realistic painted cinematic graphic-novel finish, landscape 16:9. One coherent image, not a collage or split screen. No captions, lettering, logos, watermarks or before/after labels. The joke is that the alleged catastrophe has made no observable difference whatsoever.</pre>
+
+Референс: [первый кадр Нью-Йорка](images/03-normal-city.jpg).
+
+</details>
+
 > 024 **РАССКАЗЧИК** · [matter-of-fact] /Снова обыкновенная жизнь; не подсказывать слушателю шутку./
 
 Изображе́ние меня́ется, пока́зывая толпу́ в метрополите́не, смею́щихся студе́нтов в па́рке, па́ру, иду́щую держа́сь за ру́ки.
