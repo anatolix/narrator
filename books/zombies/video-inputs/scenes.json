@@ -6,6 +6,18 @@
     "folder": "01-prologue"
   },
   {
+    "id": 14,
+    "start_segment": 7,
+    "title": "Дэвид Чалмерс — фотография",
+    "folder": "intro-07-chalmers-photo"
+  },
+  {
+    "id": 15,
+    "start_segment": 8,
+    "title": "Дэниел Деннетт — фотография",
+    "folder": "intro-08-dennett-photo"
+  },
+  {
     "id": 2,
     "start_segment": 11,
     "title": "Военное совещание",
