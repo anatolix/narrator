@@ -1,0 +1,4638 @@
+{
+  "chapter": 5,
+  "source_sha256": "949e938fa9c418b4d36de073077592e4c433cf8f8b865f6887f1e2422351172e",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Чётко открыть следующую главу.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        367,
+        367
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Тяжело произнести мрачный заголовок главы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        368,
+        368
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Сдержанно и мрачно очертить антиутопию, не перечисляя её тяготы подробно.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        369,
+        370
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Сдержанно и мрачно очертить антиутопию, не перечисляя её тяготы подробно.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        369,
+        370
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "grave",
+        "anticipatory"
+      ],
+      "direction": "Мрачно подвести к одинокому правителю и внезапному вторжению революционеров.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        371,
+        371
+      ],
+      "authored_tags": [
+        "grave",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Напряжённо показать тревожную кнопку, защитные стёкла, пулевые отверстия и изумление мужчины.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        372,
+        376
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Напряжённо показать тревожную кнопку, защитные стёкла, пулевые отверстия и изумление мужчины.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        372,
+        376
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Напряжённо показать тревожную кнопку, защитные стёкла, пулевые отверстия и изумление мужчины.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        372,
+        376
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Напряжённо показать тревожную кнопку, защитные стёкла, пулевые отверстия и изумление мужчины.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        372,
+        376
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Напряжённо показать тревожную кнопку, защитные стёкла, пулевые отверстия и изумление мужчины.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        372,
+        376
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "matter-of-fact",
+        "skeptical"
+      ],
+      "direction": "Сухо оценить повстанцев как неумелых и почти неопасных бойцов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        377,
+        378
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "matter-of-fact",
+        "skeptical"
+      ],
+      "direction": "Сухо оценить повстанцев как неумелых и почти неопасных бойцов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        377,
+        378
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "С лёгкой иронией описать мальчишек, грузного мужчину и их нелепо напряжённый вид.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        379,
+        383
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "С лёгкой иронией описать мальчишек, грузного мужчину и их нелепо напряжённый вид.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        379,
+        383
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "С лёгкой иронией описать мальчишек, грузного мужчину и их нелепо напряжённый вид.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        379,
+        383
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "С лёгкой иронией описать мальчишек, грузного мужчину и их нелепо напряжённый вид.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        379,
+        383
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "С лёгкой иронией описать мальчишек, грузного мужчину и их нелепо напряжённый вид.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        379,
+        383
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прекращение стрельбы и подготовку к разговору через эксперта-подрывника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        384,
+        384
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "ironic",
+        "warm"
+      ],
+      "direction": "Комендант с притворной теплотой и скрытой иронией хвалит повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        385,
+        385
+      ],
+      "authored_tags": [
+        "ironic",
+        "warm"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально оформить атрибуцию: «говорит он».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        386,
+        386
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "ironic",
+        "proud"
+      ],
+      "direction": "С самодовольной иронией описать неприступную систему безопасности и признать успех повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        387,
+        392
+      ],
+      "authored_tags": [
+        "ironic",
+        "boastful"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "ironic",
+        "proud"
+      ],
+      "direction": "С самодовольной иронией описать неприступную систему безопасности и признать успех повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        387,
+        392
+      ],
+      "authored_tags": [
+        "ironic",
+        "boastful"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "ironic",
+        "proud"
+      ],
+      "direction": "С самодовольной иронией описать неприступную систему безопасности и признать успех повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        387,
+        392
+      ],
+      "authored_tags": [
+        "ironic",
+        "boastful"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "ironic",
+        "proud"
+      ],
+      "direction": "С самодовольной иронией описать неприступную систему безопасности и признать успех повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        387,
+        392
+      ],
+      "authored_tags": [
+        "ironic",
+        "boastful"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "ironic",
+        "proud"
+      ],
+      "direction": "С самодовольной иронией описать неприступную систему безопасности и признать успех повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        387,
+        392
+      ],
+      "authored_tags": [
+        "ironic",
+        "boastful"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "ironic",
+        "proud"
+      ],
+      "direction": "С самодовольной иронией описать неприступную систему безопасности и признать успех повстанцев.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        387,
+        392
+      ],
+      "authored_tags": [
+        "ironic",
+        "boastful"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "ironic",
+        "sarcastic"
+      ],
+      "direction": "Насмешливо и театрально объявить, что повстанцы заслуживают аплодисментов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        393,
+        393
+      ],
+      "authored_tags": [
+        "ironic",
+        "mocking"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "С авторской иронией показать его якобы искренние аплодисменты.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        394,
+        394
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Непринуждённо спросить, кто здесь главный и как его зовут.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        395,
+        396
+      ],
+      "authored_tags": [
+        "conversational",
+        "curious"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Непринуждённо спросить, кто здесь главный и как его зовут.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        395,
+        396
+      ],
+      "authored_tags": [
+        "conversational",
+        "curious"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "resolute",
+        "matter-of-fact"
+      ],
+      "direction": "Нота коротко и уверенно назвать себя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        397,
+        397
+      ],
+      "authored_tags": [
+        "resolute",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально описать, как Нота выходит вперёд.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        398,
+        398
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "questioning",
+        "resolute"
+      ],
+      "direction": "Нота твёрдо вернуть вопрос о настоящем имени собеседника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        399,
+        399
+      ],
+      "authored_tags": [
+        "questioning",
+        "resolute"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "dry",
+        "dismissive"
+      ],
+      "direction": "Комендант лениво и самоуверенно назвать себя титулом, который всем известен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        400,
+        401
+      ],
+      "authored_tags": [
+        "dry",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "dry",
+        "dismissive"
+      ],
+      "direction": "Комендант лениво и самоуверенно назвать себя титулом, который всем известен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        400,
+        401
+      ],
+      "authored_tags": [
+        "dry",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Нота настойчиво потребовать настоящее имя Коменданта.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        402,
+        402
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Коротко передать усталый вздох Коменданта.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        403,
+        403
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "С усталой иронией назвать настоящее имя и предложить формальную уступку.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        404,
+        408
+      ],
+      "authored_tags": [
+        "weary",
+        "dry"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "С усталой иронией назвать настоящее имя и предложить формальную уступку.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        404,
+        408
+      ],
+      "authored_tags": [
+        "weary",
+        "dry"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "С усталой иронией назвать настоящее имя и предложить формальную уступку.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        404,
+        408
+      ],
+      "authored_tags": [
+        "weary",
+        "dry"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "С усталой иронией назвать настоящее имя и предложить формальную уступку.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        404,
+        408
+      ],
+      "authored_tags": [
+        "weary",
+        "dry"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "С усталой иронией назвать настоящее имя и предложить формальную уступку.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        404,
+        408
+      ],
+      "authored_tags": [
+        "weary",
+        "dry"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Комендант непринуждённо спросить, чего хотят повстанцы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        409,
+        409
+      ],
+      "authored_tags": [
+        "conversational",
+        "curious"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Нота твёрдо и с нарастающим гневом изложить требования прекращения эксперимента, правды и свободы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        410,
+        414
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Нота твёрдо и с нарастающим гневом изложить требования прекращения эксперимента, правды и свободы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        410,
+        414
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Нота твёрдо и с нарастающим гневом изложить требования прекращения эксперимента, правды и свободы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        410,
+        414
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Нота твёрдо и с нарастающим гневом изложить требования прекращения эксперимента, правды и свободы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        410,
+        414
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Нота твёрдо и с нарастающим гневом изложить требования прекращения эксперимента, правды и свободы.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        410,
+        414
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "skeptical",
+        "ironic"
+      ],
+      "direction": "Комендант недоверчиво повторить слово «свободы», как абсурдное понятие.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        415,
+        415
+      ],
+      "authored_tags": [
+        "skeptical",
+        "ironic"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Сухо показать расслабленную позу Коменданта.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        416,
+        416
+      ],
+      "authored_tags": [
+        "descriptive",
+        "dry"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "dismissive",
+        "dry"
+      ],
+      "direction": "Комендант спокойно и холодно отвергнуть требование.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        417,
+        417
+      ],
+      "authored_tags": [
+        "dismissive",
+        "dry"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально оформить ремарку о спокойном голосе ответа.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        418,
+        418
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "dismissive",
+        "dry"
+      ],
+      "direction": "Коротко и равнодушно подтвердить отказ, добавив формальное извинение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        419,
+        420
+      ],
+      "authored_tags": [
+        "dismissive",
+        "dry"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "dismissive",
+        "dry"
+      ],
+      "direction": "Коротко и равнодушно подтвердить отказ, добавив формальное извинение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        419,
+        420
+      ],
+      "authored_tags": [
+        "dismissive",
+        "dry"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        421,
+        424
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        421,
+        424
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        421,
+        424
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        421,
+        424
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать, как эксперт приступает к работе над стеклом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        425,
+        425
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота обвиняюще начать разоблачение: «Ты водил нас за нос».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        426,
+        426
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально оформить продолжение атрибуции Брауна.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        427,
+        427
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Нота последовательно и с нарастающим гневом разоблачать ложь об аркологии и мире наверху.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Твёрдо сослаться на разговоры со стариками и общую память поколений.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        435,
+        437
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Твёрдо сослаться на разговоры со стариками и общую память поколений.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        435,
+        437
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Твёрдо сослаться на разговоры со стариками и общую память поколений.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        435,
+        437
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "accusing",
+        "resolute"
+      ],
+      "direction": "С обвиняющей твёрдостью перечислить химикаты, океаны, леса, небо, животных и Солнце как украденную правду.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        438,
+        443
+      ],
+      "authored_tags": [
+        "accusatory",
+        "resolute"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "accusing",
+        "resolute"
+      ],
+      "direction": "С обвиняющей твёрдостью перечислить химикаты, океаны, леса, небо, животных и Солнце как украденную правду.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        438,
+        443
+      ],
+      "authored_tags": [
+        "accusatory",
+        "resolute"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "accusing",
+        "resolute"
+      ],
+      "direction": "С обвиняющей твёрдостью перечислить химикаты, океаны, леса, небо, животных и Солнце как украденную правду.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        438,
+        443
+      ],
+      "authored_tags": [
+        "accusatory",
+        "resolute"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "accusing",
+        "resolute"
+      ],
+      "direction": "С обвиняющей твёрдостью перечислить химикаты, океаны, леса, небо, животных и Солнце как украденную правду.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        438,
+        443
+      ],
+      "authored_tags": [
+        "accusatory",
+        "resolute"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "accusing",
+        "resolute"
+      ],
+      "direction": "С обвиняющей твёрдостью перечислить химикаты, океаны, леса, небо, животных и Солнце как украденную правду.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        438,
+        443
+      ],
+      "authored_tags": [
+        "accusatory",
+        "resolute"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "accusing",
+        "resolute"
+      ],
+      "direction": "С обвиняющей твёрдостью перечислить химикаты, океаны, леса, небо, животных и Солнце как украденную правду.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        438,
+        443
+      ],
+      "authored_tags": [
+        "accusatory",
+        "resolute"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "grave",
+        "concerned"
+      ],
+      "direction": "Калрус холодно отсекает запретное знание, с мрачным предостережением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "grave",
+        "warning"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Короткая спокойная авторская ремарка о его ответе.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        2,
+        2
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "resolute",
+        "restrained"
+      ],
+      "direction": "Митч твёрдо утверждает запрет, без крика.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        3,
+        3
+      ],
+      "authored_tags": [
+        "firm",
+        "restrained"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Нота отвечает убеждённо и непреклонно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        4,
+        4
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить кивок Калруса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        5,
+        5
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "grave",
+        "defensive"
+      ],
+      "direction": "Он серьёзно отрицает услышанное, стараясь вернуть доверие.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        6,
+        6
+      ],
+      "authored_tags": [
+        "grave",
+        "defensive"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить реплику-атрибуцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        7,
+        7
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Калрус тяжело и убеждённо разворачивает жестокую картину мира, не смягчая выводы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        8,
+        13
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Калрус тяжело и убеждённо разворачивает жестокую картину мира, не смягчая выводы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        8,
+        13
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Калрус тяжело и убеждённо разворачивает жестокую картину мира, не смягчая выводы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        8,
+        13
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Калрус тяжело и убеждённо разворачивает жестокую картину мира, не смягчая выводы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        8,
+        13
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Калрус тяжело и убеждённо разворачивает жестокую картину мира, не смягчая выводы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        8,
+        13
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Калрус тяжело и убеждённо разворачивает жестокую картину мира, не смягчая выводы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        8,
+        13
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "commanding",
+        "weary"
+      ],
+      "direction": "Переход к усталому, почти приказному отмахиванию от возражений.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        14,
+        15
+      ],
+      "authored_tags": [
+        "commanding",
+        "weary"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "commanding",
+        "weary"
+      ],
+      "direction": "Переход к усталому, почти приказному отмахиванию от возражений.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        14,
+        15
+      ],
+      "authored_tags": [
+        "commanding",
+        "weary"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "pleading",
+        "restrained"
+      ],
+      "direction": "Он просит прекратить сопротивление, сдерживая раздражение и отчаяние.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        16,
+        19
+      ],
+      "authored_tags": [
+        "pleading",
+        "restrained"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "pleading",
+        "restrained"
+      ],
+      "direction": "Он просит прекратить сопротивление, сдерживая раздражение и отчаяние.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        16,
+        19
+      ],
+      "authored_tags": [
+        "pleading",
+        "restrained"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "pleading",
+        "restrained"
+      ],
+      "direction": "Он просит прекратить сопротивление, сдерживая раздражение и отчаяние.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        16,
+        19
+      ],
+      "authored_tags": [
+        "pleading",
+        "restrained"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "pleading",
+        "restrained"
+      ],
+      "direction": "Он просит прекратить сопротивление, сдерживая раздражение и отчаяние.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        16,
+        19
+      ],
+      "authored_tags": [
+        "pleading",
+        "restrained"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "questioning",
+        "resolute"
+      ],
+      "direction": "Нота бросает прямой вызов с решимостью выбраться.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        20,
+        20
+      ],
+      "authored_tags": [
+        "questioning",
+        "resolute"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски спокойно сообщить заявление Брауна и предмет в руке.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        21,
+        22
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски спокойно сообщить заявление Брауна и предмет в руке.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        21,
+        22
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Калрус настороженно требует объяснения, сначала коротко, затем резче.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        23,
+        24
+      ],
+      "authored_tags": [
+        "suspicious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Калрус настороженно требует объяснения, сначала коротко, затем резче.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        23,
+        24
+      ],
+      "authored_tags": [
+        "suspicious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "dismissive"
+      ],
+      "direction": "Сухо обесценить предмет как плод воображения.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        25,
+        25
+      ],
+      "authored_tags": [
+        "dismissive"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойная ремарка о беглом взгляде.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        26,
+        26
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "С иронией отвергнуть попытку выдать подделку за доказательство.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        27,
+        27
+      ],
+      "authored_tags": [
+        "skeptical",
+        "dry"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "urgent",
+        "menacing"
+      ],
+      "direction": "Предупреждение быстро и жёстко, с реальным страхом за последствия.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        28,
+        28
+      ],
+      "authored_tags": [
+        "urgent",
+        "threatening"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "commanding",
+        "detached"
+      ],
+      "direction": "Калрус возвращает мятежника к обязанностям ледяным административным приказом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "commanding",
+        "cold"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "commanding",
+        "detached"
+      ],
+      "direction": "Калрус возвращает мятежника к обязанностям ледяным административным приказом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "commanding",
+        "cold"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Нарастить напряжение спокойным описанием подготовки взрыва и укрытия.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        31,
+        32
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Нарастить напряжение спокойным описанием подготовки взрыва и укрытия.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        31,
+        32
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Калрус ошеломлён ресурсами повстанцев и быстро, подозрительно допрашивает их.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        33,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Калрус ошеломлён ресурсами повстанцев и быстро, подозрительно допрашивает их.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        33,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Калрус ошеломлён ресурсами повстанцев и быстро, подозрительно допрашивает их.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        33,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Калрус ошеломлён ресурсами повстанцев и быстро, подозрительно допрашивает их.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        33,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Калрус ошеломлён ресурсами повстанцев и быстро, подозрительно допрашивает их.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        33,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Сдержанно выдержать паузу перед взрывом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        38,
+        39
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Сдержанно выдержать паузу перед взрывом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        38,
+        39
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "dry",
+        "menacing"
+      ],
+      "direction": "Едко показать, что ответа можно не ждать.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        40,
+        40
+      ],
+      "authored_tags": [
+        "dry",
+        "menacing"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Короткая авторская связка без усиления.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        41,
+        41
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "grave",
+        "tense"
+      ],
+      "direction": "Описывать взрыв и избиение жёстко, но без театрального смакования.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "grave",
+        "tense"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "grave",
+        "tense"
+      ],
+      "direction": "Описывать взрыв и избиение жёстко, но без театрального смакования.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "grave",
+        "tense"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "grave",
+        "tense"
+      ],
+      "direction": "Описывать взрыв и избиение жёстко, но без театрального смакования.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "grave",
+        "tense"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "grave",
+        "tense"
+      ],
+      "direction": "Описывать взрыв и избиение жёстко, но без театрального смакования.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "grave",
+        "tense"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Холодно и неотвратимо провести пленника через захват власти.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Холодно и неотвратимо провести пленника через захват власти.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Холодно и неотвратимо провести пленника через захват власти.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Холодно и неотвратимо провести пленника через захват власти.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Холодно и неотвратимо провести пленника через захват власти.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Передать растерянность людей перед внезапным исчезновением порядка.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        51,
+        53
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Передать растерянность людей перед внезапным исчезновением порядка.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        51,
+        53
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Передать растерянность людей перед внезапным исчезновением порядка.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        51,
+        53
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть отложенные последствия катастрофы и грядущего перелома.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        54,
+        58
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть отложенные последствия катастрофы и грядущего перелома.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        54,
+        58
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть отложенные последствия катастрофы и грядущего перелома.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        54,
+        58
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть отложенные последствия катастрофы и грядущего перелома.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        54,
+        58
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть отложенные последствия катастрофы и грядущего перелома.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        54,
+        58
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "panicked",
+        "pleading"
+      ],
+      "direction": "Калрус впервые срывается в испуганную мольбу о жизни.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        59,
+        59
+      ],
+      "authored_tags": [
+        "panicked",
+        "pleading"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить, кто говорит.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        60,
+        60
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "desperate",
+        "pleading"
+      ],
+      "direction": "Он лихорадочно обещает помощь и просит сохранить ему жизнь.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        61,
+        66
+      ],
+      "authored_tags": [
+        "desperate",
+        "pleading"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "desperate",
+        "pleading"
+      ],
+      "direction": "Он лихорадочно обещает помощь и просит сохранить ему жизнь.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        61,
+        66
+      ],
+      "authored_tags": [
+        "desperate",
+        "pleading"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "desperate",
+        "pleading"
+      ],
+      "direction": "Он лихорадочно обещает помощь и просит сохранить ему жизнь.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        61,
+        66
+      ],
+      "authored_tags": [
+        "desperate",
+        "pleading"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "desperate",
+        "pleading"
+      ],
+      "direction": "Он лихорадочно обещает помощь и просит сохранить ему жизнь.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        61,
+        66
+      ],
+      "authored_tags": [
+        "desperate",
+        "pleading"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "desperate",
+        "pleading"
+      ],
+      "direction": "Он лихорадочно обещает помощь и просит сохранить ему жизнь.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        61,
+        66
+      ],
+      "authored_tags": [
+        "desperate",
+        "pleading"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "desperate",
+        "pleading"
+      ],
+      "direction": "Он лихорадочно обещает помощь и просит сохранить ему жизнь.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        61,
+        66
+      ],
+      "authored_tags": [
+        "desperate",
+        "pleading"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Нота недоверчиво проверяет его признание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        67,
+        67
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "defensive",
+        "ironic"
+      ],
+      "direction": "Калрус защищается горькой иронией, указывая на невозможность выбора.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        68,
+        69
+      ],
+      "authored_tags": [
+        "defensive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "defensive",
+        "ironic"
+      ],
+      "direction": "Калрус защищается горькой иронией, указывая на невозможность выбора.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        68,
+        69
+      ],
+      "authored_tags": [
+        "defensive",
+        "ironic"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Повествование ведёт процессию от практического движения к освобождению пленника.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        70,
+        74
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Повествование ведёт процессию от практического движения к освобождению пленника.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        70,
+        74
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Повествование ведёт процессию от практического движения к освобождению пленника.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        70,
+        74
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Повествование ведёт процессию от практического движения к освобождению пленника.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        70,
+        74
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Повествование ведёт процессию от практического движения к освобождению пленника.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        70,
+        74
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть оружие у затылка и холодную логику смертельного риска.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть оружие у затылка и холодную логику смертельного риска.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть оружие у затылка и холодную логику смертельного риска.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть оружие у затылка и холодную логику смертельного риска.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть оружие у затылка и холодную логику смертельного риска.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Создать мрачную индустриальную атмосферу открытия скрытого тоннеля.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "explaining",
+        "commanding"
+      ],
+      "direction": "Калрус ясно показывает путь наружу и велит следовать.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "explaining",
+        "commanding"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "explaining",
+        "commanding"
+      ],
+      "direction": "Калрус ясно показывает путь наружу и велит следовать.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "explaining",
+        "commanding"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "explaining",
+        "commanding"
+      ],
+      "direction": "Калрус ясно показывает путь наружу и велит следовать.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "explaining",
+        "commanding"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "explaining",
+        "commanding"
+      ],
+      "direction": "Калрус ясно показывает путь наружу и велит следовать.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "explaining",
+        "commanding"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "curious",
+        "measured"
+      ],
+      "direction": "Медленно вести слушателя по меняющемуся тоннелю к запертой двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        91,
+        98
+      ],
+      "authored_tags": [
+        "exploratory",
+        "measured"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Замедлить подачу перед появлением текста на двери.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        99,
+        99
+      ],
+      "authored_tags": [
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Произнести обозначение шлюза как официальную маркировку.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        100,
+        100
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "official"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        101,
+        108
+      ],
+      "authored_tags": [
+        "urgent",
+        "official"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Калрус проверяет, верит ли Нота официальным предупреждениям.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        109,
+        109
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Спокойно описать код, открытие двери и вход в огромную камеру.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        110,
+        112
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Спокойно описать код, открытие двери и вход в огромную камеру.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        110,
+        112
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Спокойно описать код, открытие двери и вход в огромную камеру.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        110,
+        112
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "hesitant",
+        "apologetic"
+      ],
+      "direction": "Короткое неуверенное начало извинения.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        113,
+        113
+      ],
+      "authored_tags": [
+        "hesitant",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить говорящего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        114,
+        114
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "bitter",
+        "ironic"
+      ],
+      "direction": "Калрус горько признаёт, что продолжает опасный спектакль.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        115,
+        115
+      ],
+      "authored_tags": [
+        "bitter",
+        "ironic"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Последовательно и спокойно описать подготовку защитного снаряжения.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        116,
+        118
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Последовательно и спокойно описать подготовку защитного снаряжения.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        116,
+        118
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Последовательно и спокойно описать подготовку защитного снаряжения.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        116,
+        118
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Нота нетерпеливо требует открыть дверь немедленно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        119,
+        119
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Показать нервное вооружённое ожидание перед открытием.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        120,
+        123
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Показать нервное вооружённое ожидание перед открытием.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        120,
+        123
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Показать нервное вооружённое ожидание перед открытием.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        120,
+        123
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Показать нервное вооружённое ожидание перед открытием.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        120,
+        123
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "excited",
+        "anticipatory"
+      ],
+      "direction": "Калрус торжественно, с предвкушением, произносит слово свободы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        124,
+        124
+      ],
+      "authored_tags": [
+        "excited",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        125,
+        130
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "measured"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        125,
+        130
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "measured"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        125,
+        130
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "measured"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        125,
+        130
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "measured"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        125,
+        130
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "measured"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        125,
+        130
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "measured"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Описывать пыльные завалы как намеренную, тревожную преграду.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        131,
+        133
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Описывать пыльные завалы как намеренную, тревожную преграду.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        131,
+        133
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Описывать пыльные завалы как намеренную, тревожную преграду.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        131,
+        133
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "awed",
+        "anticipatory"
+      ],
+      "direction": "Замедлиться и дать удивлению раскрыться при появлении Солнца.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        134,
+        135
+      ],
+      "authored_tags": [
+        "awed",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "awed",
+        "anticipatory"
+      ],
+      "direction": "Замедлиться и дать удивлению раскрыться при появлении Солнца.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        134,
+        135
+      ],
+      "authored_tags": [
+        "awed",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "angry",
+        "ominous"
+      ],
+      "direction": "Передать беспощадную среду и физическое удушье через сухое напряжённое описание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        136,
+        141
+      ],
+      "authored_tags": [
+        "harsh",
+        "ominous"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "angry",
+        "ominous"
+      ],
+      "direction": "Передать беспощадную среду и физическое удушье через сухое напряжённое описание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        136,
+        141
+      ],
+      "authored_tags": [
+        "harsh",
+        "ominous"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "angry",
+        "ominous"
+      ],
+      "direction": "Передать беспощадную среду и физическое удушье через сухое напряжённое описание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        136,
+        141
+      ],
+      "authored_tags": [
+        "harsh",
+        "ominous"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "angry",
+        "ominous"
+      ],
+      "direction": "Передать беспощадную среду и физическое удушье через сухое напряжённое описание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        136,
+        141
+      ],
+      "authored_tags": [
+        "harsh",
+        "ominous"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "angry",
+        "ominous"
+      ],
+      "direction": "Передать беспощадную среду и физическое удушье через сухое напряжённое описание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        136,
+        141
+      ],
+      "authored_tags": [
+        "harsh",
+        "ominous"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "angry",
+        "ominous"
+      ],
+      "direction": "Передать беспощадную среду и физическое удушье через сухое напряжённое описание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        136,
+        141
+      ],
+      "authored_tags": [
+        "harsh",
+        "ominous"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно отметить осмотр горизонта.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        142,
+        142
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "explaining",
+        "restrained"
+      ],
+      "direction": "Калрус показывает Ноте увиденное с приглушённой торжественностью.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        143,
+        143
+      ],
+      "authored_tags": [
+        "presenting",
+        "restrained"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтральная ремарка о маске и голосе.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        144,
+        144
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "conversational",
+        "awed"
+      ],
+      "direction": "Калрус мягко проводит Ноту через непосредственные ощущения внешнего мира, с тихим восхищением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        145,
+        152
+      ],
+      "authored_tags": [
+        "conversational",
+        "awed"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Коротко обозначить добавление Калруса и зловещее сияние.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        153,
+        153
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широким, холодным взглядом раскрыть руины и мёртвый горизонт.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широким, холодным взглядом раскрыть руины и мёртвый горизонт.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широким, холодным взглядом раскрыть руины и мёртвый горизонт.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широким, холодным взглядом раскрыть руины и мёртвый горизонт.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широким, холодным взглядом раскрыть руины и мёртвый горизонт.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Калрус кричит через ветер, обозначая остатки катастрофы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        159,
+        159
+      ],
+      "authored_tags": [
+        "urgent",
+        "loud"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить источник крика.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        160,
+        160
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Калрус горячо, но сдержанно объясняет долгую работу по восстановлению мира.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        161,
+        171
+      ],
+      "authored_tags": [
+        "earnest",
+        "explaining"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "angry",
+        "resolute"
+      ],
+      "direction": "Нота резко и эмоционально отвергает его рассказ.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        172,
+        172
+      ],
+      "authored_tags": [
+        "angry",
+        "resolute"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Передать взгляд Ноты на свободу так, чтобы восхищение сменялось страхом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        173,
+        175
+      ],
+      "authored_tags": [
+        "measured",
+        "awed"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Передать взгляд Ноты на свободу так, чтобы восхищение сменялось страхом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        173,
+        175
+      ],
+      "authored_tags": [
+        "measured",
+        "awed"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Передать взгляд Ноты на свободу так, чтобы восхищение сменялось страхом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        173,
+        175
+      ],
+      "authored_tags": [
+        "measured",
+        "awed"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "urgent",
+        "concerned"
+      ],
+      "direction": "Калрус торопливо предупреждает об опасности и пытается спасти Ноту маской.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        176,
+        183
+      ],
+      "authored_tags": [
+        "urgent",
+        "protective"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко отметить отказ от маски.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        184,
+        184
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Нота отказывается коротко и окончательно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        185,
+        185
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "questioning"
+      ],
+      "direction": "Калрус спрашивает без крика, но с тревогой.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        186,
+        186
+      ],
+      "authored_tags": [
+        "questioning"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить его вопрос.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        187,
+        187
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "skeptical",
+        "urgent"
+      ],
+      "direction": "Калрус последовательно, жёстко подталкивает Ноту усомниться в собственных убеждениях.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        188,
+        190
+      ],
+      "authored_tags": [
+        "skeptical",
+        "pressing"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "skeptical",
+        "urgent"
+      ],
+      "direction": "Калрус последовательно, жёстко подталкивает Ноту усомниться в собственных убеждениях.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        188,
+        190
+      ],
+      "authored_tags": [
+        "skeptical",
+        "pressing"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "skeptical",
+        "urgent"
+      ],
+      "direction": "Калрус последовательно, жёстко подталкивает Ноту усомниться в собственных убеждениях.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        188,
+        190
+      ],
+      "authored_tags": [
+        "skeptical",
+        "pressing"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "uncertain",
+        "hesitant"
+      ],
+      "direction": "Нота неуверенно признаётся, что не помнит.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        191,
+        191
+      ],
+      "authored_tags": [
+        "uncertain",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Описать судорожный вдох как знак потрясения.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        192,
+        192
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Нота с паузами возвращается к детскому воспоминанию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        193,
+        193
+      ],
+      "authored_tags": [
+        "hesitant",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        194,
+        197
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        194,
+        197
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        194,
+        197
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        194,
+        197
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 275,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно завершить сцену выживанием через маски и последним движением рычага.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        198,
+        200
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 276,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно завершить сцену выживанием через маски и последним движением рычага.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        198,
+        200
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 277,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно завершить сцену выживанием через маски и последним движением рычага.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        198,
+        200
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    }
+  ]
+}

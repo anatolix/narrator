@@ -1,0 +1,17 @@
+{
+  "chapter": 1,
+  "status": "technical_qc_pass",
+  "file": "01 - Зрелище на грани фантастики - v12EL.mp3",
+  "sha256": "151902103be724ad6aba3673dd0f309d3a2969bdebe9f81ae0b1c8cbbb95077f",
+  "bytes": 13073128,
+  "duration": 544.679184,
+  "pcm_duration": 544.64,
+  "chunks": 16,
+  "phrases": 71,
+  "source_script_sha256": "244c20ed8d7441e008d3f7396c98db1e7a580c3188f901a175ec8127ed99d8f8",
+  "source_stress_count": 837,
+  "decode": "PASS",
+  "coverage": "all 71 phrases in source order, no additions/omissions",
+  "speech_content_qc": "ASR comparison reviewed; no missing/repeated phrases detected; see speech-qc.json limitations",
+  "full_human_listening": false
+}

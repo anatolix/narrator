@@ -1,0 +1,2752 @@
+{
+  "chapter": 40,
+  "source_sha256": "70f89bf334d7486869b15b0e3977c1a634b179c51af83c0878ebda67f09fd920",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Заголовок новой главы и части звучит ровно, а последняя строка — мрачным итогом.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        93,
+        95
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Заголовок новой главы и части звучит ровно, а последняя строка — мрачным итогом.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        93,
+        95
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Заголовок новой главы и части звучит ровно, а последняя строка — мрачным итогом.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        93,
+        95
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Диктор спокойно вводит сцену с Чжаном в парке.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        96,
+        96
+      ],
+      "authored_tags": [
+        "measured",
+        "observant"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Диктор описывает невидимую работу мозга Чжана и миниатюрное воплощение двигателя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        97,
+        101
+      ],
+      "authored_tags": [
+        "reflective",
+        "technical"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Диктор описывает невидимую работу мозга Чжана и миниатюрное воплощение двигателя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        97,
+        101
+      ],
+      "authored_tags": [
+        "reflective",
+        "technical"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Диктор описывает невидимую работу мозга Чжана и миниатюрное воплощение двигателя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        97,
+        101
+      ],
+      "authored_tags": [
+        "reflective",
+        "technical"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Диктор описывает невидимую работу мозга Чжана и миниатюрное воплощение двигателя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        97,
+        101
+      ],
+      "authored_tags": [
+        "reflective",
+        "technical"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Диктор описывает невидимую работу мозга Чжана и миниатюрное воплощение двигателя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        97,
+        101
+      ],
+      "authored_tags": [
+        "reflective",
+        "technical"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Диктор переходит к цвету города и неумолимому отсчёту до прихода Ула.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Диктор переходит к цвету города и неумолимому отсчёту до прихода Ула.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Диктор переходит к цвету города и неумолимому отсчёту до прихода Ула.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Диктор переходит к цвету города и неумолимому отсчёту до прихода Ула.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Диктор методично объясняет физику метрики Алькубьерре и две неразрешимые трудности.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        106,
+        112
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "dry",
+        "confident"
+      ],
+      "direction": "Диктор сухо и иронично снижает кажущуюся неразрешимость второй проблемы.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        113,
+        113
+      ],
+      "authored_tags": [
+        "dry",
+        "confident"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Диктор описывает устройство Чжана и то, как он подключает Рецепт к процессору.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        114,
+        116
+      ],
+      "authored_tags": [
+        "explaining",
+        "technical"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Диктор описывает устройство Чжана и то, как он подключает Рецепт к процессору.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        114,
+        116
+      ],
+      "authored_tags": [
+        "explaining",
+        "technical"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Диктор описывает устройство Чжана и то, как он подключает Рецепт к процессору.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        114,
+        116
+      ],
+      "authored_tags": [
+        "explaining",
+        "technical"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "urgent",
+        "awed"
+      ],
+      "direction": "Диктор описывает момент ухода Чжана в пузырь сверхсветовой скорости.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        117,
+        117
+      ],
+      "authored_tags": [
+        "urgent",
+        "awed"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "tense",
+        "impatient"
+      ],
+      "direction": "Резкая смена сцены — короткая реплика «Она у нас» рвёт повествование.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        118,
+        118
+      ],
+      "authored_tags": [
+        "tense",
+        "abrupt"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "uncertain",
+        "impatient"
+      ],
+      "direction": "Кко не успевает договорить, прерванный на полуслове.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        119,
+        119
+      ],
+      "authored_tags": [
+        "uncertain",
+        "interrupted"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "excited",
+        "urgent"
+      ],
+      "direction": "Адепт торжествующе перебивает, подтверждая захват.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        120,
+        121
+      ],
+      "authored_tags": [
+        "triumphant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "excited",
+        "urgent"
+      ],
+      "direction": "Адепт торжествующе перебивает, подтверждая захват.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        120,
+        121
+      ],
+      "authored_tags": [
+        "triumphant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает захват Анны и единообразных вооружённых адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        122,
+        124
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает захват Анны и единообразных вооружённых адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        122,
+        124
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает захват Анны и единообразных вооружённых адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        122,
+        124
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор подчёркивает хладнокровную невозмутимость Анны, пережившей это уже множество раз.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        125,
+        128
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор подчёркивает хладнокровную невозмутимость Анны, пережившей это уже множество раз.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        125,
+        128
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор подчёркивает хладнокровную невозмутимость Анны, пережившей это уже множество раз.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        125,
+        128
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор подчёркивает хладнокровную невозмутимость Анны, пережившей это уже множество раз.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        125,
+        128
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "tense",
+        "horrified"
+      ],
+      "direction": "Диктор описывает, как толпа рвётся вперёд и набрасывается на Анну, точно стая волков.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        129,
+        131
+      ],
+      "authored_tags": [
+        "tense",
+        "horrified"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "tense",
+        "horrified"
+      ],
+      "direction": "Диктор описывает, как толпа рвётся вперёд и набрасывается на Анну, точно стая волков.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        129,
+        131
+      ],
+      "authored_tags": [
+        "tense",
+        "horrified"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "tense",
+        "horrified"
+      ],
+      "direction": "Диктор описывает, как толпа рвётся вперёд и набрасывается на Анну, точно стая волков.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        129,
+        131
+      ],
+      "authored_tags": [
+        "tense",
+        "horrified"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Диктор без прикрас описывает избиение, случайную гибель подростка и вмешательство адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        132,
+        135
+      ],
+      "authored_tags": [
+        "horrified",
+        "grim"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Диктор без прикрас описывает избиение, случайную гибель подростка и вмешательство адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        132,
+        135
+      ],
+      "authored_tags": [
+        "horrified",
+        "grim"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Диктор без прикрас описывает избиение, случайную гибель подростка и вмешательство адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        132,
+        135
+      ],
+      "authored_tags": [
+        "horrified",
+        "grim"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Диктор без прикрас описывает избиение, случайную гибель подростка и вмешательство адептов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        132,
+        135
+      ],
+      "authored_tags": [
+        "horrified",
+        "grim"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Диктор буднично описывает логистику пусковых площадок и решение адептов везти Анну к ракете.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        136,
+        138
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Диктор буднично описывает логистику пусковых площадок и решение адептов везти Анну к ракете.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        136,
+        138
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Диктор буднично описывает логистику пусковых площадок и решение адептов везти Анну к ракете.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        136,
+        138
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Диктор описывает взлёт вертолёта Митча и его выбор курса на запад.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        139,
+        140
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Диктор описывает взлёт вертолёта Митча и его выбор курса на запад.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        139,
+        140
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает зону боевых действий, военную технику и пожары внизу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        141,
+        144
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает зону боевых действий, военную технику и пожары внизу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        141,
+        144
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает зону боевых действий, военную технику и пожары внизу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        141,
+        144
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает зону боевых действий, военную технику и пожары внизу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        141,
+        144
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор ярко передаёт взрыв ракеты-носителя и борьбу Митча с ударной волной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        145,
+        149
+      ],
+      "authored_tags": [
+        "explosive",
+        "tense"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор ярко передаёт взрыв ракеты-носителя и борьбу Митча с ударной волной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        145,
+        149
+      ],
+      "authored_tags": [
+        "explosive",
+        "tense"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор ярко передаёт взрыв ракеты-носителя и борьбу Митча с ударной волной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        145,
+        149
+      ],
+      "authored_tags": [
+        "explosive",
+        "tense"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор ярко передаёт взрыв ракеты-носителя и борьбу Митча с ударной волной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        145,
+        149
+      ],
+      "authored_tags": [
+        "explosive",
+        "tense"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор ярко передаёт взрыв ракеты-носителя и борьбу Митча с ударной волной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        145,
+        149
+      ],
+      "authored_tags": [
+        "explosive",
+        "tense"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Диктор описывает другие летательные аппараты и осторожный манёвр Митча в стороне от них.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        150,
+        152
+      ],
+      "authored_tags": [
+        "cautious",
+        "observant"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Диктор описывает другие летательные аппараты и осторожный манёвр Митча в стороне от них.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        150,
+        152
+      ],
+      "authored_tags": [
+        "cautious",
+        "observant"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Диктор описывает другие летательные аппараты и осторожный манёвр Митча в стороне от них.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        150,
+        152
+      ],
+      "authored_tags": [
+        "cautious",
+        "observant"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Диктор с горькой иронией отмечает отсутствие больниц в этом невероятном будущем.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        153,
+        156
+      ],
+      "authored_tags": [
+        "dry",
+        "grave"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Диктор с горькой иронией отмечает отсутствие больниц в этом невероятном будущем.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        153,
+        156
+      ],
+      "authored_tags": [
+        "dry",
+        "grave"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Диктор с горькой иронией отмечает отсутствие больниц в этом невероятном будущем.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        153,
+        156
+      ],
+      "authored_tags": [
+        "dry",
+        "grave"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Диктор с горькой иронией отмечает отсутствие больниц в этом невероятном будущем.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        153,
+        156
+      ],
+      "authored_tags": [
+        "dry",
+        "grave"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает храм, выделяющийся в сети искусственных каньонов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        157,
+        161
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает храм, выделяющийся в сети искусственных каньонов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        157,
+        161
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает храм, выделяющийся в сети искусственных каньонов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        157,
+        161
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает храм, выделяющийся в сети искусственных каньонов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        157,
+        161
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает храм, выделяющийся в сети искусственных каньонов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        157,
+        161
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Диктор описывает трудную посадку вертолёта и то, как Митч выносит Линисд на пустой площади.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        162,
+        167
+      ],
+      "authored_tags": [
+        "tense",
+        "careful"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Диктор описывает трудную посадку вертолёта и то, как Митч выносит Линисд на пустой площади.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        162,
+        167
+      ],
+      "authored_tags": [
+        "tense",
+        "careful"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Диктор описывает трудную посадку вертолёта и то, как Митч выносит Линисд на пустой площади.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        162,
+        167
+      ],
+      "authored_tags": [
+        "tense",
+        "careful"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Диктор описывает трудную посадку вертолёта и то, как Митч выносит Линисд на пустой площади.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        162,
+        167
+      ],
+      "authored_tags": [
+        "tense",
+        "careful"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Диктор описывает трудную посадку вертолёта и то, как Митч выносит Линисд на пустой площади.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        162,
+        167
+      ],
+      "authored_tags": [
+        "tense",
+        "careful"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Диктор описывает трудную посадку вертолёта и то, как Митч выносит Линисд на пустой площади.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        162,
+        167
+      ],
+      "authored_tags": [
+        "tense",
+        "careful"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Диктор описывает спешный путь Митча через площадь к арке храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        168,
+        169
+      ],
+      "authored_tags": [
+        "urgent",
+        "determined"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Диктор описывает спешный путь Митча через площадь к арке храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        168,
+        169
+      ],
+      "authored_tags": [
+        "urgent",
+        "determined"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор подробно и зачарованно описывает первобытный, но монументальный интерьер храма.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        170,
+        176
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "grave",
+        "detached"
+      ],
+      "direction": "Диктор констатирует пустоту главной аудитории.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        177,
+        177
+      ],
+      "authored_tags": [
+        "grave",
+        "hollow"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "urgent",
+        "conversational"
+      ],
+      "direction": "Митч громко зовёт, ищет хоть кого-то.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        178,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "calling"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор отмечает, как устают его руки во время крика.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        179,
+        179
+      ],
+      "authored_tags": [
+        "observant",
+        "strained"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "desperate",
+        "urgent"
+      ],
+      "direction": "Митч требует помощи.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        180,
+        180
+      ],
+      "authored_tags": [
+        "desperate",
+        "urgent"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "grave",
+        "detached"
+      ],
+      "direction": "Диктор сообщает, что его мольба остаётся без ответа, а храм пуст.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        181,
+        182
+      ],
+      "authored_tags": [
+        "grave",
+        "hollow"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "grave",
+        "detached"
+      ],
+      "direction": "Диктор сообщает, что его мольба остаётся без ответа, а храм пуст.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        181,
+        182
+      ],
+      "authored_tags": [
+        "grave",
+        "hollow"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Диктор раскрывает масштаб эвакуации и наступление сил Неделимых.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        183,
+        185
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Диктор раскрывает масштаб эвакуации и наступление сил Неделимых.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        183,
+        185
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Диктор раскрывает масштаб эвакуации и наступление сил Неделимых.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        183,
+        185
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает примитивную храмовую «больницу» с её запахом и убогим убранством.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        186,
+        190
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает примитивную храмовую «больницу» с её запахом и убогим убранством.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        186,
+        190
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает примитивную храмовую «больницу» с её запахом и убогим убранством.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        186,
+        190
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает примитивную храмовую «больницу» с её запахом и убогим убранством.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        186,
+        190
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор описывает примитивную храмовую «больницу» с её запахом и убогим убранством.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        186,
+        190
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "gentle",
+        "warm"
+      ],
+      "direction": "Диктор мягко отмечает, как Митч укладывает Линисд на кровать.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        191,
+        191
+      ],
+      "authored_tags": [
+        "gentle",
+        "caring"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "uncertain",
+        "curious"
+      ],
+      "direction": "Диктор описывает поиск лекарств среди непонятных сосудов и символов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        192,
+        194
+      ],
+      "authored_tags": [
+        "uncertain",
+        "searching"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "uncertain",
+        "curious"
+      ],
+      "direction": "Диктор описывает поиск лекарств среди непонятных сосудов и символов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        192,
+        194
+      ],
+      "authored_tags": [
+        "uncertain",
+        "searching"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "uncertain",
+        "curious"
+      ],
+      "direction": "Диктор описывает поиск лекарств среди непонятных сосудов и символов.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        192,
+        194
+      ],
+      "authored_tags": [
+        "uncertain",
+        "searching"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "weary",
+        "relieved"
+      ],
+      "direction": "Диктор передаёт изнеможение Митча после перевязки и короткого отдыха.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        195,
+        197
+      ],
+      "authored_tags": [
+        "weary",
+        "relieved"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "weary",
+        "relieved"
+      ],
+      "direction": "Диктор передаёт изнеможение Митча после перевязки и короткого отдыха.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        195,
+        197
+      ],
+      "authored_tags": [
+        "weary",
+        "relieved"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "weary",
+        "relieved"
+      ],
+      "direction": "Диктор передаёт изнеможение Митча после перевязки и короткого отдыха.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        195,
+        197
+      ],
+      "authored_tags": [
+        "weary",
+        "relieved"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "relieved"
+      ],
+      "direction": "Диктор отмечает, что Линисд приходит в себя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        198,
+        198
+      ],
+      "authored_tags": [
+        "observant",
+        "relieved"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "anxious",
+        "curious"
+      ],
+      "direction": "Митч с тревогой спрашивает, что не так с небом.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        199,
+        199
+      ],
+      "authored_tags": [
+        "uneasy",
+        "curious"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Диктор нейтрально вводит его вопрос.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        200,
+        200
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Линисд буднично произносит шокирующий факт о чёрной дыре, поглощающей Солнце.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        201,
+        201
+      ],
+      "authored_tags": [
+        "grave",
+        "flat"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Диктор коротко вводит её ответ.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        202,
+        202
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "awed",
+        "measured"
+      ],
+      "direction": "Диктор описывает, как Митч рационально и без паники осознаёт зрелище обречённого светила.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        203,
+        206
+      ],
+      "authored_tags": [
+        "awed",
+        "measured"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "awed",
+        "measured"
+      ],
+      "direction": "Диктор описывает, как Митч рационально и без паники осознаёт зрелище обречённого светила.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        203,
+        206
+      ],
+      "authored_tags": [
+        "awed",
+        "measured"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "awed",
+        "measured"
+      ],
+      "direction": "Диктор описывает, как Митч рационально и без паники осознаёт зрелище обречённого светила.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        203,
+        206
+      ],
+      "authored_tags": [
+        "awed",
+        "measured"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "awed",
+        "measured"
+      ],
+      "direction": "Диктор описывает, как Митч рационально и без паники осознаёт зрелище обречённого светила.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        203,
+        206
+      ],
+      "authored_tags": [
+        "awed",
+        "measured"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "anxious",
+        "questioning"
+      ],
+      "direction": "Митч с тревогой спрашивает, падает ли туда и Земля.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        207,
+        207
+      ],
+      "authored_tags": [
+        "uneasy",
+        "questioning"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "grave",
+        "resigned"
+      ],
+      "direction": "Линисд подтверждает и называет срок гибели планеты.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        208,
+        209
+      ],
+      "authored_tags": [
+        "grave",
+        "resigned"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "grave",
+        "resigned"
+      ],
+      "direction": "Линисд подтверждает и называет срок гибели планеты.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        208,
+        209
+      ],
+      "authored_tags": [
+        "grave",
+        "resigned"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Линисд начинает объяснять устройство их Вселенной с двумя звёздами.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        210,
+        212
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Линисд начинает объяснять устройство их Вселенной с двумя звёздами.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        210,
+        212
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Линисд начинает объяснять устройство их Вселенной с двумя звёздами.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        210,
+        212
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "uncertain",
+        "explaining"
+      ],
+      "direction": "Линисд указывает на физически невозможное поведение Дальней Звезды.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        213,
+        215
+      ],
+      "authored_tags": [
+        "puzzled",
+        "explaining"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "uncertain",
+        "explaining"
+      ],
+      "direction": "Линисд указывает на физически невозможное поведение Дальней Звезды.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        213,
+        215
+      ],
+      "authored_tags": [
+        "puzzled",
+        "explaining"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "uncertain",
+        "explaining"
+      ],
+      "direction": "Линисд указывает на физически невозможное поведение Дальней Звезды.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        213,
+        215
+      ],
+      "authored_tags": [
+        "puzzled",
+        "explaining"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Линисд вспоминает века, потребовавшиеся, чтобы понять природу Нокт.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        216,
+        217
+      ],
+      "authored_tags": [
+        "reflective",
+        "explaining"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Линисд вспоминает века, потребовавшиеся, чтобы понять природу Нокт.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        216,
+        217
+      ],
+      "authored_tags": [
+        "reflective",
+        "explaining"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Линисд внезапно раскрывает, что Нокт — тоже Солнце.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        218,
+        218
+      ],
+      "authored_tags": [
+        "revealing",
+        "startling"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Диктор отмечает, что Митч не понимает смысла сказанного.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        219,
+        219
+      ],
+      "authored_tags": [
+        "observant",
+        "puzzled"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Линисд разворачивает космологию замкнутой гиперсферы, Рая и Умбры-Ада.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        220,
+        224
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Линисд разворачивает космологию замкнутой гиперсферы, Рая и Умбры-Ада.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        220,
+        224
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Линисд разворачивает космологию замкнутой гиперсферы, Рая и Умбры-Ада.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        220,
+        224
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Линисд разворачивает космологию замкнутой гиперсферы, Рая и Умбры-Ада.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        220,
+        224
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Линисд разворачивает космологию замкнутой гиперсферы, Рая и Умбры-Ада.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        220,
+        224
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Митч мрачно осознаёт, как именно убьют Анну.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        225,
+        225
+      ],
+      "authored_tags": [
+        "grim",
+        "realizing"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Диктор коротко поясняет, что это добавляет Митч.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        226,
+        226
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Митч разворачивает мысль о неуязвимости Анны и её неподвижности во времени.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        227,
+        229
+      ],
+      "authored_tags": [
+        "grim",
+        "explaining"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Митч разворачивает мысль о неуязвимости Анны и её неподвижности во времени.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        227,
+        229
+      ],
+      "authored_tags": [
+        "grim",
+        "explaining"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Митч разворачивает мысль о неуязвимости Анны и её неподвижности во времени.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        227,
+        229
+      ],
+      "authored_tags": [
+        "grim",
+        "explaining"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Линисд формулирует противостояние как скалу против непреодолимой силы.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        230,
+        230
+      ],
+      "authored_tags": [
+        "grave",
+        "poetic"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Диктор коротко вводит её резюме.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        231,
+        231
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "anxious",
+        "questioning"
+      ],
+      "direction": "Митч спрашивает, что будет при достижении горизонта событий.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        232,
+        232
+      ],
+      "authored_tags": [
+        "uneasy",
+        "questioning"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "explaining",
+        "uncertain"
+      ],
+      "direction": "Линисд признаёт неопределённость исхода между двумя таинственными силами.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        233,
+        233
+      ],
+      "authored_tags": [
+        "explaining",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "ominous",
+        "questioning"
+      ],
+      "direction": "Диктор риторически спрашивает, кто сыграет роль этих сил.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        234,
+        234
+      ],
+      "authored_tags": [
+        "ominous",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор сообщает, что Чжан не успеет спасти мир в одиночку, но нашёл правило, которым можно воспользоваться.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        235,
+        237
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор сообщает, что Чжан не успеет спасти мир в одиночку, но нашёл правило, которым можно воспользоваться.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        235,
+        237
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Диктор сообщает, что Чжан не успеет спасти мир в одиночку, но нашёл правило, которым можно воспользоваться.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        235,
+        237
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Диктор описывает хитрость Чжана — заставить Вселенную вмешаться его собственным поступком.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        238,
+        240
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Диктор описывает хитрость Чжана — заставить Вселенную вмешаться его собственным поступком.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        238,
+        240
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "resolute",
+        "grave"
+      ],
+      "direction": "Диктор описывает хитрость Чжана — заставить Вселенную вмешаться его собственным поступком.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        238,
+        240
+      ],
+      "authored_tags": [
+        "resolute",
+        "grave"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "ominous",
+        "awed"
+      ],
+      "direction": "Диктор описывает ужас Ула и итоговое отсечение Земли горизонтом событий.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        241,
+        243
+      ],
+      "authored_tags": [
+        "ominous",
+        "awed"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "ominous",
+        "awed"
+      ],
+      "direction": "Диктор описывает ужас Ула и итоговое отсечение Земли горизонтом событий.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        241,
+        243
+      ],
+      "authored_tags": [
+        "ominous",
+        "awed"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "ominous",
+        "awed"
+      ],
+      "direction": "Диктор описывает ужас Ула и итоговое отсечение Земли горизонтом событий.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        241,
+        243
+      ],
+      "authored_tags": [
+        "ominous",
+        "awed"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Диктор сообщает о бесследной гибели Чжана и забвении его подвига после войны.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        244,
+        246
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Диктор сообщает о бесследной гибели Чжана и забвении его подвига после войны.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        244,
+        246
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Диктор сообщает о бесследной гибели Чжана и забвении его подвига после войны.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        244,
+        246
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "Диктор с горькой иронией перечисляет равнодушие человечества к потере Вселенной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        247,
+        251
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "Диктор с горькой иронией перечисляет равнодушие человечества к потере Вселенной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        247,
+        251
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "Диктор с горькой иронией перечисляет равнодушие человечества к потере Вселенной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        247,
+        251
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "Диктор с горькой иронией перечисляет равнодушие человечества к потере Вселенной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        247,
+        251
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "Диктор с горькой иронией перечисляет равнодушие человечества к потере Вселенной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        247,
+        251
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "warm",
+        "resigned"
+      ],
+      "direction": "Диктор мягко завершает главу принятием того, что жизнь просто продолжается.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        252,
+        256
+      ],
+      "authored_tags": [
+        "warm",
+        "resigned"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "warm",
+        "resigned"
+      ],
+      "direction": "Диктор мягко завершает главу принятием того, что жизнь просто продолжается.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        252,
+        256
+      ],
+      "authored_tags": [
+        "warm",
+        "resigned"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "warm",
+        "resigned"
+      ],
+      "direction": "Диктор мягко завершает главу принятием того, что жизнь просто продолжается.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        252,
+        256
+      ],
+      "authored_tags": [
+        "warm",
+        "resigned"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "warm",
+        "resigned"
+      ],
+      "direction": "Диктор мягко завершает главу принятием того, что жизнь просто продолжается.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        252,
+        256
+      ],
+      "authored_tags": [
+        "warm",
+        "resigned"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "warm",
+        "resigned"
+      ],
+      "direction": "Диктор мягко завершает главу принятием того, что жизнь просто продолжается.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        252,
+        256
+      ],
+      "authored_tags": [
+        "warm",
+        "resigned"
+      ]
+    }
+  ]
+}

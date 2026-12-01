@@ -1,0 +1,1210 @@
+{
+  "chapter": 1,
+  "source_sha256": "231ce1cd4bbc7968aea06b80387478b6cd6f0276a7de658437ba21df261c6b8e",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "formal"
+      ],
+      "direction": "Спокойно и чётко представить автора и название.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        1,
+        2
+      ],
+      "authored_tags": [
+        "measured",
+        "formal"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "formal"
+      ],
+      "direction": "Спокойно и чётко представить автора и название.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        1,
+        2
+      ],
+      "authored_tags": [
+        "measured",
+        "formal"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Открыть главу с церемониальной ясностью и лёгким предчувствием чуда.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        3,
+        4
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Открыть главу с церемониальной ясностью и лёгким предчувствием чуда.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        3,
+        4
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Сначала сухо установить реальность, затем коротко и холодно раскрыть имитацию.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        5,
+        6
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Сначала сухо установить реальность, затем коротко и холодно раскрыть имитацию.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        5,
+        6
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Созерцательно, с расширяющимся восхищением описывать звуковой и цветовой космос; не торопить длинные образы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        7,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "urgent",
+        "awed"
+      ],
+      "direction": "Ускорить разрушительный переход, сохранив масштаб и ощущение стремительного спасения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        14,
+        17
+      ],
+      "authored_tags": [
+        "urgent",
+        "awed"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "urgent",
+        "awed"
+      ],
+      "direction": "Ускорить разрушительный переход, сохранив масштаб и ощущение стремительного спасения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        14,
+        17
+      ],
+      "authored_tags": [
+        "urgent",
+        "awed"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "urgent",
+        "awed"
+      ],
+      "direction": "Ускорить разрушительный переход, сохранив масштаб и ощущение стремительного спасения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        14,
+        17
+      ],
+      "authored_tags": [
+        "urgent",
+        "awed"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "urgent",
+        "awed"
+      ],
+      "direction": "Ускорить разрушительный переход, сохранив масштаб и ощущение стремительного спасения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        14,
+        17
+      ],
+      "authored_tags": [
+        "urgent",
+        "awed"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Рассудочно объяснить природу боли, с сухой паузой перед словом «отвлекающую».",
+      "annotation_batch": 1,
+      "annotation_range": [
+        18,
+        20
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Рассудочно объяснить природу боли, с сухой паузой перед словом «отвлекающую».",
+      "annotation_batch": 1,
+      "annotation_range": [
+        18,
+        20
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Рассудочно объяснить природу боли, с сухой паузой перед словом «отвлекающую».",
+      "annotation_batch": 1,
+      "annotation_range": [
+        18,
+        20
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "sorrowful",
+        "tense"
+      ],
+      "direction": "Плотно и физически передать разрыв тела и прорывающиеся сигналы тревоги.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        21,
+        22
+      ],
+      "authored_tags": [
+        "pained",
+        "tense"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "sorrowful",
+        "tense"
+      ],
+      "direction": "Плотно и физически передать разрыв тела и прорывающиеся сигналы тревоги.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        21,
+        22
+      ],
+      "authored_tags": [
+        "pained",
+        "tense"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Холодно разложить преимущество измерений, затем дать почувствовать ничтожность собственного мира.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        23,
+        25
+      ],
+      "authored_tags": [
+        "explanatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Холодно разложить преимущество измерений, затем дать почувствовать ничтожность собственного мира.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        23,
+        25
+      ],
+      "authored_tags": [
+        "explanatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Холодно разложить преимущество измерений, затем дать почувствовать ничтожность собственного мира.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        23,
+        25
+      ],
+      "authored_tags": [
+        "explanatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "skeptical",
+        "ominous"
+      ],
+      "direction": "Сначала логически оценить противника, затем короткими безжалостными фразами обозначить его бессмысленную мощь.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        26,
+        28
+      ],
+      "authored_tags": [
+        "skeptical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "skeptical",
+        "ominous"
+      ],
+      "direction": "Сначала логически оценить противника, затем короткими безжалостными фразами обозначить его бессмысленную мощь.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        26,
+        28
+      ],
+      "authored_tags": [
+        "skeptical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "skeptical",
+        "ominous"
+      ],
+      "direction": "Сначала логически оценить противника, затем короткими безжалостными фразами обозначить его бессмысленную мощь.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        26,
+        28
+      ],
+      "authored_tags": [
+        "skeptical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Вести движение сквозь слои с непрерывным напором; атаки противника звучат безучастно и разрушительно.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Вести движение сквозь слои с непрерывным напором; атаки противника звучат безучастно и разрушительно.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "tense",
+        "frustrated"
+      ],
+      "direction": "На мгновение дать азарт перевеса, затем вернуть тревогу и нарастающую панику.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "tense",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "tense",
+        "frustrated"
+      ],
+      "direction": "На мгновение дать азарт перевеса, затем вернуть тревогу и нарастающую панику.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "tense",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "tense",
+        "frustrated"
+      ],
+      "direction": "На мгновение дать азарт перевеса, затем вернуть тревогу и нарастающую панику.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "tense",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Разрешение приходит как вспышка; уверенно перейти к маршруту и захвату врага.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        34,
+        36
+      ],
+      "authored_tags": [
+        "resolute",
+        "urgent"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Разрешение приходит как вспышка; уверенно перейти к маршруту и захвату врага.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        34,
+        36
+      ],
+      "authored_tags": [
+        "resolute",
+        "urgent"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Разрешение приходит как вспышка; уверенно перейти к маршруту и захвату врага.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        34,
+        36
+      ],
+      "authored_tags": [
+        "resolute",
+        "urgent"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Наращивать сопротивление древних механизмов и лихорадочное прохождение границы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        37,
+        39
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Наращивать сопротивление древних механизмов и лихорадочное прохождение границы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        37,
+        39
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Наращивать сопротивление древних механизмов и лихорадочное прохождение границы.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        37,
+        39
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Тяжело сопоставить чудовищную угрозу с двумя короткими опорами собственной тактики и разрешения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        40,
+        42
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Тяжело сопоставить чудовищную угрозу с двумя короткими опорами собственной тактики и разрешения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        40,
+        42
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Тяжело сопоставить чудовищную угрозу с двумя короткими опорами собственной тактики и разрешения.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        40,
+        42
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "ominous",
+        "urgent"
+      ],
+      "direction": "Мощно провести разрыв Вселенной и падение в тьму, затем дать ощущение исчезающих чувств.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "ominous",
+        "urgent"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "ominous",
+        "urgent"
+      ],
+      "direction": "Мощно провести разрыв Вселенной и падение в тьму, затем дать ощущение исчезающих чувств.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "ominous",
+        "urgent"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "ominous",
+        "urgent"
+      ],
+      "direction": "Мощно провести разрыв Вселенной и падение в тьму, затем дать ощущение исчезающих чувств.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "ominous",
+        "urgent"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "ominous",
+        "urgent"
+      ],
+      "direction": "Мощно провести разрыв Вселенной и падение в тьму, затем дать ощущение исчезающих чувств.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "ominous",
+        "urgent"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "hushed",
+        "relieved"
+      ],
+      "direction": "Резко приглушиться в абсолютном покое; паника и тревожные сигналы растворяются.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "hushed",
+        "relieved"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "hushed",
+        "relieved"
+      ],
+      "direction": "Резко приглушиться в абсолютном покое; паника и тревожные сигналы растворяются.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "hushed",
+        "relieved"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "hushed",
+        "relieved"
+      ],
+      "direction": "Резко приглушиться в абсолютном покое; паника и тревожные сигналы растворяются.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "hushed",
+        "relieved"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "hushed",
+        "relieved"
+      ],
+      "direction": "Резко приглушиться в абсолютном покое; паника и тревожные сигналы растворяются.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "hushed",
+        "relieved"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Собранно вернуть самообладание и методично восстановить боевую позицию, с тихой уверенностью в плане.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "resolute",
+        "focused"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Собранно вернуть самообладание и методично восстановить боевую позицию, с тихой уверенностью в плане.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "resolute",
+        "focused"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Собранно вернуть самообладание и методично восстановить боевую позицию, с тихой уверенностью в плане.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "resolute",
+        "focused"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Собранно вернуть самообладание и методично восстановить боевую позицию, с тихой уверенностью в плане.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "resolute",
+        "focused"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Собранно вернуть самообладание и методично восстановить боевую позицию, с тихой уверенностью в плане.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "resolute",
+        "focused"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "hesitant",
+        "urgent"
+      ],
+      "direction": "«Едва-едва» произнести почти на пределе, затем ускорить манёвр и внутренний огненный захват.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        56,
+        59
+      ],
+      "authored_tags": [
+        "hesitant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "hesitant",
+        "urgent"
+      ],
+      "direction": "«Едва-едва» произнести почти на пределе, затем ускорить манёвр и внутренний огненный захват.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        56,
+        59
+      ],
+      "authored_tags": [
+        "hesitant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "hesitant",
+        "urgent"
+      ],
+      "direction": "«Едва-едва» произнести почти на пределе, затем ускорить манёвр и внутренний огненный захват.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        56,
+        59
+      ],
+      "authored_tags": [
+        "hesitant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "hesitant",
+        "urgent"
+      ],
+      "direction": "«Едва-едва» произнести почти на пределе, затем ускорить манёвр и внутренний огненный захват.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        56,
+        59
+      ],
+      "authored_tags": [
+        "hesitant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "tense",
+        "relieved"
+      ],
+      "direction": "Знать ловушку заранее, пережить метания врага и постепенно прийти к изнурённому покою.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        60,
+        62
+      ],
+      "authored_tags": [
+        "tense",
+        "relieved"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "tense",
+        "relieved"
+      ],
+      "direction": "Знать ловушку заранее, пережить метания врага и постепенно прийти к изнурённому покою.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        60,
+        62
+      ],
+      "authored_tags": [
+        "tense",
+        "relieved"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "tense",
+        "relieved"
+      ],
+      "direction": "Знать ловушку заранее, пережить метания врага и постепенно прийти к изнурённому покою.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        60,
+        62
+      ],
+      "authored_tags": [
+        "tense",
+        "relieved"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "grave",
+        "hushed"
+      ],
+      "direction": "Коротко и окончательно зафиксировать состояние полной изоляции.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        63,
+        63
+      ],
+      "authored_tags": [
+        "grave",
+        "hushed"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "Тремя тяжёлыми ударами назвать последствия поражения, не добавляя театральности.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        64,
+        66
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "Тремя тяжёлыми ударами назвать последствия поражения, не добавляя театральности.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        64,
+        66
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "Тремя тяжёлыми ударами назвать последствия поражения, не добавляя театральности.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        64,
+        66
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "weary",
+        "tense"
+      ],
+      "direction": "С трудом осмотреть незнакомую местность и приблизиться, пока враг отступает в боли.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        67,
+        69
+      ],
+      "authored_tags": [
+        "weary",
+        "tense"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "weary",
+        "tense"
+      ],
+      "direction": "С трудом осмотреть незнакомую местность и приблизиться, пока враг отступает в боли.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        67,
+        69
+      ],
+      "authored_tags": [
+        "weary",
+        "tense"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "weary",
+        "tense"
+      ],
+      "direction": "С трудом осмотреть незнакомую местность и приблизиться, пока враг отступает в боли.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        67,
+        69
+      ],
+      "authored_tags": [
+        "weary",
+        "tense"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Тихо и истощённо описать последний луч и постепенную потерю сознания.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        70,
+        71
+      ],
+      "authored_tags": [
+        "fading",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Тихо и истощённо описать последний луч и постепенную потерю сознания.",
+      "annotation_batch": 1,
+      "annotation_range": [
+        70,
+        71
+      ],
+      "authored_tags": [
+        "fading",
+        "sorrowful"
+      ]
+    }
+  ]
+}

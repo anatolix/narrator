@@ -1,0 +1,331 @@
+{
+  "version": "v12EL",
+  "status": "SCRIPT_READY_NO_SYNTHESIS",
+  "chapters": [
+    {
+      "chapter": 1,
+      "source_sha256": "231ce1cd4bbc7968aea06b80387478b6cd6f0276a7de658437ba21df261c6b8e",
+      "blocks": 16,
+      "phrases": 71
+    },
+    {
+      "chapter": 2,
+      "source_sha256": "4b52211aedbc821c775a29859e9550b58e8a015ca938d591106e236c266017c9",
+      "blocks": 178,
+      "phrases": 410
+    },
+    {
+      "chapter": 3,
+      "source_sha256": "7ae7bfa5be90318077337475d83081f79f7d05e3373935736418dd3eafb9f44c",
+      "blocks": 70,
+      "phrases": 295
+    },
+    {
+      "chapter": 4,
+      "source_sha256": "a621dcf880bee2449212ccec58d03d1e2b9f047fcba8f448f789ca09b721b327",
+      "blocks": 22,
+      "phrases": 43
+    },
+    {
+      "chapter": 5,
+      "source_sha256": "949e938fa9c418b4d36de073077592e4c433cf8f8b865f6887f1e2422351172e",
+      "blocks": 108,
+      "phrases": 277
+    },
+    {
+      "chapter": 6,
+      "source_sha256": "8f2181308b27611c1dcf53120ea9b21322505662940660d677a9f7268b20b6f4",
+      "blocks": 98,
+      "phrases": 202
+    },
+    {
+      "chapter": 7,
+      "source_sha256": "2e307c53545164a8f0c4ec901686b6279b2392eb4f3e7db161a64514430c716a",
+      "blocks": 18,
+      "phrases": 47
+    },
+    {
+      "chapter": 8,
+      "source_sha256": "340d9654f3a099bdee6ef8bf120b58b13f9078eb72d08d7eeaa28e3b7cefbed5",
+      "blocks": 74,
+      "phrases": 165
+    },
+    {
+      "chapter": 9,
+      "source_sha256": "39571b45e4e04d1a0ec68703c2b3ab1fd7171f67134bdeb09e1479781141799c",
+      "blocks": 71,
+      "phrases": 143
+    },
+    {
+      "chapter": 10,
+      "source_sha256": "f43f92ce3ecc6052c112039b0728d2f508bc89563b9a385f4772f83e8c8a7b9e",
+      "blocks": 74,
+      "phrases": 171
+    },
+    {
+      "chapter": 11,
+      "source_sha256": "bb2c07a76ad8b6aee511489263b558cdeb22fe427314505843f12165c8bc4ad0",
+      "blocks": 80,
+      "phrases": 154
+    },
+    {
+      "chapter": 12,
+      "source_sha256": "f8b08afed07dc01a11e5d365cddb053adf140e6940afbb4e182a561629dfa0f7",
+      "blocks": 110,
+      "phrases": 208
+    },
+    {
+      "chapter": 13,
+      "source_sha256": "c61cf754587b2c68eabe4a834050fb9d903f425f6cad5e885dda8cac14e0d7f4",
+      "blocks": 62,
+      "phrases": 164
+    },
+    {
+      "chapter": 14,
+      "source_sha256": "5e463da22aa48d71101a093c77e959c2fc78968f56d9a28c3bd092d303b36fbb",
+      "blocks": 54,
+      "phrases": 126
+    },
+    {
+      "chapter": 15,
+      "source_sha256": "66e9c9f67b0f67eb0a637563dbb050163a748c129ffd3ed4d7ffa2f9eb27ad37",
+      "blocks": 73,
+      "phrases": 170
+    },
+    {
+      "chapter": 16,
+      "source_sha256": "4b09fe627ed97ed1bba911ac9b3e2f31ed5a512b573095205aea0d2548070cbb",
+      "blocks": 79,
+      "phrases": 175
+    },
+    {
+      "chapter": 17,
+      "source_sha256": "e4efc2c198c6ed674e1bc3cb9acba53374a7cc453b8395d8db1247c46c7926d9",
+      "blocks": 80,
+      "phrases": 245
+    },
+    {
+      "chapter": 18,
+      "source_sha256": "d53a831c0e3f17271cf0562e3da7b7f45e8d7b0df90b8afea2d1f19b5d6da28b",
+      "blocks": 134,
+      "phrases": 319
+    },
+    {
+      "chapter": 19,
+      "source_sha256": "433b9a3fa7f0f06302aed79cedf10e74b4e7cb0c8359dc17c1ece1149bc23cd5",
+      "blocks": 124,
+      "phrases": 369
+    },
+    {
+      "chapter": 20,
+      "source_sha256": "d0daf4da292fd9382133d87baca78f566844975e8a44eeb47d837332662d5866",
+      "blocks": 170,
+      "phrases": 512
+    },
+    {
+      "chapter": 21,
+      "source_sha256": "01f597b75bcfcc3e84c838cf1baaa776b9dc658c23bfb954e8a2b3443c2e5ad1",
+      "blocks": 118,
+      "phrases": 254
+    },
+    {
+      "chapter": 22,
+      "source_sha256": "d87f17073f682f61649062aa04c5a0a1c73d963950e58f531ec6ab8df223e058",
+      "blocks": 82,
+      "phrases": 184
+    },
+    {
+      "chapter": 23,
+      "source_sha256": "1fe3dedf9941a973df068a262824f65b8f9b724a8b9caf911babc4fd17b3adb7",
+      "blocks": 21,
+      "phrases": 98
+    },
+    {
+      "chapter": 24,
+      "source_sha256": "8ff85180ced92134a54e15b86bec808d4163bdb70f82fb1dfbe1f627aa5fa60e",
+      "blocks": 126,
+      "phrases": 272
+    },
+    {
+      "chapter": 25,
+      "source_sha256": "7afc5592d3b12e5e41a9754be342e27bac470b51cb7f25f19219434299eea884",
+      "blocks": 109,
+      "phrases": 317
+    },
+    {
+      "chapter": 26,
+      "source_sha256": "43c7e98f3b82d7ad6e6983d933893dc5ec848c65f5678ee8d818d384483baf3d",
+      "blocks": 64,
+      "phrases": 167
+    },
+    {
+      "chapter": 27,
+      "source_sha256": "8b551d0ad20c24bc20493e27521039a060325331f62eaec4956236abda8f93c5",
+      "blocks": 87,
+      "phrases": 305
+    },
+    {
+      "chapter": 28,
+      "source_sha256": "4556f85984ba5ab9cd3cc0101c439fbc4373d5b174ba6e73845c4cb789ce0558",
+      "blocks": 103,
+      "phrases": 288
+    },
+    {
+      "chapter": 29,
+      "source_sha256": "9a78102f99abc5c01ac4df2a48638e91e368bc5edb34463250bd79a74ccfdd54",
+      "blocks": 144,
+      "phrases": 370
+    },
+    {
+      "chapter": 30,
+      "source_sha256": "636190f34d8e117bc0d2d481a3e4c1c969073b3299a25cc5a22706c176a51731",
+      "blocks": 60,
+      "phrases": 225
+    },
+    {
+      "chapter": 31,
+      "source_sha256": "a45aeab66bb881fd63028ec4440215bb0ac4e93bf92155f16734468f731c4fe9",
+      "blocks": 6,
+      "phrases": 24
+    },
+    {
+      "chapter": 32,
+      "source_sha256": "fe636b22dc0c12a6d189f9682e1a8e8823ff5c02b386a5d22cc9954173305147",
+      "blocks": 7,
+      "phrases": 25
+    },
+    {
+      "chapter": 33,
+      "source_sha256": "1732da60ace3d2bf05392b2520720ce716a610ebd50a2353f984aa87c9cc8357",
+      "blocks": 7,
+      "phrases": 22
+    },
+    {
+      "chapter": 34,
+      "source_sha256": "f4e2b8bcecd37950973d3e3ea7662237d71370ae8510fb67ef9d20b2e445ef4a",
+      "blocks": 127,
+      "phrases": 335
+    },
+    {
+      "chapter": 35,
+      "source_sha256": "708c001d17fb36720db2b7795bceb8ed9c105d9bc8277954077456cbb70846d1",
+      "blocks": 30,
+      "phrases": 101
+    },
+    {
+      "chapter": 36,
+      "source_sha256": "e81d3df5af404cd1a3b4e13bdf4671c86b76e250496aaffaa0d8154a9f63df79",
+      "blocks": 96,
+      "phrases": 274
+    },
+    {
+      "chapter": 37,
+      "source_sha256": "0f0d6dd0736df0914911625af473e3ef51d385254ff45c3910053df7d632f05e",
+      "blocks": 86,
+      "phrases": 227
+    },
+    {
+      "chapter": 38,
+      "source_sha256": "09c9d7a7fb7fc7d292059671db717b216e373a1c48654d2a08af18b29d402dcc",
+      "blocks": 67,
+      "phrases": 183
+    },
+    {
+      "chapter": 39,
+      "source_sha256": "87e4c090985fa88e289b570e0946eee079ba302480f8421f361bf6925b96490f",
+      "blocks": 62,
+      "phrases": 136
+    },
+    {
+      "chapter": 40,
+      "source_sha256": "70f89bf334d7486869b15b0e3977c1a634b179c51af83c0878ebda67f09fd920",
+      "blocks": 55,
+      "phrases": 164
+    },
+    {
+      "chapter": 41,
+      "source_sha256": "c98240b30853dda185bc632748c04e51afb8db4617027373636796f2a4db7995",
+      "blocks": 166,
+      "phrases": 463
+    },
+    {
+      "chapter": 42,
+      "source_sha256": "5ac02ec9b1f86f58634d664759d642d2f4f0275644cd99fb99f27e7569aa9f6c",
+      "blocks": 702,
+      "phrases": 1678
+    }
+  ],
+  "synthesis_allowed": false,
+  "voice_assignment": "ASSIGNED: cast.json; 62 roles / 21 stock voices",
+  "tag_counts": {
+    "measured": 915,
+    "formal": 82,
+    "anticipatory": 199,
+    "matter-of-fact": 897,
+    "ominous": 905,
+    "awed": 442,
+    "reflective": 901,
+    "urgent": 803,
+    "explaining": 1573,
+    "dry": 551,
+    "sorrowful": 238,
+    "tense": 602,
+    "grave": 1221,
+    "skeptical": 345,
+    "frustrated": 203,
+    "resolute": 508,
+    "hushed": 216,
+    "relieved": 98,
+    "focused": 97,
+    "hesitant": 194,
+    "weary": 266,
+    "emphatic": 103,
+    "curious": 379,
+    "conversational": 440,
+    "questioning": 593,
+    "uncertain": 493,
+    "insisting": 71,
+    "defensive": 121,
+    "precise": 665,
+    "commanding": 275,
+    "excited": 376,
+    "confident": 172,
+    "warm": 196,
+    "playful": 135,
+    "restrained": 131,
+    "alarmed": 118,
+    "ironic": 199,
+    "concerned": 226,
+    "reassuring": 127,
+    "impatient": 48,
+    "calm": 64,
+    "dismissive": 41,
+    "hopeful": 68,
+    "proud": 23,
+    "sarcastic": 25,
+    "accusing": 140,
+    "pleading": 77,
+    "menacing": 37,
+    "detached": 41,
+    "incredulous": 112,
+    "panicked": 141,
+    "desperate": 130,
+    "apologetic": 54,
+    "bitter": 29,
+    "angry": 165,
+    "serious": 157,
+    "shocked": 192,
+    "anxious": 162,
+    "gentle": 101,
+    "resigned": 42,
+    "clinical": 139,
+    "regretful": 30,
+    "amused": 7,
+    "persuasive": 34,
+    "horrified": 149,
+    "breathless": 1
+  },
+  "phrase_count": 10378,
+  "production_state": "production.json",
+  "metadata_scope": "Script-conversion snapshot; actual audio runs and chapter-specific authorization are recorded in production.json"
+}

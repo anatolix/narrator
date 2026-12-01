@@ -1,0 +1,4090 @@
+{
+  "chapter": 17,
+  "source_sha256": "e4efc2c198c6ed674e1bc3cb9acba53374a7cc453b8395d8db1247c46c7926d9",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Заголовок главы и подзаголовок произнести ровно, с лёгким предчувствием масштаба.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Заголовок главы и подзаголовок произнести ровно, с лёгким предчувствием масштаба.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Заголовок главы и подзаголовок произнести ровно, с лёгким предчувствием масштаба.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Размеренно обозначить короткое окно для реакции.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        34,
+        34
+      ],
+      "authored_tags": [
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Ускорить внутреннее напряжение длинного описания вспышки и перегрузки зрения.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        35,
+        35
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Передать паническую попытку защиты и разрушительную ударную волну, не превращая рассказ в крик.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        36,
+        38
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Передать паническую попытку защиты и разрушительную ударную волну, не превращая рассказ в крик.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        36,
+        38
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Передать паническую попытку защиты и разрушительную ударную волну, не превращая рассказ в крик.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        36,
+        38
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Замедленно и потрясённо описать возвращение зрения, расплавленную дорогу и золото.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        39,
+        42
+      ],
+      "authored_tags": [
+        "stunned",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Замедленно и потрясённо описать возвращение зрения, расплавленную дорогу и золото.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        39,
+        42
+      ],
+      "authored_tags": [
+        "stunned",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Замедленно и потрясённо описать возвращение зрения, расплавленную дорогу и золото.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        39,
+        42
+      ],
+      "authored_tags": [
+        "stunned",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Замедленно и потрясённо описать возвращение зрения, расплавленную дорогу и золото.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        39,
+        42
+      ],
+      "authored_tags": [
+        "stunned",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "conversational",
+        "explaining"
+      ],
+      "direction": "Юэн увлечённо предлагает мысленный эксперимент и рисует перед собеседником картину древних городов.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "conversational",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "conversational",
+        "explaining"
+      ],
+      "direction": "Юэн увлечённо предлагает мысленный эксперимент и рисует перед собеседником картину древних городов.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "conversational",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "conversational",
+        "explaining"
+      ],
+      "direction": "Юэн увлечённо предлагает мысленный эксперимент и рисует перед собеседником картину древних городов.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "conversational",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "conversational",
+        "explaining"
+      ],
+      "direction": "Юэн увлечённо предлагает мысленный эксперимент и рисует перед собеседником картину древних городов.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        43,
+        46
+      ],
+      "authored_tags": [
+        "conversational",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Последовательно и уверенно перечислять археотехнологии, как давно известные факты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Последовательно и уверенно перечислять археотехнологии, как давно известные факты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Последовательно и уверенно перечислять археотехнологии, как давно известные факты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Последовательно и уверенно перечислять археотехнологии, как давно известные факты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        47,
+        50
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "dry",
+        "explaining"
+      ],
+      "direction": "С лёгкой иронией перечислить пластиковый мусор, самолёты и уточнение про технологический уровень.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        51,
+        53
+      ],
+      "authored_tags": [
+        "dry",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "dry",
+        "explaining"
+      ],
+      "direction": "С лёгкой иронией перечислить пластиковый мусор, самолёты и уточнение про технологический уровень.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        51,
+        53
+      ],
+      "authored_tags": [
+        "dry",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "dry",
+        "explaining"
+      ],
+      "direction": "С лёгкой иронией перечислить пластиковый мусор, самолёты и уточнение про технологический уровень.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        51,
+        53
+      ],
+      "authored_tags": [
+        "dry",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Перейти от каталога находок к задумчивому образу мира, построенного на обломках.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Перейти от каталога находок к задумчивому образу мира, построенного на обломках.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "skeptical"
+      ],
+      "direction": "Акс резко обрывает масштабное рассуждение коротким недоверчивым вопросом.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        56,
+        56
+      ],
+      "authored_tags": [
+        "skeptical"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "gentle"
+      ],
+      "direction": "Юэн мягко просит не торопиться.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        57,
+        57
+      ],
+      "authored_tags": [
+        "patient"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "angry",
+        "commanding"
+      ],
+      "direction": "Комендант начинает обвинение с яростным нажимом.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        58,
+        58
+      ],
+      "authored_tags": [
+        "angry",
+        "commanding"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Ремарка должна сохранить слышимую ярость коменданта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        59,
+        59
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "angry",
+        "commanding"
+      ],
+      "direction": "Комендант давит перечислением ресурсов и единственного задания.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        60,
+        62
+      ],
+      "authored_tags": [
+        "angry",
+        "commanding"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "angry",
+        "commanding"
+      ],
+      "direction": "Комендант давит перечислением ресурсов и единственного задания.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        60,
+        62
+      ],
+      "authored_tags": [
+        "angry",
+        "commanding"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "angry",
+        "commanding"
+      ],
+      "direction": "Комендант давит перечислением ресурсов и единственного задания.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        60,
+        62
+      ],
+      "authored_tags": [
+        "angry",
+        "commanding"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "matter-of-fact",
+        "tense"
+      ],
+      "direction": "Сдержанно описать беспомощный протест учёных и чудовищность эксперимента.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        63,
+        64
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "tense"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "matter-of-fact",
+        "tense"
+      ],
+      "direction": "Сдержанно описать беспомощный протест учёных и чудовищность эксперимента.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        63,
+        64
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "tense"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "incredulous",
+        "urgent"
+      ],
+      "direction": "Голос учёного выдать как отчаянное возражение против невозможного.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        65,
+        65
+      ],
+      "authored_tags": [
+        "incredulous",
+        "urgent"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Комендант возвращается к обвинению, всё сильнее срываясь в раздражение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        66,
+        68
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Комендант возвращается к обвинению, всё сильнее срываясь в раздражение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        66,
+        68
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Комендант возвращается к обвинению, всё сильнее срываясь в раздражение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        66,
+        68
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "dry",
+        "menacing"
+      ],
+      "direction": "Фальшиво спокойное ‘хорошо’ передать как опасное решение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        69,
+        69
+      ],
+      "authored_tags": [
+        "dry",
+        "threatening"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Отдавать приказ за приказом холодно и безжалостно, с кульминацией в угрозе вызова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        70,
+        76
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Описать последние слова как пророчество, которое переживёт палачей.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        77,
+        78
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Описать последние слова как пророчество, которое переживёт палачей.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        77,
+        78
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "resolute",
+        "ominous"
+      ],
+      "direction": "Сухо и неумолимо сообщить о точном исполнении обещания спустя век.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        79,
+        79
+      ],
+      "authored_tags": [
+        "resolute",
+        "ominous"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Юэн спокойно раскладывает историю Катаклизмов, с ясной лекционной логикой.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        80,
+        83
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Юэн спокойно раскладывает историю Катаклизмов, с ясной лекционной логикой.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        80,
+        83
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Юэн спокойно раскладывает историю Катаклизмов, с ясной лекционной логикой.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        80,
+        83
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Юэн спокойно раскладывает историю Катаклизмов, с ясной лекционной логикой.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        80,
+        83
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно провести слушателя через ступени подъёма цивилизации.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        84,
+        85
+      ],
+      "authored_tags": [
+        "illustrative",
+        "measured"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно провести слушателя через ступени подъёма цивилизации.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        84,
+        85
+      ],
+      "authored_tags": [
+        "illustrative",
+        "measured"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Постепенно затемнить объяснение: плато, скрытый фактор и внезапное падение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        86,
+        90
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Постепенно затемнить объяснение: плато, скрытый фактор и внезапное падение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        86,
+        90
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Постепенно затемнить объяснение: плато, скрытый фактор и внезапное падение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        86,
+        90
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Постепенно затемнить объяснение: плато, скрытый фактор и внезапное падение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        86,
+        90
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Постепенно затемнить объяснение: плато, скрытый фактор и внезапное падение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        86,
+        90
+      ],
+      "authored_tags": [
+        "ominous",
+        "explaining"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Короткие фразы произносить как удары по памяти: снова, нигде, ни одной.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        91,
+        94
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Короткие фразы произносить как удары по памяти: снова, нигде, ни одной.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        91,
+        94
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Короткие фразы произносить как удары по памяти: снова, нигде, ни одной.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        91,
+        94
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Короткие фразы произносить как удары по памяти: снова, нигде, ни одной.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        91,
+        94
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Холодно перечислить исчезновение электронных следов и превращение информационной эры в слепое пятно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        95,
+        98
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Холодно перечислить исчезновение электронных следов и превращение информационной эры в слепое пятно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        95,
+        98
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Холодно перечислить исчезновение электронных следов и превращение информационной эры в слепое пятно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        95,
+        98
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Холодно перечислить исчезновение электронных следов и превращение информационной эры в слепое пятно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        95,
+        98
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "grave",
+        "hushed"
+      ],
+      "direction": "Замедлиться на чернилах, бесполезности и финальном ощущении пустоты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        99,
+        102
+      ],
+      "authored_tags": [
+        "bleak",
+        "hushed"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "grave",
+        "hushed"
+      ],
+      "direction": "Замедлиться на чернилах, бесполезности и финальном ощущении пустоты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        99,
+        102
+      ],
+      "authored_tags": [
+        "bleak",
+        "hushed"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "grave",
+        "hushed"
+      ],
+      "direction": "Замедлиться на чернилах, бесполезности и финальном ощущении пустоты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        99,
+        102
+      ],
+      "authored_tags": [
+        "bleak",
+        "hushed"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "grave",
+        "hushed"
+      ],
+      "direction": "Замедлиться на чернилах, бесполезности и финальном ощущении пустоты.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        99,
+        102
+      ],
+      "authored_tags": [
+        "bleak",
+        "hushed"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Повторение Катаклизма звучит как безысходный исторический цикл, обрывающийся на ‘И…’.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        103,
+        107
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Повторение Катаклизма звучит как безысходный исторический цикл, обрывающийся на ‘И…’.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        103,
+        107
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Повторение Катаклизма звучит как безысходный исторический цикл, обрывающийся на ‘И…’.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        103,
+        107
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Повторение Катаклизма звучит как безысходный исторический цикл, обрывающийся на ‘И…’.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        103,
+        107
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Повторение Катаклизма звучит как безысходный исторический цикл, обрывающийся на ‘И…’.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        103,
+        107
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "measured",
+        "hopeful"
+      ],
+      "direction": "Вернуть деловой тон, но сохранить робкую надежду на механические вычисления и выживание.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        108,
+        110
+      ],
+      "authored_tags": [
+        "measured",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "measured",
+        "hopeful"
+      ],
+      "direction": "Вернуть деловой тон, но сохранить робкую надежду на механические вычисления и выживание.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        108,
+        110
+      ],
+      "authored_tags": [
+        "measured",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "measured",
+        "hopeful"
+      ],
+      "direction": "Вернуть деловой тон, но сохранить робкую надежду на механические вычисления и выживание.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        108,
+        110
+      ],
+      "authored_tags": [
+        "measured",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Предположение о Нулевом Катаклизме произнести тихо, как страшное предвидение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        111,
+        111
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "hesitant",
+        "conversational"
+      ],
+      "direction": "Голос помощника осторожно привлекает внимание Квонда.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        112,
+        114
+      ],
+      "authored_tags": [
+        "tentative",
+        "conversational"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "hesitant",
+        "conversational"
+      ],
+      "direction": "Голос помощника осторожно привлекает внимание Квонда.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        112,
+        114
+      ],
+      "authored_tags": [
+        "tentative",
+        "conversational"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "hesitant",
+        "conversational"
+      ],
+      "direction": "Голос помощника осторожно привлекает внимание Квонда.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        112,
+        114
+      ],
+      "authored_tags": [
+        "tentative",
+        "conversational"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить раздражённое продолжение работы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        115,
+        115
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "weary",
+        "sarcastic"
+      ],
+      "direction": "Квонд отвечает устало и язвительно, вспоминая политические помехи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        116,
+        120
+      ],
+      "authored_tags": [
+        "weary",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "weary",
+        "sarcastic"
+      ],
+      "direction": "Квонд отвечает устало и язвительно, вспоминая политические помехи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        116,
+        120
+      ],
+      "authored_tags": [
+        "weary",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "weary",
+        "sarcastic"
+      ],
+      "direction": "Квонд отвечает устало и язвительно, вспоминая политические помехи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        116,
+        120
+      ],
+      "authored_tags": [
+        "weary",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "weary",
+        "sarcastic"
+      ],
+      "direction": "Квонд отвечает устало и язвительно, вспоминая политические помехи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        116,
+        120
+      ],
+      "authored_tags": [
+        "weary",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "weary",
+        "sarcastic"
+      ],
+      "direction": "Квонд отвечает устало и язвительно, вспоминая политические помехи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        116,
+        120
+      ],
+      "authored_tags": [
+        "weary",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Помощник сначала подтверждает, затем с нарастающей важностью сообщает о личном визите.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        121,
+        124
+      ],
+      "authored_tags": [
+        "urgent",
+        "hushed"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Помощник сначала подтверждает, затем с нарастающей важностью сообщает о личном визите.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        121,
+        124
+      ],
+      "authored_tags": [
+        "urgent",
+        "hushed"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Помощник сначала подтверждает, затем с нарастающей важностью сообщает о личном визите.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        121,
+        124
+      ],
+      "authored_tags": [
+        "urgent",
+        "hushed"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Помощник сначала подтверждает, затем с нарастающей важностью сообщает о личном визите.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        121,
+        124
+      ],
+      "authored_tags": [
+        "urgent",
+        "hushed"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Показать долгий раздражённый взгляд и резкое стирание доски, заканчивая сухой самоиронией.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "descriptive",
+        "irritated"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Показать долгий раздражённый взгляд и резкое стирание доски, заканчивая сухой самоиронией.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "descriptive",
+        "irritated"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Показать долгий раздражённый взгляд и резкое стирание доски, заканчивая сухой самоиронией.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "descriptive",
+        "irritated"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "resigned"
+      ],
+      "direction": "Квонд нехотя соглашается.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        128,
+        128
+      ],
+      "authored_tags": [
+        "resigned"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно описать внешнюю подготовку Квонда перед встречей.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        129,
+        129
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Нейтрально изложить вопрос и контраст между нынешним и прежним масштабом проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        130,
+        131
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Нейтрально изложить вопрос и контраст между нынешним и прежним масштабом проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        130,
+        131
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Сдержанно, но с ядовитой оценкой описать политическое давление Куллы и последствия для проекта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        132,
+        138
+      ],
+      "authored_tags": [
+        "critical",
+        "dry"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "frustrated",
+        "bitter"
+      ],
+      "direction": "Передать накопившееся раздражение Квонда: недостроенное кольцо, сокращение штата и обвинение в трусости.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        139,
+        142
+      ],
+      "authored_tags": [
+        "frustrated",
+        "bitter"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "frustrated",
+        "bitter"
+      ],
+      "direction": "Передать накопившееся раздражение Квонда: недостроенное кольцо, сокращение штата и обвинение в трусости.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        139,
+        142
+      ],
+      "authored_tags": [
+        "frustrated",
+        "bitter"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "frustrated",
+        "bitter"
+      ],
+      "direction": "Передать накопившееся раздражение Квонда: недостроенное кольцо, сокращение штата и обвинение в трусости.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        139,
+        142
+      ],
+      "authored_tags": [
+        "frustrated",
+        "bitter"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "frustrated",
+        "bitter"
+      ],
+      "direction": "Передать накопившееся раздражение Квонда: недостроенное кольцо, сокращение штата и обвинение в трусости.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        139,
+        142
+      ],
+      "authored_tags": [
+        "frustrated",
+        "bitter"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "calm"
+      ],
+      "direction": "Ровно показать величественный вестибюль, странную скульптуру и ледяную дистанцию встречи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        143,
+        147
+      ],
+      "authored_tags": [
+        "descriptive",
+        "cool"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "calm"
+      ],
+      "direction": "Ровно показать величественный вестибюль, странную скульптуру и ледяную дистанцию встречи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        143,
+        147
+      ],
+      "authored_tags": [
+        "descriptive",
+        "cool"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "calm"
+      ],
+      "direction": "Ровно показать величественный вестибюль, странную скульптуру и ледяную дистанцию встречи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        143,
+        147
+      ],
+      "authored_tags": [
+        "descriptive",
+        "cool"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "calm"
+      ],
+      "direction": "Ровно показать величественный вестибюль, странную скульптуру и ледяную дистанцию встречи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        143,
+        147
+      ],
+      "authored_tags": [
+        "descriptive",
+        "cool"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "calm"
+      ],
+      "direction": "Ровно показать величественный вестибюль, странную скульптуру и ледяную дистанцию встречи.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        143,
+        147
+      ],
+      "authored_tags": [
+        "descriptive",
+        "cool"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "impatient",
+        "questioning"
+      ],
+      "direction": "Квонд спрашивает прямо, без приветствия.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        148,
+        148
+      ],
+      "authored_tags": [
+        "curt",
+        "questioning"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить вопрос Квонда.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        149,
+        149
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "accusing",
+        "angry"
+      ],
+      "direction": "Квонд перечисляет прошлые помехи с открытым обвинением.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        150,
+        150
+      ],
+      "authored_tags": [
+        "accusatory",
+        "angry"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "calm",
+        "measured"
+      ],
+      "direction": "Юэн спокойно сообщает о цели визита, не поддаваясь на выпад.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        151,
+        151
+      ],
+      "authored_tags": [
+        "calm",
+        "deliberate"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Замедлить сцену чтения: бумага, заголовок, десять минут и неподвижное наблюдение Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        152,
+        158
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Квонд спрашивает уже не сердито, а ошеломлённо.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        159,
+        159
+      ],
+      "authored_tags": [
+        "startled",
+        "questioning"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Юэн отвечает кратко и уверенно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        160,
+        160
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить её ответ.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        161,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Квонд проверяет невероятное предположение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        162,
+        162
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Юэн спокойно уточняет источник знания и историческую неизбежность переоткрытий.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        163,
+        164
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Юэн спокойно уточняет источник знания и историческую неизбежность переоткрытий.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        163,
+        164
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Квонд требует конкретики: кто, когда и есть ли другие работы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        165,
+        168
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Квонд требует конкретики: кто, когда и есть ли другие работы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        165,
+        168
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Квонд требует конкретики: кто, когда и есть ли другие работы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        165,
+        168
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Квонд требует конкретики: кто, когда и есть ли другие работы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        165,
+        168
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Юэн даёт Квонду его научную цель как законченный результат и отрезает прежнюю работу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        169,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "resolute"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Квонд повторяет обращение, пытаясь осознать смысл.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        177,
+        177
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "calm"
+      ],
+      "direction": "Юэн мягко снимает формальность.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        178,
+        178
+      ],
+      "authored_tags": [
+        "calm"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "skeptical",
+        "excited"
+      ],
+      "direction": "Квонд защищает научный метод, всё настойчивее требуя проверки и доказательств.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        179,
+        192
+      ],
+      "authored_tags": [
+        "skeptical",
+        "passionate"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Юэн задаёт вопрос о легенде, готовя аналогию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        193,
+        193
+      ],
+      "authored_tags": [
+        "measured",
+        "probing"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Авторски отметить, как Квонд закатывает глаза перед новой теорией.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        194,
+        194
+      ],
+      "authored_tags": [
+        "dry",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "explaining",
+        "skeptical"
+      ],
+      "direction": "Квонд знает факты, но говорит о легенде с недоверием и требует понять цель.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        195,
+        199
+      ],
+      "authored_tags": [
+        "explanatory",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "explaining",
+        "skeptical"
+      ],
+      "direction": "Квонд знает факты, но говорит о легенде с недоверием и требует понять цель.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        195,
+        199
+      ],
+      "authored_tags": [
+        "explanatory",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "explaining",
+        "skeptical"
+      ],
+      "direction": "Квонд знает факты, но говорит о легенде с недоверием и требует понять цель.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        195,
+        199
+      ],
+      "authored_tags": [
+        "explanatory",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "explaining",
+        "skeptical"
+      ],
+      "direction": "Квонд знает факты, но говорит о легенде с недоверием и требует понять цель.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        195,
+        199
+      ],
+      "authored_tags": [
+        "explanatory",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "explaining",
+        "skeptical"
+      ],
+      "direction": "Квонд знает факты, но говорит о легенде с недоверием и требует понять цель.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        195,
+        199
+      ],
+      "authored_tags": [
+        "explanatory",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "confident",
+        "ominous"
+      ],
+      "direction": "Юэн спокойно отделяет миф от фактов и выводит происхождение угрозы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        200,
+        203
+      ],
+      "authored_tags": [
+        "confident",
+        "ominous"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "confident",
+        "ominous"
+      ],
+      "direction": "Юэн спокойно отделяет миф от фактов и выводит происхождение угрозы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        200,
+        203
+      ],
+      "authored_tags": [
+        "confident",
+        "ominous"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "confident",
+        "ominous"
+      ],
+      "direction": "Юэн спокойно отделяет миф от фактов и выводит происхождение угрозы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        200,
+        203
+      ],
+      "authored_tags": [
+        "confident",
+        "ominous"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "confident",
+        "ominous"
+      ],
+      "direction": "Юэн спокойно отделяет миф от фактов и выводит происхождение угрозы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        200,
+        203
+      ],
+      "authored_tags": [
+        "confident",
+        "ominous"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Квонд произносит вывод как внезапное узнавание.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        204,
+        204
+      ],
+      "authored_tags": [
+        "stunned"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "calm",
+        "menacing"
+      ],
+      "direction": "Юэн без повышения голоса раскладывает тридцатилетний путь к оружию и задаёт проверочный вопрос.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "calm",
+        "threatening"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "calm",
+        "menacing"
+      ],
+      "direction": "Юэн без повышения голоса раскладывает тридцатилетний путь к оружию и задаёт проверочный вопрос.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "calm",
+        "threatening"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "calm",
+        "menacing"
+      ],
+      "direction": "Юэн без повышения голоса раскладывает тридцатилетний путь к оружию и задаёт проверочный вопрос.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "calm",
+        "threatening"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "calm",
+        "menacing"
+      ],
+      "direction": "Юэн без повышения голоса раскладывает тридцатилетний путь к оружию и задаёт проверочный вопрос.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "calm",
+        "threatening"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "calm",
+        "menacing"
+      ],
+      "direction": "Юэн без повышения голоса раскладывает тридцатилетний путь к оружию и задаёт проверочный вопрос.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "calm",
+        "threatening"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "calm",
+        "menacing"
+      ],
+      "direction": "Юэн без повышения голоса раскладывает тридцатилетний путь к оружию и задаёт проверочный вопрос.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "calm",
+        "threatening"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Квонд начинает осторожное резюме её страха.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        211,
+        211
+      ],
+      "authored_tags": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить его слова.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        212,
+        212
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Квонд образно и недоверчиво называет угрозу джинном.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        213,
+        213
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "hushed",
+        "resolute"
+      ],
+      "direction": "Юэн отвечает коротким спокойным признанием.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        214,
+        214
+      ],
+      "authored_tags": [
+        "quiet",
+        "resolute"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Короткая ремарка без эмоционального нажима.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        215,
+        215
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Квонд формулирует катастрофический вывод.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        216,
+        216
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "hushed",
+        "resolute"
+      ],
+      "direction": "Юэн подтверждает без колебаний.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        217,
+        217
+      ],
+      "authored_tags": [
+        "quiet",
+        "resolute"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "questioning"
+      ],
+      "direction": "Квонд уточняет, неужели речь о новом Катаклизме.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        218,
+        218
+      ],
+      "authored_tags": [
+        "questioning"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Юэн отсекает это коротким ‘нет’.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        219,
+        219
+      ],
+      "authored_tags": [
+        "firm"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить ответ Аони Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        220,
+        220
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Юэн объясняет Катаклизм как защитный механизм; тон ровный, но последствия должны ощущаться страшно.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        221,
+        227
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "shocked",
+        "angry"
+      ],
+      "direction": "Квонд резко перебивает и обвиняет её в безумных предположениях.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        228,
+        230
+      ],
+      "authored_tags": [
+        "shocked",
+        "angry"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "shocked",
+        "angry"
+      ],
+      "direction": "Квонд резко перебивает и обвиняет её в безумных предположениях.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        228,
+        230
+      ],
+      "authored_tags": [
+        "shocked",
+        "angry"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "shocked",
+        "angry"
+      ],
+      "direction": "Квонд резко перебивает и обвиняет её в безумных предположениях.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        228,
+        230
+      ],
+      "authored_tags": [
+        "shocked",
+        "angry"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "commanding",
+        "skeptical"
+      ],
+      "direction": "Требование доказательств произнести жёстко и почти вызывающе.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        231,
+        232
+      ],
+      "authored_tags": [
+        "demanding",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "commanding",
+        "skeptical"
+      ],
+      "direction": "Требование доказательств произнести жёстко и почти вызывающе.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        231,
+        232
+      ],
+      "authored_tags": [
+        "demanding",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "calm",
+        "ominous"
+      ],
+      "direction": "Юэн отвечает тихо, превращая отсутствие записей в саму подсказку.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        233,
+        235
+      ],
+      "authored_tags": [
+        "calm",
+        "enigmatic"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "calm",
+        "ominous"
+      ],
+      "direction": "Юэн отвечает тихо, превращая отсутствие записей в саму подсказку.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        233,
+        235
+      ],
+      "authored_tags": [
+        "calm",
+        "enigmatic"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "calm",
+        "ominous"
+      ],
+      "direction": "Юэн отвечает тихо, превращая отсутствие записей в саму подсказку.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        233,
+        235
+      ],
+      "authored_tags": [
+        "calm",
+        "enigmatic"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "dismissive"
+      ],
+      "direction": "Авторски показать окончательный скепсис Квонда и его грубое выдворение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        236,
+        237
+      ],
+      "authored_tags": [
+        "descriptive",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "dismissive"
+      ],
+      "direction": "Авторски показать окончательный скепсис Квонда и его грубое выдворение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        236,
+        237
+      ],
+      "authored_tags": [
+        "descriptive",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "commanding",
+        "impatient"
+      ],
+      "direction": "Квонд отталкивает её одним холодным приказом.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        238,
+        238
+      ],
+      "authored_tags": [
+        "commanding",
+        "curt"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "pleading",
+        "urgent"
+      ],
+      "direction": "Юэн просит и убеждает, постепенно раскрывая личный риск и обращаясь к голосу разума.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        239,
+        243
+      ],
+      "authored_tags": [
+        "pleading",
+        "urgent"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "pleading",
+        "urgent"
+      ],
+      "direction": "Юэн просит и убеждает, постепенно раскрывая личный риск и обращаясь к голосу разума.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        239,
+        243
+      ],
+      "authored_tags": [
+        "pleading",
+        "urgent"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "pleading",
+        "urgent"
+      ],
+      "direction": "Юэн просит и убеждает, постепенно раскрывая личный риск и обращаясь к голосу разума.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        239,
+        243
+      ],
+      "authored_tags": [
+        "pleading",
+        "urgent"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "pleading",
+        "urgent"
+      ],
+      "direction": "Юэн просит и убеждает, постепенно раскрывая личный риск и обращаясь к голосу разума.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        239,
+        243
+      ],
+      "authored_tags": [
+        "pleading",
+        "urgent"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "pleading",
+        "urgent"
+      ],
+      "direction": "Юэн просит и убеждает, постепенно раскрывая личный риск и обращаясь к голосу разума.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        239,
+        243
+      ],
+      "authored_tags": [
+        "pleading",
+        "urgent"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "awed",
+        "serious"
+      ],
+      "direction": "Фраза о человечестве звучит как убеждённое заявление исключительности.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        244,
+        244
+      ],
+      "authored_tags": [
+        "awed",
+        "serious"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить авторство реплики Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        245,
+        245
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "pleading",
+        "grave"
+      ],
+      "direction": "Юэн формулирует запрет на уничтожение человечества как последнюю просьбу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        246,
+        246
+      ],
+      "authored_tags": [
+        "pleading",
+        "grave"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "weary",
+        "defensive"
+      ],
+      "direction": "Квонд отвечает усталым возражением, опираясь на прошлое выживание.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        247,
+        247
+      ],
+      "authored_tags": [
+        "weary",
+        "defensive"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        248,
+        251
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        248,
+        251
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        248,
+        251
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        248,
+        251
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "resolute",
+        "excited"
+      ],
+      "direction": "Квонд напоследок произносит научный принцип как непреложную клятву.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        252,
+        252
+      ],
+      "authored_tags": [
+        "resolute",
+        "passionate"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально завершить сцену закрывающейся дверью и реакцией Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        253,
+        254
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально завершить сцену закрывающейся дверью и реакцией Куллы.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        253,
+        254
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Акс быстро и искренне перебирает невозможные вопросы о забывании цивилизаций.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        255,
+        257
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Акс быстро и искренне перебирает невозможные вопросы о забывании цивилизаций.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        255,
+        257
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Акс быстро и искренне перебирает невозможные вопросы о забывании цивилизаций.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        255,
+        257
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Иллу поддразнивает Акса, сравнивая его с теоретиком заговора.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        258,
+        258
+      ],
+      "authored_tags": [
+        "dry",
+        "teasing"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойная ремарка о дороге и разговоре.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        259,
+        259
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Акс начинает ответ с настоящего сомнения.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        260,
+        260
+      ],
+      "authored_tags": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить ответ Акса.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        261,
+        261
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Повторить сомнение ещё тише, прежде чем привести доказательства.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        262,
+        262
+      ],
+      "authored_tags": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Акс оживляется, связывая встречу, лицо и даты; темп слегка ускоряется от открытия к открытию.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        263,
+        270
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "awed",
+        "emphatic"
+      ],
+      "direction": "Подчеркнуть бесценность журнала и невероятную щедрость женщины.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        271,
+        272
+      ],
+      "authored_tags": [
+        "awed",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "awed",
+        "emphatic"
+      ],
+      "direction": "Подчеркнуть бесценность журнала и невероятную щедрость женщины.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        271,
+        272
+      ],
+      "authored_tags": [
+        "awed",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально описать парковку у магазина.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        273,
+        273
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Акс формулирует личную задачу с тихой решимостью.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        274,
+        274
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко завершить его добавление.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        275,
+        275
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    }
+  ]
+}

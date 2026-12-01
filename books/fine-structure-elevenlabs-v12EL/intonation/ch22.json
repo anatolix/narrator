@@ -1,0 +1,3088 @@
+{
+  "chapter": 22,
+  "source_sha256": "d87f17073f682f61649062aa04c5a0a1c73d963950e58f531ec6ab8df223e058",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Объявить главу и уход из привычного мира.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        240,
+        241
+      ],
+      "authored_tags": [
+        "grave",
+        "transition"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Объявить главу и уход из привычного мира.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        240,
+        241
+      ],
+      "authored_tags": [
+        "grave",
+        "transition"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "hushed"
+      ],
+      "direction": "Скрытый выход и ожидание разговора.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        242,
+        244
+      ],
+      "authored_tags": [
+        "measured",
+        "secretive"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "measured",
+        "hushed"
+      ],
+      "direction": "Скрытый выход и ожидание разговора.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        242,
+        244
+      ],
+      "authored_tags": [
+        "measured",
+        "secretive"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "measured",
+        "hushed"
+      ],
+      "direction": "Скрытый выход и ожидание разговора.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        242,
+        244
+      ],
+      "authored_tags": [
+        "measured",
+        "secretive"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "anxious",
+        "explaining"
+      ],
+      "direction": "Истерика Сьюзи, ложь Арики и подозрение на Моксона.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        245,
+        251
+      ],
+      "authored_tags": [
+        "anxious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Захват и полёт в укрытие.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        252,
+        253
+      ],
+      "authored_tags": [
+        "urgent",
+        "surreal"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Захват и полёт в укрытие.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        252,
+        253
+      ],
+      "authored_tags": [
+        "urgent",
+        "surreal"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Замкнутость Арики и шок Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        254,
+        254
+      ],
+      "authored_tags": [
+        "uneasy",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Начать объяснение коротким фактом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        255,
+        255
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "revealing"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить пояснение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        256,
+        256
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "serious",
+        "apologetic"
+      ],
+      "direction": "Правда о сверхлюдях и вынужденной тайне.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        257,
+        266
+      ],
+      "authored_tags": [
+        "serious",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "shocked",
+        "incredulous"
+      ],
+      "direction": "Сьюзи слышит магию.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        267,
+        267
+      ],
+      "authored_tags": [
+        "shocked",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить возглас.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        268,
+        268
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Правила и бытовые примеры вместо магии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        269,
+        279
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "insisting",
+        "incredulous"
+      ],
+      "direction": "Факт полёта не отменить.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        280,
+        280
+      ],
+      "authored_tags": [
+        "insistent",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить замечание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        281,
+        281
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Сьюзи требует механизм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        282,
+        282
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "uncertain",
+        "serious"
+      ],
+      "direction": "Чэн не знает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        283,
+        283
+      ],
+      "authored_tags": [
+        "uncertain",
+        "honest"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        284,
+        284
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "serious",
+        "urgent"
+      ],
+      "direction": "Сообщение об убийстве сверхчеловека тяжелеет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        285,
+        293
+      ],
+      "authored_tags": [
+        "serious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Потрясённое «что?»",
+      "annotation_batch": 10,
+      "annotation_range": [
+        294,
+        294
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Убийство из страха и горечь Чэна.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        295,
+        296
+      ],
+      "authored_tags": [
+        "grave",
+        "angry"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Убийство из страха и горечь Чэна.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        295,
+        296
+      ],
+      "authored_tags": [
+        "grave",
+        "angry"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "alarmed",
+        "serious"
+      ],
+      "direction": "Сьюзи признаётся в страхе.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        297,
+        297
+      ],
+      "authored_tags": [
+        "frightened",
+        "honest"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "reassuring",
+        "urgent"
+      ],
+      "direction": "План бегства и безопасность в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        298,
+        303
+      ],
+      "authored_tags": [
+        "reassuring",
+        "urgent"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "reassuring",
+        "urgent"
+      ],
+      "direction": "План бегства и безопасность в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        298,
+        303
+      ],
+      "authored_tags": [
+        "reassuring",
+        "urgent"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "reassuring",
+        "urgent"
+      ],
+      "direction": "План бегства и безопасность в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        298,
+        303
+      ],
+      "authored_tags": [
+        "reassuring",
+        "urgent"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "reassuring",
+        "urgent"
+      ],
+      "direction": "План бегства и безопасность в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        298,
+        303
+      ],
+      "authored_tags": [
+        "reassuring",
+        "urgent"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "reassuring",
+        "urgent"
+      ],
+      "direction": "План бегства и безопасность в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        298,
+        303
+      ],
+      "authored_tags": [
+        "reassuring",
+        "urgent"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "reassuring",
+        "urgent"
+      ],
+      "direction": "План бегства и безопасность в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        298,
+        303
+      ],
+      "authored_tags": [
+        "reassuring",
+        "urgent"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "alarmed",
+        "questioning"
+      ],
+      "direction": "Убьют ли Чэна.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        304,
+        304
+      ],
+      "authored_tags": [
+        "alarmed",
+        "questioning"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Радио у другого уха, несколько угроз.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        305,
+        305
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "uncertain",
+        "commanding"
+      ],
+      "direction": "Риск и распоряжение уехать сегодня.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        306,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "commanding"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "panicked",
+        "defensive"
+      ],
+      "direction": "Протест против потери дома.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        318,
+        323
+      ],
+      "authored_tags": [
+        "panicked",
+        "resistant"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "panicked",
+        "defensive"
+      ],
+      "direction": "Протест против потери дома.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        318,
+        323
+      ],
+      "authored_tags": [
+        "panicked",
+        "resistant"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "panicked",
+        "defensive"
+      ],
+      "direction": "Протест против потери дома.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        318,
+        323
+      ],
+      "authored_tags": [
+        "panicked",
+        "resistant"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "panicked",
+        "defensive"
+      ],
+      "direction": "Протест против потери дома.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        318,
+        323
+      ],
+      "authored_tags": [
+        "panicked",
+        "resistant"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "panicked",
+        "defensive"
+      ],
+      "direction": "Протест против потери дома.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        318,
+        323
+      ],
+      "authored_tags": [
+        "panicked",
+        "resistant"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "panicked",
+        "defensive"
+      ],
+      "direction": "Протест против потери дома.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        318,
+        323
+      ],
+      "authored_tags": [
+        "panicked",
+        "resistant"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "Для Чэна это тоже сон.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        324,
+        324
+      ],
+      "authored_tags": [
+        "weary",
+        "wry"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить признание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        325,
+        325
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Минутное совладание и опасность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        326,
+        329
+      ],
+      "authored_tags": [
+        "strained",
+        "urgent"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Минутное совладание и опасность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        326,
+        329
+      ],
+      "authored_tags": [
+        "strained",
+        "urgent"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Минутное совладание и опасность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        326,
+        329
+      ],
+      "authored_tags": [
+        "strained",
+        "urgent"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Минутное совладание и опасность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        326,
+        329
+      ],
+      "authored_tags": [
+        "strained",
+        "urgent"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "hesitant",
+        "concerned"
+      ],
+      "direction": "Сьюзи начинает тревогу и обрывается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        330,
+        331
+      ],
+      "authored_tags": [
+        "hesitant",
+        "concerned"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "hesitant",
+        "concerned"
+      ],
+      "direction": "Сьюзи начинает тревогу и обрывается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        330,
+        331
+      ],
+      "authored_tags": [
+        "hesitant",
+        "concerned"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Оглядка и скрытое наблюдение Арики.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        332,
+        333
+      ],
+      "authored_tags": [
+        "tense",
+        "observational"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Оглядка и скрытое наблюдение Арики.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        332,
+        333
+      ],
+      "authored_tags": [
+        "tense",
+        "observational"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "sorrowful",
+        "uncertain"
+      ],
+      "direction": "Чуждость Арики с тихой болью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        334,
+        336
+      ],
+      "authored_tags": [
+        "hurt",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "sorrowful",
+        "uncertain"
+      ],
+      "direction": "Чуждость Арики с тихой болью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        334,
+        336
+      ],
+      "authored_tags": [
+        "hurt",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "sorrowful",
+        "uncertain"
+      ],
+      "direction": "Чуждость Арики с тихой болью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        334,
+        336
+      ],
+      "authored_tags": [
+        "hurt",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "grave",
+        "warm"
+      ],
+      "direction": "Трагедия в жизни Арики.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        337,
+        337
+      ],
+      "authored_tags": [
+        "grave",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить объяснение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        338,
+        338
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "gentle",
+        "precise"
+      ],
+      "direction": "Арика как подросток, друг и телохранитель.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        339,
+        341
+      ],
+      "authored_tags": [
+        "gentle",
+        "practical"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "gentle",
+        "precise"
+      ],
+      "direction": "Арика как подросток, друг и телохранитель.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        339,
+        341
+      ],
+      "authored_tags": [
+        "gentle",
+        "practical"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "gentle",
+        "precise"
+      ],
+      "direction": "Арика как подросток, друг и телохранитель.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        339,
+        341
+      ],
+      "authored_tags": [
+        "gentle",
+        "practical"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "Недосказанность о богоподобии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        342,
+        342
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Сьюзи защищает дом и ремонт.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        343,
+        345
+      ],
+      "authored_tags": [
+        "angry",
+        "desperate"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Сьюзи защищает дом и ремонт.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        343,
+        345
+      ],
+      "authored_tags": [
+        "angry",
+        "desperate"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Сьюзи защищает дом и ремонт.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        343,
+        345
+      ],
+      "authored_tags": [
+        "angry",
+        "desperate"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "weary",
+        "gentle"
+      ],
+      "direction": "Чэн устало принимает протест.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        346,
+        346
+      ],
+      "authored_tags": [
+        "weary",
+        "gentle"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        347,
+        347
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "apologetic",
+        "grave"
+      ],
+      "direction": "Меганаука и опасность; Чэн просит прощения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        348,
+        350
+      ],
+      "authored_tags": [
+        "apologetic",
+        "grave"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "apologetic",
+        "grave"
+      ],
+      "direction": "Меганаука и опасность; Чэн просит прощения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        348,
+        350
+      ],
+      "authored_tags": [
+        "apologetic",
+        "grave"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "apologetic",
+        "grave"
+      ],
+      "direction": "Меганаука и опасность; Чэн просит прощения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        348,
+        350
+      ],
+      "authored_tags": [
+        "apologetic",
+        "grave"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "anxious",
+        "questioning"
+      ],
+      "direction": "Настигнут ли они в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        351,
+        351
+      ],
+      "authored_tags": [
+        "anxious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "reassuring",
+        "resolute"
+      ],
+      "direction": "Америка не всесильна в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        352,
+        354
+      ],
+      "authored_tags": [
+        "reassuring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "reassuring",
+        "resolute"
+      ],
+      "direction": "Америка не всесильна в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        352,
+        354
+      ],
+      "authored_tags": [
+        "reassuring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "reassuring",
+        "resolute"
+      ],
+      "direction": "Америка не всесильна в Англии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        352,
+        354
+      ],
+      "authored_tags": [
+        "reassuring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Вдох и выдох перед решением.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        355,
+        355
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "dry",
+        "resolute"
+      ],
+      "direction": "Практичное предложение про Китай.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        356,
+        356
+      ],
+      "authored_tags": [
+        "dry",
+        "resolute"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Эхо «Китай».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        357,
+        357
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "incredulous",
+        "dry"
+      ],
+      "direction": "Сьюзи считает это смешным.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        358,
+        358
+      ],
+      "authored_tags": [
+        "incredulous",
+        "dry"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Сумки, аэропорт, немедленный отлёт.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        359,
+        361
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Сумки, аэропорт, немедленный отлёт.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        359,
+        361
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Сумки, аэропорт, немедленный отлёт.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        359,
+        361
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "resigned",
+        "warm"
+      ],
+      "direction": "Сьюзи сдаётся дважды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        362,
+        363
+      ],
+      "authored_tags": [
+        "resigned",
+        "warm"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "resigned",
+        "warm"
+      ],
+      "direction": "Сьюзи сдаётся дважды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        362,
+        363
+      ],
+      "authored_tags": [
+        "resigned",
+        "warm"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "gentle",
+        "urgent"
+      ],
+      "direction": "Прощание и любовь.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        364,
+        366
+      ],
+      "authored_tags": [
+        "tender",
+        "urgent"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "gentle",
+        "urgent"
+      ],
+      "direction": "Прощание и любовь.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        364,
+        366
+      ],
+      "authored_tags": [
+        "tender",
+        "urgent"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "gentle",
+        "urgent"
+      ],
+      "direction": "Прощание и любовь.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        364,
+        366
+      ],
+      "authored_tags": [
+        "tender",
+        "urgent"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "gentle",
+        "relieved"
+      ],
+      "direction": "Ответ Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        367,
+        367
+      ],
+      "authored_tags": [
+        "tender",
+        "relieved"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Передача радиостанции.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        368,
+        368
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "hushed",
+        "concerned"
+      ],
+      "direction": "Настороженное радио-приветствие.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        369,
+        369
+      ],
+      "authored_tags": [
+        "quiet",
+        "alert"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить голос Арики.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        370,
+        370
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "concerned",
+        "urgent"
+      ],
+      "direction": "Поручение заботиться о Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        371,
+        371
+      ],
+      "authored_tags": [
+        "protective",
+        "urgent"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить просьбу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        372,
+        372
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Обязанности Арики и хрупкость Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        373,
+        378
+      ],
+      "authored_tags": [
+        "protective",
+        "grave"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Обязанности Арики и хрупкость Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        373,
+        378
+      ],
+      "authored_tags": [
+        "protective",
+        "grave"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Обязанности Арики и хрупкость Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        373,
+        378
+      ],
+      "authored_tags": [
+        "protective",
+        "grave"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Обязанности Арики и хрупкость Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        373,
+        378
+      ],
+      "authored_tags": [
+        "protective",
+        "grave"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Обязанности Арики и хрупкость Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        373,
+        378
+      ],
+      "authored_tags": [
+        "protective",
+        "grave"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Обязанности Арики и хрупкость Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        373,
+        378
+      ],
+      "authored_tags": [
+        "protective",
+        "grave"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Арика смотрит на нервную Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        379,
+        379
+      ],
+      "authored_tags": [
+        "descriptive",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "resolute",
+        "reassuring"
+      ],
+      "direction": "Арика обещает присмотр.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        380,
+        380
+      ],
+      "authored_tags": [
+        "resolute",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить обещание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        381,
+        381
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "warm",
+        "concerned"
+      ],
+      "direction": "Чэн благодарит и спрашивает о состоянии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        382,
+        384
+      ],
+      "authored_tags": [
+        "grateful",
+        "concerned"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "warm",
+        "concerned"
+      ],
+      "direction": "Чэн благодарит и спрашивает о состоянии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        382,
+        384
+      ],
+      "authored_tags": [
+        "grateful",
+        "concerned"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "warm",
+        "concerned"
+      ],
+      "direction": "Чэн благодарит и спрашивает о состоянии.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        382,
+        384
+      ],
+      "authored_tags": [
+        "grateful",
+        "concerned"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "restrained",
+        "weary"
+      ],
+      "direction": "Арика: более-менее.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        385,
+        385
+      ],
+      "authored_tags": [
+        "restrained",
+        "weary"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "curious",
+        "gentle"
+      ],
+      "direction": "Уточнить возраст Арики.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        386,
+        386
+      ],
+      "authored_tags": [
+        "curious",
+        "gentle"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "restrained",
+        "questioning"
+      ],
+      "direction": "Арика спрашивает, зачем это.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        387,
+        388
+      ],
+      "authored_tags": [
+        "guarded",
+        "questioning"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "restrained",
+        "questioning"
+      ],
+      "direction": "Арика спрашивает, зачем это.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        387,
+        388
+      ],
+      "authored_tags": [
+        "guarded",
+        "questioning"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "conversational",
+        "concerned"
+      ],
+      "direction": "Позвонить после решения Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        389,
+        391
+      ],
+      "authored_tags": [
+        "casual",
+        "concerned"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "conversational",
+        "concerned"
+      ],
+      "direction": "Позвонить после решения Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        389,
+        391
+      ],
+      "authored_tags": [
+        "casual",
+        "concerned"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "conversational",
+        "concerned"
+      ],
+      "direction": "Позвонить после решения Сьюзи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        389,
+        391
+      ],
+      "authored_tags": [
+        "casual",
+        "concerned"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Арика принимает поручение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        392,
+        392
+      ],
+      "authored_tags": [
+        "concise",
+        "resolute"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "warm",
+        "restrained"
+      ],
+      "direction": "Короткое пожелание удачи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        393,
+        393
+      ],
+      "authored_tags": [
+        "warm",
+        "restrained"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Связь отключается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        394,
+        394
+      ],
+      "authored_tags": [
+        "descriptive",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Митч появляется за спиной.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        395,
+        395
+      ],
+      "authored_tags": [
+        "descriptive",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "restrained",
+        "questioning"
+      ],
+      "direction": "Сколько услышано.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        396,
+        396
+      ],
+      "authored_tags": [
+        "guarded",
+        "questioning"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "uncertain",
+        "urgent"
+      ],
+      "direction": "Митч не уверен, что слышал; вопрос о правительстве.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        397,
+        400
+      ],
+      "authored_tags": [
+        "confused",
+        "urgent"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "uncertain",
+        "urgent"
+      ],
+      "direction": "Митч не уверен, что слышал; вопрос о правительстве.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        397,
+        400
+      ],
+      "authored_tags": [
+        "confused",
+        "urgent"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "uncertain",
+        "urgent"
+      ],
+      "direction": "Митч не уверен, что слышал; вопрос о правительстве.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        397,
+        400
+      ],
+      "authored_tags": [
+        "confused",
+        "urgent"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "uncertain",
+        "urgent"
+      ],
+      "direction": "Митч не уверен, что слышал; вопрос о правительстве.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        397,
+        400
+      ],
+      "authored_tags": [
+        "confused",
+        "urgent"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "restrained",
+        "hesitant"
+      ],
+      "direction": "Чэн отказывается рассказывать.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        401,
+        401
+      ],
+      "authored_tags": [
+        "guarded",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить отказ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        402,
+        402
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "dry",
+        "explaining"
+      ],
+      "direction": "Секретная информация и правительственная осторожность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        403,
+        405
+      ],
+      "authored_tags": [
+        "dry",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "dry",
+        "explaining"
+      ],
+      "direction": "Секретная информация и правительственная осторожность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        403,
+        405
+      ],
+      "authored_tags": [
+        "dry",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "dry",
+        "explaining"
+      ],
+      "direction": "Секретная информация и правительственная осторожность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        403,
+        405
+      ],
+      "authored_tags": [
+        "dry",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Летающие люди.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        406,
+        406
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Чэн отстраняется; загораются звёзды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        407,
+        408
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Чэн отстраняется; загораются звёзды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        407,
+        408
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "reflective",
+        "resolute"
+      ],
+      "direction": "Информация как заряд; доверие Митчу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        409,
+        414
+      ],
+      "authored_tags": [
+        "philosophical",
+        "convinced"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "reflective",
+        "resolute"
+      ],
+      "direction": "Информация как заряд; доверие Митчу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        409,
+        414
+      ],
+      "authored_tags": [
+        "philosophical",
+        "convinced"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "reflective",
+        "resolute"
+      ],
+      "direction": "Информация как заряд; доверие Митчу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        409,
+        414
+      ],
+      "authored_tags": [
+        "philosophical",
+        "convinced"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "reflective",
+        "resolute"
+      ],
+      "direction": "Информация как заряд; доверие Митчу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        409,
+        414
+      ],
+      "authored_tags": [
+        "philosophical",
+        "convinced"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "reflective",
+        "resolute"
+      ],
+      "direction": "Информация как заряд; доверие Митчу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        409,
+        414
+      ],
+      "authored_tags": [
+        "philosophical",
+        "convinced"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "reflective",
+        "resolute"
+      ],
+      "direction": "Информация как заряд; доверие Митчу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        409,
+        414
+      ],
+      "authored_tags": [
+        "philosophical",
+        "convinced"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "hopeful",
+        "questioning"
+      ],
+      "direction": "Вопрос о возвращении домой.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        415,
+        415
+      ],
+      "authored_tags": [
+        "hopeful",
+        "questioning"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "confident"
+      ],
+      "direction": "Исходный текст Вселенной как ключ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        416,
+        416
+      ],
+      "authored_tags": [
+        "confident",
+        "revealing"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        417,
+        417
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "confident",
+        "resolute"
+      ],
+      "direction": "Теоретическое всемогущество и вопрос о времени.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        418,
+        420
+      ],
+      "authored_tags": [
+        "confident",
+        "resolute"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "confident",
+        "resolute"
+      ],
+      "direction": "Теоретическое всемогущество и вопрос о времени.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        418,
+        420
+      ],
+      "authored_tags": [
+        "confident",
+        "resolute"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "confident",
+        "resolute"
+      ],
+      "direction": "Теоретическое всемогущество и вопрос о времени.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        418,
+        420
+      ],
+      "authored_tags": [
+        "confident",
+        "resolute"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "uncertain",
+        "weary"
+      ],
+      "direction": "Митч не знает, сколько осталось.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        421,
+        421
+      ],
+      "authored_tags": [
+        "uncertain",
+        "weary"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить признание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        422,
+        422
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "grave",
+        "resigned"
+      ],
+      "direction": "Весь остаток жизни — без иллюзий.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        423,
+        423
+      ],
+      "authored_tags": [
+        "grave",
+        "resigned"
+      ]
+    }
+  ]
+}

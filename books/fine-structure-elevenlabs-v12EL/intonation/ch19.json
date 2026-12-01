@@ -1,0 +1,6165 @@
+{
+  "chapter": 19,
+  "source_sha256": "433b9a3fa7f0f06302aed79cedf10e74b4e7cb0c8359dc17c1ece1149bc23cd5",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Заголовок главы и обращение произнести ровно, как начало послания после катастрофы.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Заголовок главы и обращение произнести ровно, как начало послания после катастрофы.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Заголовок главы и обращение произнести ровно, как начало послания после катастрофы.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Постепенно раскрыть невозможное каменное здание, сохраняя сухое изумление масштабу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        101,
+        104
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Постепенно раскрыть невозможное каменное здание, сохраняя сухое изумление масштабу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        101,
+        104
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Постепенно раскрыть невозможное каменное здание, сохраняя сухое изумление масштабу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        101,
+        104
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Постепенно раскрыть невозможное каменное здание, сохраняя сухое изумление масштабу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        101,
+        104
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Перечислить неизвестность назначения и судьбы здания с нарастающей загадочностью.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        105,
+        107
+      ],
+      "authored_tags": [
+        "uncertain",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Перечислить неизвестность назначения и судьбы здания с нарастающей загадочностью.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        105,
+        107
+      ],
+      "authored_tags": [
+        "uncertain",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Перечислить неизвестность назначения и судьбы здания с нарастающей загадочностью.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        105,
+        107
+      ],
+      "authored_tags": [
+        "uncertain",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "ominous",
+        "reflective"
+      ],
+      "direction": "Оговорки о провале, мёртвом языке и миллионе лет произносить как далёкое предостережение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        108,
+        111
+      ],
+      "authored_tags": [
+        "ominous",
+        "reflective"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "ominous",
+        "reflective"
+      ],
+      "direction": "Оговорки о провале, мёртвом языке и миллионе лет произносить как далёкое предостережение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        108,
+        111
+      ],
+      "authored_tags": [
+        "ominous",
+        "reflective"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "ominous",
+        "reflective"
+      ],
+      "direction": "Оговорки о провале, мёртвом языке и миллионе лет произносить как далёкое предостережение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        108,
+        111
+      ],
+      "authored_tags": [
+        "ominous",
+        "reflective"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "ominous",
+        "reflective"
+      ],
+      "direction": "Оговорки о провале, мёртвом языке и миллионе лет произносить как далёкое предостережение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        108,
+        111
+      ],
+      "authored_tags": [
+        "ominous",
+        "reflective"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Фраза о Вселенной должна прозвучать тихо и тревожно.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        112,
+        112
+      ],
+      "authored_tags": [
+        "uneasy"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Падение Эшмора подать резко, затем короткие ‘нет’ и ‘абсурд’ — как попытку восстановить реальность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "startled",
+        "surreal"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Падение Эшмора подать резко, затем короткие ‘нет’ и ‘абсурд’ — как попытку восстановить реальность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "startled",
+        "surreal"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Падение Эшмора подать резко, затем короткие ‘нет’ и ‘абсурд’ — как попытку восстановить реальность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "startled",
+        "surreal"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Падение Эшмора подать резко, затем короткие ‘нет’ и ‘абсурд’ — как попытку восстановить реальность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "startled",
+        "surreal"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Пошагово описать чужой пол, стену и момент узнавания.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "puzzled",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Пошагово описать чужой пол, стену и момент узнавания.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "puzzled",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Пошагово описать чужой пол, стену и момент узнавания.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "puzzled",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Пошагово описать чужой пол, стену и момент узнавания.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "puzzled",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Столкновение в темноте должно прервать размышление.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        121,
+        121
+      ],
+      "authored_tags": [
+        "sudden"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "alarmed",
+        "apologetic"
+      ],
+      "direction": "Мари тревожно окликает незнакомца и пытается объяснить аварийное отключение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        122,
+        124
+      ],
+      "authored_tags": [
+        "alarmed",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "alarmed",
+        "apologetic"
+      ],
+      "direction": "Мари тревожно окликает незнакомца и пытается объяснить аварийное отключение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        122,
+        124
+      ],
+      "authored_tags": [
+        "alarmed",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "alarmed",
+        "apologetic"
+      ],
+      "direction": "Мари тревожно окликает незнакомца и пытается объяснить аварийное отключение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        122,
+        124
+      ],
+      "authored_tags": [
+        "alarmed",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Сухо назвать её вынужденную жизнерадостность напускной.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        125,
+        125
+      ],
+      "authored_tags": [
+        "ironic"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "commanding"
+      ],
+      "direction": "Эшмор требует представиться, настороженно.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        126,
+        126
+      ],
+      "authored_tags": [
+        "demanding"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить его вопрос.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        127,
+        127
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно наращивать узнавание Мари: имя, оцепенение, страх и невозможный дневной свет.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        128,
+        134
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Показать, как Эшмор понимает её вывод и пытается перехватить разговор.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        135,
+        136
+      ],
+      "authored_tags": [
+        "descriptive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Показать, как Эшмор понимает её вывод и пытается перехватить разговор.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        135,
+        136
+      ],
+      "authored_tags": [
+        "descriptive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Эшмор быстро берёт инициативу и требует отвести его в зал управления.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        137,
+        138
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Эшмор быстро берёт инициативу и требует отвести его в зал управления.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        137,
+        138
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Коротко обозначить, что прикосновение запускает панику.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        139,
+        139
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "panicked",
+        "commanding"
+      ],
+      "direction": "Мари резко отталкивает его криком.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        140,
+        140
+      ],
+      "authored_tags": [
+        "panicked",
+        "commanding"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Показать её поспешное исчезновение в коридоре.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        141,
+        141
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Перейти к исповедальному рассуждению Эшмора о принципах, изъяне и осторожности научного поиска.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        142,
+        150
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Развернуть роль удачи, разных точек зрения и тяжёлого теоретического фундамента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        151,
+        157
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "hopeful"
+      ],
+      "direction": "Нарастить воодушевление от возможностей телепортации и грандиозных планов человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        158,
+        162
+      ],
+      "authored_tags": [
+        "hopeful",
+        "dreaming"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "hopeful"
+      ],
+      "direction": "Нарастить воодушевление от возможностей телепортации и грандиозных планов человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        158,
+        162
+      ],
+      "authored_tags": [
+        "hopeful",
+        "dreaming"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "hopeful"
+      ],
+      "direction": "Нарастить воодушевление от возможностей телепортации и грандиозных планов человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        158,
+        162
+      ],
+      "authored_tags": [
+        "hopeful",
+        "dreaming"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "hopeful"
+      ],
+      "direction": "Нарастить воодушевление от возможностей телепортации и грандиозных планов человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        158,
+        162
+      ],
+      "authored_tags": [
+        "hopeful",
+        "dreaming"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "hopeful"
+      ],
+      "direction": "Нарастить воодушевление от возможностей телепортации и грандиозных планов человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        158,
+        162
+      ],
+      "authored_tags": [
+        "hopeful",
+        "dreaming"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Снизить тон до признания, что причиной могла быть гордыня.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        163,
+        163
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Динамично провести Эшмора по вибрации и тёмным коридорам к залу управления, с отдельным ударом на ‘немедленно’.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        164,
+        168
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Динамично провести Эшмора по вибрации и тёмным коридорам к залу управления, с отдельным ударом на ‘немедленно’.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        164,
+        168
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Динамично провести Эшмора по вибрации и тёмным коридорам к залу управления, с отдельным ударом на ‘немедленно’.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        164,
+        168
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Динамично провести Эшмора по вибрации и тёмным коридорам к залу управления, с отдельным ударом на ‘немедленно’.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        164,
+        168
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Динамично провести Эшмора по вибрации и тёмным коридорам к залу управления, с отдельным ударом на ‘немедленно’.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        164,
+        168
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "questioning"
+      ],
+      "direction": "Голос задаёт короткий вопрос с британской интонацией и недоверием.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        169,
+        169
+      ],
+      "authored_tags": [
+        "questioning"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить реакцию присутствующих на незнакомца.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        170,
+        170
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Эшмор объясняет тепловую опасность и требует выключить генератор, затем представляется и спрашивает об учёных.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Переход к авторскому объяснению устройства Вселенной произнести ровно.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        179,
+        179
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Плавно перейти к лекционному объяснению среды, смысла и информации, сохраняя ясность.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        180,
+        186
+      ],
+      "authored_tags": [
+        "didactic",
+        "measured"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Разрядить объяснение короткой шуткой о компенсаторах и тут же поправить её.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "dry",
+        "playful"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Разрядить объяснение короткой шуткой о компенсаторах и тут же поправить её.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "dry",
+        "playful"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Разрядить объяснение короткой шуткой о компенсаторах и тут же поправить её.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "dry",
+        "playful"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Разрядить объяснение короткой шуткой о компенсаторах и тут же поправить её.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "dry",
+        "playful"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Последовательно описать квантовое отделение, выстрел информации и замещение в пункте назначения.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        191,
+        197
+      ],
+      "authored_tags": [
+        "precise",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "measured",
+        "emphatic"
+      ],
+      "direction": "Сжать вывод до обмена объёмов, скорости света и переноса материи, с ясными акцентами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        198,
+        203
+      ],
+      "authored_tags": [
+        "measured",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "measured",
+        "emphatic"
+      ],
+      "direction": "Сжать вывод до обмена объёмов, скорости света и переноса материи, с ясными акцентами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        198,
+        203
+      ],
+      "authored_tags": [
+        "measured",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "measured",
+        "emphatic"
+      ],
+      "direction": "Сжать вывод до обмена объёмов, скорости света и переноса материи, с ясными акцентами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        198,
+        203
+      ],
+      "authored_tags": [
+        "measured",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "measured",
+        "emphatic"
+      ],
+      "direction": "Сжать вывод до обмена объёмов, скорости света и переноса материи, с ясными акцентами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        198,
+        203
+      ],
+      "authored_tags": [
+        "measured",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "measured",
+        "emphatic"
+      ],
+      "direction": "Сжать вывод до обмена объёмов, скорости света и переноса материи, с ясными акцентами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        198,
+        203
+      ],
+      "authored_tags": [
+        "measured",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "measured",
+        "emphatic"
+      ],
+      "direction": "Сжать вывод до обмена объёмов, скорости света и переноса материи, с ясными акцентами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        198,
+        203
+      ],
+      "authored_tags": [
+        "measured",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Передать потрясение открытием через две наглядные, почти невозможные аналогии.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        204,
+        207
+      ],
+      "authored_tags": [
+        "awed",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Передать потрясение открытием через две наглядные, почти невозможные аналогии.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        204,
+        207
+      ],
+      "authored_tags": [
+        "awed",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Передать потрясение открытием через две наглядные, почти невозможные аналогии.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        204,
+        207
+      ],
+      "authored_tags": [
+        "awed",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Передать потрясение открытием через две наглядные, почти невозможные аналогии.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        204,
+        207
+      ],
+      "authored_tags": [
+        "awed",
+        "illustrative"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Коротко сообщить, что открытие было совершено, машины построены и кому-то это не понравилось.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        208,
+        210
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Коротко сообщить, что открытие было совершено, машины построены и кому-то это не понравилось.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        208,
+        210
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Коротко сообщить, что открытие было совершено, машины построены и кому-то это не понравилось.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        208,
+        210
+      ],
+      "authored_tags": [
+        "grave",
+        "resolute"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Медленно описать свечу, лица и подземную ловушку, раскрывая последствия эксперимента.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        211,
+        218
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Объяснить каменную толщу, магму и возможное положение под рифтовой долиной как плохую новость.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        219,
+        223
+      ],
+      "authored_tags": [
+        "grave",
+        "technical"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Объяснить каменную толщу, магму и возможное положение под рифтовой долиной как плохую новость.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        219,
+        223
+      ],
+      "authored_tags": [
+        "grave",
+        "technical"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Объяснить каменную толщу, магму и возможное положение под рифтовой долиной как плохую новость.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        219,
+        223
+      ],
+      "authored_tags": [
+        "grave",
+        "technical"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Объяснить каменную толщу, магму и возможное положение под рифтовой долиной как плохую новость.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        219,
+        223
+      ],
+      "authored_tags": [
+        "grave",
+        "technical"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Объяснить каменную толщу, магму и возможное положение под рифтовой долиной как плохую новость.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        219,
+        223
+      ],
+      "authored_tags": [
+        "grave",
+        "technical"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "hopeful",
+        "precise"
+      ],
+      "direction": "Уравновесить угрозу практическим планом с генератором, трансформатором и компьютерами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "hopeful",
+        "technical"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "hopeful",
+        "precise"
+      ],
+      "direction": "Уравновесить угрозу практическим планом с генератором, трансформатором и компьютерами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "hopeful",
+        "technical"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "hopeful",
+        "precise"
+      ],
+      "direction": "Уравновесить угрозу практическим планом с генератором, трансформатором и компьютерами.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "hopeful",
+        "technical"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "tense",
+        "explaining"
+      ],
+      "direction": "Развернуть проблему неизвестного местоположения и риск повторного запуска, оставляя математическую надежду.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        227,
+        231
+      ],
+      "authored_tags": [
+        "tense",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "tense",
+        "explaining"
+      ],
+      "direction": "Развернуть проблему неизвестного местоположения и риск повторного запуска, оставляя математическую надежду.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        227,
+        231
+      ],
+      "authored_tags": [
+        "tense",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "tense",
+        "explaining"
+      ],
+      "direction": "Развернуть проблему неизвестного местоположения и риск повторного запуска, оставляя математическую надежду.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        227,
+        231
+      ],
+      "authored_tags": [
+        "tense",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "tense",
+        "explaining"
+      ],
+      "direction": "Развернуть проблему неизвестного местоположения и риск повторного запуска, оставляя математическую надежду.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        227,
+        231
+      ],
+      "authored_tags": [
+        "tense",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "tense",
+        "explaining"
+      ],
+      "direction": "Развернуть проблему неизвестного местоположения и риск повторного запуска, оставляя математическую надежду.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        227,
+        231
+      ],
+      "authored_tags": [
+        "tense",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно перечислить ограничения энергии, света, температуры, еды и критическую нехватку воды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        232,
+        240
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "impatient"
+      ],
+      "direction": "Показать, что Эшмору не терпится начать, пока все ждут решения Дрю.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        241,
+        242
+      ],
+      "authored_tags": [
+        "impatient",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "impatient"
+      ],
+      "direction": "Показать, что Эшмору не терпится начать, пока все ждут решения Дрю.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        241,
+        242
+      ],
+      "authored_tags": [
+        "impatient",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "resolute",
+        "confident"
+      ],
+      "direction": "Эшмор прорывает молчание и уверенно берётся за знакомую работу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        243,
+        244
+      ],
+      "authored_tags": [
+        "resolute",
+        "confident"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "resolute",
+        "confident"
+      ],
+      "direction": "Эшмор прорывает молчание и уверенно берётся за знакомую работу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        243,
+        244
+      ],
+      "authored_tags": [
+        "resolute",
+        "confident"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить его слова.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        245,
+        245
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "skeptical"
+      ],
+      "direction": "Дрю уточняет, есть ли у Эшмора успешный опыт.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        246,
+        246
+      ],
+      "authored_tags": [
+        "skeptical"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить встречный вопрос Дрю.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        247,
+        247
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Эшмор напоминает о ста пятидесяти людях и распределении задач, затем задаёт всем роль уверенных спасателей.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        248,
+        255
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "reassuring",
+        "confident"
+      ],
+      "direction": "Голоса подхватывают уверенность команды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        256,
+        257
+      ],
+      "authored_tags": [
+        "encouraging",
+        "confident"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "reassuring",
+        "confident"
+      ],
+      "direction": "Голоса подхватывают уверенность команды.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        256,
+        257
+      ],
+      "authored_tags": [
+        "encouraging",
+        "confident"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Дрю подтверждает коротко и твёрдо.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        258,
+        258
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить согласие Левенберга.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        259,
+        259
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "excited",
+        "resolute"
+      ],
+      "direction": "Дрю обращается к команде с убеждённой речью о совместной цели, сроке и необходимости веры.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        260,
+        266
+      ],
+      "authored_tags": [
+        "inspiring",
+        "resolute"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ровно подвести итог собравшимся специалистам и бесполезности помощи извне.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        267,
+        270
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ровно подвести итог собравшимся специалистам и бесполезности помощи извне.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        267,
+        270
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ровно подвести итог собравшимся специалистам и бесполезности помощи извне.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        267,
+        270
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ровно подвести итог собравшимся специалистам и бесполезности помощи извне.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        267,
+        270
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Рассказать о страхе Тома и собственной научной скептической позиции, затем спокойно перейти к личному образу Бога.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        271,
+        278
+      ],
+      "authored_tags": [
+        "skeptical",
+        "reflective"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Обозначить второй день как сухую границу времени.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        279,
+        279
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "panicked",
+        "urgent"
+      ],
+      "direction": "Мари кричит о помощи и пытается объяснить приступ, срываясь в тревогу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        280,
+        282
+      ],
+      "authored_tags": [
+        "panicked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "panicked",
+        "urgent"
+      ],
+      "direction": "Мари кричит о помощи и пытается объяснить приступ, срываясь в тревогу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        280,
+        282
+      ],
+      "authored_tags": [
+        "panicked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "panicked",
+        "urgent"
+      ],
+      "direction": "Мари кричит о помощи и пытается объяснить приступ, срываясь в тревогу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        280,
+        282
+      ],
+      "authored_tags": [
+        "panicked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Эшмор мчится на голос и находит мечущегося мужчину; темп должен быть быстрым.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        283,
+        285
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Эшмор мчится на голос и находит мечущегося мужчину; темп должен быть быстрым.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        283,
+        285
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Эшмор мчится на голос и находит мечущегося мужчину; темп должен быть быстрым.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        283,
+        285
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Эшмор задаёт вопросы, пытается понять состояние и почти молит в ответ на хаос.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Эшмор задаёт вопросы, пытается понять состояние и почти молит в ответ на хаос.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Эшмор задаёт вопросы, пытается понять состояние и почти молит в ответ на хаос.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Эшмор задаёт вопросы, пытается понять состояние и почти молит в ответ на хаос.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "panicked",
+        "desperate"
+      ],
+      "direction": "Мари признаётся, что не знает пациента, и просит удержать его.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        290,
+        292
+      ],
+      "authored_tags": [
+        "panicked",
+        "helpless"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "panicked",
+        "desperate"
+      ],
+      "direction": "Мари признаётся, что не знает пациента, и просит удержать его.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        290,
+        292
+      ],
+      "authored_tags": [
+        "panicked",
+        "helpless"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "panicked",
+        "desperate"
+      ],
+      "direction": "Мари признаётся, что не знает пациента, и просит удержать его.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        290,
+        292
+      ],
+      "authored_tags": [
+        "panicked",
+        "helpless"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Эшмор ищет практическое решение и требует понять причину приступа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        293,
+        295
+      ],
+      "authored_tags": [
+        "urgent",
+        "problem-solving"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Эшмор ищет практическое решение и требует понять причину приступа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        293,
+        295
+      ],
+      "authored_tags": [
+        "urgent",
+        "problem-solving"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Эшмор ищет практическое решение и требует понять причину приступа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        293,
+        295
+      ],
+      "authored_tags": [
+        "urgent",
+        "problem-solving"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "panicked",
+        "desperate"
+      ],
+      "direction": "Мари срывается: нет лекарств и персонала, она не знает, что делать.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        296,
+        298
+      ],
+      "authored_tags": [
+        "frantic",
+        "helpless"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "panicked",
+        "desperate"
+      ],
+      "direction": "Мари срывается: нет лекарств и персонала, она не знает, что делать.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        296,
+        298
+      ],
+      "authored_tags": [
+        "frantic",
+        "helpless"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "panicked",
+        "desperate"
+      ],
+      "direction": "Мари срывается: нет лекарств и персонала, она не знает, что делать.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        296,
+        298
+      ],
+      "authored_tags": [
+        "frantic",
+        "helpless"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать опасную попытку усмирить мужчину без лишней сенсационности.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        299,
+        299
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "calm",
+        "reassuring"
+      ],
+      "direction": "Эшмор постепенно удерживает человека голосом: имя, компетентность и конкретное обещание возвращения домой.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "reassuring"
+      ],
+      "direction": "Мари поддерживает его просьбу коротко и мягко.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        311,
+        311
+      ],
+      "authored_tags": [
+        "encouraging"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "reassuring",
+        "gentle"
+      ],
+      "direction": "Эшмор превращает ситуацию в образ плохого сна, обещает пробуждение и старается усыпить мужчину.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        312,
+        320
+      ],
+      "authored_tags": [
+        "reassuring",
+        "gentle"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "sorrowful",
+        "shocked"
+      ],
+      "direction": "Крики боли и неожиданности должны резко прервать успокаивающий тон.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        321,
+        322
+      ],
+      "authored_tags": [
+        "painful",
+        "surprised"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "sorrowful",
+        "shocked"
+      ],
+      "direction": "Крики боли и неожиданности должны резко прервать успокаивающий тон.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        321,
+        322
+      ],
+      "authored_tags": [
+        "painful",
+        "surprised"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        323,
+        327
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        323,
+        327
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        323,
+        327
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        323,
+        327
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        323,
+        327
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "shocked",
+        "panicked"
+      ],
+      "direction": "Мари повторяет, что мужчина сбежал, затем переключается на тревогу за Эшмора.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "frantic"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "Эшмор успокаивает её и неловко признаёт, что психологическая помощь не его область.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        335,
+        339
+      ],
+      "authored_tags": [
+        "weary",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "Эшмор успокаивает её и неловко признаёт, что психологическая помощь не его область.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        335,
+        339
+      ],
+      "authored_tags": [
+        "weary",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "Эшмор успокаивает её и неловко признаёт, что психологическая помощь не его область.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        335,
+        339
+      ],
+      "authored_tags": [
+        "weary",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "Эшмор успокаивает её и неловко признаёт, что психологическая помощь не его область.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        335,
+        339
+      ],
+      "authored_tags": [
+        "weary",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "weary",
+        "dry"
+      ],
+      "direction": "Эшмор успокаивает её и неловко признаёт, что психологическая помощь не его область.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        335,
+        339
+      ],
+      "authored_tags": [
+        "weary",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "apologetic"
+      ],
+      "direction": "Мари просит прощения за вчерашнее.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        340,
+        340
+      ],
+      "authored_tags": [
+        "apologetic"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "gentle"
+      ],
+      "direction": "Эшмор мягко снимает её извинение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        341,
+        341
+      ],
+      "authored_tags": [
+        "gentle"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Мари осторожно проверяет, действительно ли он верит в свою теорию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        342,
+        343
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Мари осторожно проверяет, действительно ли он верит в свою теорию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        342,
+        343
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "resolute",
+        "hesitant"
+      ],
+      "direction": "Эшмор отвечает уверенно, на миг спотыкается и снова утверждает свою позицию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        344,
+        347
+      ],
+      "authored_tags": [
+        "resolute",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "resolute",
+        "hesitant"
+      ],
+      "direction": "Эшмор отвечает уверенно, на миг спотыкается и снова утверждает свою позицию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        344,
+        347
+      ],
+      "authored_tags": [
+        "resolute",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "resolute",
+        "hesitant"
+      ],
+      "direction": "Эшмор отвечает уверенно, на миг спотыкается и снова утверждает свою позицию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        344,
+        347
+      ],
+      "authored_tags": [
+        "resolute",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "resolute",
+        "hesitant"
+      ],
+      "direction": "Эшмор отвечает уверенно, на миг спотыкается и снова утверждает свою позицию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        344,
+        347
+      ],
+      "authored_tags": [
+        "resolute",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "ominous",
+        "conversational"
+      ],
+      "direction": "Авторское послание читателю и новый день звучат как сознательное нарушение дистанции.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        348,
+        349
+      ],
+      "authored_tags": [
+        "ominous",
+        "direct"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "ominous",
+        "conversational"
+      ],
+      "direction": "Авторское послание читателю и новый день звучат как сознательное нарушение дистанции.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        348,
+        349
+      ],
+      "authored_tags": [
+        "ominous",
+        "direct"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Эшмор кратко сообщает о проблеме.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        350,
+        350
+      ],
+      "authored_tags": [
+        "urgent"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Дрю реагирует раздражённо и требует конкретики под давлением времени.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        351,
+        352
+      ],
+      "authored_tags": [
+        "angry",
+        "urgent"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Дрю реагирует раздражённо и требует конкретики под давлением времени.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        351,
+        352
+      ],
+      "authored_tags": [
+        "angry",
+        "urgent"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Эшмор показывает график, объясняет аномалию и ведёт Дрю к важному открытию.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        353,
+        359
+      ],
+      "authored_tags": [
+        "explanatory",
+        "excited"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Дрю просит ясный вывод, обрываясь на недоверии.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        360,
+        361
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Дрю просит ясный вывод, обрываясь на недоверии.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        360,
+        361
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Эшмор указывает на совпадение кривых, исчезновение аномалии и квантовой лазейки с растущим потрясением.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        362,
+        368
+      ],
+      "authored_tags": [
+        "shocked",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "commanding"
+      ],
+      "direction": "Дрю требует назвать практическое следствие.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        369,
+        369
+      ],
+      "authored_tags": [
+        "demanding"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Пауза Эшмора должна ощущаться как момент, когда ответ рушится.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        370,
+        370
+      ],
+      "authored_tags": [
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Дрю берёт себя в руки, отдаёт поручение и просит минуту.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        371,
+        373
+      ],
+      "authored_tags": [
+        "decisive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 275,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Дрю берёт себя в руки, отдаёт поручение и просит минуту.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        371,
+        373
+      ],
+      "authored_tags": [
+        "decisive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 276,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Дрю берёт себя в руки, отдаёт поручение и просит минуту.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        371,
+        373
+      ],
+      "authored_tags": [
+        "decisive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 277,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 278,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 279,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 280,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 281,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 282,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 283,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Провести через пустую кухню, жару и подготовку Эшмора к уже известной катастрофе.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        374,
+        380
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 284,
+      "tags": [
+        "skeptical",
+        "uncertain"
+      ],
+      "direction": "Обрывки голосов спорят и перебивают друг друга, не складываясь в уверенное объяснение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        381,
+        385
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confused"
+      ]
+    },
+    {
+      "id": 285,
+      "tags": [
+        "skeptical",
+        "uncertain"
+      ],
+      "direction": "Обрывки голосов спорят и перебивают друг друга, не складываясь в уверенное объяснение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        381,
+        385
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confused"
+      ]
+    },
+    {
+      "id": 286,
+      "tags": [
+        "skeptical",
+        "uncertain"
+      ],
+      "direction": "Обрывки голосов спорят и перебивают друг друга, не складываясь в уверенное объяснение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        381,
+        385
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confused"
+      ]
+    },
+    {
+      "id": 287,
+      "tags": [
+        "skeptical",
+        "uncertain"
+      ],
+      "direction": "Обрывки голосов спорят и перебивают друг друга, не складываясь в уверенное объяснение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        381,
+        385
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confused"
+      ]
+    },
+    {
+      "id": 288,
+      "tags": [
+        "skeptical",
+        "uncertain"
+      ],
+      "direction": "Обрывки голосов спорят и перебивают друг друга, не складываясь в уверенное объяснение.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        381,
+        385
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confused"
+      ]
+    },
+    {
+      "id": 289,
+      "tags": [
+        "urgent",
+        "incredulous"
+      ],
+      "direction": "Голоса сначала отрицают, затем признают правоту и исправность машины с нервными оговорками.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        386,
+        390
+      ],
+      "authored_tags": [
+        "urgent",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 290,
+      "tags": [
+        "urgent",
+        "incredulous"
+      ],
+      "direction": "Голоса сначала отрицают, затем признают правоту и исправность машины с нервными оговорками.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        386,
+        390
+      ],
+      "authored_tags": [
+        "urgent",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 291,
+      "tags": [
+        "urgent",
+        "incredulous"
+      ],
+      "direction": "Голоса сначала отрицают, затем признают правоту и исправность машины с нервными оговорками.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        386,
+        390
+      ],
+      "authored_tags": [
+        "urgent",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 292,
+      "tags": [
+        "urgent",
+        "incredulous"
+      ],
+      "direction": "Голоса сначала отрицают, затем признают правоту и исправность машины с нервными оговорками.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        386,
+        390
+      ],
+      "authored_tags": [
+        "urgent",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 293,
+      "tags": [
+        "urgent",
+        "incredulous"
+      ],
+      "direction": "Голоса сначала отрицают, затем признают правоту и исправность машины с нервными оговорками.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        386,
+        390
+      ],
+      "authored_tags": [
+        "urgent",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 294,
+      "tags": [
+        "panicked",
+        "questioning"
+      ],
+      "direction": "Вопросы о исчезновении телепортации и изменении законов природы сыплются в растущей панике.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        391,
+        394
+      ],
+      "authored_tags": [
+        "panicked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 295,
+      "tags": [
+        "panicked",
+        "questioning"
+      ],
+      "direction": "Вопросы о исчезновении телепортации и изменении законов природы сыплются в растущей панике.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        391,
+        394
+      ],
+      "authored_tags": [
+        "panicked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 296,
+      "tags": [
+        "panicked",
+        "questioning"
+      ],
+      "direction": "Вопросы о исчезновении телепортации и изменении законов природы сыплются в растущей панике.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        391,
+        394
+      ],
+      "authored_tags": [
+        "panicked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 297,
+      "tags": [
+        "panicked",
+        "questioning"
+      ],
+      "direction": "Вопросы о исчезновении телепортации и изменении законов природы сыплются в растущей панике.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        391,
+        394
+      ],
+      "authored_tags": [
+        "panicked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 298,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        395,
+        400
+      ],
+      "authored_tags": [
+        "hushed",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 299,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        395,
+        400
+      ],
+      "authored_tags": [
+        "hushed",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 300,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        395,
+        400
+      ],
+      "authored_tags": [
+        "hushed",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 301,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        395,
+        400
+      ],
+      "authored_tags": [
+        "hushed",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 302,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        395,
+        400
+      ],
+      "authored_tags": [
+        "hushed",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 303,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        395,
+        400
+      ],
+      "authored_tags": [
+        "hushed",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 304,
+      "tags": [
+        "uncertain",
+        "serious"
+      ],
+      "direction": "Эшмор признаётся, что не знает, и просит время на размышление.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        401,
+        402
+      ],
+      "authored_tags": [
+        "uncertain",
+        "honest"
+      ]
+    },
+    {
+      "id": 305,
+      "tags": [
+        "uncertain",
+        "serious"
+      ],
+      "direction": "Эшмор признаётся, что не знает, и просит время на размышление.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        401,
+        402
+      ],
+      "authored_tags": [
+        "uncertain",
+        "honest"
+      ]
+    },
+    {
+      "id": 306,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 307,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 308,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 309,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 310,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 311,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 312,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 313,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        403,
+        410
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 314,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозначить шестой день, адскую жару и единственный источник света.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        411,
+        412
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 315,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозначить шестой день, адскую жару и единственный источник света.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        411,
+        412
+      ],
+      "authored_tags": [
+        "bleak",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 316,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Дрю внезапно спрашивает, что Эшмор делает в темноте.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        413,
+        413
+      ],
+      "authored_tags": [
+        "startled",
+        "questioning"
+      ]
+    },
+    {
+      "id": 317,
+      "tags": [
+        "matter-of-fact",
+        "tense"
+      ],
+      "direction": "Отметить голос, вздрагивание и узнавание Дрю.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        414,
+        416
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "tense"
+      ]
+    },
+    {
+      "id": 318,
+      "tags": [
+        "matter-of-fact",
+        "tense"
+      ],
+      "direction": "Отметить голос, вздрагивание и узнавание Дрю.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        414,
+        416
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "tense"
+      ]
+    },
+    {
+      "id": 319,
+      "tags": [
+        "matter-of-fact",
+        "tense"
+      ],
+      "direction": "Отметить голос, вздрагивание и узнавание Дрю.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        414,
+        416
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "tense"
+      ]
+    },
+    {
+      "id": 320,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 321,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 322,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 323,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 324,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 325,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 326,
+      "tags": [
+        "hesitant",
+        "sorrowful"
+      ],
+      "direction": "Эшмор объясняет найденный КПК и письмо семье, сдерживая страх и слабую надежду на раскопки.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        417,
+        423
+      ],
+      "authored_tags": [
+        "hesitant",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 327,
+      "tags": [
+        "hesitant",
+        "gentle"
+      ],
+      "direction": "Дрю просит разрешения написать своей семье, неуверенно повторяя просьбу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        424,
+        425
+      ],
+      "authored_tags": [
+        "hesitant",
+        "tender"
+      ]
+    },
+    {
+      "id": 328,
+      "tags": [
+        "hesitant",
+        "gentle"
+      ],
+      "direction": "Дрю просит разрешения написать своей семье, неуверенно повторяя просьбу.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        424,
+        425
+      ],
+      "authored_tags": [
+        "hesitant",
+        "tender"
+      ]
+    },
+    {
+      "id": 329,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Показать абсолютную тишину, отблеск и передачу устройства.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        426,
+        428
+      ],
+      "authored_tags": [
+        "hushed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 330,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Показать абсолютную тишину, отблеск и передачу устройства.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        426,
+        428
+      ],
+      "authored_tags": [
+        "hushed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 331,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Показать абсолютную тишину, отблеск и передачу устройства.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        426,
+        428
+      ],
+      "authored_tags": [
+        "hushed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 332,
+      "tags": [
+        "gentle",
+        "curious"
+      ],
+      "direction": "Дрю осторожно возвращает разговор к семье.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        429,
+        429
+      ],
+      "authored_tags": [
+        "gentle",
+        "curious"
+      ]
+    },
+    {
+      "id": 333,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить его позу рядом с Эшмором.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        430,
+        430
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 334,
+      "tags": [
+        "weary",
+        "matter-of-fact"
+      ],
+      "direction": "Эшмор отвечает о семье коротко, с усталой болью.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        431,
+        431
+      ],
+      "authored_tags": [
+        "weary",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 335,
+      "tags": [
+        "sorrowful",
+        "hushed"
+      ],
+      "direction": "Ремарка о больном голосе должна оставить паузу после признания.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        432,
+        433
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "hushed"
+      ]
+    },
+    {
+      "id": 336,
+      "tags": [
+        "sorrowful",
+        "hushed"
+      ],
+      "direction": "Ремарка о больном голосе должна оставить паузу после признания.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        432,
+        433
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "hushed"
+      ]
+    },
+    {
+      "id": 337,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Эшмор осторожно рассказывает о разводе и давней разлуке, обрываясь на неловкости.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        434,
+        437
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 338,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Эшмор осторожно рассказывает о разводе и давней разлуке, обрываясь на неловкости.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        434,
+        437
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 339,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Эшмор осторожно рассказывает о разводе и давней разлуке, обрываясь на неловкости.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        434,
+        437
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 340,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Эшмор осторожно рассказывает о разводе и давней разлуке, обрываясь на неловкости.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        434,
+        437
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 341,
+      "tags": [
+        "matter-of-fact",
+        "warm"
+      ],
+      "direction": "Дрю сообщает о своей семье просто, без жалобы.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        438,
+        438
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "warm"
+      ]
+    },
+    {
+      "id": 342,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно обозначить, как он продолжает печатать.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        439,
+        439
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 343,
+      "tags": [
+        "shocked",
+        "curious"
+      ],
+      "direction": "Эшмор неожиданно узнаёт фамилию и осторожно проверяет догадку.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        440,
+        440
+      ],
+      "authored_tags": [
+        "surprised",
+        "probing"
+      ]
+    },
+    {
+      "id": 344,
+      "tags": [
+        "dry",
+        "amused"
+      ],
+      "direction": "Дрю смеётся и принимает совпадение как неплохую шутку.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        441,
+        442
+      ],
+      "authored_tags": [
+        "dry",
+        "amused"
+      ]
+    },
+    {
+      "id": 345,
+      "tags": [
+        "dry",
+        "amused"
+      ],
+      "direction": "Дрю смеётся и принимает совпадение как неплохую шутку.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        441,
+        442
+      ],
+      "authored_tags": [
+        "dry",
+        "amused"
+      ]
+    },
+    {
+      "id": 346,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Эшмор начинает личное суждение и не договаривает.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        443,
+        443
+      ],
+      "authored_tags": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": 347,
+      "tags": [
+        "reflective",
+        "resigned"
+      ],
+      "direction": "Дрю объясняет собственную роль с тихой гордостью и пониманием своих ограничений.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        444,
+        446
+      ],
+      "authored_tags": [
+        "reflective",
+        "resigned"
+      ]
+    },
+    {
+      "id": 348,
+      "tags": [
+        "reflective",
+        "resigned"
+      ],
+      "direction": "Дрю объясняет собственную роль с тихой гордостью и пониманием своих ограничений.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        444,
+        446
+      ],
+      "authored_tags": [
+        "reflective",
+        "resigned"
+      ]
+    },
+    {
+      "id": 349,
+      "tags": [
+        "reflective",
+        "resigned"
+      ],
+      "direction": "Дрю объясняет собственную роль с тихой гордостью и пониманием своих ограничений.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        444,
+        446
+      ],
+      "authored_tags": [
+        "reflective",
+        "resigned"
+      ]
+    },
+    {
+      "id": 350,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Медленно показать прошедшее время, ожидание и возврат КПК.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        447,
+        450
+      ],
+      "authored_tags": [
+        "descriptive",
+        "weary"
+      ]
+    },
+    {
+      "id": 351,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Медленно показать прошедшее время, ожидание и возврат КПК.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        447,
+        450
+      ],
+      "authored_tags": [
+        "descriptive",
+        "weary"
+      ]
+    },
+    {
+      "id": 352,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Медленно показать прошедшее время, ожидание и возврат КПК.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        447,
+        450
+      ],
+      "authored_tags": [
+        "descriptive",
+        "weary"
+      ]
+    },
+    {
+      "id": 353,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Медленно показать прошедшее время, ожидание и возврат КПК.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        447,
+        450
+      ],
+      "authored_tags": [
+        "descriptive",
+        "weary"
+      ]
+    },
+    {
+      "id": 354,
+      "tags": [
+        "tense",
+        "dry"
+      ],
+      "direction": "Дрю пытается утешиться формулой ‘могло быть хуже’.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        451,
+        451
+      ],
+      "authored_tags": [
+        "strained",
+        "wry"
+      ]
+    },
+    {
+      "id": 355,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Отметить его лихорадочное замечание.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        452,
+        452
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 356,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Дрю шутит о нормировании воды, но шутка быстро возвращается к смерти.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        453,
+        455
+      ],
+      "authored_tags": [
+        "wry",
+        "grave"
+      ]
+    },
+    {
+      "id": 357,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Дрю шутит о нормировании воды, но шутка быстро возвращается к смерти.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        453,
+        455
+      ],
+      "authored_tags": [
+        "wry",
+        "grave"
+      ]
+    },
+    {
+      "id": 358,
+      "tags": [
+        "dry",
+        "grave"
+      ],
+      "direction": "Дрю шутит о нормировании воды, но шутка быстро возвращается к смерти.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        453,
+        455
+      ],
+      "authored_tags": [
+        "wry",
+        "grave"
+      ]
+    },
+    {
+      "id": 359,
+      "tags": [
+        "resigned"
+      ],
+      "direction": "Эшмор соглашается коротко, без иллюзий.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        456,
+        456
+      ],
+      "authored_tags": [
+        "resigned"
+      ]
+    },
+    {
+      "id": 360,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        457,
+        460
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 361,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        457,
+        460
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 362,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        457,
+        460
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 363,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        457,
+        460
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 364,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Финальная запись обращается к неизвестному читателю: изъян почти исправлен, но будущее неясно и жизнь пока продолжается.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        461,
+        465
+      ],
+      "authored_tags": [
+        "reflective",
+        "hushed"
+      ]
+    },
+    {
+      "id": 365,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Финальная запись обращается к неизвестному читателю: изъян почти исправлен, но будущее неясно и жизнь пока продолжается.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        461,
+        465
+      ],
+      "authored_tags": [
+        "reflective",
+        "hushed"
+      ]
+    },
+    {
+      "id": 366,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Финальная запись обращается к неизвестному читателю: изъян почти исправлен, но будущее неясно и жизнь пока продолжается.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        461,
+        465
+      ],
+      "authored_tags": [
+        "reflective",
+        "hushed"
+      ]
+    },
+    {
+      "id": 367,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Финальная запись обращается к неизвестному читателю: изъян почти исправлен, но будущее неясно и жизнь пока продолжается.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        461,
+        465
+      ],
+      "authored_tags": [
+        "reflective",
+        "hushed"
+      ]
+    },
+    {
+      "id": 368,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Финальная запись обращается к неизвестному читателю: изъян почти исправлен, но будущее неясно и жизнь пока продолжается.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        461,
+        465
+      ],
+      "authored_tags": [
+        "reflective",
+        "hushed"
+      ]
+    },
+    {
+      "id": 369,
+      "tags": [
+        "formal"
+      ],
+      "direction": "Дата и имя произносятся как сухая подпись под последним свидетельством.",
+      "annotation_batch": 8,
+      "annotation_range": [
+        466,
+        466
+      ],
+      "authored_tags": [
+        "formal",
+        "final"
+      ]
+    }
+  ]
+}

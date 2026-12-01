@@ -1,0 +1,20 @@
+{
+  "version": "v12EL",
+  "chapters": 42,
+  "phrases": 10378,
+  "source_blocks": 4020,
+  "stress_marks": 83152,
+  "normalizations": 2,
+  "synthesis_calls": 0,
+  "checks": [
+    "42 source snapshots SHA-256",
+    "complete phrase and role coverage",
+    "lossless source-block reconstruction",
+    "existing stress preservation with explicit normalization list",
+    "contextual annotation coverage",
+    "JSON/Markdown equality",
+    "source paragraph gaps preserved; no added inter-sentence gap",
+    "synthesis disabled"
+  ],
+  "result": "PASS"
+}

@@ -1,0 +1,294 @@
+{
+  "method": "contextual_director_reading",
+  "batch_count": 23,
+  "frozen_annotations": "intonation/chNN.json",
+  "batches": [
+    {
+      "batch": 1,
+      "sha256": "3283bf5d0c41aa5f80859be97cbe279dca187047d3e419f5bb2a4f8707ccd4d6",
+      "units": 453,
+      "ranges": 209,
+      "notes": [
+        "ch01: delivery moves from cosmic awe through combat panic to exhausted isolation; short fragments are deliberate impact points.",
+        "ch02: technical exposition stays conversational and intelligible, while the discovery of the channels gradually shifts from curiosity to urgency and then to excited scientific wonder.",
+        "Role and source-block boundaries were preserved; no narrator continuity was merged across dialogue."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 2,
+      "sha256": "19cf2be81b30e1ea3ea563310d73c7f91f53f5a2dddbb179ef5efbe8104b8828",
+      "units": 443,
+      "ranges": 165,
+      "notes": [
+        "ch02: Chen’s analytical explanation resolves into a dry, ironic bandwidth-and-money conclusion.",
+        "ch03: first-person superhero narration stays self-aware and clinical, shifting sharply between operational urgency, mass-casualty grief, and reflective aftermath.",
+        "ch04: the flash-forward is fragmented and hushed; distinguish the narrator, the separate narrator role, Jason’s reassurance, and the operational radio voice.",
+        "ch05: the Komendant’s praise and refusals are ironic and condescending, while Nota Brown’s final monologue is sincere, accusatory, and resolute.",
+        "Every range was checked against the source unit’s chapter and role; no range crosses either boundary."
+      ],
+      "parent_reaudited": true
+    },
+    {
+      "batch": 3,
+      "sha256": "b1df1ee1ac63b8154a569f22050f0667975121cb1859925c47b1301518ab7a3b",
+      "units": 516,
+      "ranges": 211,
+      "notes": [
+        "Прочитан полный batch-03.txt: главы 5–8, локальные units 1–516.",
+        "В главе 5 подача Калруса постепенно переходит от холодного контроля к страху и попытке спасти себя; выход наружу меняет тон на awe, затем на трагическое объяснение.",
+        "Глава 6 разделена между сухим научным повествованием, лихорадкой лаборатории и детективным осмотром окаменевшей руки; технические блоки оставлены ясными, без лишней театральности.",
+        "Глава 7 держит контраст между вдохновлённой речью Гэри и холодным голосом, лишающим её смысла.",
+        "Глава 8 строится как сдержанный допрос: аналитическая гипотеза Эшмора постепенно становится исповедью.",
+        "Parent reviewed and separated dialogue/narrator boundaries against the full source phrases."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 4,
+      "sha256": "b17d7c7595b48d5bf98641cac760470991a5f9253374539e58c8f6c203a1db06",
+      "units": 476,
+      "ranges": 201,
+      "notes": [
+        "Глава 8 держит переход от потрясённого пробуждения Анны к клиническому объяснению её состояния и практическому союзу вокруг расследования.",
+        "Глава 9 меняет осторожное знакомство Митча и Зеф на научное изумление, этические границы и планирование экспериментов.",
+        "Глава 10 движется от личной мотивации к лекции Эшмора, конфликту интерпретаций и угрозе военной гонки вокруг бессмертия.",
+        "Глава 11 использует сухую иронию и техническое восхищение, затем переходит к живому разговору о неудобных аэрокостюмах."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 5,
+      "sha256": "8ac4779095376108f218698dcd4102eb23255e77a156e24008964ba94a93d7fb",
+      "units": 451,
+      "ranges": 227,
+      "notes": [
+        "Batch 5 covers the end of chapter 11, all of chapter 12, and the first part of chapter 13.",
+        "Delivery shifts from Chen's procedural explanation and the birth catastrophe to the escape, then to Ashmore and Muoka's grief-stricken technical investigation.",
+        "Chapter and role boundaries were kept within every range; blank unit 313 is retained as a deliberate measured pause."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 6,
+      "sha256": "27450aa258968bf4341f3c591c16196d7b7ee97673500b8398f084a4d3d66d89",
+      "units": 452,
+      "ranges": 187,
+      "notes": [
+        "Batch 6 covers the close of chapter 13, all of chapters 14 and 15, and the first part of chapter 16.",
+        "The performance arc moves from Muoka's exhausted fear to Zef and Mitch's dry moral negotiation, then Ax's comic investigation, historical wonder, and the ominous link between the ancient portrait and the police sketch.",
+        "Blank units 399 and the terse heading/protocol units are retained as measured pauses or formal transitions.",
+        "Parent supplied missing final unit452 after reading the source."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 7,
+      "sha256": "48735d059fa4939c94bfab62ff9fc8e27bee1b7ba445f874e3d8ddcf798164a0",
+      "units": 497,
+      "ranges": 213,
+      "notes": [
+        "Chapter 16 closes an investigative exchange: Ax shifts from uncertainty to a quiet decision to accompany Illu.",
+        "Chapter 17 alternates Yuen's calm historical exposition with the Commandant's fury and K vond's skeptical scientific defense; pauses and short fragments in the Cataclysm explanation are intentionally emphatic.",
+        "Chapter 18 moves from comic domestic discovery to Anna's measured revelation, then into a frantic escape and a hushed, ominous Antarctic-machine reveal.",
+        "All ranges stay within one chapter and one role; local units 1-497 are covered exactly once."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 8,
+      "sha256": "d4e62f4238779c39210fc252a318c6fe59ff4aa5781278b05a604d983d2ca941",
+      "units": 515,
+      "ranges": 173,
+      "notes": [
+        "Chapter 18 closes the machine sequence: Mitch and Anna argue about the moral cost while the Cataclysm mechanism completes its cycle.",
+        "Chapter 19 alternates explanatory narration, emergency dialogue, and the increasingly intimate final record; fragmented voices around the vanished teleportation are intentionally unstable.",
+        "Chapter 20 returns to concise factual summary and Muoka's analytical uncertainty.",
+        "All ranges are intended to remain within one chapter and one role; local units 1-515 are covered exactly once."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 9,
+      "sha256": "460b182004c1a0da5842ae31914d0012faf364a54f16405e6e76dbf7fcbf58f7",
+      "units": 478,
+      "ranges": 156,
+      "notes": [
+        "Ch20 moves from the aftermath of the Eleven incident into an urgent escape plan, then into the scientific and philosophical implications of the Message.",
+        "Dialogue directions distinguish Chen’s shaken resolve, Zef’s patient technical exposition, Mitch’s playful excitement, and Murphy’s skeptical objections.",
+        "Ch21 begins at units 464–478 with a grave, visual exposition of Plato’s cave; chapter and role boundaries were kept explicit."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 10,
+      "sha256": "706343bd09568697d11c980060938ea5dec0f5a4c1b1ee147dcc1f9d865a778b",
+      "units": 515,
+      "ranges": 215,
+      "notes": [
+        "Ch21 follows simulation shock into frightened reconstruction and Mitch’s higher-dimensional explanation.",
+        "Ch22 moves from urgent family evacuation to a tentative Chen–Mitch alliance, keeping domestic fear and Mitch’s hope distinct.",
+        "Ch23 is a clinical Ula Egg dossier; controlled delivery becomes progressively ominous as containment and ethics emerge.",
+        "Exact 1–515 coverage; chapter, role, and source-block boundaries validated."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 11,
+      "sha256": "c77e1fbd6b3d04ce01a19c9b176c1d693bd2c78f8ddbd33ddd66c0cb51b08fe8",
+      "units": 514,
+      "ranges": 228,
+      "notes": [
+        "Полностью прочитаны ch23 (финал), ch24 «Яйцо Ула (часть 2)» и ch25 «Череп и кости»; интонация меняется от холодного отчёта и пещерного хоррора к философскому спору и катастрофическому финалу.",
+        "Границы ranges удержаны внутри одной главы, роли и исходного блока; текст и существующие ударения не изменялись."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 12,
+      "sha256": "cf3d9eddbf52e4cded37c2118c4f2da5a2e35bbb68568aa4d811a84c9659463e",
+      "units": 443,
+      "ranges": 149,
+      "notes": [
+        "Полностью прочитаны ch25 (финал), ch26 «Сцена боя (часть 1)» и ch27 «Сцена боя (часть 2)»; направления следуют от философского катастрофического эпилога к бытовому разговору, снайперскому замедлению и жестокому воздушному бою.",
+        "Границы ranges удержаны внутри одной главы, роли и исходного блока; существующий текст и ударения не изменялись."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 13,
+      "sha256": "1e3e6e5acefcfab9ab85af2f71663cb11356db05f88d1705e95d8e47b0f3d1ab",
+      "units": 489,
+      "ranges": 210,
+      "notes": [
+        "Глава 27: переговоры Арики и Моксона переходят от тактической угрозы к разоблачению страха и спасению Сьюзи; после взрыва подача сжимается до боли и эмоционального срыва.",
+        "Глава 28: домашнее облегчение Джейсона сменяется спором Мёрфи и Чэна о Клике, Рецепте и вере, затем личной ссорой и спокойным космологическим разговором Зеф и Митча.",
+        "Глава 29: объяснение гипотезы хора и скрытая операция в самолёте требуют раздельной подачи; финал должен расшириться до космического масштаба и угрозы."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 14,
+      "sha256": "4088bbeb592f0db79773cc851b70bbbc73c33f3c6403d28edf1ef0ceeb44137d",
+      "units": 438,
+      "ranges": 137,
+      "notes": [
+        "Глава 29 начинается с экстрамерного запуска, проходит через ужас встречи с гигантским разумом и возвращается к аварийному спасению самолёта; темп меняется от космического изумления к панике и затем к телефонному мраку.",
+        "В финале главы 29 Чэн объясняет карантин Вселенной, а Митч и Арика выбирают между помощью выжившим и уходом до прибытия спасателей.",
+        "Глава 30 построена как притча: убеждение родителей и техническое объяснение переходят в монтаж технологического чуда, затем резко раскрывается нечеловеческая природа Зыкова и паника Ану."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 15,
+      "sha256": "649bac923b1fe41cdc71385c17096ae80652acc81160f17c08ab1e385cc3342a",
+      "units": 455,
+      "ranges": 187,
+      "notes": [
+        "Глава 30 держит холодную, манипулятивную речь Зыкова рядом с надломом Ану; угрозы сборщиков и ультиматум размечены как нарастающая, но контролируемая опасность.",
+        "Главы 31–33 — воспоминания Чэна о людях, поэтому подача переходит от тёплой памяти к вине, горю и сухой научной обречённости.",
+        "Глава 34 построена на срочном рождении Стихии: авторские расчёты остаются ясными, а диалоги Митча и Чэна меняют темп вместе с паникой, моральным выбором и послевзрывной усталостью."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 16,
+      "sha256": "443a417ed551494b882a73598aa77a88d9553cb4ec7d7f2ed9c6bc173e8370e0",
+      "units": 386,
+      "ranges": 131,
+      "notes": [
+        "Начало завершает спор Чэна и Арики: обвинение, защита и отказ от ответственности размечены как разные речевые состояния.",
+        "Глава 35 — цельный доклад Митча о Тарцале и Уле; тон движется от криминалистического анализа к космической угрозе и требованию остановить Зыкова.",
+        "Глава 36 чередует тревожный разговор Дэвиса и Митча, публичное театральное восхождение Арики и финальную скрытую дуэль в подземном зале; авторские описания сохранены ясными, а пики опасности усилены."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 17,
+      "sha256": "2f44e7e2e59de728d273e3bebc494102b6a4d1ca981dc6f6287f909660c27331",
+      "units": 460,
+      "ranges": 214,
+      "notes": [
+        "Прочитан полный batch-17.txt: финал главы 36, главы 37–39, включая переходы между повествованием и репликами.",
+        "Подача меняется по сценам: от холодного объяснения и юридической тревоги к аварийному бегству, космическому кризису и лихорадочному спасению.",
+        "Все диапазоны ограничены одной главой, исходным блоком и ролью; текст и ударения не изменялись."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 18,
+      "sha256": "944329da0ebb2609772532e039c9b4118fa657480fd11dbc72a150d721fc7afe",
+      "units": 365,
+      "ranges": 154,
+      "notes": [
+        "Прочитан полный batch-18.txt: финал главы 39 (побег на крышу и вертолёт), главы 40-41 (крах Наукограда, космология Нокт/Умбра, жертва Чжана, вступление к истории Брайантов и Арики Макклюр).",
+        "Подача последовательно движется от лихорадочного бегства и истощения к философской космологии, затем к горько-ироничному обзору супергероев и бытовой, тёплой сцене спасательной службы.",
+        "Все диапазоны ограничены одной главой, исходным блоком и ролью; текст и ударения не изменялись."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 19,
+      "sha256": "39a0978bbd504896d59dda7be215d818005ffb35c161e838b4ba2432cc5ae48d",
+      "units": 346,
+      "ranges": 125,
+      "notes": [
+        "Весь batch 19 — ch41; диапазоны проверены по непрерывной нумерации units 1–455.",
+        "Переходы между ДИКТОР, МАРК, АРИКА, КСЕЙО, ХОЗЯИН, МИТЧ, АДЕПТ и ГОЛОС разделены; диапазоны не пересекают role boundaries.",
+        "Сохранены отдельные темброво-смысловые переломы: спасение Салли, пост-экологическая панорама, космическая эвакуация, разговор Ксейо, план Пул/Калруса и финальная ловушка."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 20,
+      "sha256": "5ef410c21847e31bfa4d5815e0585369f433ca8486370ce9f79815c795a57c91",
+      "units": 403,
+      "ranges": 123,
+      "notes": [
+        "В batch 20 units 1–8 относятся к ch41, units 9–403 — к ch42; переход главы разделён отдельными диапазонами.",
+        "Диапазоны вручную разделены по ролям ДИКТОР, ЧЭН, МИТЧ, АДЕПТ и БОГ и не пересекают chapter/role boundaries.",
+        "Смысловые дуги: гибель Солнца, разговор в Сент-Панкрас, антимеметика, побег Чэна, спор с Митчем, битва с Улом и авторское приложение."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 21,
+      "sha256": "023f6ac4b1d5580e1076cd8f097566128d1407c295693f89bcbffab9afa92909",
+      "units": 346,
+      "ranges": 146,
+      "notes": [
+        "Весь batch 21 — глава 42, ДИКТОР; границы главы и роли не пересекаются.",
+        "Подача постепенно переходит от авторского послесловия к объяснению космологии, затем к самоироничному разделу вопросов и ответов.",
+        "Короткие заголовки и однословные ответы оставлены с отдельными ремарками, чтобы не сглаживать ритм исходника."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 22,
+      "sha256": "42e9eb6f19fcdcf897bbab689fd13c2c73367de028d6795aad91008e97f6cefe",
+      "units": 494,
+      "ranges": 250,
+      "notes": [
+        "Весь batch 22 — глава 42, но внутри есть последовательные авторские ответы, удалённые эпизоды и художественные сцены с несколькими ролями; границы ролей сохранены.",
+        "Переход от FAQ к сцене «Бог в квадрате» отмечен более мрачной и космически масштабной подачей, затем «Заберите звёзды» начинается бытово и постепенно переходит в тревожный апокалиптический триллер.",
+        "Технические описания зонда и чёрной оболочки оставлены точными и объяснительными, а короткие реплики получают отдельные направления для ритма диалога.",
+        "Parent read and repaired all mixed-speaker ranges; narrator attributions separated."
+      ],
+      "parent_reaudited": false
+    },
+    {
+      "batch": 23,
+      "sha256": "8e5b07197aebdb303b3e49dd9ee7bc85db678a2796330a63688e24c603cc8af3",
+      "units": 443,
+      "ranges": 187,
+      "notes": [
+        "Весь batch 23 — ch42; внутри него есть финал основной сцены, редакционные вставки и заключительная сцена Тима и Дианы.",
+        "Редакционные блоки прочитаны как авторский комментарий: объяснительно, с отдельными оттенками самоиронии и тревоги, а не как диалог.",
+        "Финальная сцена строится от бытовой спешки к изумлению, затем к холодному этическому выводу и тихому осознанию проблемы.",
+        "Роли и исходный текст не изменялись; даже фраза 406–410 оставлена в пределах указанной исходником роли ТИМ.",
+        "Parent reviewed and separated dialogue/narrator boundaries against the full source phrases."
+      ],
+      "parent_reaudited": false
+    }
+  ]
+}

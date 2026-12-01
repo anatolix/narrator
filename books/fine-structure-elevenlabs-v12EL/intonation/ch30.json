@@ -1,0 +1,3772 @@
+{
+  "chapter": 30,
+  "source_sha256": "636190f34d8e117bc0d2d481a3e4c1c969073b3299a25cc5a22706c176a51731",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Объявить главу и её притчевую рамку с лёгкой задумчивостью.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        280,
+        281
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Объявить главу и её притчевую рамку с лёгкой задумчивостью.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        280,
+        281
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зыков убеждённо показать родителям талант Ану и её жажду знания.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        282,
+        288
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Просто и терпеливо объяснить уравнения, физику и отличие от бытового общения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        289,
+        294
+      ],
+      "authored_tags": [
+        "explaining",
+        "conversational"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Просто и терпеливо объяснить уравнения, физику и отличие от бытового общения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        289,
+        294
+      ],
+      "authored_tags": [
+        "explaining",
+        "conversational"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Просто и терпеливо объяснить уравнения, физику и отличие от бытового общения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        289,
+        294
+      ],
+      "authored_tags": [
+        "explaining",
+        "conversational"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Просто и терпеливо объяснить уравнения, физику и отличие от бытового общения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        289,
+        294
+      ],
+      "authored_tags": [
+        "explaining",
+        "conversational"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Просто и терпеливо объяснить уравнения, физику и отличие от бытового общения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        289,
+        294
+      ],
+      "authored_tags": [
+        "explaining",
+        "conversational"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Просто и терпеливо объяснить уравнения, физику и отличие от бытового общения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        289,
+        294
+      ],
+      "authored_tags": [
+        "explaining",
+        "conversational"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить язык, на котором Зыков объясняет.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        295,
+        295
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "С воодушевлением раскрыть способность Ану видеть математические структуры глубже обычных людей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        296,
+        304
+      ],
+      "authored_tags": [
+        "admiring",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать физическую усталость Зыкова и недоверие родителей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        305,
+        308
+      ],
+      "authored_tags": [
+        "weary",
+        "observant"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать физическую усталость Зыкова и недоверие родителей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        305,
+        308
+      ],
+      "authored_tags": [
+        "weary",
+        "observant"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать физическую усталость Зыкова и недоверие родителей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        305,
+        308
+      ],
+      "authored_tags": [
+        "weary",
+        "observant"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать физическую усталость Зыкова и недоверие родителей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        305,
+        308
+      ],
+      "authored_tags": [
+        "weary",
+        "observant"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "skeptical",
+        "accusing"
+      ],
+      "direction": "Отец жёстко проверить бескорыстие Зыкова.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        309,
+        309
+      ],
+      "authored_tags": [
+        "skeptical",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Повествовательно дать вопрос и паузу перед ответом.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        310,
+        311
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Повествовательно дать вопрос и паузу перед ответом.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        310,
+        311
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Зыков наводящими вопросами разложить речь как передачу информации.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        312,
+        317
+      ],
+      "authored_tags": [
+        "probing",
+        "teaching"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Зыков наводящими вопросами разложить речь как передачу информации.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        312,
+        317
+      ],
+      "authored_tags": [
+        "probing",
+        "teaching"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Зыков наводящими вопросами разложить речь как передачу информации.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        312,
+        317
+      ],
+      "authored_tags": [
+        "probing",
+        "teaching"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Зыков наводящими вопросами разложить речь как передачу информации.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        312,
+        317
+      ],
+      "authored_tags": [
+        "probing",
+        "teaching"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Зыков наводящими вопросами разложить речь как передачу информации.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        312,
+        317
+      ],
+      "authored_tags": [
+        "probing",
+        "teaching"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Зыков наводящими вопросами разложить речь как передачу информации.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        312,
+        317
+      ],
+      "authored_tags": [
+        "probing",
+        "teaching"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "explaining",
+        "excited"
+      ],
+      "direction": "Постепенно изложить три стороны явления и передать Ану право объяснить сложное.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        318,
+        326
+      ],
+      "authored_tags": [
+        "explaining",
+        "enthusiastic"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "curious",
+        "warm"
+      ],
+      "direction": "Мать с искренним интересом спросить о третьей стороне.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        327,
+        327
+      ],
+      "authored_tags": [
+        "curious",
+        "warm"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "measured",
+        "warm"
+      ],
+      "direction": "Оформить вопрос и доброжелательное отличие матери от отца.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        328,
+        329
+      ],
+      "authored_tags": [
+        "measured",
+        "warm"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "measured",
+        "warm"
+      ],
+      "direction": "Оформить вопрос и доброжелательное отличие матери от отца.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        328,
+        329
+      ],
+      "authored_tags": [
+        "measured",
+        "warm"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Зыков раскрыть информацию как третью фундаментальную величину и подвести к формуле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        330,
+        335
+      ],
+      "authored_tags": [
+        "explaining",
+        "grand"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Зыков раскрыть информацию как третью фундаментальную величину и подвести к формуле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        330,
+        335
+      ],
+      "authored_tags": [
+        "explaining",
+        "grand"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Зыков раскрыть информацию как третью фундаментальную величину и подвести к формуле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        330,
+        335
+      ],
+      "authored_tags": [
+        "explaining",
+        "grand"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Зыков раскрыть информацию как третью фундаментальную величину и подвести к формуле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        330,
+        335
+      ],
+      "authored_tags": [
+        "explaining",
+        "grand"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Зыков раскрыть информацию как третью фундаментальную величину и подвести к формуле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        330,
+        335
+      ],
+      "authored_tags": [
+        "explaining",
+        "grand"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Зыков раскрыть информацию как третью фундаментальную величину и подвести к формуле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        330,
+        335
+      ],
+      "authored_tags": [
+        "explaining",
+        "grand"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Показать, как внимание родителей ускользает и Зыков снижает темп.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        336,
+        337
+      ],
+      "authored_tags": [
+        "measured",
+        "adjusting"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Показать, как внимание родителей ускользает и Зыков снижает темп.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        336,
+        337
+      ],
+      "authored_tags": [
+        "measured",
+        "adjusting"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "gentle"
+      ],
+      "direction": "Спокойно начать более простой вариант объяснения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        338,
+        338
+      ],
+      "authored_tags": [
+        "gentle",
+        "resetting"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "persuasive",
+        "emphatic"
+      ],
+      "direction": "Объяснить выгоду для правительства, усиливая обещание повтором «всех денег».",
+      "annotation_batch": 14,
+      "annotation_range": [
+        339,
+        345
+      ],
+      "authored_tags": [
+        "persuasive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Переходом объявить, как должны были развиваться события.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        346,
+        346
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "awed",
+        "matter-of-fact"
+      ],
+      "direction": "Широко и почти невероятно описать путь Ану от бедных условий к прорывной теории.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        347,
+        350
+      ],
+      "authored_tags": [
+        "awed",
+        "documentary"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "awed",
+        "matter-of-fact"
+      ],
+      "direction": "Широко и почти невероятно описать путь Ану от бедных условий к прорывной теории.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        347,
+        350
+      ],
+      "authored_tags": [
+        "awed",
+        "documentary"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "awed",
+        "matter-of-fact"
+      ],
+      "direction": "Широко и почти невероятно описать путь Ану от бедных условий к прорывной теории.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        347,
+        350
+      ],
+      "authored_tags": [
+        "awed",
+        "documentary"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "awed",
+        "matter-of-fact"
+      ],
+      "direction": "Широко и почти невероятно описать путь Ану от бедных условий к прорывной теории.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        347,
+        350
+      ],
+      "authored_tags": [
+        "awed",
+        "documentary"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Зыков отдать короткое распоряжение.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        351,
+        351
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить его приказ.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        352,
+        352
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "commanding"
+      ],
+      "direction": "Повторить распоряжение без смягчения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        353,
+        353
+      ],
+      "authored_tags": [
+        "commanding",
+        "final"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Спокойно провести физическую логику преонов, информации и логических вентилей.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        354,
+        363
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "measured",
+        "urgent"
+      ],
+      "direction": "Показать, как Зыков управляет проектом и годы работы превращают замысел в инфраструктуру.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        364,
+        369
+      ],
+      "authored_tags": [
+        "measured",
+        "driven"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "measured",
+        "urgent"
+      ],
+      "direction": "Показать, как Зыков управляет проектом и годы работы превращают замысел в инфраструктуру.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        364,
+        369
+      ],
+      "authored_tags": [
+        "measured",
+        "driven"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "measured",
+        "urgent"
+      ],
+      "direction": "Показать, как Зыков управляет проектом и годы работы превращают замысел в инфраструктуру.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        364,
+        369
+      ],
+      "authored_tags": [
+        "measured",
+        "driven"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "measured",
+        "urgent"
+      ],
+      "direction": "Показать, как Зыков управляет проектом и годы работы превращают замысел в инфраструктуру.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        364,
+        369
+      ],
+      "authored_tags": [
+        "measured",
+        "driven"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "measured",
+        "urgent"
+      ],
+      "direction": "Показать, как Зыков управляет проектом и годы работы превращают замысел в инфраструктуру.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        364,
+        369
+      ],
+      "authored_tags": [
+        "measured",
+        "driven"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "measured",
+        "urgent"
+      ],
+      "direction": "Показать, как Зыков управляет проектом и годы работы превращают замысел в инфраструктуру.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        364,
+        369
+      ],
+      "authored_tags": [
+        "measured",
+        "driven"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "anticipatory",
+        "precise"
+      ],
+      "direction": "Нарастить ожидание первого рабочего фемтосборщика и подробно описать его результат.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "technical"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "anticipatory",
+        "precise"
+      ],
+      "direction": "Нарастить ожидание первого рабочего фемтосборщика и подробно описать его результат.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "technical"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "anticipatory",
+        "precise"
+      ],
+      "direction": "Нарастить ожидание первого рабочего фемтосборщика и подробно описать его результат.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "technical"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "anticipatory",
+        "precise"
+      ],
+      "direction": "Нарастить ожидание первого рабочего фемтосборщика и подробно описать его результат.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "technical"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "anticipatory",
+        "precise"
+      ],
+      "direction": "Нарастить ожидание первого рабочего фемтосборщика и подробно описать его результат.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "technical"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "dry",
+        "excited"
+      ],
+      "direction": "Сравнить невыгодность процесса с обычными методами, затем перейти к восторгу первого чуда.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "dry",
+        "excited"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "dry",
+        "excited"
+      ],
+      "direction": "Сравнить невыгодность процесса с обычными методами, затем перейти к восторгу первого чуда.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "dry",
+        "excited"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "dry",
+        "excited"
+      ],
+      "direction": "Сравнить невыгодность процесса с обычными методами, затем перейти к восторгу первого чуда.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "dry",
+        "excited"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "dry",
+        "excited"
+      ],
+      "direction": "Сравнить невыгодность процесса с обычными методами, затем перейти к восторгу первого чуда.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "dry",
+        "excited"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "precise"
+      ],
+      "direction": "Развернуть рост масштабов от расчётов до множества химических элементов.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        379,
+        381
+      ],
+      "authored_tags": [
+        "precise",
+        "expansive"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "precise"
+      ],
+      "direction": "Развернуть рост масштабов от расчётов до множества химических элементов.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        379,
+        381
+      ],
+      "authored_tags": [
+        "precise",
+        "expansive"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "precise"
+      ],
+      "direction": "Развернуть рост масштабов от расчётов до множества химических элементов.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        379,
+        381
+      ],
+      "authored_tags": [
+        "precise",
+        "expansive"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Ускорить монтаж технологического прогресса от воды и глюкозы к программируемой реальности.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        382,
+        387
+      ],
+      "authored_tags": [
+        "excited",
+        "progressive"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Ускорить монтаж технологического прогресса от воды и глюкозы к программируемой реальности.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        382,
+        387
+      ],
+      "authored_tags": [
+        "excited",
+        "progressive"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Ускорить монтаж технологического прогресса от воды и глюкозы к программируемой реальности.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        382,
+        387
+      ],
+      "authored_tags": [
+        "excited",
+        "progressive"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Ускорить монтаж технологического прогресса от воды и глюкозы к программируемой реальности.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        382,
+        387
+      ],
+      "authored_tags": [
+        "excited",
+        "progressive"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Ускорить монтаж технологического прогресса от воды и глюкозы к программируемой реальности.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        382,
+        387
+      ],
+      "authored_tags": [
+        "excited",
+        "progressive"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Ускорить монтаж технологического прогресса от воды и глюкозы к программируемой реальности.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        382,
+        387
+      ],
+      "authored_tags": [
+        "excited",
+        "progressive"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "grave",
+        "excited"
+      ],
+      "direction": "Перейти от систематического анализа к утверждению, что теперь им подвластно всё.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        388,
+        390
+      ],
+      "authored_tags": [
+        "grave",
+        "triumphant"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "grave",
+        "excited"
+      ],
+      "direction": "Перейти от систематического анализа к утверждению, что теперь им подвластно всё.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        388,
+        390
+      ],
+      "authored_tags": [
+        "grave",
+        "triumphant"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "grave",
+        "excited"
+      ],
+      "direction": "Перейти от систематического анализа к утверждению, что теперь им подвластно всё.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        388,
+        390
+      ],
+      "authored_tags": [
+        "grave",
+        "triumphant"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Ритмично перечислить материальные чудеса, наращивая чувство невозможного изобилия.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        391,
+        403
+      ],
+      "authored_tags": [
+        "rhythmic",
+        "wondering"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "reflective",
+        "concerned"
+      ],
+      "direction": "Объяснить шаблон самовоспроизводства и необходимость не улетать в фантастическое будущее.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        404,
+        405
+      ],
+      "authored_tags": [
+        "reflective",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "reflective",
+        "concerned"
+      ],
+      "direction": "Объяснить шаблон самовоспроизводства и необходимость не улетать в фантастическое будущее.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        404,
+        405
+      ],
+      "authored_tags": [
+        "reflective",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Провести государственную измену, мгновенное распространение технологии и радикальную перемену мира.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        406,
+        413
+      ],
+      "authored_tags": [
+        "grave",
+        "accelerating"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "horrified",
+        "ominous"
+      ],
+      "direction": "Замедлиться при раскрытии истинной формы Зыкова за человеческой оболочкой.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        414,
+        419
+      ],
+      "authored_tags": [
+        "horrified",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "horrified",
+        "ominous"
+      ],
+      "direction": "Замедлиться при раскрытии истинной формы Зыкова за человеческой оболочкой.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        414,
+        419
+      ],
+      "authored_tags": [
+        "horrified",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "horrified",
+        "ominous"
+      ],
+      "direction": "Замедлиться при раскрытии истинной формы Зыкова за человеческой оболочкой.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        414,
+        419
+      ],
+      "authored_tags": [
+        "horrified",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "horrified",
+        "ominous"
+      ],
+      "direction": "Замедлиться при раскрытии истинной формы Зыкова за человеческой оболочкой.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        414,
+        419
+      ],
+      "authored_tags": [
+        "horrified",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "horrified",
+        "ominous"
+      ],
+      "direction": "Замедлиться при раскрытии истинной формы Зыкова за человеческой оболочкой.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        414,
+        419
+      ],
+      "authored_tags": [
+        "horrified",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "horrified",
+        "ominous"
+      ],
+      "direction": "Замедлиться при раскрытии истинной формы Зыкова за человеческой оболочкой.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        414,
+        419
+      ],
+      "authored_tags": [
+        "horrified",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "ominous",
+        "conversational"
+      ],
+      "direction": "Зыков спокойно пригласить Ану к настоящей причине.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        420,
+        420
+      ],
+      "authored_tags": [
+        "ominous",
+        "inviting"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить его движение к столу.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        421,
+        421
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "panicked",
+        "incredulous"
+      ],
+      "direction": "Ану срывающимися репликами распознать пришельца и потребовать объяснения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        422,
+        425
+      ],
+      "authored_tags": [
+        "panicked",
+        "disbelieving"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "panicked",
+        "incredulous"
+      ],
+      "direction": "Ану срывающимися репликами распознать пришельца и потребовать объяснения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        422,
+        425
+      ],
+      "authored_tags": [
+        "panicked",
+        "disbelieving"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "panicked",
+        "incredulous"
+      ],
+      "direction": "Ану срывающимися репликами распознать пришельца и потребовать объяснения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        422,
+        425
+      ],
+      "authored_tags": [
+        "panicked",
+        "disbelieving"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "panicked",
+        "incredulous"
+      ],
+      "direction": "Ану срывающимися репликами распознать пришельца и потребовать объяснения.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        422,
+        425
+      ],
+      "authored_tags": [
+        "panicked",
+        "disbelieving"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Показать, как паника охватывает Ану и она отстраняется.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        426,
+        426
+      ],
+      "authored_tags": [
+        "disturbed",
+        "observant"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "detached",
+        "matter-of-fact"
+      ],
+      "direction": "Зыков безжалостно отвергнуть её первую догадку.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        427,
+        427
+      ],
+      "authored_tags": [
+        "cold",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ану лихорадочно восстановить противоречивые версии его личности и не договорить мысль.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        428,
+        434
+      ],
+      "authored_tags": [
+        "panicked",
+        "fragmented"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно вынести на стол дневник и закончить крупным вопросом о настоящем Михаиле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        435,
+        438
+      ],
+      "authored_tags": [
+        "ominous",
+        "revelatory"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно вынести на стол дневник и закончить крупным вопросом о настоящем Михаиле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        435,
+        438
+      ],
+      "authored_tags": [
+        "ominous",
+        "revelatory"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно вынести на стол дневник и закончить крупным вопросом о настоящем Михаиле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        435,
+        438
+      ],
+      "authored_tags": [
+        "ominous",
+        "revelatory"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно вынести на стол дневник и закончить крупным вопросом о настоящем Михаиле.",
+      "annotation_batch": 14,
+      "annotation_range": [
+        435,
+        438
+      ],
+      "authored_tags": [
+        "ominous",
+        "revelatory"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "resolute",
+        "matter-of-fact"
+      ],
+      "direction": "Холодно и уверенно заявляет о присвоении чужой записи.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "resolute",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Короткая нейтральная авторская ремарка, без усиления.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        2,
+        2
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "detached",
+        "explaining"
+      ],
+      "direction": "Спокойно объясняет тотальный контроль над памятью и мыслями.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        3,
+        4
+      ],
+      "authored_tags": [
+        "cold",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "detached",
+        "explaining"
+      ],
+      "direction": "Спокойно объясняет тотальный контроль над памятью и мыслями.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        3,
+        4
+      ],
+      "authored_tags": [
+        "cold",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "detached"
+      ],
+      "direction": "С надменным размахом рассуждает об информации и превосходстве своего мира.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        5,
+        7
+      ],
+      "authored_tags": [
+        "grandiose",
+        "aloof"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "detached"
+      ],
+      "direction": "С надменным размахом рассуждает об информации и превосходстве своего мира.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        5,
+        7
+      ],
+      "authored_tags": [
+        "grandiose",
+        "aloof"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "detached"
+      ],
+      "direction": "С надменным размахом рассуждает об информации и превосходстве своего мира.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        5,
+        7
+      ],
+      "authored_tags": [
+        "grandiose",
+        "aloof"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "resolute",
+        "angry"
+      ],
+      "direction": "Отсекает чужую лояльность и подчёркивает самостоятельность.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        8,
+        9
+      ],
+      "authored_tags": [
+        "resolute",
+        "contemptuous"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "resolute",
+        "angry"
+      ],
+      "direction": "Отсекает чужую лояльность и подчёркивает самостоятельность.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        8,
+        9
+      ],
+      "authored_tags": [
+        "resolute",
+        "contemptuous"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "commanding",
+        "menacing"
+      ],
+      "direction": "Самодовольно утверждает, что окружающие ему подчиняются.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        10,
+        10
+      ],
+      "authored_tags": [
+        "commanding",
+        "menacing"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разворачивает образ космического конфликта с холодным величием.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grandiose",
+        "ominous"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разворачивает образ космического конфликта с холодным величием.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grandiose",
+        "ominous"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разворачивает образ космического конфликта с холодным величием.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grandiose",
+        "ominous"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разворачивает образ космического конфликта с холодным величием.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grandiose",
+        "ominous"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Переходит к практической цели и подчёркивает, что Ану ему необходима.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "purposeful",
+        "manipulative"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Переходит к практической цели и подчёркивает, что Ану ему необходима.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "purposeful",
+        "manipulative"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Переходит к практической цели и подчёркивает, что Ану ему необходима.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "purposeful",
+        "manipulative"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Буднично признаётся в обмане и раскрывает расчётливую цель.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        18,
+        20
+      ],
+      "authored_tags": [
+        "confessional",
+        "manipulative"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Буднично признаётся в обмане и раскрывает расчётливую цель.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        18,
+        20
+      ],
+      "authored_tags": [
+        "confessional",
+        "manipulative"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Буднично признаётся в обмане и раскрывает расчётливую цель.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        18,
+        20
+      ],
+      "authored_tags": [
+        "confessional",
+        "manipulative"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "commanding",
+        "angry"
+      ],
+      "direction": "Приказывает взглянуть на его унизительное воплощение, с гордой горечью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        21,
+        22
+      ],
+      "authored_tags": [
+        "commanding",
+        "contemptuous"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "commanding",
+        "angry"
+      ],
+      "direction": "Приказывает взглянуть на его унизительное воплощение, с гордой горечью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        21,
+        22
+      ],
+      "authored_tags": [
+        "commanding",
+        "contemptuous"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Сдержанно и почти с восхищением объясняет, почему выбрал её идею.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        23,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Сдержанно и почти с восхищением объясняет, почему выбрал её идею.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        23,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Сдержанно и почти с восхищением объясняет, почему выбрал её идею.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        23,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Сдержанно и почти с восхищением объясняет, почему выбрал её идею.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        23,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "С лёгкой самоиронией подводит к абсурдному, но важному результату.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        27,
+        28
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "С лёгкой самоиронией подводит к абсурдному, но важному результату.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        27,
+        28
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Наблюдает исчезновение сверхъестественных образов спокойно, но зловеще.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        29,
+        31
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Наблюдает исчезновение сверхъестественных образов спокойно, но зловеще.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        29,
+        31
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Наблюдает исчезновение сверхъестественных образов спокойно, но зловеще.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        29,
+        31
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "hesitant",
+        "shocked"
+      ],
+      "direction": "Ану произносит обрывок ответа, ещё не оправившись от потрясения.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        32,
+        32
+      ],
+      "authored_tags": [
+        "hesitant",
+        "shocked"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Авторская ремарка подчёркивает её запинку.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        33,
+        33
+      ],
+      "authored_tags": [
+        "hesitant"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "impatient",
+        "conversational"
+      ],
+      "direction": "Коротко подтверждает вывод без сочувствия.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        34,
+        34
+      ],
+      "authored_tags": [
+        "curt",
+        "confirming"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Холодно и последовательно описывает грядущий выход сборщиков из-под контроля.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        35,
+        40
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Холодно и последовательно описывает грядущий выход сборщиков из-под контроля.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        35,
+        40
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Холодно и последовательно описывает грядущий выход сборщиков из-под контроля.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        35,
+        40
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Холодно и последовательно описывает грядущий выход сборщиков из-под контроля.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        35,
+        40
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Холодно и последовательно описывает грядущий выход сборщиков из-под контроля.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        35,
+        40
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Холодно и последовательно описывает грядущий выход сборщиков из-под контроля.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        35,
+        40
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Размеренно перечисляет масштаб заражения, превращая расчёт в угрозу.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        41,
+        44
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Размеренно перечисляет масштаб заражения, превращая расчёт в угрозу.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        41,
+        44
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Размеренно перечисляет масштаб заражения, превращая расчёт в угрозу.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        41,
+        44
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Размеренно перечисляет масштаб заражения, превращая расчёт в угрозу.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        41,
+        44
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "ominous",
+        "anticipatory"
+      ],
+      "direction": "Делает паузу перед неизбежным появлением искры.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        45,
+        45
+      ],
+      "authored_tags": [
+        "ominous",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "grave",
+        "ironic"
+      ],
+      "direction": "Описывает катастрофу мрачно, с ледяной иронией про «чистый» взрыв.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        46,
+        49
+      ],
+      "authored_tags": [
+        "grave",
+        "ironic"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "grave",
+        "ironic"
+      ],
+      "direction": "Описывает катастрофу мрачно, с ледяной иронией про «чистый» взрыв.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        46,
+        49
+      ],
+      "authored_tags": [
+        "grave",
+        "ironic"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "grave",
+        "ironic"
+      ],
+      "direction": "Описывает катастрофу мрачно, с ледяной иронией про «чистый» взрыв.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        46,
+        49
+      ],
+      "authored_tags": [
+        "grave",
+        "ironic"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "grave",
+        "ironic"
+      ],
+      "direction": "Описывает катастрофу мрачно, с ледяной иронией про «чистый» взрыв.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        46,
+        49
+      ],
+      "authored_tags": [
+        "grave",
+        "ironic"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Ставит точку в судьбе технологии и мечты безжалостно.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        50,
+        51
+      ],
+      "authored_tags": [
+        "grave",
+        "final"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Ставит точку в судьбе технологии и мечты безжалостно.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        50,
+        51
+      ],
+      "authored_tags": [
+        "grave",
+        "final"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально фиксирует, что Ану поняла правду.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        52,
+        52
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Ану начинает формулировать уравнение сквозь слёзы, с подавленной болью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        53,
+        53
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Тихая авторская ремарка фиксирует её слёзы без лишней театральности.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Тихая авторская ремарка фиксирует её слёзы без лишней театральности.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "uncertain",
+        "sorrowful"
+      ],
+      "direction": "Сломанно вспоминает прежнюю истину и спрашивает, как это возможно.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        56,
+        58
+      ],
+      "authored_tags": [
+        "confused",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "uncertain",
+        "sorrowful"
+      ],
+      "direction": "Сломанно вспоминает прежнюю истину и спрашивает, как это возможно.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        56,
+        58
+      ],
+      "authored_tags": [
+        "confused",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "uncertain",
+        "sorrowful"
+      ],
+      "direction": "Сломанно вспоминает прежнюю истину и спрашивает, как это возможно.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        56,
+        58
+      ],
+      "authored_tags": [
+        "confused",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Зыков возвращается к космическому масштабу и заявляет о своей неуязвимости.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "resolute",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Зыков возвращается к космическому масштабу и заявляет о своей неуязвимости.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "resolute",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Зыков возвращается к космическому масштабу и заявляет о своей неуязвимости.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "resolute",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Зыков возвращается к космическому масштабу и заявляет о своей неуязвимости.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "resolute",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "reassuring"
+      ],
+      "direction": "Предлагает защиту как приманку, уверенно склоняя её на свою сторону.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        63,
+        64
+      ],
+      "authored_tags": [
+        "manipulative",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "reassuring"
+      ],
+      "direction": "Предлагает защиту как приманку, уверенно склоняя её на свою сторону.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        63,
+        64
+      ],
+      "authored_tags": [
+        "manipulative",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "menacing",
+        "commanding"
+      ],
+      "direction": "Повтор превращается в холодный ультиматум: выбор между ним и гибелью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        65,
+        66
+      ],
+      "authored_tags": [
+        "menacing",
+        "ultimatum"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "menacing",
+        "commanding"
+      ],
+      "direction": "Повтор превращается в холодный ультиматум: выбор между ним и гибелью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        65,
+        66
+      ],
+      "authored_tags": [
+        "menacing",
+        "ultimatum"
+      ]
+    }
+  ]
+}

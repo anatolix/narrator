@@ -1,0 +1,5336 @@
+{
+  "chapter": 25,
+  "source_sha256": "7afc5592d3b12e5e41a9754be342e27bac470b51cb7f25f19219434299eea884",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Обозначить новую главу коротко и мрачно.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        279,
+        280
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Обозначить новую главу коротко и мрачно.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        279,
+        280
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "uncertain",
+        "conversational"
+      ],
+      "direction": "Пауль осторожно отвечает на звонок.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        281,
+        281
+      ],
+      "authored_tags": [
+        "uncertain",
+        "calling"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Мёрфи сразу требует остановиться.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        282,
+        282
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Показать спокойную прогулку Пауля на фоне странно пустого Берлина.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        283,
+        284
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Показать спокойную прогулку Пауля на фоне странно пустого Берлина.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        283,
+        284
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Пауль бросает вызов: заставьте меня.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        285,
+        285
+      ],
+      "authored_tags": [
+        "defiant",
+        "dry"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "pleading",
+        "gentle"
+      ],
+      "direction": "Мёрфи не угрожает, а терпеливо просит остановиться и объяснить устройство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "pleading",
+        "patient"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "pleading",
+        "gentle"
+      ],
+      "direction": "Мёрфи не угрожает, а терпеливо просит остановиться и объяснить устройство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "pleading",
+        "patient"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "pleading",
+        "gentle"
+      ],
+      "direction": "Мёрфи не угрожает, а терпеливо просит остановиться и объяснить устройство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "pleading",
+        "patient"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "pleading",
+        "gentle"
+      ],
+      "direction": "Мёрфи не угрожает, а терпеливо просит остановиться и объяснить устройство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "pleading",
+        "patient"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Показать остановку Пауля и появление медной шкатулки.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        290,
+        290
+      ],
+      "authored_tags": [
+        "descriptive",
+        "alert"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Пауль просто называет предмет, не раскрывая его сути.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        291,
+        291
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно описать шкатулку в солнечном свете и странно проясняющееся небо.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        292,
+        294
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно описать шкатулку в солнечном свете и странно проясняющееся небо.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        292,
+        294
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно описать шкатулку в солнечном свете и странно проясняющееся небо.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        292,
+        294
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "conversational",
+        "precise"
+      ],
+      "direction": "Пауль буднично уточняет крошечный размер, сравнивая его с кубиком.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        295,
+        297
+      ],
+      "authored_tags": [
+        "conversational",
+        "precise"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "conversational",
+        "precise"
+      ],
+      "direction": "Пауль буднично уточняет крошечный размер, сравнивая его с кубиком.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        295,
+        297
+      ],
+      "authored_tags": [
+        "conversational",
+        "precise"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "conversational",
+        "precise"
+      ],
+      "direction": "Пауль буднично уточняет крошечный размер, сравнивая его с кубиком.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        295,
+        297
+      ],
+      "authored_tags": [
+        "conversational",
+        "precise"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "questioning",
+        "focused"
+      ],
+      "direction": "Мёрфи возвращает разговор к функции предмета.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        298,
+        298
+      ],
+      "authored_tags": [
+        "questioning",
+        "focused"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "restrained",
+        "questioning"
+      ],
+      "direction": "Пауль неожиданно спрашивает, кто на линии.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        299,
+        299
+      ],
+      "authored_tags": [
+        "guarded",
+        "questioning"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "calm",
+        "warm"
+      ],
+      "direction": "Мёрфи представляется, объясняет себя и осторожно выражает соболезнования, хотя Пауль им не доверяет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        300,
+        310
+      ],
+      "authored_tags": [
+        "calm",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "skeptical"
+      ],
+      "direction": "Сухо отметить недоверие Пауля к соболезнованиям.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        311,
+        311
+      ],
+      "authored_tags": [
+        "skeptical",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "questioning",
+        "gentle"
+      ],
+      "direction": "Мёрфи спокойно спрашивает местонахождение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        312,
+        312
+      ],
+      "authored_tags": [
+        "questioning",
+        "patient"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить его вопрос как часть разговора.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        313,
+        313
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "matter-of-fact",
+        "detached"
+      ],
+      "direction": "Пауль называет улицу отстранённо.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        314,
+        314
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "distant"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко передать ответ Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        315,
+        315
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "questioning",
+        "concerned"
+      ],
+      "direction": "Мёрфи выясняет направление движения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        316,
+        316
+      ],
+      "authored_tags": [
+        "questioning",
+        "concerned"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "detached",
+        "conversational"
+      ],
+      "direction": "Пауль отвечает буквально и равнодушно описывает свои планы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        317,
+        319
+      ],
+      "authored_tags": [
+        "detached",
+        "conversational"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "detached",
+        "conversational"
+      ],
+      "direction": "Пауль отвечает буквально и равнодушно описывает свои планы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        317,
+        319
+      ],
+      "authored_tags": [
+        "detached",
+        "conversational"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "detached",
+        "conversational"
+      ],
+      "direction": "Пауль отвечает буквально и равнодушно описывает свои планы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        317,
+        319
+      ],
+      "authored_tags": [
+        "detached",
+        "conversational"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Мёрфи пресекает идею парка и настойчиво просит оставаться на месте.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        320,
+        323
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Мёрфи пресекает идею парка и настойчиво просит оставаться на месте.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        320,
+        323
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Мёрфи пресекает идею парка и настойчиво просит оставаться на месте.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        320,
+        323
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Мёрфи пресекает идею парка и настойчиво просит оставаться на месте.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        320,
+        323
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "detached",
+        "uncertain"
+      ],
+      "direction": "Пауль нехотя признаёт, что понимает причину звонка.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        324,
+        324
+      ],
+      "authored_tags": [
+        "distant",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "restrained"
+      ],
+      "direction": "Оформить его рассеянный ответ.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        325,
+        325
+      ],
+      "authored_tags": [
+        "descriptive",
+        "restrained"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "gentle",
+        "measured"
+      ],
+      "direction": "Мёрфи терпеливо выдерживает паузу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        326,
+        326
+      ],
+      "authored_tags": [
+        "patient",
+        "measured"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "gentle",
+        "questioning"
+      ],
+      "direction": "Мёрфи методично просит рассказать о созданном и уточняет значение «костей».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        327,
+        332
+      ],
+      "authored_tags": [
+        "patient",
+        "questioning"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "gentle",
+        "questioning"
+      ],
+      "direction": "Мёрфи методично просит рассказать о созданном и уточняет значение «костей».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        327,
+        332
+      ],
+      "authored_tags": [
+        "patient",
+        "questioning"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "gentle",
+        "questioning"
+      ],
+      "direction": "Мёрфи методично просит рассказать о созданном и уточняет значение «костей».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        327,
+        332
+      ],
+      "authored_tags": [
+        "patient",
+        "questioning"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "gentle",
+        "questioning"
+      ],
+      "direction": "Мёрфи методично просит рассказать о созданном и уточняет значение «костей».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        327,
+        332
+      ],
+      "authored_tags": [
+        "patient",
+        "questioning"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "gentle",
+        "questioning"
+      ],
+      "direction": "Мёрфи методично просит рассказать о созданном и уточняет значение «костей».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        327,
+        332
+      ],
+      "authored_tags": [
+        "patient",
+        "questioning"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "gentle",
+        "questioning"
+      ],
+      "direction": "Мёрфи методично просит рассказать о созданном и уточняет значение «костей».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        327,
+        332
+      ],
+      "authored_tags": [
+        "patient",
+        "questioning"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "curious",
+        "restrained"
+      ],
+      "direction": "Пауль переводит разговор на знакомство с Эка.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        333,
+        333
+      ],
+      "authored_tags": [
+        "curious",
+        "guarded"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "confident",
+        "matter-of-fact"
+      ],
+      "direction": "Мёрфи уверенно подтверждает знакомство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        334,
+        334
+      ],
+      "authored_tags": [
+        "confident",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "confident"
+      ],
+      "direction": "Коротко оформить уверенный ответ Мёрфи.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        335,
+        335
+      ],
+      "authored_tags": [
+        "descriptive",
+        "certain"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Пауль садится и наконец расслабляется, начиная рассказ.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        336,
+        336
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Пауль увлечённо рассказывает о продвижении по Рецепту и превращении информации в материальную силу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        337,
+        346
+      ],
+      "authored_tags": [
+        "animated",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "questioning",
+        "focused"
+      ],
+      "direction": "Мёрфи признаёт связь с известной ему статьёй.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        347,
+        347
+      ],
+      "authored_tags": [
+        "questioning",
+        "focused"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Пояснить, кто отвечает.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        348,
+        348
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "apologetic",
+        "conversational"
+      ],
+      "direction": "Мёрфи скромно уточняет свою роль и приглашает Пауля продолжать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        349,
+        353
+      ],
+      "authored_tags": [
+        "modest",
+        "cooperative"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "apologetic",
+        "conversational"
+      ],
+      "direction": "Мёрфи скромно уточняет свою роль и приглашает Пауля продолжать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        349,
+        353
+      ],
+      "authored_tags": [
+        "modest",
+        "cooperative"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "apologetic",
+        "conversational"
+      ],
+      "direction": "Мёрфи скромно уточняет свою роль и приглашает Пауля продолжать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        349,
+        353
+      ],
+      "authored_tags": [
+        "modest",
+        "cooperative"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "apologetic",
+        "conversational"
+      ],
+      "direction": "Мёрфи скромно уточняет свою роль и приглашает Пауля продолжать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        349,
+        353
+      ],
+      "authored_tags": [
+        "modest",
+        "cooperative"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "apologetic",
+        "conversational"
+      ],
+      "direction": "Мёрфи скромно уточняет свою роль и приглашает Пауля продолжать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        349,
+        353
+      ],
+      "authored_tags": [
+        "modest",
+        "cooperative"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Пауль разворачивает философскую гипотезу о разуме, постепенно переходя от уверенности к сомнению в собственных словах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        354,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "МёрфИ просит сформулировать общий элемент теории.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        362,
+        362
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Пауль уточняет понятие разума, сознания и уровней сложности, приводя научные примеры и ссылаясь на блог.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        363,
+        374
+      ],
+      "authored_tags": [
+        "explanatory",
+        "confident"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "curious",
+        "skeptical"
+      ],
+      "direction": "Мёрфи коротко подтверждает и спрашивает, сам ли Пауль пришёл к выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        375,
+        376
+      ],
+      "authored_tags": [
+        "curious",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "curious",
+        "skeptical"
+      ],
+      "direction": "Мёрфи коротко подтверждает и спрашивает, сам ли Пауль пришёл к выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        375,
+        376
+      ],
+      "authored_tags": [
+        "curious",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "proud",
+        "explaining"
+      ],
+      "direction": "Пауль с интеллектуальным воодушевлением объясняет вывод, гиперсистему и личное открытие: она реальна.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        377,
+        390
+      ],
+      "authored_tags": [
+        "proud",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Дать долгой паузе и двойному шуму города спокойно развернуться.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        391,
+        392
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Дать долгой паузе и двойному шуму города спокойно развернуться.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        391,
+        392
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "anxious",
+        "matter-of-fact"
+      ],
+      "direction": "Пауль замечает, что снаружи всё плохо.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        393,
+        393
+      ],
+      "authored_tags": [
+        "uneasy",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать уставшего Мёрфи, пробирающегося к выходу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        394,
+        394
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Мёрфи перечисляет отменённые рейсы, панику и невозможность связаться с городом, всё сильнее тревожась.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        395,
+        402
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "hesitant",
+        "detached"
+      ],
+      "direction": "Пауль оставляет короткий пустой ответ.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        403,
+        403
+      ],
+      "authored_tags": [
+        "hesitant",
+        "distant"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Передать вздох и тихую сцену скамейки у пруда.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        404,
+        405
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Передать вздох и тихую сцену скамейки у пруда.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        404,
+        405
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "matter-of-fact",
+        "reflective"
+      ],
+      "direction": "Пауль спокойно уточняет, что понял всё не сразу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        406,
+        407
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "reflective"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "matter-of-fact",
+        "reflective"
+      ],
+      "direction": "Пауль спокойно уточняет, что понял всё не сразу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        406,
+        407
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "reflective"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Мёрфи требует узнать, куда отправлены разумы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        408,
+        408
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос на фоне ухода из аэропорта.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        409,
+        409
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Пауль образно объясняет функцию шкатулки и отодвигает главное событие в прошлое.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        410,
+        412
+      ],
+      "authored_tags": [
+        "explanatory",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Пауль образно объясняет функцию шкатулки и отодвигает главное событие в прошлое.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        410,
+        412
+      ],
+      "authored_tags": [
+        "explanatory",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Пауль образно объясняет функцию шкатулки и отодвигает главное событие в прошлое.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        410,
+        412
+      ],
+      "authored_tags": [
+        "explanatory",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "alarmed",
+        "accusing"
+      ],
+      "direction": "Мёрфи прямо спрашивает о душах, уже подозревая худшее.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        413,
+        413
+      ],
+      "authored_tags": [
+        "alarmed",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль резко кричит, отвергая слово.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        414,
+        414
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Авторски отметить его вскрик.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        415,
+        415
+      ],
+      "authored_tags": [
+        "descriptive",
+        "shocked"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Пауль яростно исправляет термин, вспоминает журналистов и угрозы, затем отсекает идею души.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        416,
+        422
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Воспоминание о Клаудии звучит нежно и болезненно, от уверенности сменяясь бессилием перед будущим.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        423,
+        430
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Сдержанно пересказать, как боль Пауля превратилась в бессвязный блог и прошедшие месяцы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        431,
+        435
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Сдержанно пересказать, как боль Пауля превратилась в бессвязный блог и прошедшие месяцы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        431,
+        435
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Сдержанно пересказать, как боль Пауля превратилась в бессвязный блог и прошедшие месяцы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        431,
+        435
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Сдержанно пересказать, как боль Пауля превратилась в бессвязный блог и прошедшие месяцы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        431,
+        435
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Сдержанно пересказать, как боль Пауля превратилась в бессвязный блог и прошедшие месяцы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        431,
+        435
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "questioning",
+        "gentle"
+      ],
+      "direction": "Мёрфи мягко, но настойчиво возвращает спор к слову «душа».",
+      "annotation_batch": 11,
+      "annotation_range": [
+        436,
+        436
+      ],
+      "authored_tags": [
+        "questioning",
+        "gentle"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Показать усилие Мёрфи удержать Пауля в разговоре среди пробки.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        437,
+        438
+      ],
+      "authored_tags": [
+        "focused",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Показать усилие Мёрфи удержать Пауля в разговоре среди пробки.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        437,
+        438
+      ],
+      "authored_tags": [
+        "focused",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Мёрфи перечисляет наблюдения и подталкивает Пауля к очевидному для себя выводу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        439,
+        445
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Пауль спокойно отделяет научный поиск от веры и без колебаний отрицает Бога.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "measured",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Пауль спокойно отделяет научный поиск от веры и без колебаний отрицает Бога.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "measured",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Пауль спокойно отделяет научный поиск от веры и без колебаний отрицает Бога.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "measured",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Пауль спокойно отделяет научный поиск от веры и без колебаний отрицает Бога.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "measured",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Пауль сухо и убеждённо описывает смертную материальность гиперсистемы и зависимость разума от тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        450,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Образ пустых оболочек звучит холодно и зловеще.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        457,
+        457
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Мёрфи замечает единственный движущийся объект в пустом небе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        458,
+        459
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Мёрфи замечает единственный движущийся объект в пустом небе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        458,
+        459
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "alarmed",
+        "conversational"
+      ],
+      "direction": "Мёрфи окликает Пауля, предчувствуя беду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        460,
+        460
+      ],
+      "authored_tags": [
+        "alarmed",
+        "calling"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "ominous",
+        "reflective"
+      ],
+      "direction": "Пауль с пугающим спокойствием сообщает, что понял, что делать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        461,
+        461
+      ],
+      "authored_tags": [
+        "ominous",
+        "reflective"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Мёрфи требует отключить шкатулку.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        462,
+        462
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить его требование.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        463,
+        463
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Пауль безэмоционально отрицает саму возможность отключения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        464,
+        464
+      ],
+      "authored_tags": [
+        "flat",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Коротко оформить ответ Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        465,
+        465
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Наблюдение толпы и пустого города подать почти неподвижно, как перед катастрофой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        466,
+        467
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Наблюдение толпы и пустого города подать почти неподвижно, как перед катастрофой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        466,
+        467
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "urgent",
+        "alarmed"
+      ],
+      "direction": "Мёрфи снова зовёт Пауля и сообщает о посланном в город человеке.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        468,
+        469
+      ],
+      "authored_tags": [
+        "urgent",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "urgent",
+        "alarmed"
+      ],
+      "direction": "Мёрфи снова зовёт Пауля и сообщает о посланном в город человеке.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        468,
+        469
+      ],
+      "authored_tags": [
+        "urgent",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно провести осознание трёхмерного поля, падение самолёта, удар и столб дыма.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        470,
+        475
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно провести осознание трёхмерного поля, падение самолёта, удар и столб дыма.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        470,
+        475
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно провести осознание трёхмерного поля, падение самолёта, удар и столб дыма.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        470,
+        475
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно провести осознание трёхмерного поля, падение самолёта, удар и столб дыма.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        470,
+        475
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно провести осознание трёхмерного поля, падение самолёта, удар и столб дыма.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        470,
+        475
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно провести осознание трёхмерного поля, падение самолёта, удар и столб дыма.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        470,
+        475
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "shocked",
+        "pleading"
+      ],
+      "direction": "Мёрфи умоляет подтвердить увиденное.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        476,
+        476
+      ],
+      "authored_tags": [
+        "shocked",
+        "pleading"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Авторски передать его надежду остановить ужас и внутренний шок.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        477,
+        477
+      ],
+      "authored_tags": [
+        "descriptive",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "matter-of-fact",
+        "detached"
+      ],
+      "direction": "Пауль сухо отвечает, что слышал.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        478,
+        478
+      ],
+      "authored_tags": [
+        "flat",
+        "distant"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить его спокойный ответ.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        479,
+        479
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "desperate",
+        "accusing"
+      ],
+      "direction": "Мёрфи в панике перечисляет хаос, изоляцию и гибель города, пытаясь достучаться до Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        480,
+        485
+      ],
+      "authored_tags": [
+        "desperate",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "desperate",
+        "accusing"
+      ],
+      "direction": "Мёрфи в панике перечисляет хаос, изоляцию и гибель города, пытаясь достучаться до Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        480,
+        485
+      ],
+      "authored_tags": [
+        "desperate",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "desperate",
+        "accusing"
+      ],
+      "direction": "Мёрфи в панике перечисляет хаос, изоляцию и гибель города, пытаясь достучаться до Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        480,
+        485
+      ],
+      "authored_tags": [
+        "desperate",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "desperate",
+        "accusing"
+      ],
+      "direction": "Мёрфи в панике перечисляет хаос, изоляцию и гибель города, пытаясь достучаться до Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        480,
+        485
+      ],
+      "authored_tags": [
+        "desperate",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "desperate",
+        "accusing"
+      ],
+      "direction": "Мёрфи в панике перечисляет хаос, изоляцию и гибель города, пытаясь достучаться до Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        480,
+        485
+      ],
+      "authored_tags": [
+        "desperate",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "desperate",
+        "accusing"
+      ],
+      "direction": "Мёрфи в панике перечисляет хаос, изоляцию и гибель города, пытаясь достучаться до Пауля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        480,
+        485
+      ],
+      "authored_tags": [
+        "desperate",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "hesitant",
+        "uncertain"
+      ],
+      "direction": "Пауль словно впервые замечает собеседника и запинается.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        486,
+        486
+      ],
+      "authored_tags": [
+        "hesitant",
+        "confused"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "matter-of-fact",
+        "dry"
+      ],
+      "direction": "Мёрфи называет себя и с сухой оговоркой уточняет, что он не такой доктор.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        487,
+        489
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "dry"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "matter-of-fact",
+        "dry"
+      ],
+      "direction": "Мёрфи называет себя и с сухой оговоркой уточняет, что он не такой доктор.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        487,
+        489
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "dry"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "matter-of-fact",
+        "dry"
+      ],
+      "direction": "Мёрфи называет себя и с сухой оговоркой уточняет, что он не такой доктор.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        487,
+        489
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "dry"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Пауль просит дослушать, отрицает убийство и страстно объясняет страх, болезнь Клаудии и абсурд человеческого тела.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        490,
+        501
+      ],
+      "authored_tags": [
+        "defensive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "resolute",
+        "awed"
+      ],
+      "direction": "Пауль с нарастающей убеждённостью формулирует безбожную космологию и свою лазейку за пределы реальности.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        502,
+        513
+      ],
+      "authored_tags": [
+        "resolute",
+        "awed"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Мёрфи предельно прямо предупреждает Пауля о смерти.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        514,
+        514
+      ],
+      "authored_tags": [
+        "warning",
+        "grave"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Сухо оформить последнюю реплику Мёрфи, подтверждая, что он говорит.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "desperate",
+        "commanding"
+      ],
+      "direction": "Мёрфи с ужасом описывает неизбежную ракету и требует выключить шкатулку.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        2,
+        3
+      ],
+      "authored_tags": [
+        "desperate",
+        "commanding"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "desperate",
+        "commanding"
+      ],
+      "direction": "Мёрфи с ужасом описывает неизбежную ракету и требует выключить шкатулку.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        2,
+        3
+      ],
+      "authored_tags": [
+        "desperate",
+        "commanding"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "accusing",
+        "excited"
+      ],
+      "direction": "Пауль отказывается, захваченный надеждой на новый мир и образ свободы перед стеной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        4,
+        8
+      ],
+      "authored_tags": [
+        "defiant",
+        "excited"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "accusing",
+        "excited"
+      ],
+      "direction": "Пауль отказывается, захваченный надеждой на новый мир и образ свободы перед стеной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        4,
+        8
+      ],
+      "authored_tags": [
+        "defiant",
+        "excited"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "accusing",
+        "excited"
+      ],
+      "direction": "Пауль отказывается, захваченный надеждой на новый мир и образ свободы перед стеной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        4,
+        8
+      ],
+      "authored_tags": [
+        "defiant",
+        "excited"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "accusing",
+        "excited"
+      ],
+      "direction": "Пауль отказывается, захваченный надеждой на новый мир и образ свободы перед стеной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        4,
+        8
+      ],
+      "authored_tags": [
+        "defiant",
+        "excited"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "accusing",
+        "excited"
+      ],
+      "direction": "Пауль отказывается, захваченный надеждой на новый мир и образ свободы перед стеной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        4,
+        8
+      ],
+      "authored_tags": [
+        "defiant",
+        "excited"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Мёрфи резко пресекает восторг Пауля и обвиняет его в сектантстве.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        9,
+        11
+      ],
+      "authored_tags": [
+        "angry",
+        "urgent"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Мёрфи резко пресекает восторг Пауля и обвиняет его в сектантстве.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        9,
+        11
+      ],
+      "authored_tags": [
+        "angry",
+        "urgent"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Мёрфи резко пресекает восторг Пауля и обвиняет его в сектантстве.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        9,
+        11
+      ],
+      "authored_tags": [
+        "angry",
+        "urgent"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "concerned",
+        "reflective"
+      ],
+      "direction": "Пауль напоминает о случайности смерти, с горькой логикой возражая Мёрфи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        12,
+        12
+      ],
+      "authored_tags": [
+        "warning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить, что Пауль продолжает возражать.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        13,
+        13
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Пауль вспоминает жену, нерождённого сына и собственную медлительность с болью и виной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        14,
+        18
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "confessional"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Пауль вспоминает жену, нерождённого сына и собственную медлительность с болью и виной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        14,
+        18
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "confessional"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Пауль вспоминает жену, нерождённого сына и собственную медлительность с болью и виной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        14,
+        18
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "confessional"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Пауль вспоминает жену, нерождённого сына и собственную медлительность с болью и виной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        14,
+        18
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "confessional"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "Пауль вспоминает жену, нерождённого сына и собственную медлительность с болью и виной.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        14,
+        18
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "confessional"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "resolute",
+        "hopeful"
+      ],
+      "direction": "Его речь переходит в убеждённое обещание: теперь все живы и он зовёт Мёрфи увидеть это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "resolute",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "resolute",
+        "hopeful"
+      ],
+      "direction": "Его речь переходит в убеждённое обещание: теперь все живы и он зовёт Мёрфи увидеть это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "resolute",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "resolute",
+        "hopeful"
+      ],
+      "direction": "Его речь переходит в убеждённое обещание: теперь все живы и он зовёт Мёрфи увидеть это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "resolute",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "resolute",
+        "hopeful"
+      ],
+      "direction": "Его речь переходит в убеждённое обещание: теперь все живы и он зовёт Мёрфи увидеть это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "resolute",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "resolute",
+        "hopeful"
+      ],
+      "direction": "Его речь переходит в убеждённое обещание: теперь все живы и он зовёт Мёрфи увидеть это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "resolute",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно проследить, как Мёрфи покидает аэропорт и идёт к Паулю ради возможности подумать.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        24,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно проследить, как Мёрфи покидает аэропорт и идёт к Паулю ради возможности подумать.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        24,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно проследить, как Мёрфи покидает аэропорт и идёт к Паулю ради возможности подумать.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        24,
+        26
+      ],
+      "authored_tags": [
+        "reflective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Мёрфи повторяет обвинение, подчёркивая незаконность и непроверенность устройства.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        27,
+        29
+      ],
+      "authored_tags": [
+        "angry",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Мёрфи повторяет обвинение, подчёркивая незаконность и непроверенность устройства.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        27,
+        29
+      ],
+      "authored_tags": [
+        "angry",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Мёрфи повторяет обвинение, подчёркивая незаконность и непроверенность устройства.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        27,
+        29
+      ],
+      "authored_tags": [
+        "angry",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "confident",
+        "matter-of-fact"
+      ],
+      "direction": "Пауль коротко и уверенно возражает.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        30,
+        30
+      ],
+      "authored_tags": [
+        "confident",
+        "flat"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ Пауля.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        31,
+        31
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Сухо обозначить обрыв звонка.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        32,
+        32
+      ],
+      "authored_tags": [
+        "measured",
+        "final"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо показать безуспешные звонки, прямую трансляцию и улицы мёртвого города.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        33,
+        36
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо показать безуспешные звонки, прямую трансляцию и улицы мёртвого города.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        33,
+        36
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо показать безуспешные звонки, прямую трансляцию и улицы мёртвого города.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        33,
+        36
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо показать безуспешные звонки, прямую трансляцию и улицы мёртвого города.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        33,
+        36
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Сдержанно нарастить беспилотную разведку и последующее замалчивание увиденного.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        37,
+        38
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Сдержанно нарастить беспилотную разведку и последующее замалчивание увиденного.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        37,
+        38
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 275,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 276,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 277,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 278,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 279,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 280,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 281,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Провести бессонную ночь Мёрфи среди потерявших всё, затем — через уравнения — к проблеску озарения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        39,
+        45
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 282,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Спокойно описать рискованных мародёров, исчезновение зоны и страшный итог в сотни тысяч жертв.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "measured",
+        "astonished"
+      ]
+    },
+    {
+      "id": 283,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Спокойно описать рискованных мародёров, исчезновение зоны и страшный итог в сотни тысяч жертв.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "measured",
+        "astonished"
+      ]
+    },
+    {
+      "id": 284,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Спокойно описать рискованных мародёров, исчезновение зоны и страшный итог в сотни тысяч жертв.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "measured",
+        "astonished"
+      ]
+    },
+    {
+      "id": 285,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Спокойно описать рискованных мародёров, исчезновение зоны и страшный итог в сотни тысяч жертв.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "measured",
+        "astonished"
+      ]
+    },
+    {
+      "id": 286,
+      "tags": [
+        "measured",
+        "awed"
+      ],
+      "direction": "Спокойно описать рискованных мародёров, исчезновение зоны и страшный итог в сотни тысяч жертв.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        46,
+        50
+      ],
+      "authored_tags": [
+        "measured",
+        "astonished"
+      ]
+    },
+    {
+      "id": 287,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Раскрыть путь домой, гибель Пауля и пустую медную шкатулку с холодной загадочностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        51,
+        54
+      ],
+      "authored_tags": [
+        "grave",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 288,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Раскрыть путь домой, гибель Пауля и пустую медную шкатулку с холодной загадочностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        51,
+        54
+      ],
+      "authored_tags": [
+        "grave",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 289,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Раскрыть путь домой, гибель Пауля и пустую медную шкатулку с холодной загадочностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        51,
+        54
+      ],
+      "authored_tags": [
+        "grave",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 290,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Раскрыть путь домой, гибель Пауля и пустую медную шкатулку с холодной загадочностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        51,
+        54
+      ],
+      "authored_tags": [
+        "grave",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 291,
+      "tags": [
+        "relieved",
+        "reflective"
+      ],
+      "direction": "Показать восстановление связи и осторожные звонки Мёрфи близким.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        55,
+        56
+      ],
+      "authored_tags": [
+        "relieved",
+        "reflective"
+      ]
+    },
+    {
+      "id": 292,
+      "tags": [
+        "relieved",
+        "reflective"
+      ],
+      "direction": "Показать восстановление связи и осторожные звонки Мёрфи близким.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        55,
+        56
+      ],
+      "authored_tags": [
+        "relieved",
+        "reflective"
+      ]
+    },
+    {
+      "id": 293,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Чэн сообщает об изменении Рецепта, сразу задавая новую тревогу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        57,
+        57
+      ],
+      "authored_tags": [
+        "uneasy",
+        "announcing"
+      ]
+    },
+    {
+      "id": 294,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить сообщение Чэна.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        58,
+        58
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 295,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Чэн объясняет, что уравнения Клика видны, но уже запрещены.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        59,
+        61
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 296,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Чэн объясняет, что уравнения Клика видны, но уже запрещены.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        59,
+        61
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 297,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Чэн объясняет, что уравнения Клика видны, но уже запрещены.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        59,
+        61
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 298,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно связать рассказ Мёрфи с тем, что он узнал от Клика.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        62,
+        62
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 299,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 300,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 301,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 302,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 303,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 304,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 305,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 306,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 307,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 308,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 309,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мёрфи осторожно объясняет поле шкатулки и его немыслимые последствия для разума и общества.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        63,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 310,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн замечает, что Вселенная ответила на человеческое злоупотребление.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        74,
+        74
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 311,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Коротко оформить это наблюдение.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        75,
+        75
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 312,
+      "tags": [
+        "uncertain",
+        "sorrowful"
+      ],
+      "direction": "Чэн говорит о закрывшейся двери и признаётся, что не знает, окончательно ли это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        76,
+        77
+      ],
+      "authored_tags": [
+        "uncertain",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 313,
+      "tags": [
+        "uncertain",
+        "sorrowful"
+      ],
+      "direction": "Чэн говорит о закрывшейся двери и признаётся, что не знает, окончательно ли это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        76,
+        77
+      ],
+      "authored_tags": [
+        "uncertain",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 314,
+      "tags": [
+        "resigned",
+        "conversational"
+      ],
+      "direction": "Мёрфи тихо соглашается, разделяя сомнение.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        78,
+        78
+      ],
+      "authored_tags": [
+        "resigned",
+        "conversational"
+      ]
+    },
+    {
+      "id": 315,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить его согласие.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        79,
+        79
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 316,
+      "tags": [
+        "weary",
+        "conversational"
+      ],
+      "direction": "Мёрфи откладывает разговор из-за тоннеля, оставляя мысль незавершённой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        80,
+        81
+      ],
+      "authored_tags": [
+        "weary",
+        "conversational"
+      ]
+    },
+    {
+      "id": 317,
+      "tags": [
+        "weary",
+        "conversational"
+      ],
+      "direction": "Мёрфи откладывает разговор из-за тоннеля, оставляя мысль незавершённой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        80,
+        81
+      ],
+      "authored_tags": [
+        "weary",
+        "conversational"
+      ]
+    }
+  ]
+}

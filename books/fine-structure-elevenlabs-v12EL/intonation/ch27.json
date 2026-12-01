@@ -1,0 +1,5070 @@
+{
+  "chapter": 27,
+  "source_sha256": "8b551d0ad20c24bc20493e27521039a060325331f62eaec4956236abda8f93c5",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Объявить новую главу, продолжение боя и образ плащеубийцы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        249,
+        251
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Объявить новую главу, продолжение боя и образ плащеубийцы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        249,
+        251
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Объявить новую главу, продолжение боя и образ плащеубийцы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        249,
+        251
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Длинно и текуче перечислять образы сна, не закрепляя их как реальность.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        252,
+        252
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "surreal"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Замедлить далёкий голос и растянуть невозможное слово во времени.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        253,
+        254
+      ],
+      "authored_tags": [
+        "hushed",
+        "distorted"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Замедлить далёкий голос и растянуть невозможное слово во времени.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        253,
+        254
+      ],
+      "authored_tags": [
+        "hushed",
+        "distorted"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Провести пробуждение Арики сквозь сон, перенос, капюшон и сжимающиеся подземные туннели.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        255,
+        269
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Мимолётно всплывающие блины, сладости и пляж звучат как обрывок памяти.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        270,
+        270
+      ],
+      "authored_tags": [
+        "dreamlike",
+        "nostalgic"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Остановка у КПП и перенос по чёрным коридорам возвращают тяжёлую угрозу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        271,
+        272
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Остановка у КПП и перенос по чёрным коридорам возвращают тяжёлую угрозу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        271,
+        272
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "desperate"
+      ],
+      "direction": "Сьюзи растягивает имя Арики в отчаянном крике.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        273,
+        273
+      ],
+      "authored_tags": [
+        "desperate",
+        "echoing"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "hushed",
+        "shocked"
+      ],
+      "direction": "Авторски обозначить, что это Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        274,
+        274
+      ],
+      "authored_tags": [
+        "hushed",
+        "shocked"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "detached"
+      ],
+      "direction": "Коротко вернуть далёкий звуковой фон.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        275,
+        275
+      ],
+      "authored_tags": [
+        "distant",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Сознание Арики цепляется за школьный будильник, постель и бесконечное откладывание пробуждения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        276,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Сознание Арики цепляется за школьный будильник, постель и бесконечное откладывание пробуждения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        276,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Сознание Арики цепляется за школьный будильник, постель и бесконечное откладывание пробуждения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        276,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Сознание Арики цепляется за школьный будильник, постель и бесконечное откладывание пробуждения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        276,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Сознание Арики цепляется за школьный будильник, постель и бесконечное откладывание пробуждения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        276,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Сознание Арики цепляется за школьный будильник, постель и бесконечное откладывание пробуждения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        276,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "dreamlike"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "С мрачной иронией описать стоматологическое кресло и нелепое утешение профессионализмом врачей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        282,
+        283
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "С мрачной иронией описать стоматологическое кресло и нелепое утешение профессионализмом врачей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        282,
+        283
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Арика пытается убедить себя, что это всего лишь сон.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        284,
+        285
+      ],
+      "authored_tags": [
+        "horrified",
+        "disbelieving"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Арика пытается убедить себя, что это всего лишь сон.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        284,
+        285
+      ],
+      "authored_tags": [
+        "horrified",
+        "disbelieving"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "panicked",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "panicked",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "panicked",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        286,
+        289
+      ],
+      "authored_tags": [
+        "panicked",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "alarmed",
+        "conversational"
+      ],
+      "direction": "Арика впервые отчётливо зовёт Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        290,
+        290
+      ],
+      "authored_tags": [
+        "alarmed",
+        "calling"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Оформить обрыв её мысли о защите Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        291,
+        291
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "panicked",
+        "reflective"
+      ],
+      "direction": "Внутренний голос Арики проверяет признаки сна и не находит объяснения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        292,
+        294
+      ],
+      "authored_tags": [
+        "frantic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "panicked",
+        "reflective"
+      ],
+      "direction": "Внутренний голос Арики проверяет признаки сна и не находит объяснения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        292,
+        294
+      ],
+      "authored_tags": [
+        "frantic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "panicked",
+        "reflective"
+      ],
+      "direction": "Внутренний голос Арики проверяет признаки сна и не находит объяснения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        292,
+        294
+      ],
+      "authored_tags": [
+        "frantic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Описать стоматолога, сверло и невозможность сопротивляться.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        295,
+        296
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Описать стоматолога, сверло и невозможность сопротивляться.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        295,
+        296
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "urgent",
+        "conversational"
+      ],
+      "direction": "Сьюзи резко будит Арику.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        297,
+        297
+      ],
+      "authored_tags": [
+        "urgent",
+        "calling"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "gentle",
+        "conversational"
+      ],
+      "direction": "Короткое «Привет» звучит почти обыденно после кошмара.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        298,
+        298
+      ],
+      "authored_tags": [
+        "gentle",
+        "conversational"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Отметить открытие глаз.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        299,
+        299
+      ],
+      "authored_tags": [
+        "descriptive",
+        "alert"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "shocked",
+        "clinical"
+      ],
+      "direction": "Реальность оказывается грубым отражением сна: военные, фиксаторы и алмазная игла.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        300,
+        305
+      ],
+      "authored_tags": [
+        "shocked",
+        "clinical"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "shocked",
+        "clinical"
+      ],
+      "direction": "Реальность оказывается грубым отражением сна: военные, фиксаторы и алмазная игла.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        300,
+        305
+      ],
+      "authored_tags": [
+        "shocked",
+        "clinical"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "shocked",
+        "clinical"
+      ],
+      "direction": "Реальность оказывается грубым отражением сна: военные, фиксаторы и алмазная игла.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        300,
+        305
+      ],
+      "authored_tags": [
+        "shocked",
+        "clinical"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "shocked",
+        "clinical"
+      ],
+      "direction": "Реальность оказывается грубым отражением сна: военные, фиксаторы и алмазная игла.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        300,
+        305
+      ],
+      "authored_tags": [
+        "shocked",
+        "clinical"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "shocked",
+        "clinical"
+      ],
+      "direction": "Реальность оказывается грубым отражением сна: военные, фиксаторы и алмазная игла.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        300,
+        305
+      ],
+      "authored_tags": [
+        "shocked",
+        "clinical"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "shocked",
+        "clinical"
+      ],
+      "direction": "Реальность оказывается грубым отражением сна: военные, фиксаторы и алмазная игла.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        300,
+        305
+      ],
+      "authored_tags": [
+        "shocked",
+        "clinical"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать параллельную реальность: Арика снаружи, Сьюзи под угрозой похищения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "tense",
+        "split-focus"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать параллельную реальность: Арика снаружи, Сьюзи под угрозой похищения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "tense",
+        "split-focus"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать параллельную реальность: Арика снаружи, Сьюзи под угрозой похищения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "tense",
+        "split-focus"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать параллельную реальность: Арика снаружи, Сьюзи под угрозой похищения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "tense",
+        "split-focus"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать параллельную реальность: Арика снаружи, Сьюзи под угрозой похищения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "tense",
+        "split-focus"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Арика с восхищённым изумлением обнаруживает сжатие сна в минуту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        311,
+        312
+      ],
+      "authored_tags": [
+        "astonished",
+        "reflective"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "awed",
+        "reflective"
+      ],
+      "direction": "Арика с восхищённым изумлением обнаруживает сжатие сна в минуту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        311,
+        312
+      ],
+      "authored_tags": [
+        "astonished",
+        "reflective"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Она возвращает внимание к телу, мгновенно освобождает руку и разбивает шприц.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        313,
+        315
+      ],
+      "authored_tags": [
+        "resolute",
+        "urgent"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Она возвращает внимание к телу, мгновенно освобождает руку и разбивает шприц.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        313,
+        315
+      ],
+      "authored_tags": [
+        "resolute",
+        "urgent"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "resolute",
+        "urgent"
+      ],
+      "direction": "Она возвращает внимание к телу, мгновенно освобождает руку и разбивает шприц.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        313,
+        315
+      ],
+      "authored_tags": [
+        "resolute",
+        "urgent"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно раскрыть закрытые лица и искажённое шестым чувством восприятие мужчин.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        316,
+        323
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncanny"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать Моксона со Сьюзи и приближающиеся джипы, объясняя пешую группу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        324,
+        329
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать Моксона со Сьюзи и приближающиеся джипы, объясняя пешую группу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        324,
+        329
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать Моксона со Сьюзи и приближающиеся джипы, объясняя пешую группу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        324,
+        329
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать Моксона со Сьюзи и приближающиеся джипы, объясняя пешую группу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        324,
+        329
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать Моксона со Сьюзи и приближающиеся джипы, объясняя пешую группу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        324,
+        329
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать Моксона со Сьюзи и приближающиеся джипы, объясняя пешую группу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        324,
+        329
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "shocked",
+        "precise"
+      ],
+      "direction": "Пощёчина ломает ожидания Арики и приводит к выводу, что нападающие владеют Стихиями.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        330,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "analytical"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "shocked",
+        "precise"
+      ],
+      "direction": "Пощёчина ломает ожидания Арики и приводит к выводу, что нападающие владеют Стихиями.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        330,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "analytical"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "shocked",
+        "precise"
+      ],
+      "direction": "Пощёчина ломает ожидания Арики и приводит к выводу, что нападающие владеют Стихиями.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        330,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "analytical"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "shocked",
+        "precise"
+      ],
+      "direction": "Пощёчина ломает ожидания Арики и приводит к выводу, что нападающие владеют Стихиями.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        330,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "analytical"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "shocked",
+        "precise"
+      ],
+      "direction": "Пощёчина ломает ожидания Арики и приводит к выводу, что нападающие владеют Стихиями.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        330,
+        334
+      ],
+      "authored_tags": [
+        "shocked",
+        "analytical"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "grave",
+        "confident"
+      ],
+      "direction": "Коротко подтвердить страшную догадку: они и есть Стихии.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        335,
+        335
+      ],
+      "authored_tags": [
+        "grave",
+        "certain"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Резко выплюнуть ругательство перед контратакой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        336,
+        336
+      ],
+      "authored_tags": [
+        "explosive",
+        "angry"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и ясно провести серию ударов, освобождение и захват равновесия.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        337,
+        340
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и ясно провести серию ударов, освобождение и захват равновесия.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        337,
+        340
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и ясно провести серию ударов, освобождение и захват равновесия.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        337,
+        340
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и ясно провести серию ударов, освобождение и захват равновесия.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        337,
+        340
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "commanding"
+      ],
+      "direction": "Моксон кричит растянуто и искажённо, требуя убить её.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        341,
+        341
+      ],
+      "authored_tags": [
+        "commanding",
+        "distorted"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Крик издалека и имя Моксона коротко усиливают хаос.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        342,
+        343
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Крик издалека и имя Моксона коротко усиливают хаос.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        342,
+        343
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "curious",
+        "urgent"
+      ],
+      "direction": "Арика мгновенно формулирует вопрос о полёте.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        344,
+        344
+      ],
+      "authored_tags": [
+        "curious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать прыжок к крыше, предмет в руке и мгновенное распознавание взрывчатки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        345,
+        353
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "shocked",
+        "emphatic"
+      ],
+      "direction": "Внутренне вспыхивает точное слово: пластичная взрывчатка.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        354,
+        354
+      ],
+      "authored_tags": [
+        "shocked",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Развернуть воздушную атаку, липкие бомбы, кабель и детонатор с нарастающей скоростью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        355,
+        365
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "desperate",
+        "urgent"
+      ],
+      "direction": "Арика пытается избавиться от бомб, догоняет противника, но опаздывает на долю секунды.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        366,
+        369
+      ],
+      "authored_tags": [
+        "desperate",
+        "urgent"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "desperate",
+        "urgent"
+      ],
+      "direction": "Арика пытается избавиться от бомб, догоняет противника, но опаздывает на долю секунды.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        366,
+        369
+      ],
+      "authored_tags": [
+        "desperate",
+        "urgent"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "desperate",
+        "urgent"
+      ],
+      "direction": "Арика пытается избавиться от бомб, догоняет противника, но опаздывает на долю секунды.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        366,
+        369
+      ],
+      "authored_tags": [
+        "desperate",
+        "urgent"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "desperate",
+        "urgent"
+      ],
+      "direction": "Арика пытается избавиться от бомб, догоняет противника, но опаздывает на долю секунды.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        366,
+        369
+      ],
+      "authored_tags": [
+        "desperate",
+        "urgent"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Передать сознательный взрыв, вращение, кровь и потерю головы без смягчения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "horrified",
+        "violent"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Передать сознательный взрыв, вращение, кровь и потерю головы без смягчения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "horrified",
+        "violent"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Передать сознательный взрыв, вращение, кровь и потерю головы без смягчения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "horrified",
+        "violent"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Передать сознательный взрыв, вращение, кровь и потерю головы без смягчения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "horrified",
+        "violent"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Передать сознательный взрыв, вращение, кровь и потерю головы без смягчения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "horrified",
+        "violent"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "panicked",
+        "resolute"
+      ],
+      "direction": "Снайпер перехватывает Арику, но она использует сцепление, закрывает ствол рукой и ломает его преимущество.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        375,
+        390
+      ],
+      "authored_tags": [
+        "frantic",
+        "resolute"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Холодно сравнить скорость, силу, рану и отсутствие боевой подготовки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        391,
+        396
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Холодно сравнить скорость, силу, рану и отсутствие боевой подготовки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        391,
+        396
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Холодно сравнить скорость, силу, рану и отсутствие боевой подготовки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        391,
+        396
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Холодно сравнить скорость, силу, рану и отсутствие боевой подготовки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        391,
+        396
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Холодно сравнить скорость, силу, рану и отсутствие боевой подготовки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        391,
+        396
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Холодно сравнить скорость, силу, рану и отсутствие боевой подготовки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        391,
+        396
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Внутренний вывод Арики превращает ужас в ясное понимание о суперсолдатах.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        397,
+        399
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Внутренний вывод Арики превращает ужас в ясное понимание о суперсолдатах.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        397,
+        399
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Внутренний вывод Арики превращает ужас в ясное понимание о суперсолдатах.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        397,
+        399
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Коротко признать: они пытаются её убить.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        400,
+        400
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Арика контратакует, стреляет и видит, как кровь вырывается из лёгкого.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        401,
+        406
+      ],
+      "authored_tags": [
+        "violent",
+        "focused"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Арика контратакует, стреляет и видит, как кровь вырывается из лёгкого.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        401,
+        406
+      ],
+      "authored_tags": [
+        "violent",
+        "focused"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Арика контратакует, стреляет и видит, как кровь вырывается из лёгкого.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        401,
+        406
+      ],
+      "authored_tags": [
+        "violent",
+        "focused"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Арика контратакует, стреляет и видит, как кровь вырывается из лёгкого.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        401,
+        406
+      ],
+      "authored_tags": [
+        "violent",
+        "focused"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Арика контратакует, стреляет и видит, как кровь вырывается из лёгкого.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        401,
+        406
+      ],
+      "authored_tags": [
+        "violent",
+        "focused"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Арика контратакует, стреляет и видит, как кровь вырывается из лёгкого.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        401,
+        406
+      ],
+      "authored_tags": [
+        "violent",
+        "focused"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Повтор «вбок» ведёт в головокружительное описание боя над дорогой и падения снайпера.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "disoriented",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Повтор «вбок» ведёт в головокружительное описание боя над дорогой и падения снайпера.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "disoriented",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Повтор «вбок» ведёт в головокружительное описание боя над дорогой и падения снайпера.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "disoriented",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Повтор «вбок» ведёт в головокружительное описание боя над дорогой и падения снайпера.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "disoriented",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Повтор «вбок» ведёт в головокружительное описание боя над дорогой и падения снайпера.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "disoriented",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "После боя боль и усталость поданы с редким признанием собственной уязвимости.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        412,
+        415
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "После боя боль и усталость поданы с редким признанием собственной уязвимости.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        412,
+        415
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "После боя боль и усталость поданы с редким признанием собственной уязвимости.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        412,
+        415
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "После боя боль и усталость поданы с редким признанием собственной уязвимости.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        412,
+        415
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "urgent",
+        "focused"
+      ],
+      "direction": "Арика замечает Сьюзи и ускоряется к ней.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        416,
+        418
+      ],
+      "authored_tags": [
+        "urgent",
+        "focused"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "urgent",
+        "focused"
+      ],
+      "direction": "Арика замечает Сьюзи и ускоряется к ней.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        416,
+        418
+      ],
+      "authored_tags": [
+        "urgent",
+        "focused"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "urgent",
+        "focused"
+      ],
+      "direction": "Арика замечает Сьюзи и ускоряется к ней.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        416,
+        418
+      ],
+      "authored_tags": [
+        "urgent",
+        "focused"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Внезапная тень и двухтонный удар машины обрушиваются на Арику с оглушительной физической силой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        419,
+        422
+      ],
+      "authored_tags": [
+        "shocked",
+        "violent"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Внезапная тень и двухтонный удар машины обрушиваются на Арику с оглушительной физической силой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        419,
+        422
+      ],
+      "authored_tags": [
+        "shocked",
+        "violent"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Внезапная тень и двухтонный удар машины обрушиваются на Арику с оглушительной физической силой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        419,
+        422
+      ],
+      "authored_tags": [
+        "shocked",
+        "violent"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Внезапная тень и двухтонный удар машины обрушиваются на Арику с оглушительной физической силой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        419,
+        422
+      ],
+      "authored_tags": [
+        "shocked",
+        "violent"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "weary",
+        "clinical"
+      ],
+      "direction": "Она медленно считает травмы и почти позволяет себе уснуть.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "weary",
+        "clinical"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "weary",
+        "clinical"
+      ],
+      "direction": "Она медленно считает травмы и почти позволяет себе уснуть.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "weary",
+        "clinical"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "weary",
+        "clinical"
+      ],
+      "direction": "Она медленно считает травмы и почти позволяет себе уснуть.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "weary",
+        "clinical"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "weary",
+        "clinical"
+      ],
+      "direction": "Она медленно считает травмы и почти позволяет себе уснуть.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "weary",
+        "clinical"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Внутренний голос резко напоминает об уязвимости и приказывает быть готовой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        427,
+        430
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Внутренний голос резко напоминает об уязвимости и приказывает быть готовой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        427,
+        430
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Внутренний голос резко напоминает об уязвимости и приказывает быть готовой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        427,
+        430
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Внутренний голос резко напоминает об уязвимости и приказывает быть готовой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        427,
+        430
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "С трудом поднявшись, Арика находит металлический осколок и оценивает его как оружие.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        431,
+        433
+      ],
+      "authored_tags": [
+        "resolute",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "С трудом поднявшись, Арика находит металлический осколок и оценивает его как оружие.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        431,
+        433
+      ],
+      "authored_tags": [
+        "resolute",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "С трудом поднявшись, Арика находит металлический осколок и оценивает его как оружие.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        431,
+        433
+      ],
+      "authored_tags": [
+        "resolute",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "ominous",
+        "angry"
+      ],
+      "direction": "Двое противников приближаются, а их невозможные фигуры вызывают физическую тошноту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        434,
+        435
+      ],
+      "authored_tags": [
+        "ominous",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "ominous",
+        "angry"
+      ],
+      "direction": "Двое противников приближаются, а их невозможные фигуры вызывают физическую тошноту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        434,
+        435
+      ],
+      "authored_tags": [
+        "ominous",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "hushed",
+        "resolute"
+      ],
+      "direction": "Маленький внутренний голос запрещает думать о страхе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        436,
+        436
+      ],
+      "authored_tags": [
+        "hushed",
+        "resolute"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Резко и без колебаний провести две смертельные атаки самодельным клинком.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        437,
+        439
+      ],
+      "authored_tags": [
+        "violent",
+        "graphic"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Резко и без колебаний провести две смертельные атаки самодельным клинком.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        437,
+        439
+      ],
+      "authored_tags": [
+        "violent",
+        "graphic"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Резко и без колебаний провести две смертельные атаки самодельным клинком.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        437,
+        439
+      ],
+      "authored_tags": [
+        "violent",
+        "graphic"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Передать два сухих, металлических звука рассечения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        440,
+        441
+      ],
+      "authored_tags": [
+        "graphic",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Передать два сухих, металлических звука рассечения.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        440,
+        441
+      ],
+      "authored_tags": [
+        "graphic",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Арика роняет оружие и закрывает глаза, ожидая смерти жертв.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        442,
+        442
+      ],
+      "authored_tags": [
+        "grave",
+        "exhausted"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "commanding",
+        "menacing"
+      ],
+      "direction": "Моксон растянуто требует остановиться, обещая убить её.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        443,
+        443
+      ],
+      "authored_tags": [
+        "commanding",
+        "threatening"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Спокойно объяснить техническую необходимость оцифрованной речи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        1,
+        4
+      ],
+      "authored_tags": [
+        "measured",
+        "explaining"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Спокойно объяснить техническую необходимость оцифрованной речи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        1,
+        4
+      ],
+      "authored_tags": [
+        "measured",
+        "explaining"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Спокойно объяснить техническую необходимость оцифрованной речи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        1,
+        4
+      ],
+      "authored_tags": [
+        "measured",
+        "explaining"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Спокойно объяснить техническую необходимость оцифрованной речи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        1,
+        4
+      ],
+      "authored_tags": [
+        "measured",
+        "explaining"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "dry",
+        "curious"
+      ],
+      "direction": "Сухо выделить единственную записанную угрозу и короткую оценку времени.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        5,
+        6
+      ],
+      "authored_tags": [
+        "dry",
+        "curious"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "dry",
+        "curious"
+      ],
+      "direction": "Сухо выделить единственную записанную угрозу и короткую оценку времени.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        5,
+        6
+      ],
+      "authored_tags": [
+        "dry",
+        "curious"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "reflective",
+        "horrified"
+      ],
+      "direction": "Передать разрыв между увиденным и невозможностью это осознать.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        7,
+        8
+      ],
+      "authored_tags": [
+        "reflective",
+        "disturbed"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "reflective",
+        "horrified"
+      ],
+      "direction": "Передать разрыв между увиденным и невозможностью это осознать.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        7,
+        8
+      ],
+      "authored_tags": [
+        "reflective",
+        "disturbed"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Плотно и тяжело провести поток смутных образов и звуков насилия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        9,
+        9
+      ],
+      "authored_tags": [
+        "graphic",
+        "overwhelmed"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "tense",
+        "horrified"
+      ],
+      "direction": "Нарастить ужас картины и запоздалое понимание победы Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        10,
+        12
+      ],
+      "authored_tags": [
+        "tense",
+        "horrified"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "tense",
+        "horrified"
+      ],
+      "direction": "Нарастить ужас картины и запоздалое понимание победы Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        10,
+        12
+      ],
+      "authored_tags": [
+        "tense",
+        "horrified"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "tense",
+        "horrified"
+      ],
+      "direction": "Нарастить ужас картины и запоздалое понимание победы Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        10,
+        12
+      ],
+      "authored_tags": [
+        "tense",
+        "horrified"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "measured",
+        "precise"
+      ],
+      "direction": "Холодно обозначить, что Моксон ориентируется лишь по звукам.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        13,
+        14
+      ],
+      "authored_tags": [
+        "measured",
+        "analytical"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "measured",
+        "precise"
+      ],
+      "direction": "Холодно обозначить, что Моксон ориентируется лишь по звукам.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        13,
+        14
+      ],
+      "authored_tags": [
+        "measured",
+        "analytical"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Сухо разобрать провалы плана и мрачный итог последней атаки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "ominous",
+        "analytical"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Сухо разобрать провалы плана и мрачный итог последней атаки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "ominous",
+        "analytical"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Сухо разобрать провалы плана и мрачный итог последней атаки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "ominous",
+        "analytical"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "urgent",
+        "focused"
+      ],
+      "direction": "Подчеркнуть занятость Моксона запасным планом, без отвлечения на бой.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        18,
+        18
+      ],
+      "authored_tags": [
+        "urgent",
+        "focused"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Замедлить описание скрытого пистолета и уязвимости Сьюзи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        19,
+        19
+      ],
+      "authored_tags": [
+        "tense",
+        "stealthy"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "commanding",
+        "insisting"
+      ],
+      "direction": "Передать повторные громкие сообщения и нетерпеливую проверку реакции Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        20,
+        21
+      ],
+      "authored_tags": [
+        "commanding",
+        "insistent"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "commanding",
+        "insisting"
+      ],
+      "direction": "Передать повторные громкие сообщения и нетерпеливую проверку реакции Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        20,
+        21
+      ],
+      "authored_tags": [
+        "commanding",
+        "insistent"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "tense",
+        "menacing"
+      ],
+      "direction": "Нагнетать появление вооружённых людей и кровавую позицию Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        22,
+        23
+      ],
+      "authored_tags": [
+        "tense",
+        "threatening"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "tense",
+        "menacing"
+      ],
+      "direction": "Нагнетать появление вооружённых людей и кровавую позицию Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        22,
+        23
+      ],
+      "authored_tags": [
+        "tense",
+        "threatening"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "commanding",
+        "menacing"
+      ],
+      "direction": "Жёстко остановить Арику прямой угрозой жизни заложницы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        24,
+        24
+      ],
+      "authored_tags": [
+        "commanding",
+        "threatening"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "urgent",
+        "insisting"
+      ],
+      "direction": "Отметить переход Моксона к собственному крику.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        25,
+        25
+      ],
+      "authored_tags": [
+        "urgent",
+        "forceful"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Уверенно сравнить обычный пистолет с винтовкой и способности Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        26,
+        28
+      ],
+      "authored_tags": [
+        "controlled",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Уверенно сравнить обычный пистолет с винтовкой и способности Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        26,
+        28
+      ],
+      "authored_tags": [
+        "controlled",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Уверенно сравнить обычный пистолет с винтовкой и способности Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        26,
+        28
+      ],
+      "authored_tags": [
+        "controlled",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "tense",
+        "menacing"
+      ],
+      "direction": "Сделать угрозу предельно конкретной, подчеркнув палец на спуске.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "tense",
+        "threatening"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "tense",
+        "menacing"
+      ],
+      "direction": "Сделать угрозу предельно конкретной, подчеркнув палец на спуске.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "tense",
+        "threatening"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "restrained",
+        "tense"
+      ],
+      "direction": "Тихо показать попытку Сьюзи не выдать движения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        31,
+        31
+      ],
+      "authored_tags": [
+        "restrained",
+        "tense"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "commanding",
+        "resolute"
+      ],
+      "direction": "Коротко и твёрдо потребовать отпустить Сьюзи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        32,
+        32
+      ],
+      "authored_tags": [
+        "commanding",
+        "resolute"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Сохранить неподвижность Арики под давлением.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        33,
+        33
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "measured",
+        "persuasive"
+      ],
+      "direction": "Моксон изображает готовность отпустить заложницу, стараясь звучать разумно.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        34,
+        34
+      ],
+      "authored_tags": [
+        "controlled",
+        "persuasive"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить ответ Моксона.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        35,
+        35
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "measured",
+        "persuasive"
+      ],
+      "direction": "Коротко подтвердить его мнимую готовность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        36,
+        36
+      ],
+      "authored_tags": [
+        "controlled",
+        "persuasive"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "defensive",
+        "questioning"
+      ],
+      "direction": "С нажимом оправдывать насилие риторикой защиты невинных.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        37,
+        39
+      ],
+      "authored_tags": [
+        "defensive",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "defensive",
+        "questioning"
+      ],
+      "direction": "С нажимом оправдывать насилие риторикой защиты невинных.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        37,
+        39
+      ],
+      "authored_tags": [
+        "defensive",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "defensive",
+        "questioning"
+      ],
+      "direction": "С нажимом оправдывать насилие риторикой защиты невинных.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        37,
+        39
+      ],
+      "authored_tags": [
+        "defensive",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Перейти к давящему подсчёту жертв, затем язвительно задать личный вопрос.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        40,
+        43
+      ],
+      "authored_tags": [
+        "accusatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Перейти к давящему подсчёту жертв, затем язвительно задать личный вопрос.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        40,
+        43
+      ],
+      "authored_tags": [
+        "accusatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Перейти к давящему подсчёту жертв, затем язвительно задать личный вопрос.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        40,
+        43
+      ],
+      "authored_tags": [
+        "accusatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Перейти к давящему подсчёту жертв, затем язвительно задать личный вопрос.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        40,
+        43
+      ],
+      "authored_tags": [
+        "accusatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Резко и без колебаний обвинить их в попытке убийства.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        44,
+        45
+      ],
+      "authored_tags": [
+        "angry",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Резко и без колебаний обвинить их в попытке убийства.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        44,
+        45
+      ],
+      "authored_tags": [
+        "angry",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "defensive",
+        "urgent"
+      ],
+      "direction": "Отбить обвинение встречным оправданием.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        46,
+        46
+      ],
+      "authored_tags": [
+        "defensive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "urgent",
+        "insisting"
+      ],
+      "direction": "Коротко отметить крик Моксона.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        47,
+        47
+      ],
+      "authored_tags": [
+        "urgent",
+        "forceful"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "persuasive",
+        "ominous"
+      ],
+      "direction": "Моксон рационализирует контроль и предупреждает о катастрофе утечки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        48,
+        50
+      ],
+      "authored_tags": [
+        "persuasive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "persuasive",
+        "ominous"
+      ],
+      "direction": "Моксон рационализирует контроль и предупреждает о катастрофе утечки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        48,
+        50
+      ],
+      "authored_tags": [
+        "persuasive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "persuasive",
+        "ominous"
+      ],
+      "direction": "Моксон рационализирует контроль и предупреждает о катастрофе утечки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        48,
+        50
+      ],
+      "authored_tags": [
+        "persuasive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "hesitant",
+        "precise"
+      ],
+      "direction": "Осторожно оставить за собой право изучать Арику.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        51,
+        51
+      ],
+      "authored_tags": [
+        "hesitant",
+        "calculating"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "incredulous",
+        "angry"
+      ],
+      "direction": "Выплеснуть недоверие одним резким обвинением.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        52,
+        52
+      ],
+      "authored_tags": [
+        "incredulous",
+        "angry"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить, что Моксон не отступает от речи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        53,
+        53
+      ],
+      "authored_tags": [
+        "measured",
+        "observational"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "ominous",
+        "questioning"
+      ],
+      "direction": "Развернуть вопрос о бесконечной эскалации в мрачное предупреждение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "ominous",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "ominous",
+        "questioning"
+      ],
+      "direction": "Развернуть вопрос о бесконечной эскалации в мрачное предупреждение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "ominous",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Лестно обратиться к желанию Арики помогать, обещая обучение и спасение жизней.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        56,
+        60
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Лестно обратиться к желанию Арики помогать, обещая обучение и спасение жизней.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        56,
+        60
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Лестно обратиться к желанию Арики помогать, обещая обучение и спасение жизней.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        56,
+        60
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Лестно обратиться к желанию Арики помогать, обещая обучение и спасение жизней.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        56,
+        60
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Лестно обратиться к желанию Арики помогать, обещая обучение и спасение жизней.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        56,
+        60
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "commanding",
+        "precise"
+      ],
+      "direction": "Коротко связать переговоры с конкретным условием.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        61,
+        61
+      ],
+      "authored_tags": [
+        "commanding",
+        "pragmatic"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "hesitant",
+        "restrained"
+      ],
+      "direction": "Сдержанно признать невозможность выполнить просьбу.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        62,
+        62
+      ],
+      "authored_tags": [
+        "hesitant",
+        "restrained"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить ответ Моксона.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        63,
+        63
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Спокойно, но неумолимо закрепить Арику на месте и обещать разбор ситуации.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        64,
+        66
+      ],
+      "authored_tags": [
+        "firm",
+        "controlling"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Спокойно, но неумолимо закрепить Арику на месте и обещать разбор ситуации.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        64,
+        66
+      ],
+      "authored_tags": [
+        "firm",
+        "controlling"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Спокойно, но неумолимо закрепить Арику на месте и обещать разбор ситуации.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        64,
+        66
+      ],
+      "authored_tags": [
+        "firm",
+        "controlling"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Замедлить внутреннее наблюдение Арики за Моксоном.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        67,
+        68
+      ],
+      "authored_tags": [
+        "reflective",
+        "observant"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Замедлить внутреннее наблюдение Арики за Моксоном.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        67,
+        68
+      ],
+      "authored_tags": [
+        "reflective",
+        "observant"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Вспомнить прежнее доброжелательное впечатление о базе с оттенком сомнения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        69,
+        72
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Вспомнить прежнее доброжелательное впечатление о базе с оттенком сомнения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        69,
+        72
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Вспомнить прежнее доброжелательное впечатление о базе с оттенком сомнения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        69,
+        72
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Вспомнить прежнее доброжелательное впечатление о базе с оттенком сомнения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        69,
+        72
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Резко раскрыть, что за добротой скрывался страх перед Арикой и Джейсоном.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        73,
+        74
+      ],
+      "authored_tags": [
+        "ominous",
+        "realizing"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Резко раскрыть, что за добротой скрывался страх перед Арикой и Джейсоном.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        73,
+        74
+      ],
+      "authored_tags": [
+        "ominous",
+        "realizing"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Собранно вывести её гипотезу о Стихиях и будущей армии суперсолдат.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Собранно вывести её гипотезу о Стихиях и будущей армии суперсолдат.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Собранно вывести её гипотезу о Стихиях и будущей армии суперсолдат.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Собранно вывести её гипотезу о Стихиях и будущей армии суперсолдат.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Собранно вывести её гипотезу о Стихиях и будущей армии суперсолдат.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        75,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 275,
+      "tags": [
+        "horrified",
+        "warm"
+      ],
+      "direction": "С вниманием показать измученную, связанную Сьюзи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        80,
+        80
+      ],
+      "authored_tags": [
+        "disturbed",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 276,
+      "tags": [
+        "concerned",
+        "frustrated"
+      ],
+      "direction": "Передать тщетный поиск надёжного способа спасения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        81,
+        82
+      ],
+      "authored_tags": [
+        "concerned",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 277,
+      "tags": [
+        "concerned",
+        "frustrated"
+      ],
+      "direction": "Передать тщетный поиск надёжного способа спасения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        81,
+        82
+      ],
+      "authored_tags": [
+        "concerned",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 278,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Холодно просчитать скорость, реакцию Моксона и его затягивание времени.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        83,
+        85
+      ],
+      "authored_tags": [
+        "calculating",
+        "tense"
+      ]
+    },
+    {
+      "id": 279,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Холодно просчитать скорость, реакцию Моксона и его затягивание времени.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        83,
+        85
+      ],
+      "authored_tags": [
+        "calculating",
+        "tense"
+      ]
+    },
+    {
+      "id": 280,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Холодно просчитать скорость, реакцию Моксона и его затягивание времени.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        83,
+        85
+      ],
+      "authored_tags": [
+        "calculating",
+        "tense"
+      ]
+    },
+    {
+      "id": 281,
+      "tags": [
+        "frustrated",
+        "concerned"
+      ],
+      "direction": "Признать риск метательного удара из-за неточности и заложницы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        86,
+        87
+      ],
+      "authored_tags": [
+        "frustrated",
+        "cautious"
+      ]
+    },
+    {
+      "id": 282,
+      "tags": [
+        "frustrated",
+        "concerned"
+      ],
+      "direction": "Признать риск метательного удара из-за неточности и заложницы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        86,
+        87
+      ],
+      "authored_tags": [
+        "frustrated",
+        "cautious"
+      ]
+    },
+    {
+      "id": 283,
+      "tags": [
+        "reflective",
+        "anticipatory"
+      ],
+      "direction": "Повторить мысль о выигрыше времени как внутренний план.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        88,
+        88
+      ],
+      "authored_tags": [
+        "reflective",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 284,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Удержать страх Моксона и его болтовню до неизбежного удара.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        89,
+        90
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 285,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Удержать страх Моксона и его болтовню до неизбежного удара.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        89,
+        90
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 286,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Деловито описать ракету, затем подчеркнуть разрушительную мощность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        91,
+        92
+      ],
+      "authored_tags": [
+        "explaining",
+        "ominous"
+      ]
+    },
+    {
+      "id": 287,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Деловито описать ракету, затем подчеркнуть разрушительную мощность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        91,
+        92
+      ],
+      "authored_tags": [
+        "explaining",
+        "ominous"
+      ]
+    },
+    {
+      "id": 288,
+      "tags": [
+        "shocked",
+        "sorrowful"
+      ],
+      "direction": "Резко передать ударную волну, падение и физическое оглушение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        93,
+        96
+      ],
+      "authored_tags": [
+        "shocked",
+        "painful"
+      ]
+    },
+    {
+      "id": 289,
+      "tags": [
+        "shocked",
+        "sorrowful"
+      ],
+      "direction": "Резко передать ударную волну, падение и физическое оглушение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        93,
+        96
+      ],
+      "authored_tags": [
+        "shocked",
+        "painful"
+      ]
+    },
+    {
+      "id": 290,
+      "tags": [
+        "shocked",
+        "sorrowful"
+      ],
+      "direction": "Резко передать ударную волну, падение и физическое оглушение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        93,
+        96
+      ],
+      "authored_tags": [
+        "shocked",
+        "painful"
+      ]
+    },
+    {
+      "id": 291,
+      "tags": [
+        "shocked",
+        "sorrowful"
+      ],
+      "direction": "Резко передать ударную волну, падение и физическое оглушение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        93,
+        96
+      ],
+      "authored_tags": [
+        "shocked",
+        "painful"
+      ]
+    },
+    {
+      "id": 292,
+      "tags": [
+        "tense",
+        "desperate"
+      ],
+      "direction": "После взрыва медленно проявить Арику над Моксоном и его отчаянный пистолет.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        97,
+        99
+      ],
+      "authored_tags": [
+        "tense",
+        "desperate"
+      ]
+    },
+    {
+      "id": 293,
+      "tags": [
+        "tense",
+        "desperate"
+      ],
+      "direction": "После взрыва медленно проявить Арику над Моксоном и его отчаянный пистолет.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        97,
+        99
+      ],
+      "authored_tags": [
+        "tense",
+        "desperate"
+      ]
+    },
+    {
+      "id": 294,
+      "tags": [
+        "tense",
+        "desperate"
+      ],
+      "direction": "После взрыва медленно проявить Арику над Моксоном и его отчаянный пистолет.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        97,
+        99
+      ],
+      "authored_tags": [
+        "tense",
+        "desperate"
+      ]
+    },
+    {
+      "id": 295,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Спокойно противопоставить её невредимость его бессильной демонстрации неповиновения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        100,
+        102
+      ],
+      "authored_tags": [
+        "defiant",
+        "dry"
+      ]
+    },
+    {
+      "id": 296,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Спокойно противопоставить её невредимость его бессильной демонстрации неповиновения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        100,
+        102
+      ],
+      "authored_tags": [
+        "defiant",
+        "dry"
+      ]
+    },
+    {
+      "id": 297,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Спокойно противопоставить её невредимость его бессильной демонстрации неповиновения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        100,
+        102
+      ],
+      "authored_tags": [
+        "defiant",
+        "dry"
+      ]
+    },
+    {
+      "id": 298,
+      "tags": [
+        "urgent",
+        "shocked"
+      ],
+      "direction": "Показать бесполезный ультиматум и глухоту Моксона после взрыва.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        103,
+        106
+      ],
+      "authored_tags": [
+        "urgent",
+        "stunned"
+      ]
+    },
+    {
+      "id": 299,
+      "tags": [
+        "urgent",
+        "shocked"
+      ],
+      "direction": "Показать бесполезный ультиматум и глухоту Моксона после взрыва.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        103,
+        106
+      ],
+      "authored_tags": [
+        "urgent",
+        "stunned"
+      ]
+    },
+    {
+      "id": 300,
+      "tags": [
+        "urgent",
+        "shocked"
+      ],
+      "direction": "Показать бесполезный ультиматум и глухоту Моксона после взрыва.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        103,
+        106
+      ],
+      "authored_tags": [
+        "urgent",
+        "stunned"
+      ]
+    },
+    {
+      "id": 301,
+      "tags": [
+        "urgent",
+        "shocked"
+      ],
+      "direction": "Показать бесполезный ультиматум и глухоту Моксона после взрыва.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        103,
+        106
+      ],
+      "authored_tags": [
+        "urgent",
+        "stunned"
+      ]
+    },
+    {
+      "id": 302,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Ослабить темп вместе с уходящим адреналином и болью в плече.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        107,
+        109
+      ],
+      "authored_tags": [
+        "weary",
+        "painful"
+      ]
+    },
+    {
+      "id": 303,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Ослабить темп вместе с уходящим адреналином и болью в плече.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        107,
+        109
+      ],
+      "authored_tags": [
+        "weary",
+        "painful"
+      ]
+    },
+    {
+      "id": 304,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Ослабить темп вместе с уходящим адреналином и болью в плече.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        107,
+        109
+      ],
+      "authored_tags": [
+        "weary",
+        "painful"
+      ]
+    },
+    {
+      "id": 305,
+      "tags": [
+        "sorrowful",
+        "anxious"
+      ],
+      "direction": "Дать сдержанному до этого напряжению наконец перейти в плач.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        110,
+        110
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "overwhelmed"
+      ]
+    }
+  ]
+}

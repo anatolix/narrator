@@ -1,0 +1,2855 @@
+{
+  "chapter": 10,
+  "source_sha256": "f43f92ce3ecc6052c112039b0728d2f508bc89563b9a385f4772f83e8c8a7b9e",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "dry"
+      ],
+      "direction": "Объявить главу и бумажное название с сухой научной иронией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        242,
+        243
+      ],
+      "authored_tags": [
+        "formal",
+        "dry"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "dry"
+      ],
+      "direction": "Объявить главу и бумажное название с сухой научной иронией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        242,
+        243
+      ],
+      "authored_tags": [
+        "formal",
+        "dry"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Легко и доброжелательно представить Муоку, его баскетбольную гордость и смену приоритетов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        244,
+        250
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "reflective",
+        "serious"
+      ],
+      "direction": "Ровно раскрыть личную мотивацию Муоки: дружба с Анной и научную обязанность понять случившееся.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        251,
+        259
+      ],
+      "authored_tags": [
+        "reflective",
+        "serious"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "dry",
+        "sorrowful"
+      ],
+      "direction": "Сочетать ироничный портрет Шапур с тяжёлым, медленным описанием разрушения памяти Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        260,
+        269
+      ],
+      "authored_tags": [
+        "dry",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "weary",
+        "resolute"
+      ],
+      "direction": "Показать годы ожидания и самоубеждение Шапур без лишнего драматизма.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        270,
+        272
+      ],
+      "authored_tags": [
+        "weary",
+        "resolute"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "weary",
+        "resolute"
+      ],
+      "direction": "Показать годы ожидания и самоубеждение Шапур без лишнего драматизма.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        270,
+        272
+      ],
+      "authored_tags": [
+        "weary",
+        "resolute"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "weary",
+        "resolute"
+      ],
+      "direction": "Показать годы ожидания и самоубеждение Шапур без лишнего драматизма.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        270,
+        272
+      ],
+      "authored_tags": [
+        "weary",
+        "resolute"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "matter-of-fact",
+        "frustrated"
+      ],
+      "direction": "Обрисовать Хэддона как практичного детектива, всё более раздражённого невозможностью дела.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        273,
+        279
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Медленно показать выжатого Эшмора, входящего с непосильными пачками бумаги.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        280,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Медленно показать выжатого Эшмора, входящего с непосильными пачками бумаги.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        280,
+        281
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Эшмор с усталой, но захваченной научной энергией вводит сверхнауку и свою гипотезу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        282,
+        285
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Эшмор с усталой, но захваченной научной энергией вводит сверхнауку и свою гипотезу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        282,
+        285
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Эшмор с усталой, но захваченной научной энергией вводит сверхнауку и свою гипотезу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        282,
+        285
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "excited",
+        "explaining"
+      ],
+      "direction": "Эшмор с усталой, но захваченной научной энергией вводит сверхнауку и свою гипотезу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        282,
+        285
+      ],
+      "authored_tags": [
+        "excited",
+        "explaining"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Сухо и масштабно подчеркнуть исписанную уравнениями титульную страницу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        286,
+        286
+      ],
+      "authored_tags": [
+        "descriptive",
+        "dry"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Эшмор уверенно формулирует, что статья задаёт основу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        287,
+        287
+      ],
+      "authored_tags": [
+        "explaining",
+        "confident"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Шапур коротко и недоверчиво повторяет новое слово.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        288,
+        288
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Показать, как вопрос превращается в лихорадочную доску схем, с лёгкой авторской иронией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        289,
+        290
+      ],
+      "authored_tags": [
+        "descriptive",
+        "dry"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Показать, как вопрос превращается в лихорадочную доску схем, с лёгкой авторской иронией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        289,
+        290
+      ],
+      "authored_tags": [
+        "descriptive",
+        "dry"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "precise",
+        "explaining"
+      ],
+      "direction": "Эшмор последовательно и увлечённо объясняет замедление времени, релятивистское тело и отсутствие потребностей.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        291,
+        298
+      ],
+      "authored_tags": [
+        "technical",
+        "explaining"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Эшмор переходит к наглядной лекции о траектории, цилиндре, свёрнутых измерениях и бумажной Вселенной.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        299,
+        308
+      ],
+      "authored_tags": [
+        "lecturing",
+        "explaining"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Он связывает модель с Анной и осторожно обозначает проверяемость теории, сохраняя научное восхищение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        309,
+        316
+      ],
+      "authored_tags": [
+        "awed",
+        "technical"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Эшмор впервые неуверенно спрашивает, понятна ли его модель.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        317,
+        317
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "concerned",
+        "conversational"
+      ],
+      "direction": "Шапур осторожно подтверждает, что следит за объяснением.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        318,
+        318
+      ],
+      "authored_tags": [
+        "cautious",
+        "agreeing"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно отметить её согласие.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        319,
+        319
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Хэддон коротко проверяет, действительно ли это звучит убедительно.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        320,
+        320
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно отметить его реплику.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        321,
+        321
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "skeptical",
+        "resolute"
+      ],
+      "direction": "Муока твёрдо отказывает, возвращая разговор к реальности.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        322,
+        322
+      ],
+      "authored_tags": [
+        "skeptical",
+        "firm"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить его возражение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        323,
+        323
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "angry",
+        "emphatic"
+      ],
+      "direction": "Эшмор резко отвергает предложенную логику.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        324,
+        324
+      ],
+      "authored_tags": [
+        "angry",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко отметить его крик.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        325,
+        325
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Повествование передаёт вспышку Эшмора и разрывание схем с резким физическим темпом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        326,
+        327
+      ],
+      "authored_tags": [
+        "angry",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Повествование передаёт вспышку Эшмора и разрывание схем с резким физическим темпом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        326,
+        327
+      ],
+      "authored_tags": [
+        "angry",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "frustrated",
+        "precise"
+      ],
+      "direction": "Эшмор лихорадочно и точно разбирает противоречия, доводя объяснение до вывода о бессмертии Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        328,
+        349
+      ],
+      "authored_tags": [
+        "frustrated",
+        "technical"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "serious",
+        "concerned"
+      ],
+      "direction": "Муока твёрдо возвращает обсуждение к военным и оборонным последствиям.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        350,
+        350
+      ],
+      "authored_tags": [
+        "serious",
+        "warning"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить его переход к аргументу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        351,
+        351
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Муока ускоряет разговор: телепортация, секретность и деньги превращают научный вопрос в опасную гонку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        352,
+        361
+      ],
+      "authored_tags": [
+        "urgent",
+        "strategic"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "concerned",
+        "grave"
+      ],
+      "direction": "Эшмор формулирует, что за очевидным объяснением скрывается ещё нечто.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        362,
+        362
+      ],
+      "authored_tags": [
+        "cautious",
+        "grave"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Хэддон с сухой иронией спрашивает, значит ли это отсутствие вечной жизни.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        363,
+        363
+      ],
+      "authored_tags": [
+        "skeptical",
+        "dry"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить его реплику.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        364,
+        364
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Эшмор осторожно отказывается от слишком широкого вывода.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        365,
+        365
+      ],
+      "authored_tags": [
+        "corrective",
+        "measured"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить возражение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        366,
+        366
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Эшмор защищает идею бессмертия, но настойчиво требует медленных шагов и отказа от допущений.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        367,
+        371
+      ],
+      "authored_tags": [
+        "resolute",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Эшмор защищает идею бессмертия, но настойчиво требует медленных шагов и отказа от допущений.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        367,
+        371
+      ],
+      "authored_tags": [
+        "resolute",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Эшмор защищает идею бессмертия, но настойчиво требует медленных шагов и отказа от допущений.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        367,
+        371
+      ],
+      "authored_tags": [
+        "resolute",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Эшмор защищает идею бессмертия, но настойчиво требует медленных шагов и отказа от допущений.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        367,
+        371
+      ],
+      "authored_tags": [
+        "resolute",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Эшмор защищает идею бессмертия, но настойчиво требует медленных шагов и отказа от допущений.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        367,
+        371
+      ],
+      "authored_tags": [
+        "resolute",
+        "cautionary"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "dry",
+        "questioning"
+      ],
+      "direction": "Шапур риторически и с мрачной иронией спрашивает о способе убить бессмертного.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        372,
+        372
+      ],
+      "authored_tags": [
+        "dry",
+        "questioning"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "matter-of-fact",
+        "dry"
+      ],
+      "direction": "Ровно отметить риторический вопрос и жест Эшмора, как на лекции.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        373,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "wry"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "matter-of-fact",
+        "dry"
+      ],
+      "direction": "Ровно отметить риторический вопрос и жест Эшмора, как на лекции.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        373,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "wry"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Эшмор без иллюзий формулирует нейтрализацию как холодное практическое решение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        375,
+        377
+      ],
+      "authored_tags": [
+        "grim",
+        "explaining"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Эшмор без иллюзий формулирует нейтрализацию как холодное практическое решение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        375,
+        377
+      ],
+      "authored_tags": [
+        "grim",
+        "explaining"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Эшмор без иллюзий формулирует нейтрализацию как холодное практическое решение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        375,
+        377
+      ],
+      "authored_tags": [
+        "grim",
+        "explaining"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "questioning",
+        "concerned"
+      ],
+      "direction": "Шапур спрашивает, понимала ли Анна собственную бессмертность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        378,
+        378
+      ],
+      "authored_tags": [
+        "questioning",
+        "concerned"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "insisting",
+        "explaining"
+      ],
+      "direction": "Хэддон уверенно приводит свидетельства обычной жизни Анны до эксперимента.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        379,
+        379
+      ],
+      "authored_tags": [
+        "insistent",
+        "explaining"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить его атрибуцию.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        380,
+        380
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "skeptical",
+        "measured"
+      ],
+      "direction": "Муока мягко, но существенно ограничивает силу этого доказательства.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        381,
+        381
+      ],
+      "authored_tags": [
+        "skeptical",
+        "measured"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить его замечание.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        382,
+        382
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Шапур коротко сообщает, что память не даст ответа.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        383,
+        383
+      ],
+      "authored_tags": [
+        "grave",
+        "final"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить её ответ.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        384,
+        384
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Шапур холодно и без надежды объясняет полное воссоздание личности и невозможность допроса.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        385,
+        387
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Шапур холодно и без надежды объясняет полное воссоздание личности и невозможность допроса.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        385,
+        387
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Шапур холодно и без надежды объясняет полное воссоздание личности и невозможность допроса.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        385,
+        387
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "insisting"
+      ],
+      "direction": "Эшмор цепляется за вывод, что кто-то всё же знал.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        388,
+        388
+      ],
+      "authored_tags": [
+        "realizing",
+        "insistent"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить его замечание.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        389,
+        389
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "skeptical",
+        "emphatic"
+      ],
+      "direction": "Эшмор с нарастающей уверенностью описывает невидимого специалиста и обрывается на догадке.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        390,
+        393
+      ],
+      "authored_tags": [
+        "suspicious",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "skeptical",
+        "emphatic"
+      ],
+      "direction": "Эшмор с нарастающей уверенностью описывает невидимого специалиста и обрывается на догадке.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        390,
+        393
+      ],
+      "authored_tags": [
+        "suspicious",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "skeptical",
+        "emphatic"
+      ],
+      "direction": "Эшмор с нарастающей уверенностью описывает невидимого специалиста и обрывается на догадке.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        390,
+        393
+      ],
+      "authored_tags": [
+        "suspicious",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "skeptical",
+        "emphatic"
+      ],
+      "direction": "Эшмор с нарастающей уверенностью описывает невидимого специалиста и обрывается на догадке.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        390,
+        393
+      ],
+      "authored_tags": [
+        "suspicious",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Замедлить обмен взглядом как безмолвное обвинение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        394,
+        394
+      ],
+      "authored_tags": [
+        "tense",
+        "meaningful"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "hesitant",
+        "grave"
+      ],
+      "direction": "Эшмор осторожно заканчивает мысль, не произнося прямого обвинения.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        395,
+        395
+      ],
+      "authored_tags": [
+        "hesitant",
+        "grave"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "ironic",
+        "skeptical"
+      ],
+      "direction": "Муока сухо вводит возможность божественного вмешательства.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        396,
+        396
+      ],
+      "authored_tags": [
+        "ironic",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Хэддон резко спрашивает, о чём вообще речь.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        397,
+        397
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно отметить его вопрос.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        398,
+        398
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "skeptical",
+        "ironic"
+      ],
+      "direction": "Хэддон уточняет идею о богохульстве с недоверием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        399,
+        399
+      ],
+      "authored_tags": [
+        "skeptical",
+        "ironic"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "Муока отвечает короткой иронией о молнии.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        400,
+        400
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить ироническое замечание.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        401,
+        401
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Эшмор возмущённо проверяет абсурдный религиозный вывод.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        402,
+        402
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить его вопрос.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        403,
+        403
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "angry",
+        "resolute"
+      ],
+      "direction": "Эшмор резко отказывается принимать такую трактовку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        404,
+        405
+      ],
+      "authored_tags": [
+        "angry",
+        "resolute"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "angry",
+        "resolute"
+      ],
+      "direction": "Эшмор резко отказывается принимать такую трактовку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        404,
+        405
+      ],
+      "authored_tags": [
+        "angry",
+        "resolute"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "questioning",
+        "precise"
+      ],
+      "direction": "Хэддон цепляется за оговорку и требует точного смысла.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        406,
+        406
+      ],
+      "authored_tags": [
+        "questioning",
+        "precise"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить его уточнение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        407,
+        407
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Хэддон прямо проверяет гипотезу о промышленном шпионаже.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        408,
+        408
+      ],
+      "authored_tags": [
+        "suspicious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "hesitant",
+        "measured"
+      ],
+      "direction": "Повествование удерживает разрешающий взгляд Эшмора и неопределённое пожатие плеч Муоки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        409,
+        410
+      ],
+      "authored_tags": [
+        "hesitant",
+        "measured"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "hesitant",
+        "measured"
+      ],
+      "direction": "Повествование удерживает разрешающий взгляд Эшмора и неопределённое пожатие плеч Муоки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        409,
+        410
+      ],
+      "authored_tags": [
+        "hesitant",
+        "measured"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "explaining",
+        "uncertain"
+      ],
+      "direction": "Эшмор мягко ограничивает версию: это не совсем промышленный шпионаж.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        411,
+        411
+      ],
+      "authored_tags": [
+        "corrective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить его ответ.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        412,
+        412
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    }
+  ]
+}

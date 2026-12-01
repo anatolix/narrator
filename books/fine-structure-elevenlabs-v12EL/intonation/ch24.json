@@ -1,0 +1,4556 @@
+{
+  "chapter": 24,
+  "source_sha256": "8ff85180ced92134a54e15b86bec808d4163bdb70f82fb1dfbe1f627aa5fa60e",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Отдельно и неторопливо обозначить главу, название и сумеречную, пограничную атмосферу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        7,
+        9
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Отдельно и неторопливо обозначить главу, название и сумеречную, пограничную атмосферу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        7,
+        9
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Отдельно и неторопливо обозначить главу, название и сумеречную, пограничную атмосферу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        7,
+        9
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Устало провести картину двух фигур, пробирающихся сквозь туман.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        10,
+        10
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "weary",
+        "frustrated"
+      ],
+      "direction": "Рула жалуется по-дружески, но всё сильнее мёрзнет и почти драматизирует своё состояние.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "weary",
+        "complaining"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "weary",
+        "frustrated"
+      ],
+      "direction": "Рула жалуется по-дружески, но всё сильнее мёрзнет и почти драматизирует своё состояние.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "weary",
+        "complaining"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "weary",
+        "frustrated"
+      ],
+      "direction": "Рула жалуется по-дружески, но всё сильнее мёрзнет и почти драматизирует своё состояние.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "weary",
+        "complaining"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "weary",
+        "frustrated"
+      ],
+      "direction": "Рула жалуется по-дружески, но всё сильнее мёрзнет и почти драматизирует своё состояние.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "weary",
+        "complaining"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "С лёгкой авторской усмешкой представить Рулу и её неприязнь к любой погоде.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        15,
+        18
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "С лёгкой авторской усмешкой представить Рулу и её неприязнь к любой погоде.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        15,
+        18
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "С лёгкой авторской усмешкой представить Рулу и её неприязнь к любой погоде.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        15,
+        18
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "С лёгкой авторской усмешкой представить Рулу и её неприязнь к любой погоде.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        15,
+        18
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "restrained",
+        "dry"
+      ],
+      "direction": "Сдержанно подчеркнуть, что Александр благоразумно не спорит.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        19,
+        19
+      ],
+      "authored_tags": [
+        "restrained",
+        "dry"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "reassuring",
+        "matter-of-fact"
+      ],
+      "direction": "Александр спокойно подбадривает и даёт практический ориентир — пещера близко.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        20,
+        22
+      ],
+      "authored_tags": [
+        "reassuring",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "reassuring",
+        "matter-of-fact"
+      ],
+      "direction": "Александр спокойно подбадривает и даёт практический ориентир — пещера близко.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        20,
+        22
+      ],
+      "authored_tags": [
+        "reassuring",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "reassuring",
+        "matter-of-fact"
+      ],
+      "direction": "Александр спокойно подбадривает и даёт практический ориентир — пещера близко.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        20,
+        22
+      ],
+      "authored_tags": [
+        "reassuring",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "excited",
+        "frustrated"
+      ],
+      "direction": "Рула оживляется от находки, но тут же с преувеличенной злостью вспоминает холод и грозит Алексу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        23,
+        30
+      ],
+      "authored_tags": [
+        "excited",
+        "complaining"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Александр уверенно рисует ближайший уютный план, стараясь вселить спокойствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        31,
+        37
+      ],
+      "authored_tags": [
+        "reassuring",
+        "warm"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "frustrated",
+        "weary"
+      ],
+      "direction": "Рула ворчит на туман и жалкую растительность, почти теряя надежду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        38,
+        42
+      ],
+      "authored_tags": [
+        "irritated",
+        "weary"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "frustrated",
+        "weary"
+      ],
+      "direction": "Рула ворчит на туман и жалкую растительность, почти теряя надежду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        38,
+        42
+      ],
+      "authored_tags": [
+        "irritated",
+        "weary"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "frustrated",
+        "weary"
+      ],
+      "direction": "Рула ворчит на туман и жалкую растительность, почти теряя надежду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        38,
+        42
+      ],
+      "authored_tags": [
+        "irritated",
+        "weary"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "frustrated",
+        "weary"
+      ],
+      "direction": "Рула ворчит на туман и жалкую растительность, почти теряя надежду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        38,
+        42
+      ],
+      "authored_tags": [
+        "irritated",
+        "weary"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "frustrated",
+        "weary"
+      ],
+      "direction": "Рула ворчит на туман и жалкую растительность, почти теряя надежду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        38,
+        42
+      ],
+      "authored_tags": [
+        "irritated",
+        "weary"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Коротко обозначить двадцать минут пути и приглушённую тишину.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        43,
+        43
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "matter-of-fact",
+        "conversational"
+      ],
+      "direction": "Александр с облегчением находит пещеру и объясняет маршрут, вспоминая прежний спуск.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        44,
+        47
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "conversational"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "matter-of-fact",
+        "conversational"
+      ],
+      "direction": "Александр с облегчением находит пещеру и объясняет маршрут, вспоминая прежний спуск.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        44,
+        47
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "conversational"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "matter-of-fact",
+        "conversational"
+      ],
+      "direction": "Александр с облегчением находит пещеру и объясняет маршрут, вспоминая прежний спуск.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        44,
+        47
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "conversational"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "matter-of-fact",
+        "conversational"
+      ],
+      "direction": "Александр с облегчением находит пещеру и объясняет маршрут, вспоминая прежний спуск.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        44,
+        47
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "conversational"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "skeptical",
+        "playful"
+      ],
+      "direction": "Рула с укором предъявляет найденный мусор.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        48,
+        48
+      ],
+      "authored_tags": [
+        "skeptical",
+        "teasing"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Нейтрально отметить, что они наконец достигают цели.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        49,
+        49
+      ],
+      "authored_tags": [
+        "dry",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "relieved",
+        "dry"
+      ],
+      "direction": "С неохотным облегчением признать, что убогая пещера всё же спасает от стихии.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        50,
+        50
+      ],
+      "authored_tags": [
+        "relieved",
+        "wry"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "hushed",
+        "skeptical"
+      ],
+      "direction": "Рула коротко показывает найденную обёртку, ожидая реакции.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        51,
+        51
+      ],
+      "authored_tags": [
+        "hushed",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "hesitant",
+        "regretful"
+      ],
+      "direction": "Алекс начинает оправдываться, неохотно признавая улику.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        52,
+        52
+      ],
+      "authored_tags": [
+        "hesitant",
+        "guilty"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Авторски подчеркнуть его виноватый жест и попытку спрятать мусор.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        53,
+        53
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Разбудить коротко и настойчиво, не повышая голоса.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        54,
+        54
+      ],
+      "authored_tags": [
+        "urgent",
+        "hushed"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "playful",
+        "weary"
+      ],
+      "direction": "Передать сонное барахтанье Александра, нарастающую темноту и его раздражённое пробуждение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        55,
+        59
+      ],
+      "authored_tags": [
+        "comic",
+        "weary"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "playful",
+        "weary"
+      ],
+      "direction": "Передать сонное барахтанье Александра, нарастающую темноту и его раздражённое пробуждение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        55,
+        59
+      ],
+      "authored_tags": [
+        "comic",
+        "weary"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "playful",
+        "weary"
+      ],
+      "direction": "Передать сонное барахтанье Александра, нарастающую темноту и его раздражённое пробуждение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        55,
+        59
+      ],
+      "authored_tags": [
+        "comic",
+        "weary"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "playful",
+        "weary"
+      ],
+      "direction": "Передать сонное барахтанье Александра, нарастающую темноту и его раздражённое пробуждение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        55,
+        59
+      ],
+      "authored_tags": [
+        "comic",
+        "weary"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "playful",
+        "weary"
+      ],
+      "direction": "Передать сонное барахтанье Александра, нарастающую темноту и его раздражённое пробуждение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        55,
+        59
+      ],
+      "authored_tags": [
+        "comic",
+        "weary"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "excited",
+        "hushed"
+      ],
+      "direction": "Рула торопливо сообщает о находке, будто боится спугнуть открытие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        60,
+        60
+      ],
+      "authored_tags": [
+        "excited",
+        "hushed"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно обозначить, что Рула поясняет увиденное.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        61,
+        61
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "curious",
+        "insisting"
+      ],
+      "direction": "Рула зовёт Александра посмотреть внутрь и добивается его внимания.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        62,
+        63
+      ],
+      "authored_tags": [
+        "curious",
+        "insistent"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "curious",
+        "insisting"
+      ],
+      "direction": "Рула зовёт Александра посмотреть внутрь и добивается его внимания.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        62,
+        63
+      ],
+      "authored_tags": [
+        "curious",
+        "insistent"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Алекс всматривается в тусклый вход и постепенно различает его в глубине пещеры.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        64,
+        65
+      ],
+      "authored_tags": [
+        "curious",
+        "ominous"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Алекс всматривается в тусклый вход и постепенно различает его в глубине пещеры.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        64,
+        65
+      ],
+      "authored_tags": [
+        "curious",
+        "ominous"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "excited",
+        "hushed"
+      ],
+      "direction": "Рула зовёт его к туннелю, будто обнаружила тайный проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        66,
+        66
+      ],
+      "authored_tags": [
+        "excited",
+        "hushed"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "dismissive",
+        "dry"
+      ],
+      "direction": "Александр сонно отмахивается от загадки.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        67,
+        67
+      ],
+      "authored_tags": [
+        "dismissive",
+        "dry"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "ironic",
+        "weary"
+      ],
+      "direction": "Алекс лукаво отмахивается, пока повествование раскрывает его сонное незнание.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        68,
+        69
+      ],
+      "authored_tags": [
+        "ironic",
+        "weary"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "ironic",
+        "weary"
+      ],
+      "direction": "Алекс лукаво отмахивается, пока повествование раскрывает его сонное незнание.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        68,
+        69
+      ],
+      "authored_tags": [
+        "ironic",
+        "weary"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "weary",
+        "reflective"
+      ],
+      "direction": "Авторски подчеркнуть, что он хочет снова уснуть, несмотря на загадку.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        70,
+        70
+      ],
+      "authored_tags": [
+        "weary",
+        "reflective"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "confident",
+        "playful"
+      ],
+      "direction": "Рула уверенно возражает, цепляясь за доказательство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        71,
+        71
+      ],
+      "authored_tags": [
+        "certain",
+        "teasing"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить уверенное замечание Рулы о прежнем посещении.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        72,
+        72
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Пояснить, как камера уже открыта на нужной фотографии.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        73,
+        73
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "excited",
+        "conversational"
+      ],
+      "direction": "Коротко предъявить найденное доказательство.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        74,
+        74
+      ],
+      "authored_tags": [
+        "triumphant",
+        "conversational"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Неторопливо показать снимок отца и дяди в походной пещере.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        75,
+        76
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Неторопливо показать снимок отца и дяди в походной пещере.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        75,
+        76
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко отметить разбросанное снаряжение на фотографии.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        77,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Вспышка открывает внутренность пещеры и едва заметный вход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        78,
+        79
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Вспышка открывает внутренность пещеры и едва заметный вход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        78,
+        79
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Рула даёт Алексу камеру, а он сравнивает снимок с реальностью.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        80,
+        80
+      ],
+      "authored_tags": [
+        "curious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Авторски закрепить совпадение местности и не замеченный прежде вход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        81,
+        83
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Авторски закрепить совпадение местности и не замеченный прежде вход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        81,
+        83
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Авторски закрепить совпадение местности и не замеченный прежде вход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        81,
+        83
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Рула прямо и искренне спрашивает, кто построил это место.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        84,
+        84
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально оформить её вопрос как часть повествования.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        85,
+        85
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "frustrated",
+        "matter-of-fact"
+      ],
+      "direction": "Алекс недовольно напоминает о раннем часе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        86,
+        86
+      ],
+      "authored_tags": [
+        "irritated",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Сдержанно передать его ворчливое возражение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        87,
+        87
+      ],
+      "authored_tags": [
+        "dry",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "commanding",
+        "weary"
+      ],
+      "direction": "Коротко велеть Руле ложиться спать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        88,
+        88
+      ],
+      "authored_tags": [
+        "commanding",
+        "weary"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "hesitant",
+        "matter-of-fact"
+      ],
+      "direction": "Рула мягко, но упрямо отказывается.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        89,
+        89
+      ],
+      "authored_tags": [
+        "hesitant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Спокойно пояснить её ответ.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        90,
+        90
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "frustrated",
+        "anxious"
+      ],
+      "direction": "Рула жалуется на холод и мешающий гул.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        91,
+        91
+      ],
+      "authored_tags": [
+        "complaining",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "questioning",
+        "concerned"
+      ],
+      "direction": "Алекс повторяет слово, насторожившись.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        92,
+        92
+      ],
+      "authored_tags": [
+        "questioning",
+        "alert"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Показать, как Александр вслушивается в источник гула.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        93,
+        93
+      ],
+      "authored_tags": [
+        "descriptive",
+        "curious"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "concerned",
+        "confident"
+      ],
+      "direction": "Алекс подтверждает правоту Рулы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        94,
+        94
+      ],
+      "authored_tags": [
+        "alert",
+        "certain"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "ominous",
+        "confident"
+      ],
+      "direction": "Сдержанно назвать направление звука — из туннеля.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        95,
+        95
+      ],
+      "authored_tags": [
+        "ominous",
+        "certain"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно показать тесный проход, где приходится идти боком.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        96,
+        96
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "angry"
+      ],
+      "direction": "Отметить пыль и мусор с брезгливым недоумением.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        97,
+        97
+      ],
+      "authored_tags": [
+        "disgusted",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "questioning",
+        "concerned"
+      ],
+      "direction": "Алекс повторяет слово, насторожившись от нового звука.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        98,
+        98
+      ],
+      "authored_tags": [
+        "questioning",
+        "alert"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "tense",
+        "curious"
+      ],
+      "direction": "Авторски показать, как Александр вслушивается и понимает источник гула.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        99,
+        99
+      ],
+      "authored_tags": [
+        "tense",
+        "curious"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Рула с тревожным любопытством спрашивает о глубине.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        100,
+        100
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко оформить её вопрос.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        101,
+        101
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "conversational",
+        "uncertain"
+      ],
+      "direction": "Алекс перебирает рациональные версии, затем с сомнением обращается к Руле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        102,
+        104
+      ],
+      "authored_tags": [
+        "conversational",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "conversational",
+        "uncertain"
+      ],
+      "direction": "Алекс перебирает рациональные версии, затем с сомнением обращается к Руле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        102,
+        104
+      ],
+      "authored_tags": [
+        "conversational",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "conversational",
+        "uncertain"
+      ],
+      "direction": "Алекс перебирает рациональные версии, затем с сомнением обращается к Руле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        102,
+        104
+      ],
+      "authored_tags": [
+        "conversational",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Передать неловкий спуск Рулы по осыпающемуся проходу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        105,
+        105
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "reassuring",
+        "confident"
+      ],
+      "direction": "Рула обещает быстро вернуться, стараясь успокоить Алекса.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        106,
+        106
+      ],
+      "authored_tags": [
+        "reassuring",
+        "confident"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "anxious",
+        "reflective"
+      ],
+      "direction": "Тихо подчеркнуть тревожное узнавание знакомого кинематографического мотива.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        107,
+        107
+      ],
+      "authored_tags": [
+        "uneasy",
+        "reflective"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Алекс предупреждает об опасности и возможном обрушении.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        108,
+        109
+      ],
+      "authored_tags": [
+        "warning",
+        "concerned"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Алекс предупреждает об опасности и возможном обрушении.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        108,
+        109
+      ],
+      "authored_tags": [
+        "warning",
+        "concerned"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Отдалить Рулу в темноту до исчезновения из виду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        110,
+        110
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "hushed",
+        "reassuring"
+      ],
+      "direction": "Эхо повторяет обещание Рулы, уже с оттенком беспокойства.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        111,
+        111
+      ],
+      "authored_tags": [
+        "hushed",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Описать, как слова растворяются в туннеле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        112,
+        112
+      ],
+      "authored_tags": [
+        "echoing",
+        "ominous"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "anxious",
+        "reflective"
+      ],
+      "direction": "Алекс всматривается в темноту, уже ожидая неприятностей.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        113,
+        113
+      ],
+      "authored_tags": [
+        "uneasy",
+        "reflective"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "weary",
+        "resolute"
+      ],
+      "direction": "Он медлит, затем ругается и всё же спускается за Рулой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        114,
+        115
+      ],
+      "authored_tags": [
+        "weary",
+        "resolute"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "weary",
+        "resolute"
+      ],
+      "direction": "Он медлит, затем ругается и всё же спускается за Рулой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        114,
+        115
+      ],
+      "authored_tags": [
+        "weary",
+        "resolute"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Провести Александра через узкий туннель в чужой подземный коридор.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        116,
+        116
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "hushed",
+        "reassuring"
+      ],
+      "direction": "Рула обещает скоро вернуться, её голос уходит вглубь.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        117,
+        117
+      ],
+      "authored_tags": [
+        "hushed",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Развернуть коридор, двери, лампы и огромный завал как заброшенную базу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        118,
+        121
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Развернуть коридор, двери, лампы и огромный завал как заброшенную базу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        118,
+        121
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Развернуть коридор, двери, лампы и огромный завал как заброшенную базу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        118,
+        121
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Развернуть коридор, двери, лампы и огромный завал как заброшенную базу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        118,
+        121
+      ],
+      "authored_tags": [
+        "descriptive",
+        "ominous"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "conversational",
+        "anxious"
+      ],
+      "direction": "Алекс зовёт Рулу в незнакомом коридоре.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        122,
+        122
+      ],
+      "authored_tags": [
+        "calling",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "relieved",
+        "conversational"
+      ],
+      "direction": "Рула радостно откликается, услышав его.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        123,
+        123
+      ],
+      "authored_tags": [
+        "relieved",
+        "calling"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Авторски отметить её крик из глубины.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        124,
+        124
+      ],
+      "authored_tags": [
+        "descriptive",
+        "excited"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "excited",
+        "confident"
+      ],
+      "direction": "Рула взволнованно выдвигает догадку о советской лаборатории.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        125,
+        125
+      ],
+      "authored_tags": [
+        "excited",
+        "certain"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "concerned",
+        "urgent"
+      ],
+      "direction": "Алекс хочет немедленно уйти и проверяет, не одни ли они.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        126,
+        127
+      ],
+      "authored_tags": [
+        "concerned",
+        "urgent"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "concerned",
+        "urgent"
+      ],
+      "direction": "Алекс хочет немедленно уйти и проверяет, не одни ли они.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        126,
+        127
+      ],
+      "authored_tags": [
+        "concerned",
+        "urgent"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "conversational",
+        "anxious"
+      ],
+      "direction": "Алекс зовёт Рулу, проверяя, где она в коридоре.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        128,
+        128
+      ],
+      "authored_tags": [
+        "calling",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "relieved",
+        "conversational"
+      ],
+      "direction": "Рула радостно откликается, услышав его.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        129,
+        129
+      ],
+      "authored_tags": [
+        "relieved",
+        "calling"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Авторски отметить её крик из глубины.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        130,
+        130
+      ],
+      "authored_tags": [
+        "descriptive",
+        "excited"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "excited",
+        "confident"
+      ],
+      "direction": "Рула взволнованно выдвигает догадку о советской лаборатории.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        131,
+        131
+      ],
+      "authored_tags": [
+        "excited",
+        "certain"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Показать, как Рула тянет его вперёд, а тусклые лампы усиливают неуют.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        132,
+        133
+      ],
+      "authored_tags": [
+        "reluctant",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Показать, как Рула тянет его вперёд, а тусклые лампы усиливают неуют.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        132,
+        133
+      ],
+      "authored_tags": [
+        "reluctant",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Алекс пытается датировать странную постройку.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        134,
+        134
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Рула спокойно уточняет возраст комплекса и свежий проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        135,
+        136
+      ],
+      "authored_tags": [
+        "explanatory",
+        "certain"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Рула спокойно уточняет возраст комплекса и свежий проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        135,
+        136
+      ],
+      "authored_tags": [
+        "explanatory",
+        "certain"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "questioning",
+        "anxious"
+      ],
+      "direction": "Алекс замечает несостыковку и требует объяснения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        137,
+        137
+      ],
+      "authored_tags": [
+        "questioning",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "questioning"
+      ],
+      "direction": "Сдержанно оформить его вопрос.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        138,
+        138
+      ],
+      "authored_tags": [
+        "descriptive",
+        "questioning"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Рула отвечает с ласковой насмешкой, называя его глупеньким.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        139,
+        139
+      ],
+      "authored_tags": [
+        "teasing",
+        "confident"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Алекс пытается понять, когда построили комплекс.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        140,
+        140
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Рула спокойно объясняет его возраст и свежий проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        141,
+        142
+      ],
+      "authored_tags": [
+        "explanatory",
+        "certain"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Рула спокойно объясняет его возраст и свежий проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        141,
+        142
+      ],
+      "authored_tags": [
+        "explanatory",
+        "certain"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "questioning",
+        "anxious"
+      ],
+      "direction": "Алекс замечает, что генератор не должен работать, и требует объяснения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        143,
+        143
+      ],
+      "authored_tags": [
+        "questioning",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "questioning"
+      ],
+      "direction": "Оформить его вопрос как часть повествования.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        144,
+        144
+      ],
+      "authored_tags": [
+        "descriptive",
+        "questioning"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Рула отвечает с ласковой насмешкой, называя его глупеньким.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        145,
+        145
+      ],
+      "authored_tags": [
+        "teasing",
+        "confident"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Рула удаляется за угол, затем внезапный крик резко ломает тишину.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        146,
+        147
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "tense",
+        "ominous"
+      ],
+      "direction": "Рула удаляется за угол, затем внезапный крик резко ломает тишину.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        146,
+        147
+      ],
+      "authored_tags": [
+        "tense",
+        "ominous"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "shocked",
+        "urgent"
+      ],
+      "direction": "Алекс бросается на крик и кричит, увидев скелет.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        148,
+        148
+      ],
+      "authored_tags": [
+        "shocked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Холодно и подробно описать разложившийся труп, одежду и оружие, не смакуя ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        149,
+        157
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "hushed",
+        "shocked"
+      ],
+      "direction": "Рула потрясённо замечает пистолет в руке.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        158,
+        158
+      ],
+      "authored_tags": [
+        "hushed",
+        "shocked"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "restrained"
+      ],
+      "direction": "Оформить её приход в себя после потрясения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        159,
+        159
+      ],
+      "authored_tags": [
+        "descriptive",
+        "restrained"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Рула вслух собирает улики убийства, всё больше ужасаясь огромной пуле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        160,
+        165
+      ],
+      "authored_tags": [
+        "horrified",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Рула вслух собирает улики убийства, всё больше ужасаясь огромной пуле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        160,
+        165
+      ],
+      "authored_tags": [
+        "horrified",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Рула вслух собирает улики убийства, всё больше ужасаясь огромной пуле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        160,
+        165
+      ],
+      "authored_tags": [
+        "horrified",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Рула вслух собирает улики убийства, всё больше ужасаясь огромной пуле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        160,
+        165
+      ],
+      "authored_tags": [
+        "horrified",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Рула вслух собирает улики убийства, всё больше ужасаясь огромной пуле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        160,
+        165
+      ],
+      "authored_tags": [
+        "horrified",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "horrified",
+        "incredulous"
+      ],
+      "direction": "Рула вслух собирает улики убийства, всё больше ужасаясь огромной пуле.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        160,
+        165
+      ],
+      "authored_tags": [
+        "horrified",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Алекс коротко спрашивает, произошло ли это здесь.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        166,
+        166
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Долго и внимательно осматривать стену, ленту и залитый бетоном проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Долго и внимательно осматривать стену, ленту и залитый бетоном проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Долго и внимательно осматривать стену, ленту и залитый бетоном проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Долго и внимательно осматривать стену, ленту и залитый бетоном проход.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно отметить снимок, который делает Рула.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        171,
+        171
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "anxious",
+        "confident"
+      ],
+      "direction": "Рула оценивает давность смерти.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        172,
+        172
+      ],
+      "authored_tags": [
+        "uneasy",
+        "certain"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить её наблюдение без лишней экспрессии.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        173,
+        173
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "urgent",
+        "conversational"
+      ],
+      "direction": "Рула зовёт Александра дальше.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        174,
+        174
+      ],
+      "authored_tags": [
+        "urgent",
+        "calling"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Пояснить, что Александр понял направление её движения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        175,
+        175
+      ],
+      "authored_tags": [
+        "descriptive",
+        "curious"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "resolute",
+        "curious"
+      ],
+      "direction": "Рула объявляет, что хочет проследить кабель.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        176,
+        176
+      ],
+      "authored_tags": [
+        "resolute",
+        "curious"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Коротко оформить её намерение.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        177,
+        177
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Неторопливо наращивать картину бойни, оружия, документов, пыли и военной путаницы.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        178,
+        187
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "curious",
+        "matter-of-fact"
+      ],
+      "direction": "Алекс указывает на рисунок яйца и описывает его простыми словами.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        188,
+        189
+      ],
+      "authored_tags": [
+        "curious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "curious",
+        "matter-of-fact"
+      ],
+      "direction": "Алекс указывает на рисунок яйца и описывает его простыми словами.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        188,
+        189
+      ],
+      "authored_tags": [
+        "curious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "curious",
+        "excited"
+      ],
+      "direction": "Рула замечает впереди возможное соответствие.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        190,
+        190
+      ],
+      "authored_tags": [
+        "curious",
+        "excited"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Показать, как Александр подбегает и замирает.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        191,
+        191
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "shocked",
+        "ominous"
+      ],
+      "direction": "С ошеломлением раскрыть проломленные двери и ряд предупреждений об неизвестной угрозе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        192,
+        201
+      ],
+      "authored_tags": [
+        "shocked",
+        "ominous"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Замедлить описание бункера и зеркального яйца, превращая прожекторы в подобие глаз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        202,
+        204
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Замедлить описание бункера и зеркального яйца, превращая прожекторы в подобие глаз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        202,
+        204
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Замедлить описание бункера и зеркального яйца, превращая прожекторы в подобие глаз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        202,
+        204
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Холодно зачитать автоматическое аварийное правило.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        205,
+        205
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "commanding",
+        "formal"
+      ],
+      "direction": "Отчеканить официальный приказ о допуске к бункеру.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        206,
+        206
+      ],
+      "authored_tags": [
+        "commanding",
+        "formal"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "grave",
+        "commanding"
+      ],
+      "direction": "Резко и безлично объявить вступление сдерживающих процедур.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        207,
+        207
+      ],
+      "authored_tags": [
+        "grave",
+        "commanding"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозреть тела, оборудование, терминал и подключённый кабель как мёртвую лабораторию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        208,
+        212
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозреть тела, оборудование, терминал и подключённый кабель как мёртвую лабораторию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        208,
+        212
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозреть тела, оборудование, терминал и подключённый кабель как мёртвую лабораторию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        208,
+        212
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозреть тела, оборудование, терминал и подключённый кабель как мёртвую лабораторию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        208,
+        212
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Обозреть тела, оборудование, терминал и подключённый кабель как мёртвую лабораторию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        208,
+        212
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "curious",
+        "awed"
+      ],
+      "direction": "Рула зачарованно спрашивает, что перед ней.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        213,
+        213
+      ],
+      "authored_tags": [
+        "curious",
+        "awed"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Подчеркнуть её заворожённость собственным отражением.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        214,
+        214
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Рула перебирает версии — от спутника до капли ртути — с нарастающим интересом.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        215,
+        217
+      ],
+      "authored_tags": [
+        "curious",
+        "speculative"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Рула перебирает версии — от спутника до капли ртути — с нарастающим интересом.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        215,
+        217
+      ],
+      "authored_tags": [
+        "curious",
+        "speculative"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Рула перебирает версии — от спутника до капли ртути — с нарастающим интересом.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        215,
+        217
+      ],
+      "authored_tags": [
+        "curious",
+        "speculative"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "anxious",
+        "restrained"
+      ],
+      "direction": "Алекс признаётся, что ему здесь не по себе.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        218,
+        218
+      ],
+      "authored_tags": [
+        "uneasy",
+        "restrained"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Тихо наращивать ощущение наблюдения и движения мёртвых на периферии взгляда.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        219,
+        221
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Тихо наращивать ощущение наблюдения и движения мёртвых на периферии взгляда.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        219,
+        221
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Тихо наращивать ощущение наблюдения и движения мёртвых на периферии взгляда.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        219,
+        221
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Алекс требует уходить.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        222,
+        222
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Показать, как Рула методично фотографирует яйцо, несмотря на блик.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        223,
+        224
+      ],
+      "authored_tags": [
+        "descriptive",
+        "focused"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "focused"
+      ],
+      "direction": "Показать, как Рула методично фотографирует яйцо, несмотря на блик.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        223,
+        224
+      ],
+      "authored_tags": [
+        "descriptive",
+        "focused"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "clinical",
+        "ominous"
+      ],
+      "direction": "Холодно рассмотреть койку, разорванные фиксаторы, баллоны и следы процедуры, постепенно усиливая ужас.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        225,
+        233
+      ],
+      "authored_tags": [
+        "clinical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "curious",
+        "concerned"
+      ],
+      "direction": "Рула осторожно проверяет яйцо и вслушивается в глухой стук.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        234,
+        234
+      ],
+      "authored_tags": [
+        "curious",
+        "cautious"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Алекс внезапно замечает кровь и предупреждает Рулу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        235,
+        235
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "shocked",
+        "horrified"
+      ],
+      "direction": "Отступив от первого открытия, Александр видит, что вся комната изуродована кровью.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        236,
+        239
+      ],
+      "authored_tags": [
+        "shocked",
+        "horrified"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "shocked",
+        "horrified"
+      ],
+      "direction": "Отступив от первого открытия, Александр видит, что вся комната изуродована кровью.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        236,
+        239
+      ],
+      "authored_tags": [
+        "shocked",
+        "horrified"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "shocked",
+        "horrified"
+      ],
+      "direction": "Отступив от первого открытия, Александр видит, что вся комната изуродована кровью.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        236,
+        239
+      ],
+      "authored_tags": [
+        "shocked",
+        "horrified"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "shocked",
+        "horrified"
+      ],
+      "direction": "Отступив от первого открытия, Александр видит, что вся комната изуродована кровью.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        236,
+        239
+      ],
+      "authored_tags": [
+        "shocked",
+        "horrified"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "horrified",
+        "hesitant"
+      ],
+      "direction": "Рула начинает осмысливать руку внутри яйца и запинается.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        240,
+        240
+      ],
+      "authored_tags": [
+        "horrified",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Авторски продолжить её страшную догадку.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        241,
+        241
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "conversational",
+        "horrified"
+      ],
+      "direction": "Алекс резко договаривает: кровь повсюду.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        242,
+        242
+      ],
+      "authored_tags": [
+        "blunt",
+        "horrified"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "horrified"
+      ],
+      "direction": "Медленно раскрыть масштаб кровавого побоища на стенах, балконах и прожекторах.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        243,
+        249
+      ],
+      "authored_tags": [
+        "horrified",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Сухое физиологическое замечание звучит особенно зловеще после увиденного.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        250,
+        250
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "grave"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Осознание приходит к обоим; затем бегство и объяснение бетонной ловушки ускоряются.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Осознание приходит к обоим; затем бегство и объяснение бетонной ловушки ускоряются.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Осознание приходит к обоим; затем бегство и объяснение бетонной ловушки ускоряются.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Осознание приходит к обоим; затем бегство и объяснение бетонной ловушки ускоряются.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Алекс говорит о нечто подземном, не называя его.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        255,
+        255
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "alarmed",
+        "questioning"
+      ],
+      "direction": "Рула испуганно требует уточнения.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        256,
+        256
+      ],
+      "authored_tags": [
+        "alarmed",
+        "questioning"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Алекс обрывает вопрос и велит бежать.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        257,
+        257
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Коротко обозначить приказ Александра.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        258,
+        258
+      ],
+      "authored_tags": [
+        "descriptive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Алекс повторяет приказ, отказывается знать больше, и оба мчатся по коридорам.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        259,
+        261
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Алекс повторяет приказ, отказывается знать больше, и оба мчатся по коридорам.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        259,
+        261
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Алекс повторяет приказ, отказывается знать больше, и оба мчатся по коридорам.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        259,
+        261
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Рула мчится к выходу; Александр показывает ей последний путь наружу.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        262,
+        262
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Алекс хватает дрель из завала, явно решив проверить догадку.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        263,
+        263
+      ],
+      "authored_tags": [
+        "resolute",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "conversational",
+        "urgent"
+      ],
+      "direction": "Алекс окликает Рулу, задерживая её у выхода.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        264,
+        264
+      ],
+      "authored_tags": [
+        "calling",
+        "urgent"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Замедлить мгновение перед подъёмом и объяснить его демонстрацию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        265,
+        266
+      ],
+      "authored_tags": [
+        "descriptive",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Замедлить мгновение перед подъёмом и объяснить его демонстрацию.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        265,
+        266
+      ],
+      "authored_tags": [
+        "descriptive",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "excited",
+        "playful"
+      ],
+      "direction": "Передать резкий визг дрели как наглядную разгадку.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        267,
+        267
+      ],
+      "authored_tags": [
+        "excited",
+        "comic"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "resolute",
+        "explaining"
+      ],
+      "direction": "Алекс уверенно связывает дрель с найденным кабелем.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        268,
+        268
+      ],
+      "authored_tags": [
+        "resolute",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно отметить, что снаружи уже рассвело.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        269,
+        269
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "resolute",
+        "explaining"
+      ],
+      "direction": "Алекс связывает дрель с найденным кабелем.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        270,
+        270
+      ],
+      "authored_tags": [
+        "resolute",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "relieved",
+        "awed"
+      ],
+      "direction": "С облегчением раскрыть солнечную долину после подземного ужаса.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        271,
+        273
+      ],
+      "authored_tags": [
+        "relieved",
+        "awed"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "relieved",
+        "awed"
+      ],
+      "direction": "С облегчением раскрыть солнечную долину после подземного ужаса.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        271,
+        273
+      ],
+      "authored_tags": [
+        "relieved",
+        "awed"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "relieved",
+        "awed"
+      ],
+      "direction": "С облегчением раскрыть солнечную долину после подземного ужаса.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        271,
+        273
+      ],
+      "authored_tags": [
+        "relieved",
+        "awed"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "matter-of-fact",
+        "resolute"
+      ],
+      "direction": "Алекс сухо подводит итог маршрута: остаётся спуск.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        274,
+        274
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "resolute"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Неторопливо завершить сцену утренним пейзажем и последним направлением вниз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        275,
+        278
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Неторопливо завершить сцену утренним пейзажем и последним направлением вниз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        275,
+        278
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Неторопливо завершить сцену утренним пейзажем и последним направлением вниз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        275,
+        278
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Неторопливо завершить сцену утренним пейзажем и последним направлением вниз.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        275,
+        278
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    }
+  ]
+}

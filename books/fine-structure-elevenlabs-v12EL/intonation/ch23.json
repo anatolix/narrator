@@ -1,0 +1,1659 @@
+{
+  "chapter": 23,
+  "source_sha256": "1fe3dedf9941a973df068a262824f65b8f9b724a8b9caf911babc4fd17b3adb7",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Объявить главу и свойство артефакта.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        424,
+        426
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Объявить главу и свойство артефакта.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        424,
+        426
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Объявить главу и свойство артефакта.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        424,
+        426
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Досье: имя, форма, размеры и неподвижность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        427,
+        433
+      ],
+      "authored_tags": [
+        "clinical",
+        "precise"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Рука проходит; инструменты бессильны.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        434,
+        444
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Идеальное отражение и невозможность сканирования.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        445,
+        453
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Приступили к ощупыванию.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        454,
+        454
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Риски добровольцев и перегрев рук.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        455,
+        461
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "clinical",
+        "anxious"
+      ],
+      "direction": "Протокол живой плоти; короткие «кровь».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        462,
+        466
+      ],
+      "authored_tags": [
+        "clinical",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "clinical",
+        "anxious"
+      ],
+      "direction": "Протокол живой плоти; короткие «кровь».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        462,
+        466
+      ],
+      "authored_tags": [
+        "clinical",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "clinical",
+        "anxious"
+      ],
+      "direction": "Протокол живой плоти; короткие «кровь».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        462,
+        466
+      ],
+      "authored_tags": [
+        "clinical",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "clinical",
+        "anxious"
+      ],
+      "direction": "Протокол живой плоти; короткие «кровь».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        462,
+        466
+      ],
+      "authored_tags": [
+        "clinical",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "clinical",
+        "anxious"
+      ],
+      "direction": "Протокол живой плоти; короткие «кровь».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        462,
+        466
+      ],
+      "authored_tags": [
+        "clinical",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Воздух не проходит; погружение жутко.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        467,
+        472
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Воздух не проходит; погружение жутко.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        467,
+        472
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Воздух не проходит; погружение жутко.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        467,
+        472
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Воздух не проходит; погружение жутко.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        467,
+        472
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Воздух не проходит; погружение жутко.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        467,
+        472
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Воздух не проходит; погружение жутко.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        467,
+        472
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Этический вопрос о людях вместо крыс.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        473,
+        473
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Крысы не проходят.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        474,
+        474
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "clinical"
+      ],
+      "direction": "Перечень материалов и животных; людей Яйцо пропускает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        475,
+        486
+      ],
+      "authored_tags": [
+        "clinical",
+        "catalogue"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "clinical",
+        "precise"
+      ],
+      "direction": "Живая и мёртвая плоть; протокольные «да/нет».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        487,
+        500
+      ],
+      "authored_tags": [
+        "clinical",
+        "analytical"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Переход к этике.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        501,
+        501
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "ominous",
+        "clinical"
+      ],
+      "direction": "Смертники, бюрократия, убийственный эксперимент.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        502,
+        508
+      ],
+      "authored_tags": [
+        "ominous",
+        "clinical"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "ominous",
+        "restrained"
+      ],
+      "direction": "Исчезновение официальных записей.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        509,
+        509
+      ],
+      "authored_tags": [
+        "ominous",
+        "restrained"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Следователи и ручная изоляция.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        510,
+        511
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "tense",
+        "clinical"
+      ],
+      "direction": "Следователи и ручная изоляция.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        510,
+        511
+      ],
+      "authored_tags": [
+        "tense",
+        "clinical"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "АИСЗ защищает мир и тайну.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        512,
+        514
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "АИСЗ защищает мир и тайну.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        512,
+        514
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "АИСЗ защищает мир и тайну.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        512,
+        514
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Утечка и жертвенное решение командующего.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        515,
+        515
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо и тяжело сообщить число погибших.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно изложить засекречивание, ложные легенды и забвение инцидента с холодной тревогой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        2,
+        5
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно изложить засекречивание, ложные легенды и забвение инцидента с холодной тревогой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        2,
+        5
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно изложить засекречивание, ложные легенды и забвение инцидента с холодной тревогой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        2,
+        5
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Спокойно изложить засекречивание, ложные легенды и забвение инцидента с холодной тревогой.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        2,
+        5
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Трезво, с акцентом на развязке: утечки на самом деле не было.",
+      "annotation_batch": 11,
+      "annotation_range": [
+        6,
+        6
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    }
+  ]
+}

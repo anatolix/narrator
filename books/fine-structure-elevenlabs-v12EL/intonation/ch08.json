@@ -1,0 +1,2761 @@
+{
+  "chapter": 8,
+  "source_sha256": "340d9654f3a099bdee6ef8bf120b58b13f9078eb72d08d7eeaa28e3b7cefbed5",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко объявить номер главы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        450,
+        450
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Название произнести спокойно, с лёгкой загадочностью.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        451,
+        451
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "dry",
+        "anxious"
+      ],
+      "direction": "Иронично, но без карикатуры представить незадачливого Эшмора перед допросом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        452,
+        454
+      ],
+      "authored_tags": [
+        "dry",
+        "anxious"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "dry",
+        "anxious"
+      ],
+      "direction": "Иронично, но без карикатуры представить незадачливого Эшмора перед допросом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        452,
+        454
+      ],
+      "authored_tags": [
+        "dry",
+        "anxious"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "dry",
+        "anxious"
+      ],
+      "direction": "Иронично, но без карикатуры представить незадачливого Эшмора перед допросом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        452,
+        454
+      ],
+      "authored_tags": [
+        "dry",
+        "anxious"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Хэддон сообщает новость деловым тоном.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        455,
+        455
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно обозначить его посадку и сообщение.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        456,
+        456
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Короткое уточнение времени без нажима.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        457,
+        457
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "measured",
+        "shocked"
+      ],
+      "direction": "Показать удивление Эшмора короткой ремаркой.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        458,
+        458
+      ],
+      "authored_tags": [
+        "measured",
+        "surprised"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "restrained",
+        "curious"
+      ],
+      "direction": "Эшмор старается звучать спокойно, но поспешно выясняет, где Анна.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        459,
+        461
+      ],
+      "authored_tags": [
+        "restrained",
+        "curious"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "restrained",
+        "curious"
+      ],
+      "direction": "Эшмор старается звучать спокойно, но поспешно выясняет, где Анна.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        459,
+        461
+      ],
+      "authored_tags": [
+        "restrained",
+        "curious"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "restrained",
+        "curious"
+      ],
+      "direction": "Эшмор старается звучать спокойно, но поспешно выясняет, где Анна.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        459,
+        461
+      ],
+      "authored_tags": [
+        "restrained",
+        "curious"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Хэддон сухо сообщает координаты находки.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        462,
+        462
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "tense",
+        "hushed"
+      ],
+      "direction": "Долгое молчание должно ощутимо повиснуть.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        463,
+        463
+      ],
+      "authored_tags": [
+        "tense",
+        "hushed"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "curious",
+        "anxious"
+      ],
+      "direction": "Эшмор осторожно уточняет глубину.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        464,
+        464
+      ],
+      "authored_tags": [
+        "curious",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Отметить запоздалый вопрос после паузы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        465,
+        465
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Хэддон отвечает точно и без эмоций.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        466,
+        466
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Сначала обозначить ответ, затем снова выдержать тяжёлую паузу.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        467,
+        468
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Сначала обозначить ответ, затем снова выдержать тяжёлую паузу.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        467,
+        468
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Хэддон мягко, но пристально спрашивает о мыслях Эшмора.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        469,
+        469
+      ],
+      "authored_tags": [
+        "questioning",
+        "probing"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить его интерес.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        470,
+        470
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "defensive",
+        "measured"
+      ],
+      "direction": "Эшмор отвечает сдержанно, показывая, что понял ловушку вопроса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        471,
+        471
+      ],
+      "authored_tags": [
+        "defensive",
+        "controlled"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "questioning",
+        "hesitant"
+      ],
+      "direction": "Хэддон предлагает первую гипотезу осторожно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        472,
+        472
+      ],
+      "authored_tags": [
+        "questioning",
+        "tentative"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски отметить жест отрицания и нервное обращение с ручкой.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        473,
+        474
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски отметить жест отрицания и нервное обращение с ручкой.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        473,
+        474
+      ],
+      "authored_tags": [
+        "measured",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Эшмор уверенно защищает исправность установки, перечисляя практические детали.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        475,
+        477
+      ],
+      "authored_tags": [
+        "confident",
+        "explaining"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Эшмор уверенно защищает исправность установки, перечисляя практические детали.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        475,
+        477
+      ],
+      "authored_tags": [
+        "confident",
+        "explaining"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Эшмор уверенно защищает исправность установки, перечисляя практические детали.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        475,
+        477
+      ],
+      "authored_tags": [
+        "confident",
+        "explaining"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "precise",
+        "questioning"
+      ],
+      "direction": "Хэддон логично переводит подозрение на данные и несоответствие места.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        478,
+        479
+      ],
+      "authored_tags": [
+        "analytical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "precise",
+        "questioning"
+      ],
+      "direction": "Хэддон логично переводит подозрение на данные и несоответствие места.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        478,
+        479
+      ],
+      "authored_tags": [
+        "analytical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Нервный жест Эшмора и пауза перед объяснением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        480,
+        481
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Нервный жест Эшмора и пауза перед объяснением.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        480,
+        481
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "hesitant",
+        "precise"
+      ],
+      "direction": "Эшмор начинает формулировать единственное объяснение с осторожностью.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        482,
+        482
+      ],
+      "authored_tags": [
+        "hesitant",
+        "technical"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски подчеркнуть медленное произнесение.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        483,
+        483
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Эшмор подробно реконструирует две операции, уверенно связывая факты, но не скрывая тревоги.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        484,
+        491
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Хэддон проверяет, не может ли всё быть случайностью.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        492,
+        492
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить вопрос.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        493,
+        493
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Эшмор отсекает случайность и шаг за шагом доказывает намеренное вмешательство.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        494,
+        498
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Эшмор отсекает случайность и шаг за шагом доказывает намеренное вмешательство.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        494,
+        498
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Эшмор отсекает случайность и шаг за шагом доказывает намеренное вмешательство.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        494,
+        498
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Эшмор отсекает случайность и шаг за шагом доказывает намеренное вмешательство.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        494,
+        498
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "grave",
+        "emphatic"
+      ],
+      "direction": "Эшмор отсекает случайность и шаг за шагом доказывает намеренное вмешательство.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        494,
+        498
+      ],
+      "authored_tags": [
+        "grave",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Выдох и нерешительное добавление должны подготовить признание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        499,
+        499
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Эшмор признаёт страшный вывод и свою исключительную ответственность, без мелодрамы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        500,
+        503
+      ],
+      "authored_tags": [
+        "grave",
+        "confessional"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Эшмор признаёт страшный вывод и свою исключительную ответственность, без мелодрамы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        500,
+        503
+      ],
+      "authored_tags": [
+        "grave",
+        "confessional"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Эшмор признаёт страшный вывод и свою исключительную ответственность, без мелодрамы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        500,
+        503
+      ],
+      "authored_tags": [
+        "grave",
+        "confessional"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Эшмор признаёт страшный вывод и свою исключительную ответственность, без мелодрамы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        500,
+        503
+      ],
+      "authored_tags": [
+        "grave",
+        "confessional"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Показать, как он физически наклоняется к признанию.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        504,
+        504
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "regretful",
+        "restrained"
+      ],
+      "direction": "Эшмор коротко и тяжело признаёт собственную ошибку.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        505,
+        506
+      ],
+      "authored_tags": [
+        "remorseful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "regretful",
+        "restrained"
+      ],
+      "direction": "Эшмор коротко и тяжело признаёт собственную ошибку.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        505,
+        506
+      ],
+      "authored_tags": [
+        "remorseful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Он рационально разбирает маловероятность ошибки и то, как сам себя убедил.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        507,
+        510
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Он рационально разбирает маловероятность ошибки и то, как сам себя убедил.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        507,
+        510
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Он рационально разбирает маловероятность ошибки и то, как сам себя убедил.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        507,
+        510
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Он рационально разбирает маловероятность ошибки и то, как сам себя убедил.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        507,
+        510
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "pleading",
+        "hesitant"
+      ],
+      "direction": "Финал признания становится личной просьбой поверить в невиновность и вспомнить дружбу с Анной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        511,
+        516
+      ],
+      "authored_tags": [
+        "pleading",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "pleading",
+        "hesitant"
+      ],
+      "direction": "Финал признания становится личной просьбой поверить в невиновность и вспомнить дружбу с Анной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        511,
+        516
+      ],
+      "authored_tags": [
+        "pleading",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "pleading",
+        "hesitant"
+      ],
+      "direction": "Финал признания становится личной просьбой поверить в невиновность и вспомнить дружбу с Анной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        511,
+        516
+      ],
+      "authored_tags": [
+        "pleading",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "pleading",
+        "hesitant"
+      ],
+      "direction": "Финал признания становится личной просьбой поверить в невиновность и вспомнить дружбу с Анной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        511,
+        516
+      ],
+      "authored_tags": [
+        "pleading",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "pleading",
+        "hesitant"
+      ],
+      "direction": "Финал признания становится личной просьбой поверить в невиновность и вспомнить дружбу с Анной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        511,
+        516
+      ],
+      "authored_tags": [
+        "pleading",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "pleading",
+        "hesitant"
+      ],
+      "direction": "Финал признания становится личной просьбой поверить в невиновность и вспомнить дружбу с Анной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        511,
+        516
+      ],
+      "authored_tags": [
+        "pleading",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "shocked",
+        "relieved"
+      ],
+      "direction": "Хэддон коротко и почти неверяще сообщает, что Анна жива.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "shocked",
+        "relieved"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Спокойно выдержать время, необходимое Эшмору для осмысления услышанного.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        2,
+        2
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Эшмор сбивчиво переспрашивает, не веря в найденное объяснение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        3,
+        3
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Хэддон ровно раскрывает страшную находку, с тяжёлой конкретностью вспоминая раскопки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        4,
+        7
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Хэддон ровно раскрывает страшную находку, с тяжёлой конкретностью вспоминая раскопки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        4,
+        7
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Хэддон ровно раскрывает страшную находку, с тяжёлой конкретностью вспоминая раскопки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        4,
+        7
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Хэддон ровно раскрывает страшную находку, с тяжёлой конкретностью вспоминая раскопки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        4,
+        7
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Сухая авторская ремарка подводит к признанию Хэддона.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        8,
+        8
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "grave"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Хэддон потрясённо проверяет факт спасения.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        9,
+        9
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Эшмор требует невозможного объяснения, не веря услышанному.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        10,
+        10
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Хэддон коротко признаёт отсутствие ответа.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        11,
+        11
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить, что признание произнесено.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        12,
+        12
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Медленно погрузить слушателя в угасание перегруженного сознания Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        13,
+        13
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Вести пробуждение Анны приглушённо и сенсорно: тепло сменяется страхом и защитным сворачиванием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        14,
+        19
+      ],
+      "authored_tags": [
+        "hushed",
+        "tense"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Вести пробуждение Анны приглушённо и сенсорно: тепло сменяется страхом и защитным сворачиванием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        14,
+        19
+      ],
+      "authored_tags": [
+        "hushed",
+        "tense"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Вести пробуждение Анны приглушённо и сенсорно: тепло сменяется страхом и защитным сворачиванием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        14,
+        19
+      ],
+      "authored_tags": [
+        "hushed",
+        "tense"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Вести пробуждение Анны приглушённо и сенсорно: тепло сменяется страхом и защитным сворачиванием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        14,
+        19
+      ],
+      "authored_tags": [
+        "hushed",
+        "tense"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Вести пробуждение Анны приглушённо и сенсорно: тепло сменяется страхом и защитным сворачиванием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        14,
+        19
+      ],
+      "authored_tags": [
+        "hushed",
+        "tense"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "hushed",
+        "tense"
+      ],
+      "direction": "Вести пробуждение Анны приглушённо и сенсорно: тепло сменяется страхом и защитным сворачиванием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        14,
+        19
+      ],
+      "authored_tags": [
+        "hushed",
+        "tense"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "gentle",
+        "concerned"
+      ],
+      "direction": "Эшмор мягко окликает Анну, стараясь не усилить её испуг.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        20,
+        20
+      ],
+      "authored_tags": [
+        "gentle",
+        "concerned"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "hushed",
+        "uncertain"
+      ],
+      "direction": "Тихо передать осторожное открывание глаза.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        21,
+        21
+      ],
+      "authored_tags": [
+        "hushed",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Постепенно обозначить лицо, появившееся над ней.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        22,
+        22
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Спокойно отметить смутное совпадение лица с прежним образом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        23,
+        23
+      ],
+      "authored_tags": [
+        "recognizing",
+        "hushed"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "uncertain",
+        "grave"
+      ],
+      "direction": "Сдержанно подчеркнуть, что имя заперто в памяти.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        24,
+        24
+      ],
+      "authored_tags": [
+        "uncertain",
+        "grave"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "gentle"
+      ],
+      "direction": "Эшмор шёпотом представляется, бережно устанавливая контакт.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        25,
+        25
+      ],
+      "authored_tags": [
+        "gentle",
+        "introducing"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "hushed",
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить его шёпот без усиления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        26,
+        26
+      ],
+      "authored_tags": [
+        "hushed",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "gentle",
+        "concerned"
+      ],
+      "direction": "Он тихо спрашивает о самочувствии, не требуя ответа.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        27,
+        27
+      ],
+      "authored_tags": [
+        "gentle",
+        "concerned"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "hushed",
+        "sorrowful"
+      ],
+      "direction": "Описывать беззвучную попытку речи и беспомощность Анны с тихой печалью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        28,
+        30
+      ],
+      "authored_tags": [
+        "hushed",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "hushed",
+        "sorrowful"
+      ],
+      "direction": "Описывать беззвучную попытку речи и беспомощность Анны с тихой печалью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        28,
+        30
+      ],
+      "authored_tags": [
+        "hushed",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "hushed",
+        "sorrowful"
+      ],
+      "direction": "Описывать беззвучную попытку речи и беспомощность Анны с тихой печалью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        28,
+        30
+      ],
+      "authored_tags": [
+        "hushed",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Эшмор говорит мягко и виновато, цепляясь за знакомые вещи и обещая разобраться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        31,
+        42
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "calm",
+        "clinical"
+      ],
+      "direction": "Другой голос спокойно предлагает убрать раздражающий свет.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        43,
+        43
+      ],
+      "authored_tags": [
+        "calm",
+        "professional"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "measured",
+        "relieved"
+      ],
+      "direction": "Ровно провести затемнение, облегчение Анны и переход к консультации.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        44,
+        48
+      ],
+      "authored_tags": [
+        "measured",
+        "relieved"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "measured",
+        "relieved"
+      ],
+      "direction": "Ровно провести затемнение, облегчение Анны и переход к консультации.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        44,
+        48
+      ],
+      "authored_tags": [
+        "measured",
+        "relieved"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "measured",
+        "relieved"
+      ],
+      "direction": "Ровно провести затемнение, облегчение Анны и переход к консультации.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        44,
+        48
+      ],
+      "authored_tags": [
+        "measured",
+        "relieved"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "measured",
+        "relieved"
+      ],
+      "direction": "Ровно провести затемнение, облегчение Анны и переход к консультации.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        44,
+        48
+      ],
+      "authored_tags": [
+        "measured",
+        "relieved"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "measured",
+        "relieved"
+      ],
+      "direction": "Ровно провести затемнение, облегчение Анны и переход к консультации.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        44,
+        48
+      ],
+      "authored_tags": [
+        "measured",
+        "relieved"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Шапур начинает клиническое объяснение, сдержанно обозначая тяжесть депривации.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        49,
+        49
+      ],
+      "authored_tags": [
+        "explaining",
+        "grave"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить объяснение Шапур.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        50,
+        50
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Шапур спокойно, но без смягчения описывает травму, невозможное выживание и долгий путь восстановления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Шапур спокойно, но без смягчения описывает травму, невозможное выживание и долгий путь восстановления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Шапур спокойно, но без смягчения описывает травму, невозможное выживание и долгий путь восстановления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Шапур спокойно, но без смягчения описывает травму, невозможное выживание и долгий путь восстановления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Шапур спокойно, но без смягчения описывает травму, невозможное выживание и долгий путь восстановления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        51,
+        55
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "commanding",
+        "curious"
+      ],
+      "direction": "Хэддон деловито просит перейти к объяснению выживания.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        56,
+        56
+      ],
+      "authored_tags": [
+        "commanding",
+        "curious"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Спокойно обозначить атрибуцию и поиск нужного отчёта.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        57,
+        58
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Спокойно обозначить атрибуцию и поиск нужного отчёта.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        57,
+        58
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "clinical",
+        "grave"
+      ],
+      "direction": "Шапур по пунктам и без сенсационности описывает биологические изменения Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        59,
+        64
+      ],
+      "authored_tags": [
+        "clinical",
+        "grave"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "clinical",
+        "grave"
+      ],
+      "direction": "Шапур по пунктам и без сенсационности описывает биологические изменения Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        59,
+        64
+      ],
+      "authored_tags": [
+        "clinical",
+        "grave"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "clinical",
+        "grave"
+      ],
+      "direction": "Шапур по пунктам и без сенсационности описывает биологические изменения Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        59,
+        64
+      ],
+      "authored_tags": [
+        "clinical",
+        "grave"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "clinical",
+        "grave"
+      ],
+      "direction": "Шапур по пунктам и без сенсационности описывает биологические изменения Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        59,
+        64
+      ],
+      "authored_tags": [
+        "clinical",
+        "grave"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "clinical",
+        "grave"
+      ],
+      "direction": "Шапур по пунктам и без сенсационности описывает биологические изменения Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        59,
+        64
+      ],
+      "authored_tags": [
+        "clinical",
+        "grave"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "clinical",
+        "grave"
+      ],
+      "direction": "Шапур по пунктам и без сенсационности описывает биологические изменения Анны.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        59,
+        64
+      ],
+      "authored_tags": [
+        "clinical",
+        "grave"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "incredulous",
+        "insisting"
+      ],
+      "direction": "Эшмор возражает, цепляясь за движение и звуки как за доказательство жизни.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        65,
+        66
+      ],
+      "authored_tags": [
+        "incredulous",
+        "insistent"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "incredulous",
+        "insisting"
+      ],
+      "direction": "Эшмор возражает, цепляясь за движение и звуки как за доказательство жизни.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        65,
+        66
+      ],
+      "authored_tags": [
+        "incredulous",
+        "insistent"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить его возражение.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        67,
+        67
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Шапур спокойно согласует активную нервную систему с невозможной живой аномалией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        68,
+        72
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Шапур спокойно согласует активную нервную систему с невозможной живой аномалией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        68,
+        72
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Шапур спокойно согласует активную нервную систему с невозможной живой аномалией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        68,
+        72
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Шапур спокойно согласует активную нервную систему с невозможной живой аномалией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        68,
+        72
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Шапур спокойно согласует активную нервную систему с невозможной живой аномалией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        68,
+        72
+      ],
+      "authored_tags": [
+        "explaining",
+        "analytical"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Последовательно перечислять непроницаемость тела и недоступность лечения, сохраняя врачебную ясность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        73,
+        80
+      ],
+      "authored_tags": [
+        "technical",
+        "grave"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Эшмор тихо осознаёт, почему его присутствие необходимо.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        81,
+        81
+      ],
+      "authored_tags": [
+        "realizing",
+        "quiet"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить его догадку.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        82,
+        82
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "grave",
+        "clinical"
+      ],
+      "direction": "Шапур твёрдо формулирует физическую неуязвимость.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        83,
+        83
+      ],
+      "authored_tags": [
+        "grave",
+        "clinical"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить продолжение объяснения.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        84,
+        84
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Шапур ровно раскрывает неуязвимость и пугающую перспективу неизменного возраста.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        85,
+        87
+      ],
+      "authored_tags": [
+        "explaining",
+        "ominous"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Шапур ровно раскрывает неуязвимость и пугающую перспективу неизменного возраста.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        85,
+        87
+      ],
+      "authored_tags": [
+        "explaining",
+        "ominous"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Шапур ровно раскрывает неуязвимость и пугающую перспективу неизменного возраста.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        85,
+        87
+      ],
+      "authored_tags": [
+        "explaining",
+        "ominous"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Хэддон официально вводит предстоящее слушание.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        88,
+        88
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить его атрибуцию.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        89,
+        89
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Хэддон деловым, но всё более поддерживающим тоном предлагает Эшмору ресурсы и общую цель расследования.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        90,
+        98
+      ],
+      "authored_tags": [
+        "firm",
+        "constructive"
+      ]
+    }
+  ]
+}

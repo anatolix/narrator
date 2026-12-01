@@ -1,0 +1,28 @@
+{
+  "version": "v12EL",
+  "cast": "cast.json",
+  "cast_status": "ASSIGNED",
+  "authorized_synthesis_chapters": [
+    1
+  ],
+  "other_chapters_synthesis_allowed": false,
+  "chapter_01": {
+    "status": "DELIVERED",
+    "voice": "George",
+    "model_id": "eleven_v4",
+    "format": "MP3 audio only",
+    "source_script_snapshot": "production/ch01/source-script.json",
+    "plan": "production/ch01/plan.json",
+    "duration_seconds": 544.679184,
+    "bytes": 13073128,
+    "sha256": "151902103be724ad6aba3673dd0f309d3a2969bdebe9f81ae0b1c8cbbb95077f",
+    "disk_path": "/Juno/fine structure A12EL/01 - Зрелище на грани фантастики.mp3",
+    "audio_artifact": "art/fine-structure-elevenlabs/v12EL/ch01/01 - Зрелище на грани фантастики - v12EL.mp3",
+    "technical_decode": "PASS",
+    "speech_qc": "Full final-MP3 ASR comparison reviewed; no missing/repeated phrases detected",
+    "human_listening_approved": false,
+    "tts_requests": 16,
+    "other_chapters_synthesized": false
+  },
+  "note": "Conversion-snapshot metadata in chapters/*.json remains historical and denies implicit book-wide synthesis. Only an explicit chapter-specific run plan authorizes API calls."
+}

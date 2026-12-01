@@ -1,0 +1,4932 @@
+{
+  "chapter": 3,
+  "source_sha256": "7ae7bfa5be90318077337475d83081f79f7d05e3373935736418dd3eafb9f44c",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Чётко открыть новую главу и её иронически-эпический заголовок.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Чётко открыть новую главу и её иронически-эпический заголовок.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        29,
+        30
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Сухо и буднично изложить абсурдную предпосылку мира сверхлюдей, как установленный факт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Сухо и буднично изложить абсурдную предпосылку мира сверхлюдей, как установленный факт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Сухо и буднично изложить абсурдную предпосылку мира сверхлюдей, как установленный факт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "От первого лица разъяснить физиологию холода и вакуума с лёгкой самоиронией учёного-супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        34,
+        40
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Продолжить сухой перечень сверхспособностей и их отсутствия, с финальной самоуничижительной шуткой «жалкое зрелище».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        41,
+        51
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "reflective",
+        "measured"
+      ],
+      "direction": "Спокойно подвести к переломному моменту — году назад, Рождению.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        52,
+        52
+      ],
+      "authored_tags": [
+        "reflective",
+        "measured"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "questioning",
+        "matter-of-fact"
+      ],
+      "direction": "Центр по рации деловито спрашивает о первых ощущениях.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        53,
+        53
+      ],
+      "authored_tags": [
+        "questioning",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "uncertain",
+        "curious"
+      ],
+      "direction": "Джейсон растерянно реагирует на голос в ухе и спрашивает имя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "uncertain",
+        "curious"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "uncertain",
+        "curious"
+      ],
+      "direction": "Джейсон растерянно реагирует на голос в ухе и спрашивает имя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        54,
+        55
+      ],
+      "authored_tags": [
+        "uncertain",
+        "curious"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Центр представляется сдержанно, по-деловому.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        56,
+        56
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "restrained"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "conversational",
+        "calm"
+      ],
+      "direction": "Джейсон легко соглашается, без возражений.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        57,
+        57
+      ],
+      "authored_tags": [
+        "conversational",
+        "easy"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "commanding",
+        "measured"
+      ],
+      "direction": "Центр спокойно излагает оперативный расчёт времени и готовность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        58,
+        59
+      ],
+      "authored_tags": [
+        "commanding",
+        "measured"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "commanding",
+        "measured"
+      ],
+      "direction": "Центр спокойно излагает оперативный расчёт времени и готовность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        58,
+        59
+      ],
+      "authored_tags": [
+        "commanding",
+        "measured"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Джейсон коротко подтверждает готовность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        60,
+        60
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ремарка описывает ускорение в полёте.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        61,
+        61
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "awed"
+      ],
+      "direction": "От первого лица провести подъём через атмосферу — холод, потепление, солнечный свет — с наблюдательным, почти научным любопытством.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        62,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Центр кратко объявляет цель обнаруженной и даёт команду выдвигаться.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        70,
+        71
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Центр кратко объявляет цель обнаруженной и даёт команду выдвигаться.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        70,
+        71
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать сброс одежды и ориентирование по голосам в наушнике с нарастающим деловым напряжением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        72,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать сброс одежды и ориентирование по голосам в наушнике с нарастающим деловым напряжением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        72,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать сброс одежды и ориентирование по голосам в наушнике с нарастающим деловым напряжением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        72,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать сброс одежды и ориентирование по голосам в наушнике с нарастающим деловым напряжением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        72,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать сброс одежды и ориентирование по голосам в наушнике с нарастающим деловым напряжением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        72,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Описать сброс одежды и ориентирование по голосам в наушнике с нарастающим деловым напряжением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        72,
+        77
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Голос по рации буднично сообщить координаты.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        78,
+        78
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Тяжёлый вздох и трезвая оценка международного инцидента, который неизбежен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        79,
+        83
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Тяжёлый вздох и трезвая оценка международного инцидента, который неизбежен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        79,
+        83
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Тяжёлый вздох и трезвая оценка международного инцидента, который неизбежен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        79,
+        83
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Тяжёлый вздох и трезвая оценка международного инцидента, который неизбежен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        79,
+        83
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Тяжёлый вздох и трезвая оценка международного инцидента, который неизбежен.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        79,
+        83
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Разворачивать вторую и третью проблемы — угрозу мировой войны и неизбежность насилия — ровным, тяжёлым тоном.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        84,
+        87
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Разворачивать вторую и третью проблемы — угрозу мировой войны и неизбежность насилия — ровным, тяжёлым тоном.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        84,
+        87
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Разворачивать вторую и третью проблемы — угрозу мировой войны и неизбежность насилия — ровным, тяжёлым тоном.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        84,
+        87
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Разворачивать вторую и третью проблемы — угрозу мировой войны и неизбежность насилия — ровным, тяжёлым тоном.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        84,
+        87
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Подробно и мрачно описать подготовительную агонию и безумную ярость Рождения, без драматизации, как клинический отчёт о катастрофе.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        88,
+        96
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Завершить тревожной статистикой плотности населения Ланьчжоу.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        97,
+        97
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Центр подгоняет Джейсона резко и по-деловому, подчёркивая упущенное время.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Центр подгоняет Джейсона резко и по-деловому, подчёркивая упущенное время.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Центр подгоняет Джейсона резко и по-деловому, подчёркивая упущенное время.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Коротко показать стиснутые зубы и решительное ускорение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        101,
+        101
+      ],
+      "authored_tags": [
+        "resolute",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Джейсон выкрикнуть вопрос с напряжением от сопротивления воздуха.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        102,
+        102
+      ],
+      "authored_tags": [
+        "strained",
+        "urgent"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально оформить крик в радиостанцию.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        103,
+        103
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "curious",
+        "concerned"
+      ],
+      "direction": "Джейсон с тревогой спросить про Арику.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        104,
+        104
+      ],
+      "authored_tags": [
+        "curious",
+        "concerned"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "commanding",
+        "dismissive"
+      ],
+      "direction": "Центр резко и без сантиментов отмахнуться от вопроса, подключить звуковой сигнал скорости.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        105,
+        109
+      ],
+      "authored_tags": [
+        "commanding",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "commanding",
+        "dismissive"
+      ],
+      "direction": "Центр резко и без сантиментов отмахнуться от вопроса, подключить звуковой сигнал скорости.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        105,
+        109
+      ],
+      "authored_tags": [
+        "commanding",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "commanding",
+        "dismissive"
+      ],
+      "direction": "Центр резко и без сантиментов отмахнуться от вопроса, подключить звуковой сигнал скорости.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        105,
+        109
+      ],
+      "authored_tags": [
+        "commanding",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "commanding",
+        "dismissive"
+      ],
+      "direction": "Центр резко и без сантиментов отмахнуться от вопроса, подключить звуковой сигнал скорости.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        105,
+        109
+      ],
+      "authored_tags": [
+        "commanding",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "commanding",
+        "dismissive"
+      ],
+      "direction": "Центр резко и без сантиментов отмахнуться от вопроса, подключить звуковой сигнал скорости.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        105,
+        109
+      ],
+      "authored_tags": [
+        "commanding",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "questioning",
+        "matter-of-fact"
+      ],
+      "direction": "Центр деловито проверяет, помнит ли Джейсон принцип действия подключённого сигнала.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        110,
+        110
+      ],
+      "authored_tags": [
+        "questioning",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Короткое подтверждение Джейсона: он помнит систему.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        111,
+        111
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно описать полёт на границе атмосферы, вращение и коррекцию траектории.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        112,
+        115
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно описать полёт на границе атмосферы, вращение и коррекцию траектории.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        112,
+        115
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно описать полёт на границе атмосферы, вращение и коррекцию траектории.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        112,
+        115
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно описать полёт на границе атмосферы, вращение и коррекцию траектории.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        112,
+        115
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Центр коротко подтвердить правильную скорость.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        116,
+        116
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Слегка мечтательно и иронично помечтать о музыке вместо сигналов, затем трезво признать невозможность полёта как чуда.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "reflective",
+        "wistful"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Слегка мечтательно и иронично помечтать о музыке вместо сигналов, затем трезво признать невозможность полёта как чуда.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "reflective",
+        "wistful"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Слегка мечтательно и иронично помечтать о музыке вместо сигналов, затем трезво признать невозможность полёта как чуда.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "reflective",
+        "wistful"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Слегка мечтательно и иронично помечтать о музыке вместо сигналов, затем трезво признать невозможность полёта как чуда.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "reflective",
+        "wistful"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "С самоироничным юмором описать трудности ориентирования по планете и неудачные попытки найти Эверест, затем мягко довериться «сиянию».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        121,
+        131
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить сигнал вызова от Центра.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        132,
+        132
+      ],
+      "authored_tags": [
+        "descriptive"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Центр чётко и серьёзно предупреждает об истребителях и даёт инструкцию покинуть город после дела.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        133,
+        136
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Центр чётко и серьёзно предупреждает об истребителях и даёт инструкцию покинуть город после дела.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        133,
+        136
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Центр чётко и серьёзно предупреждает об истребителях и даёт инструкцию покинуть город после дела.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        133,
+        136
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "commanding",
+        "grave"
+      ],
+      "direction": "Центр чётко и серьёзно предупреждает об истребителях и даёт инструкцию покинуть город после дела.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        133,
+        136
+      ],
+      "authored_tags": [
+        "commanding",
+        "grave"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Джейсон коротко подтвердить: ясно.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        137,
+        137
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Центр отсчитывает последние секунды и прощается перед столкновением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        138,
+        139
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Центр отсчитывает последние секунды и прощается перед столкновением.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        138,
+        139
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "tense",
+        "alarmed"
+      ],
+      "direction": "Резко осознать, что план нарушен — сияние внезапно усиливается, удар в живот.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        140,
+        142
+      ],
+      "authored_tags": [
+        "tense",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "tense",
+        "alarmed"
+      ],
+      "direction": "Резко осознать, что план нарушен — сияние внезапно усиливается, удар в живот.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        140,
+        142
+      ],
+      "authored_tags": [
+        "tense",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "tense",
+        "alarmed"
+      ],
+      "direction": "Резко осознать, что план нарушен — сияние внезапно усиливается, удар в живот.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        140,
+        142
+      ],
+      "authored_tags": [
+        "tense",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Быстро обрисовать размытый пейзаж при подлёте и первое замечание дыма вдалеке.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        143,
+        145
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Быстро обрисовать размытый пейзаж при подлёте и первое замечание дыма вдалеке.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        143,
+        145
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Быстро обрисовать размытый пейзаж при подлёте и первое замечание дыма вдалеке.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        143,
+        145
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Замедленно и жутко показать взрыв здания и застывшие в воздухе тела — холодная, почти отстранённая деталь на фоне ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        146,
+        150
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Замедленно и жутко показать взрыв здания и застывшие в воздухе тела — холодная, почти отстранённая деталь на фоне ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        146,
+        150
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Замедленно и жутко показать взрыв здания и застывшие в воздухе тела — холодная, почти отстранённая деталь на фоне ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        146,
+        150
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Замедленно и жутко показать взрыв здания и застывшие в воздухе тела — холодная, почти отстранённая деталь на фоне ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        146,
+        150
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Замедленно и жутко показать взрыв здания и застывшие в воздухе тела — холодная, почти отстранённая деталь на фоне ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        146,
+        150
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разглядеть искру света среди разрушения — приближение противника, нарастающее напряжение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        151,
+        153
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разглядеть искру света среди разрушения — приближение противника, нарастающее напряжение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        151,
+        153
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Разглядеть искру света среди разрушения — приближение противника, нарастающее напряжение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        151,
+        153
+      ],
+      "authored_tags": [
+        "ominous",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Признать, что события уже вышли из-под контроля, с тяжёлым осознанием упущенного момента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "urgent"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Признать, что события уже вышли из-под контроля, с тяжёлым осознанием упущенного момента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "urgent"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Признать, что события уже вышли из-под контроля, с тяжёлым осознанием упущенного момента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "urgent"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Признать, что события уже вышли из-под контроля, с тяжёлым осознанием упущенного момента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "urgent"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Признать, что события уже вышли из-под контроля, с тяжёлым осознанием упущенного момента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "grave",
+        "urgent"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко перейти к действию — ускорение, риск для спасаемых, твёрдое решение вывести противника из игры в первую очередь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        159,
+        165
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Мрачно и подробно описать зависшую в невесомости картину разрушения как произведение ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        166,
+        167
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Мрачно и подробно описать зависшую в невесомости картину разрушения как произведение ужаса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        166,
+        167
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Стремительный манёвр и использование эффекта внезапности, с холодной собранностью.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        168,
+        169
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Стремительный манёвр и использование эффекта внезапности, с холодной собранностью.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        168,
+        169
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Короткая, физически точная схватка — захват, деталь галстука, крик противника и тревожное предчувствие.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Короткая, физически точная схватка — захват, деталь галстука, крик противника и тревожное предчувствие.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Короткая, физически точная схватка — захват, деталь галстука, крик противника и тревожное предчувствие.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Резко осознать второе здание впереди — катастрофическая ошибка произнести с внутренним ужасом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        173,
+        177
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Резко осознать второе здание впереди — катастрофическая ошибка произнести с внутренним ужасом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        173,
+        177
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Резко осознать второе здание впереди — катастрофическая ошибка произнести с внутренним ужасом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        173,
+        177
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Резко осознать второе здание впереди — катастрофическая ошибка произнести с внутренним ужасом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        173,
+        177
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Резко осознать второе здание впереди — катастрофическая ошибка произнести с внутренним ужасом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        173,
+        177
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "Описать неизбежное пробивание зданий как жёсткий, разрушительный факт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        178,
+        179
+      ],
+      "authored_tags": [
+        "tense",
+        "grave"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "Описать неизбежное пробивание зданий как жёсткий, разрушительный факт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        178,
+        179
+      ],
+      "authored_tags": [
+        "tense",
+        "grave"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать последствия удара и отвлечённых свидетелей из офисных окон.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        180,
+        182
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать последствия удара и отвлечённых свидетелей из офисных окон.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        180,
+        182
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать последствия удара и отвлечённых свидетелей из офисных окон.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        180,
+        182
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "Тяжело осознать гражданских среди разрушения и узнать знакомое лицо.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        183,
+        184
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "Тяжело осознать гражданских среди разрушения и узнать знакомое лицо.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        183,
+        184
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Сдержанно и с болью описать внешность узнанного человека среди разрушения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        185,
+        186
+      ],
+      "authored_tags": [
+        "descriptive",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Сдержанно и с болью описать внешность узнанного человека среди разрушения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        185,
+        186
+      ],
+      "authored_tags": [
+        "descriptive",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "С болью и узна́ванием вспомнить футболку, сумку и лицо, исказившееся страхом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        187,
+        188
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "sorrowful",
+        "reflective"
+      ],
+      "direction": "С болью и узна́ванием вспомнить футболку, сумку и лицо, исказившееся страхом.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        187,
+        188
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reflective"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Мрачно перейти от подъёма над городом к выводу: небо необитаемо.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        189,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Мрачно перейти от подъёма над городом к выводу: небо необитаемо.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        189,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Мрачно перейти от подъёма над городом к выводу: небо необитаемо.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        189,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Тяжело и окончательно сформулировать правило о месте битв сверхлюдей.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        192,
+        192
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Физически точно передать нарастающее давление и исчезновение города внизу.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        193,
+        196
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Физически точно передать нарастающее давление и исчезновение города внизу.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        193,
+        196
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Физически точно передать нарастающее давление и исчезновение города внизу.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        193,
+        196
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Физически точно передать нарастающее давление и исчезновение города внизу.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        193,
+        196
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Наблюдательно описать темнеющее небо и свечение в глазах противника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        197,
+        198
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Наблюдательно описать темнеющее небо и свечение в глазах противника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        197,
+        198
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Неуверенно связать увиденный свет с собственным опытом и задать вопрос о своих глазах.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        199,
+        200
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Неуверенно связать увиденный свет с собственным опытом и задать вопрос о своих глазах.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        199,
+        200
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Задумчиво сопоставить боль в глазах с остальными ощущениями и признать необъяснимость свечения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        201,
+        204
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Задумчиво сопоставить боль в глазах с остальными ощущениями и признать необъяснимость свечения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        201,
+        204
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Задумчиво сопоставить боль в глазах с остальными ощущениями и признать необъяснимость свечения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        201,
+        204
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "reflective",
+        "uncertain"
+      ],
+      "direction": "Задумчиво сопоставить боль в глазах с остальными ощущениями и признать необъяснимость свечения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        201,
+        204
+      ],
+      "authored_tags": [
+        "reflective",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Тревожно рассмотреть искры, разорванную одежду и мрачную шутку о будущем без костюмов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        205,
+        208
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Тревожно рассмотреть искры, разорванную одежду и мрачную шутку о будущем без костюмов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        205,
+        208
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Тревожно рассмотреть искры, разорванную одежду и мрачную шутку о будущем без костюмов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        205,
+        208
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Тревожно рассмотреть искры, разорванную одежду и мрачную шутку о будущем без костюмов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        205,
+        208
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко продолжить атаку, отпустить противника и вернуть ясность ощущениям.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        209,
+        210
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "urgent",
+        "resolute"
+      ],
+      "direction": "Резко продолжить атаку, отпустить противника и вернуть ясность ощущениям.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        209,
+        210
+      ],
+      "authored_tags": [
+        "urgent",
+        "resolute"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Сосредоточенно описать звёзды и физическое оцепенение на границе космоса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        211,
+        212
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Сосредоточенно описать звёзды и физическое оцепенение на границе космоса.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        211,
+        212
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "reflective",
+        "anticipatory"
+      ],
+      "direction": "Сдержанно наметить желание изучить свои возможности после схватки.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        213,
+        213
+      ],
+      "authored_tags": [
+        "reflective",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "reflective",
+        "hopeful"
+      ],
+      "direction": "Ненадолго мечтательно представить мирное применение полёта и космические исследования.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        214,
+        216
+      ],
+      "authored_tags": [
+        "reflective",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "reflective",
+        "hopeful"
+      ],
+      "direction": "Ненадолго мечтательно представить мирное применение полёта и космические исследования.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        214,
+        216
+      ],
+      "authored_tags": [
+        "reflective",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "reflective",
+        "hopeful"
+      ],
+      "direction": "Ненадолго мечтательно представить мирное применение полёта и космические исследования.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        214,
+        216
+      ],
+      "authored_tags": [
+        "reflective",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо и тяжело назвать Чэна соседом, связав его с днём собственного Перерождения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        217,
+        220
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо и тяжело назвать Чэна соседом, связав его с днём собственного Перерождения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        217,
+        220
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо и тяжело назвать Чэна соседом, связав его с днём собственного Перерождения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        217,
+        220
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо и тяжело назвать Чэна соседом, связав его с днём собственного Перерождения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        217,
+        220
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Стремительно развернуться и снова навести курс на свечение противника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        221,
+        223
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Стремительно развернуться и снова навести курс на свечение противника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        221,
+        223
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Стремительно развернуться и снова навести курс на свечение противника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        221,
+        223
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Передать короткую схватку и физически точный расчёт скорости соударения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Передать короткую схватку и физически точный расчёт скорости соударения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Передать короткую схватку и физически точный расчёт скорости соударения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Решительно удерживать противника и направить падение к горному склону.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        227,
+        228
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Решительно удерживать противника и направить падение к горному склону.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        227,
+        228
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Показать угасание свечения в глазах и обмякшее тело противника с тяжёлой жалостью.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        229,
+        230
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Показать угасание свечения в глазах и обмякшее тело противника с тяжёлой жалостью.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        229,
+        230
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "sorrowful",
+        "tense"
+      ],
+      "direction": "Тяжело заметить страх и замешательство в последнем взгляде противника.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        231,
+        231
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "tense"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Фактически и мрачно объяснить связь китайца с Чэном.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        232,
+        232
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело и физически точно описать отпускание, удар о гору и собственное столкновение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        233,
+        235
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело и физически точно описать отпускание, удар о гору и собственное столкновение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        233,
+        235
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело и физически точно описать отпускание, удар о гору и собственное столкновение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        233,
+        235
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "С усталой самоиронией и болью описать последствия падения и собственную физическую неподготовленность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        236,
+        243
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Устало сравнить приземление с регби и авиакатастрофой, почти решив, что умер.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        244,
+        246
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Устало сравнить приземление с регби и авиакатастрофой, почти решив, что умер.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        244,
+        246
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "weary",
+        "grave"
+      ],
+      "direction": "Устало сравнить приземление с регби и авиакатастрофой, почти решив, что умер.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        244,
+        246
+      ],
+      "authored_tags": [
+        "weary",
+        "grave"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "weary"
+      ],
+      "direction": "С трудом выбраться из земляного туннеля и проверить едва уцелевшую броню.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "weary"
+      ],
+      "direction": "С трудом выбраться из земляного туннеля и проверить едва уцелевшую броню.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "weary"
+      ],
+      "direction": "С трудом выбраться из земляного туннеля и проверить едва уцелевшую броню.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "weary"
+      ],
+      "direction": "С трудом выбраться из земляного туннеля и проверить едва уцелевшую броню.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "weary",
+        "ironic"
+      ],
+      "direction": "С горькой самоиронией сопоставить своё разорванное одеяние с телевизионным образом супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "weary",
+        "ironic"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "weary",
+        "ironic"
+      ],
+      "direction": "С горькой самоиронией сопоставить своё разорванное одеяние с телевизионным образом супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "weary",
+        "ironic"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "weary",
+        "ironic"
+      ],
+      "direction": "С горькой самоиронией сопоставить своё разорванное одеяние с телевизионным образом супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "weary",
+        "ironic"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "weary",
+        "ironic"
+      ],
+      "direction": "С горькой самоиронией сопоставить своё разорванное одеяние с телевизионным образом супергероя.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "weary",
+        "ironic"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Физически и устало очистить тело от грязи и сорвать бесполезную броню.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        255,
+        255
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "С нарастающим мрачным предчувствием добраться до дымящейся воронки и увидеть её глубину.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        256,
+        258
+      ],
+      "authored_tags": [
+        "tense",
+        "grave"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "С нарастающим мрачным предчувствием добраться до дымящейся воронки и увидеть её глубину.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        256,
+        258
+      ],
+      "authored_tags": [
+        "tense",
+        "grave"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "С нарастающим мрачным предчувствием добраться до дымящейся воронки и увидеть её глубину.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        256,
+        258
+      ],
+      "authored_tags": [
+        "tense",
+        "grave"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Фактически разобрать завал и замедлиться, заметив кровь и отсутствие тела.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        259,
+        260
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Фактически разобрать завал и замедлиться, заметив кровь и отсутствие тела.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        259,
+        260
+      ],
+      "authored_tags": [
+        "grave",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Тяжёлыми обрывками констатировать: нет тела, останков — только кровь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        261,
+        263
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Тяжёлыми обрывками констатировать: нет тела, останков — только кровь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        261,
+        263
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Тяжёлыми обрывками констатировать: нет тела, останков — только кровь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        261,
+        263
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Горько признать нелюбовь к насилию и мирный замысел.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        264,
+        265
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Горько признать нелюбовь к насилию и мирный замысел.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        264,
+        265
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "grave",
+        "frustrated"
+      ],
+      "direction": "С нарастающим разочарованием перечислить, как должен был пройти план без убийства.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        266,
+        271
+      ],
+      "authored_tags": [
+        "grave",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "grave",
+        "frustrated"
+      ],
+      "direction": "С нарастающим разочарованием перечислить, как должен был пройти план без убийства.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        266,
+        271
+      ],
+      "authored_tags": [
+        "grave",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "grave",
+        "frustrated"
+      ],
+      "direction": "С нарастающим разочарованием перечислить, как должен был пройти план без убийства.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        266,
+        271
+      ],
+      "authored_tags": [
+        "grave",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "grave",
+        "frustrated"
+      ],
+      "direction": "С нарастающим разочарованием перечислить, как должен был пройти план без убийства.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        266,
+        271
+      ],
+      "authored_tags": [
+        "grave",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "grave",
+        "frustrated"
+      ],
+      "direction": "С нарастающим разочарованием перечислить, как должен был пройти план без убийства.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        266,
+        271
+      ],
+      "authored_tags": [
+        "grave",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "grave",
+        "frustrated"
+      ],
+      "direction": "С нарастающим разочарованием перечислить, как должен был пройти план без убийства.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        266,
+        271
+      ],
+      "authored_tags": [
+        "grave",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "sorrowful",
+        "uncertain"
+      ],
+      "direction": "Неуверенно и с сожалением признать, что момент был выбран слишком поздно.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        272,
+        273
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "sorrowful",
+        "uncertain"
+      ],
+      "direction": "Неуверенно и с сожалением признать, что момент был выбран слишком поздно.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        272,
+        273
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Тревожно описать непонятное возвращение противника к почти нейтральному состоянию.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        274,
+        276
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Тревожно описать непонятное возвращение противника к почти нейтральному состоянию.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        274,
+        276
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Тревожно описать непонятное возвращение противника к почти нейтральному состоянию.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        274,
+        276
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Мрачно подытожить статистику убийств членов Эшелона.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        277,
+        278
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Мрачно подытожить статистику убийств членов Эшелона.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        277,
+        278
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "С состраданием и болью рассказать трагедию Арики и гибель её семьи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        279,
+        284
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "С состраданием и болью рассказать трагедию Арики и гибель её семьи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        279,
+        284
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "С состраданием и болью рассказать трагедию Арики и гибель её семьи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        279,
+        284
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "С состраданием и болью рассказать трагедию Арики и гибель её семьи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        279,
+        284
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "С состраданием и болью рассказать трагедию Арики и гибель её семьи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        279,
+        284
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "sorrowful",
+        "grave"
+      ],
+      "direction": "С состраданием и болью рассказать трагедию Арики и гибель её семьи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        279,
+        284
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "grave"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Горько сопоставить собственную случайную удачу с уцелевшими женой и детьми.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        285,
+        289
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Горько сопоставить собственную случайную удачу с уцелевшими женой и детьми.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        285,
+        289
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Горько сопоставить собственную случайную удачу с уцелевшими женой и детьми.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        285,
+        289
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Горько сопоставить собственную случайную удачу с уцелевшими женой и детьми.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        285,
+        289
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Горько сопоставить собственную случайную удачу с уцелевшими женой и детьми.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        285,
+        289
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "С горечью признать несбывшуюся надежду стать исключением и первым иным представителем поколения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        290,
+        293
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "С горечью признать несбывшуюся надежду стать исключением и первым иным представителем поколения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        290,
+        293
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "С горечью признать несбывшуюся надежду стать исключением и первым иным представителем поколения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        290,
+        293
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "С горечью признать несбывшуюся надежду стать исключением и первым иным представителем поколения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        290,
+        293
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Тяжело признать, что проблема уже переросла отдельные нации.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        294,
+        294
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Устало принять знание о системе, в которой сверхлюди существуют отдельно от остальных.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        295,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Устало принять знание о системе, в которой сверхлюди существуют отдельно от остальных.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        295,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "grave",
+        "weary"
+      ],
+      "direction": "Устало принять знание о системе, в которой сверхлюди существуют отдельно от остальных.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        295,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "weary"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо описать неизбежный цикл Рождений, тренировок и перехватов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        298,
+        300
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо описать неизбежный цикл Рождений, тренировок и перехватов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        298,
+        300
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Сухо описать неизбежный цикл Рождений, тренировок и перехватов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        298,
+        300
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 275,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 276,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 277,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 278,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 279,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 280,
+      "tags": [
+        "ominous",
+        "grave"
+      ],
+      "direction": "Тревожно экстраполировать последствия ошибки на годы и десятилетия будущего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        301,
+        308
+      ],
+      "authored_tags": [
+        "ominous",
+        "grave"
+      ]
+    },
+    {
+      "id": 281,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Устало и тяжело заваливать следы камнями, используя погребение как единственное отвлечение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        309,
+        312
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 282,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Устало и тяжело заваливать следы камнями, используя погребение как единственное отвлечение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        309,
+        312
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 283,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Устало и тяжело заваливать следы камнями, используя погребение как единственное отвлечение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        309,
+        312
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 284,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Устало и тяжело заваливать следы камнями, используя погребение как единственное отвлечение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        309,
+        312
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 285,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Мрачно осознать, что Чэн предсказал это Рождение и, возможно, способен предсказать следующее.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        313,
+        316
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 286,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Мрачно осознать, что Чэн предсказал это Рождение и, возможно, способен предсказать следующее.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        313,
+        316
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 287,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Мрачно осознать, что Чэн предсказал это Рождение и, возможно, способен предсказать следующее.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        313,
+        316
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 288,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Мрачно осознать, что Чэн предсказал это Рождение и, возможно, способен предсказать следующее.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        313,
+        316
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 289,
+      "tags": [
+        "grave",
+        "hushed"
+      ],
+      "direction": "Тихо и тревожно допустить, что Чэн может быть уже мёртв.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        317,
+        317
+      ],
+      "authored_tags": [
+        "grave",
+        "hushed"
+      ]
+    },
+    {
+      "id": 290,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело поднять взгляд к дыму, оседающему зданию и людям, которым нужна помощь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        318,
+        321
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 291,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело поднять взгляд к дыму, оседающему зданию и людям, которым нужна помощь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        318,
+        321
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 292,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело поднять взгляд к дыму, оседающему зданию и людям, которым нужна помощь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        318,
+        321
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 293,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Тяжело поднять взгляд к дыму, оседающему зданию и людям, которым нужна помощь.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        318,
+        321
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 294,
+      "tags": [
+        "ominous",
+        "tense"
+      ],
+      "direction": "Напряжённо заметить приближающиеся инверсионные следы самолётов.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        322,
+        322
+      ],
+      "authored_tags": [
+        "ominous",
+        "tense"
+      ]
+    },
+    {
+      "id": 295,
+      "tags": [
+        "resolute",
+        "weary"
+      ],
+      "direction": "Коротко и устало признать: работа ещё не закончена.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        323,
+        323
+      ],
+      "authored_tags": [
+        "resolute",
+        "weary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2774 @@
+{
+  "chapter": 13,
+  "source_sha256": "c61cf754587b2c68eabe4a834050fb9d903f425f6cad5e885dda8cac14e0d7f4",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Объявить новую главу и газетный заголовок холодно, как хронику катастрофы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        299,
+        300
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Объявить новую главу и газетный заголовок холодно, как хронику катастрофы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        299,
+        300
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно изложить число погибших, пропавших и обстоятельства падения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        301,
+        304
+      ],
+      "authored_tags": [
+        "grave",
+        "journalistic"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно изложить число погибших, пропавших и обстоятельства падения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        301,
+        304
+      ],
+      "authored_tags": [
+        "grave",
+        "journalistic"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно изложить число погибших, пропавших и обстоятельства падения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        301,
+        304
+      ],
+      "authored_tags": [
+        "grave",
+        "journalistic"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно изложить число погибших, пропавших и обстоятельства падения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        301,
+        304
+      ],
+      "authored_tags": [
+        "grave",
+        "journalistic"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Газетная справка сопоставляет эксперимент с прошлым случаем и его травматическими последствиями.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        305,
+        309
+      ],
+      "authored_tags": [
+        "explanatory",
+        "somber"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Газетная справка сопоставляет эксперимент с прошлым случаем и его травматическими последствиями.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        305,
+        309
+      ],
+      "authored_tags": [
+        "explanatory",
+        "somber"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Газетная справка сопоставляет эксперимент с прошлым случаем и его травматическими последствиями.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        305,
+        309
+      ],
+      "authored_tags": [
+        "explanatory",
+        "somber"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Газетная справка сопоставляет эксперимент с прошлым случаем и его травматическими последствиями.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        305,
+        309
+      ],
+      "authored_tags": [
+        "explanatory",
+        "somber"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "explaining",
+        "grave"
+      ],
+      "direction": "Газетная справка сопоставляет эксперимент с прошлым случаем и его травматическими последствиями.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        305,
+        309
+      ],
+      "authored_tags": [
+        "explanatory",
+        "somber"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "formal",
+        "concerned"
+      ],
+      "direction": "Передать официальные оговорки и юридический статус Эшмора с холодной дистанцией.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        310,
+        312
+      ],
+      "authored_tags": [
+        "formal",
+        "cautious"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "formal",
+        "concerned"
+      ],
+      "direction": "Передать официальные оговорки и юридический статус Эшмора с холодной дистанцией.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        310,
+        312
+      ],
+      "authored_tags": [
+        "formal",
+        "cautious"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "formal",
+        "concerned"
+      ],
+      "direction": "Передать официальные оговорки и юридический статус Эшмора с холодной дистанцией.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        310,
+        312
+      ],
+      "authored_tags": [
+        "formal",
+        "cautious"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Немая пауза между газетным сообщением и сценой разговора.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        313,
+        313
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно обозначить Муоку напротив Эшмора.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        314,
+        314
+      ],
+      "authored_tags": [
+        "observant",
+        "measured"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "hesitant",
+        "grave"
+      ],
+      "direction": "Муока начинает разговор с тяжёлой паузой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        315,
+        315
+      ],
+      "authored_tags": [
+        "hesitant",
+        "grave"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Эшмор зеркально отвечает, сухо закрывая эмоциональный вход.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        316,
+        316
+      ],
+      "authored_tags": [
+        "flat",
+        "guarded"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски подготовить счёт пальцами как способ удержать мысли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        317,
+        317
+      ],
+      "authored_tags": [
+        "measured",
+        "observant"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "reflective",
+        "sorrowful"
+      ],
+      "direction": "Эшмор перечисляет достоинства погибших с искренним уважением и нарастающей скорбью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        318,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Личная благодарность звучит теплее, но остаётся подавленной тяжестью утраты.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        325,
+        327
+      ],
+      "authored_tags": [
+        "vulnerable",
+        "reflective"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Личная благодарность звучит теплее, но остаётся подавленной тяжестью утраты.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        325,
+        327
+      ],
+      "authored_tags": [
+        "vulnerable",
+        "reflective"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Личная благодарность звучит теплее, но остаётся подавленной тяжестью утраты.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        325,
+        327
+      ],
+      "authored_tags": [
+        "vulnerable",
+        "reflective"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Он вспоминает Джейри и Ло через профессиональные качества, сдержанно уважительно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        328,
+        334
+      ],
+      "authored_tags": [
+        "reflective",
+        "respectful"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Итог произнести медленно: четыре выдающихся физика мертвы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        335,
+        335
+      ],
+      "authored_tags": [
+        "grave",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "uncertain",
+        "hesitant"
+      ],
+      "direction": "Муока пытается оставить возможность, но не договаривает.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        336,
+        336
+      ],
+      "authored_tags": [
+        "uncertain",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "angry",
+        "defensive"
+      ],
+      "direction": "Эшмор взрывается, обрывает надежду и яростно снимает с себя вину.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        337,
+        339
+      ],
+      "authored_tags": [
+        "angry",
+        "defensive"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "angry",
+        "defensive"
+      ],
+      "direction": "Эшмор взрывается, обрывает надежду и яростно снимает с себя вину.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        337,
+        339
+      ],
+      "authored_tags": [
+        "angry",
+        "defensive"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "angry",
+        "defensive"
+      ],
+      "direction": "Эшмор взрывается, обрывает надежду и яростно снимает с себя вину.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        337,
+        339
+      ],
+      "authored_tags": [
+        "angry",
+        "defensive"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "accusing",
+        "frustrated"
+      ],
+      "direction": "Он перечисляет очевидные меры защиты и требует объяснить провал.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        340,
+        344
+      ],
+      "authored_tags": [
+        "accusatory",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "accusing",
+        "frustrated"
+      ],
+      "direction": "Он перечисляет очевидные меры защиты и требует объяснить провал.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        340,
+        344
+      ],
+      "authored_tags": [
+        "accusatory",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "accusing",
+        "frustrated"
+      ],
+      "direction": "Он перечисляет очевидные меры защиты и требует объяснить провал.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        340,
+        344
+      ],
+      "authored_tags": [
+        "accusatory",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "accusing",
+        "frustrated"
+      ],
+      "direction": "Он перечисляет очевидные меры защиты и требует объяснить провал.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        340,
+        344
+      ],
+      "authored_tags": [
+        "accusatory",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "accusing",
+        "frustrated"
+      ],
+      "direction": "Он перечисляет очевидные меры защиты и требует объяснить провал.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        340,
+        344
+      ],
+      "authored_tags": [
+        "accusatory",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "sorrowful",
+        "questioning"
+      ],
+      "direction": "Муока болезненно спрашивает, действительно ли его обвиняют.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        345,
+        345
+      ],
+      "authored_tags": [
+        "hurt",
+        "questioning"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Авторски отметить жест Эшмора и оживлённый фон комнаты.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        346,
+        346
+      ],
+      "authored_tags": [
+        "observant",
+        "tense"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Эшмор отвечает обвинением, предсказывает конец технологии и оплакивает уничтоженную область науки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        347,
+        351
+      ],
+      "authored_tags": [
+        "furious",
+        "despairing"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Эшмор отвечает обвинением, предсказывает конец технологии и оплакивает уничтоженную область науки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        347,
+        351
+      ],
+      "authored_tags": [
+        "furious",
+        "despairing"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Эшмор отвечает обвинением, предсказывает конец технологии и оплакивает уничтоженную область науки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        347,
+        351
+      ],
+      "authored_tags": [
+        "furious",
+        "despairing"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Эшмор отвечает обвинением, предсказывает конец технологии и оплакивает уничтоженную область науки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        347,
+        351
+      ],
+      "authored_tags": [
+        "furious",
+        "despairing"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "angry",
+        "desperate"
+      ],
+      "direction": "Эшмор отвечает обвинением, предсказывает конец технологии и оплакивает уничтоженную область науки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        347,
+        351
+      ],
+      "authored_tags": [
+        "furious",
+        "despairing"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "calm",
+        "defensive"
+      ],
+      "direction": "Муока пытается снять личную вину и говорит о ключевых фактах, упущенных прессой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        352,
+        354
+      ],
+      "authored_tags": [
+        "calming",
+        "defensive"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "calm",
+        "defensive"
+      ],
+      "direction": "Муока пытается снять личную вину и говорит о ключевых фактах, упущенных прессой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        352,
+        354
+      ],
+      "authored_tags": [
+        "calming",
+        "defensive"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "calm",
+        "defensive"
+      ],
+      "direction": "Муока пытается снять личную вину и говорит о ключевых фактах, упущенных прессой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        352,
+        354
+      ],
+      "authored_tags": [
+        "calming",
+        "defensive"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Эшмор требует привести пример.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        355,
+        355
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "impatient"
+      ],
+      "direction": "Муока называет Джейри как первый важный факт.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        356,
+        356
+      ],
+      "authored_tags": [
+        "terse",
+        "revealing"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "impatient"
+      ],
+      "direction": "Имя Джейри подать как первый важный факт.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        357,
+        357
+      ],
+      "authored_tags": [
+        "terse",
+        "revealing"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Резко отметить, как Эшмор выпрямляется.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        358,
+        358
+      ],
+      "authored_tags": [
+        "observant",
+        "tense"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Муока спокойно, но всё тревожнее рассказывает об отсутствующем Джейри и странных компонентах переноса.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        359,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Муока спокойно, но всё тревожнее рассказывает об отсутствующем Джейри и странных компонентах переноса.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        359,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Муока спокойно, но всё тревожнее рассказывает об отсутствующем Джейри и странных компонентах переноса.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        359,
+        361
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Эшмор проверяет техническую возможность прямого попадания.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        362,
+        362
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "impatient",
+        "ominous"
+      ],
+      "direction": "Муока отвечает отрицательно и предупреждает, что это ещё не всё.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        363,
+        364
+      ],
+      "authored_tags": [
+        "terse",
+        "ominous"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "impatient",
+        "ominous"
+      ],
+      "direction": "Муока отвечает отрицательно и предупреждает, что это ещё не всё.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        363,
+        364
+      ],
+      "authored_tags": [
+        "terse",
+        "ominous"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Он вводит Ло и его обычный семейный контекст перед исчезновением.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        365,
+        367
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Он вводит Ло и его обычный семейный контекст перед исчезновением.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        365,
+        367
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Он вводит Ло и его обычный семейный контекст перед исчезновением.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        365,
+        367
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Подробности пустой машины и расстояния читать холодно, постепенно усиливая невозможность случившегося.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        368,
+        371
+      ],
+      "authored_tags": [
+        "ominous",
+        "precise"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Подробности пустой машины и расстояния читать холодно, постепенно усиливая невозможность случившегося.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        368,
+        371
+      ],
+      "authored_tags": [
+        "ominous",
+        "precise"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Подробности пустой машины и расстояния читать холодно, постепенно усиливая невозможность случившегося.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        368,
+        371
+      ],
+      "authored_tags": [
+        "ominous",
+        "precise"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Подробности пустой машины и расстояния читать холодно, постепенно усиливая невозможность случившегося.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        368,
+        371
+      ],
+      "authored_tags": [
+        "ominous",
+        "precise"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "incredulous",
+        "tense"
+      ],
+      "direction": "Эшмор резко отрицает возможность такого события.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        372,
+        372
+      ],
+      "authored_tags": [
+        "incredulous",
+        "tense"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует заявление Эшмора.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        373,
+        373
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Муока подтверждает и объясняет зафиксированную, но необъяснимую замену кода.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        374,
+        376
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Муока подтверждает и объясняет зафиксированную, но необъяснимую замену кода.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        374,
+        376
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Муока подтверждает и объясняет зафиксированную, но необъяснимую замену кода.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        374,
+        376
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "precise",
+        "emphatic"
+      ],
+      "direction": "Эшмор педантично разбирает неподвижность протоколов и невозможность заранее навести перенос.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        377,
+        381
+      ],
+      "authored_tags": [
+        "analytical",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "precise",
+        "emphatic"
+      ],
+      "direction": "Эшмор педантично разбирает неподвижность протоколов и невозможность заранее навести перенос.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        377,
+        381
+      ],
+      "authored_tags": [
+        "analytical",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "precise",
+        "emphatic"
+      ],
+      "direction": "Эшмор педантично разбирает неподвижность протоколов и невозможность заранее навести перенос.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        377,
+        381
+      ],
+      "authored_tags": [
+        "analytical",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "precise",
+        "emphatic"
+      ],
+      "direction": "Эшмор педантично разбирает неподвижность протоколов и невозможность заранее навести перенос.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        377,
+        381
+      ],
+      "authored_tags": [
+        "analytical",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "precise",
+        "emphatic"
+      ],
+      "direction": "Эшмор педантично разбирает неподвижность протоколов и невозможность заранее навести перенос.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        377,
+        381
+      ],
+      "authored_tags": [
+        "analytical",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "restrained",
+        "matter-of-fact"
+      ],
+      "direction": "Муока признаёт, что уже знает это ограничение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        382,
+        382
+      ],
+      "authored_tags": [
+        "restrained",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить ответ Муоки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        383,
+        383
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "explaining",
+        "uncertain"
+      ],
+      "direction": "Он предлагает гипотезу о неизвестном саванте, сочетая уверенность в фактах с осторожностью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        384,
+        386
+      ],
+      "authored_tags": [
+        "explanatory",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "explaining",
+        "uncertain"
+      ],
+      "direction": "Он предлагает гипотезу о неизвестном саванте, сочетая уверенность в фактах с осторожностью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        384,
+        386
+      ],
+      "authored_tags": [
+        "explanatory",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "explaining",
+        "uncertain"
+      ],
+      "direction": "Он предлагает гипотезу о неизвестном саванте, сочетая уверенность в фактах с осторожностью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        384,
+        386
+      ],
+      "authored_tags": [
+        "explanatory",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "questioning",
+        "precise"
+      ],
+      "direction": "Эшмор связывает журналы с судьбой пропавших и требует логического вывода.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        387,
+        387
+      ],
+      "authored_tags": [
+        "questioning",
+        "analytical"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Муока раскрывает высоту и вероятную смерть от удушья, сдержанно и без натурализма.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        388,
+        392
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Муока раскрывает высоту и вероятную смерть от удушья, сдержанно и без натурализма.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        388,
+        392
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Муока раскрывает высоту и вероятную смерть от удушья, сдержанно и без натурализма.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        388,
+        392
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Муока раскрывает высоту и вероятную смерть от удушья, сдержанно и без натурализма.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        388,
+        392
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "grave",
+        "ominous"
+      ],
+      "direction": "Муока раскрывает высоту и вероятную смерть от удушья, сдержанно и без натурализма.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        388,
+        392
+      ],
+      "authored_tags": [
+        "grave",
+        "ominous"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "curious",
+        "precise"
+      ],
+      "direction": "Эшмор замечает закономерность в положении пропавших.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        393,
+        393
+      ],
+      "authored_tags": [
+        "curious",
+        "analytical"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "precise",
+        "measured"
+      ],
+      "direction": "Муока уточняет, что перенос был почти строго вертикальным.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        394,
+        394
+      ],
+      "authored_tags": [
+        "analytical",
+        "measured"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтральная атрибуция наблюдения Муоки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        395,
+        395
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Эшмор холодно отмечает упущенный шанс и его ничтожную вероятность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        396,
+        397
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Эшмор холодно отмечает упущенный шанс и его ничтожную вероятность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        396,
+        397
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Пауза «итак» собирает разрозненные факты в подозрение о саботаже.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        398,
+        399
+      ],
+      "authored_tags": [
+        "thinking",
+        "ominous"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Пауза «итак» собирает разрозненные факты в подозрение о саботаже.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        398,
+        399
+      ],
+      "authored_tags": [
+        "thinking",
+        "ominous"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует вывод Эшмора.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        400,
+        400
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "accusing",
+        "ominous"
+      ],
+      "direction": "Эшмор наращивает теорию намеренного уничтожения науки и возможной монополии.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        401,
+        405
+      ],
+      "authored_tags": [
+        "accusatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "accusing",
+        "ominous"
+      ],
+      "direction": "Эшмор наращивает теорию намеренного уничтожения науки и возможной монополии.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        401,
+        405
+      ],
+      "authored_tags": [
+        "accusatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "accusing",
+        "ominous"
+      ],
+      "direction": "Эшмор наращивает теорию намеренного уничтожения науки и возможной монополии.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        401,
+        405
+      ],
+      "authored_tags": [
+        "accusatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "accusing",
+        "ominous"
+      ],
+      "direction": "Эшмор наращивает теорию намеренного уничтожения науки и возможной монополии.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        401,
+        405
+      ],
+      "authored_tags": [
+        "accusatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "accusing",
+        "ominous"
+      ],
+      "direction": "Эшмор наращивает теорию намеренного уничтожения науки и возможной монополии.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        401,
+        405
+      ],
+      "authored_tags": [
+        "accusatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "serious",
+        "conversational"
+      ],
+      "direction": "Муока признаёт, что сам пришёл бы к такому же выводу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        406,
+        406
+      ],
+      "authored_tags": [
+        "serious",
+        "agreeing"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует согласие Муоки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        407,
+        407
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Он формулирует гипотезу саботажа, перебирает акторов и технологические ограничения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        408,
+        412
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Он формулирует гипотезу саботажа, перебирает акторов и технологические ограничения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        408,
+        412
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Он формулирует гипотезу саботажа, перебирает акторов и технологические ограничения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        408,
+        412
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Он формулирует гипотезу саботажа, перебирает акторов и технологические ограничения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        408,
+        412
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "precise",
+        "grave"
+      ],
+      "direction": "Он формулирует гипотезу саботажа, перебирает акторов и технологические ограничения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        408,
+        412
+      ],
+      "authored_tags": [
+        "analytical",
+        "grave"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "hesitant",
+        "emphatic"
+      ],
+      "direction": "Короткое «но» оставляет сознательную трещину в стройной гипотезе.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        413,
+        413
+      ],
+      "authored_tags": [
+        "hesitant",
+        "dramatic"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Эшмор цепляется за оговорку.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        414,
+        414
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "explaining",
+        "tense"
+      ],
+      "direction": "Муока подробно перечисляет молнию, усиленную защиту и страховки, подчёркивая параноидальную осторожность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        415,
+        420
+      ],
+      "authored_tags": [
+        "explanatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "explaining",
+        "tense"
+      ],
+      "direction": "Муока подробно перечисляет молнию, усиленную защиту и страховки, подчёркивая параноидальную осторожность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        415,
+        420
+      ],
+      "authored_tags": [
+        "explanatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "explaining",
+        "tense"
+      ],
+      "direction": "Муока подробно перечисляет молнию, усиленную защиту и страховки, подчёркивая параноидальную осторожность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        415,
+        420
+      ],
+      "authored_tags": [
+        "explanatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "explaining",
+        "tense"
+      ],
+      "direction": "Муока подробно перечисляет молнию, усиленную защиту и страховки, подчёркивая параноидальную осторожность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        415,
+        420
+      ],
+      "authored_tags": [
+        "explanatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "explaining",
+        "tense"
+      ],
+      "direction": "Муока подробно перечисляет молнию, усиленную защиту и страховки, подчёркивая параноидальную осторожность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        415,
+        420
+      ],
+      "authored_tags": [
+        "explanatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "explaining",
+        "tense"
+      ],
+      "direction": "Муока подробно перечисляет молнию, усиленную защиту и страховки, подчёркивая параноидальную осторожность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        415,
+        420
+      ],
+      "authored_tags": [
+        "explanatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "impatient",
+        "questioning"
+      ],
+      "direction": "Эшмор мгновенно цепляется за время реакции прерывателей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        421,
+        421
+      ],
+      "authored_tags": [
+        "sharp",
+        "questioning"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Авторски отметить быстрый вопрос и продолжение объяснения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        422,
+        423
+      ],
+      "authored_tags": [
+        "urgent",
+        "observant"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Авторски отметить быстрый вопрос и продолжение объяснения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        422,
+        423
+      ],
+      "authored_tags": [
+        "urgent",
+        "observant"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "measured",
+        "precise"
+      ],
+      "direction": "Муока сухо доказывает идеальную погоду и штатный запуск эксперимента.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        424,
+        427
+      ],
+      "authored_tags": [
+        "measured",
+        "technical"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "measured",
+        "precise"
+      ],
+      "direction": "Муока сухо доказывает идеальную погоду и штатный запуск эксперимента.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        424,
+        427
+      ],
+      "authored_tags": [
+        "measured",
+        "technical"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "measured",
+        "precise"
+      ],
+      "direction": "Муока сухо доказывает идеальную погоду и штатный запуск эксперимента.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        424,
+        427
+      ],
+      "authored_tags": [
+        "measured",
+        "technical"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "measured",
+        "precise"
+      ],
+      "direction": "Муока сухо доказывает идеальную погоду и штатный запуск эксперимента.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        424,
+        427
+      ],
+      "authored_tags": [
+        "measured",
+        "technical"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "skeptical",
+        "sarcastic"
+      ],
+      "direction": "Эшмор предлагает бытовые версии с нарастающей издёвкой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        428,
+        429
+      ],
+      "authored_tags": [
+        "skeptical",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "skeptical",
+        "sarcastic"
+      ],
+      "direction": "Эшмор предлагает бытовые версии с нарастающей издёвкой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        428,
+        429
+      ],
+      "authored_tags": [
+        "skeptical",
+        "sarcastic"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "grave",
+        "incredulous"
+      ],
+      "direction": "Муока коротко отрицает и сообщает о повторной молнии и запоздалой остановке.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        430,
+        434
+      ],
+      "authored_tags": [
+        "grave",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "grave",
+        "incredulous"
+      ],
+      "direction": "Муока коротко отрицает и сообщает о повторной молнии и запоздалой остановке.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        430,
+        434
+      ],
+      "authored_tags": [
+        "grave",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "grave",
+        "incredulous"
+      ],
+      "direction": "Муока коротко отрицает и сообщает о повторной молнии и запоздалой остановке.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        430,
+        434
+      ],
+      "authored_tags": [
+        "grave",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "grave",
+        "incredulous"
+      ],
+      "direction": "Муока коротко отрицает и сообщает о повторной молнии и запоздалой остановке.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        430,
+        434
+      ],
+      "authored_tags": [
+        "grave",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "grave",
+        "incredulous"
+      ],
+      "direction": "Муока коротко отрицает и сообщает о повторной молнии и запоздалой остановке.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        430,
+        434
+      ],
+      "authored_tags": [
+        "grave",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Пошаговая цепочка событий звучит как сухой протокол, где каждая короткая фраза усиливает невозможность сбоя.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        435,
+        441
+      ],
+      "authored_tags": [
+        "precise",
+        "tense"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "precise",
+        "questioning"
+      ],
+      "direction": "Эшмор достраивает техническую версию, но обрывается на самом важном месте.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        442,
+        442
+      ],
+      "authored_tags": [
+        "analytical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "frustrated",
+        "incredulous"
+      ],
+      "direction": "Муока отвергает теорию всеведущего заговора, доводит статистическую невозможность до эмоционального возгласа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        443,
+        447
+      ],
+      "authored_tags": [
+        "frustrated",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "frustrated",
+        "incredulous"
+      ],
+      "direction": "Муока отвергает теорию всеведущего заговора, доводит статистическую невозможность до эмоционального возгласа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        443,
+        447
+      ],
+      "authored_tags": [
+        "frustrated",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "frustrated",
+        "incredulous"
+      ],
+      "direction": "Муока отвергает теорию всеведущего заговора, доводит статистическую невозможность до эмоционального возгласа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        443,
+        447
+      ],
+      "authored_tags": [
+        "frustrated",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "frustrated",
+        "incredulous"
+      ],
+      "direction": "Муока отвергает теорию всеведущего заговора, доводит статистическую невозможность до эмоционального возгласа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        443,
+        447
+      ],
+      "authored_tags": [
+        "frustrated",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "frustrated",
+        "incredulous"
+      ],
+      "direction": "Муока отвергает теорию всеведущего заговора, доводит статистическую невозможность до эмоционального возгласа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        443,
+        447
+      ],
+      "authored_tags": [
+        "frustrated",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Эшмор поражённо переспрашивает.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        448,
+        448
+      ],
+      "authored_tags": [
+        "stunned",
+        "questioning"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "insisting",
+        "precise"
+      ],
+      "direction": "Он быстро предлагает альтернативные электрические причины и уверенно утверждает, что их миллион.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        449,
+        451
+      ],
+      "authored_tags": [
+        "insistent",
+        "analytical"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "insisting",
+        "precise"
+      ],
+      "direction": "Он быстро предлагает альтернативные электрические причины и уверенно утверждает, что их миллион.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        449,
+        451
+      ],
+      "authored_tags": [
+        "insistent",
+        "analytical"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "insisting",
+        "precise"
+      ],
+      "direction": "Он быстро предлагает альтернативные электрические причины и уверенно утверждает, что их миллион.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        449,
+        451
+      ],
+      "authored_tags": [
+        "insistent",
+        "analytical"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Муока срывает научную вежливость: свидетель, усталость и страх за друзей превращаются в решимость уйти.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        1,
+        5
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Муока срывает научную вежливость: свидетель, усталость и страх за друзей превращаются в решимость уйти.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        1,
+        5
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Муока срывает научную вежливость: свидетель, усталость и страх за друзей превращаются в решимость уйти.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        1,
+        5
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Муока срывает научную вежливость: свидетель, усталость и страх за друзей превращаются в решимость уйти.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        1,
+        5
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "angry",
+        "frustrated"
+      ],
+      "direction": "Муока срывает научную вежливость: свидетель, усталость и страх за друзей превращаются в решимость уйти.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        1,
+        5
+      ],
+      "authored_tags": [
+        "angry",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Авторски отметить, как Муока встаёт, закрепляя решение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        6,
+        6
+      ],
+      "authored_tags": [
+        "observant",
+        "measured"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "resolute",
+        "weary"
+      ],
+      "direction": "Муока коротко заявляет о возвращении к теории, уже отгородившись от спора.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        7,
+        7
+      ],
+      "authored_tags": [
+        "resolute",
+        "weary"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "urgent",
+        "angry"
+      ],
+      "direction": "Эшмор не отпускает его и обвиняет в отказе от научного мышления.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        8,
+        9
+      ],
+      "authored_tags": [
+        "urgent",
+        "reproachful"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "urgent",
+        "angry"
+      ],
+      "direction": "Эшмор не отпускает его и обвиняет в отказе от научного мышления.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        8,
+        9
+      ],
+      "authored_tags": [
+        "urgent",
+        "reproachful"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "desperate",
+        "uncertain"
+      ],
+      "direction": "Муока требует объяснения и признаётся, что утратил опору в вере.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        10,
+        11
+      ],
+      "authored_tags": [
+        "desperate",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "desperate",
+        "uncertain"
+      ],
+      "direction": "Муока требует объяснения и признаётся, что утратил опору в вере.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        10,
+        11
+      ],
+      "authored_tags": [
+        "desperate",
+        "uncertain"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "method": "ElevenLabs scribe_v2 transcript of FINAL MP3, word comparison; discrepancies need interpretation (ASR is not ground truth)",
+  "expected_words": 1106,
+  "transcribed_words": 1106,
+  "sequence_ratio": 0.9936708860759493,
+  "diffs": [
+    {
+      "op": "replace",
+      "expected": "1",
+      "heard": "первая",
+      "context_before": "сэм хьюз тонкая структура глава",
+      "context_after": "зрелище на грани фантастики все",
+      "expected_word_range": [
+        5,
+        6
+      ],
+      "heard_word_range": [
+        5,
+        6
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "доплера",
+      "heard": "допплера",
+      "context_before": "номером семьдесят семь растянутое эффектом",
+      "context_after": "уносится вслед за нами оторвавшись",
+      "expected_word_range": [
+        125,
+        126
+      ],
+      "heard_word_range": [
+        125,
+        126
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "икс джи",
+      "heard": "xg",
+      "context_before": "нахожусь на уровне сто девять",
+      "context_after": "и мое физическое воплощение буквально",
+      "expected_word_range": [
+        307,
+        309
+      ],
+      "heard_word_range": [
+        307,
+        308
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "ровняя",
+      "heard": "равняя",
+      "context_before": "атакует меня своими почерневшими усиками",
+      "context_after": "с землей все что находится",
+      "expected_word_range": [
+        511,
+        512
+      ],
+      "heard_word_range": [
+        510,
+        511
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "субквантовые",
+      "heard": "суб квантовые",
+      "context_before": "предохранители начинают сопротивляться воют герметичные",
+      "context_after": "уплотнители вторичное и третичное подтверждения",
+      "expected_word_range": [
+        651,
+        652
+      ],
+      "heard_word_range": [
+        650,
+        652
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "подтверждения",
+      "heard": "подтверждение",
+      "context_before": "субквантовые уплотнители вторичное и третичное",
+      "context_after": "едва опережают нас у краевых",
+      "expected_word_range": [
+        656,
+        657
+      ],
+      "heard_word_range": [
+        656,
+        657
+      ]
+    }
+  ]
+}

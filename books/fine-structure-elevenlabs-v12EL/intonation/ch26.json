@@ -1,0 +1,2805 @@
+{
+  "chapter": 26,
+  "source_sha256": "43c7e98f3b82d7ad6e6983d933893dc5ec848c65f5678ee8d818d384483baf3d",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Объявить главу, часть сцены и грозное название торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        82,
+        84
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Объявить главу, часть сцены и грозное название торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        82,
+        84
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Объявить главу, часть сцены и грозное название торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        82,
+        84
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно описать тесную квартиру Чэна и Сьюзи, где недавно произошла ссора.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        85,
+        88
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно описать тесную квартиру Чэна и Сьюзи, где недавно произошла ссора.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        85,
+        88
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно описать тесную квартиру Чэна и Сьюзи, где недавно произошла ссора.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        85,
+        88
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно описать тесную квартиру Чэна и Сьюзи, где недавно произошла ссора.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        85,
+        88
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой иронией раскрыть нелепый лётный костюм Арики и его непрактичность на земле.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        89,
+        92
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой иронией раскрыть нелепый лётный костюм Арики и его непрактичность на земле.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        89,
+        92
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой иронией раскрыть нелепый лётный костюм Арики и его непрактичность на земле.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        89,
+        92
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой иронией раскрыть нелепый лётный костюм Арики и его непрактичность на земле.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        89,
+        92
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Провести возвращение в свежевыкрашенную, ещё не обжитую квартиру.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        93,
+        98
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Провести возвращение в свежевыкрашенную, ещё не обжитую квартиру.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        93,
+        98
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Провести возвращение в свежевыкрашенную, ещё не обжитую квартиру.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        93,
+        98
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Провести возвращение в свежевыкрашенную, ещё не обжитую квартиру.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        93,
+        98
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Провести возвращение в свежевыкрашенную, ещё не обжитую квартиру.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        93,
+        98
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Провести возвращение в свежевыкрашенную, ещё не обжитую квартиру.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        93,
+        98
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать сборы Сьюзи и мучительное снятие Арикой громоздкой экипировки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        99,
+        103
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать сборы Сьюзи и мучительное снятие Арикой громоздкой экипировки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        99,
+        103
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать сборы Сьюзи и мучительное снятие Арикой громоздкой экипировки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        99,
+        103
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать сборы Сьюзи и мучительное снятие Арикой громоздкой экипировки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        99,
+        103
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Показать сборы Сьюзи и мучительное снятие Арикой громоздкой экипировки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        99,
+        103
+      ],
+      "authored_tags": [
+        "weary",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "weary",
+        "detached"
+      ],
+      "direction": "Тихо передать, как Арика садится и смотрит в пустой экран.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        104,
+        104
+      ],
+      "authored_tags": [
+        "weary",
+        "empty"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "curious",
+        "conversational"
+      ],
+      "direction": "Сьюзи прямо спрашивает о происхождении способности к полёту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        105,
+        105
+      ],
+      "authored_tags": [
+        "curious",
+        "conversational"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Авторски подчеркнуть странность разговора через узкую щель двери.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        106,
+        108
+      ],
+      "authored_tags": [
+        "awkward",
+        "reflective"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Авторски подчеркнуть странность разговора через узкую щель двери.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        106,
+        108
+      ],
+      "authored_tags": [
+        "awkward",
+        "reflective"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Авторски подчеркнуть странность разговора через узкую щель двери.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        106,
+        108
+      ],
+      "authored_tags": [
+        "awkward",
+        "reflective"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "uncertain",
+        "restrained"
+      ],
+      "direction": "Арика переспрашивает, не понимая, к чему ведёт вопрос.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        109,
+        109
+      ],
+      "authored_tags": [
+        "confused",
+        "guarded"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "curious",
+        "urgent"
+      ],
+      "direction": "Сьюзи уточняет, как Арика летает и что с ней сделали.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        110,
+        111
+      ],
+      "authored_tags": [
+        "curious",
+        "pressing"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "curious",
+        "urgent"
+      ],
+      "direction": "Сьюзи уточняет, как Арика летает и что с ней сделали.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        110,
+        111
+      ],
+      "authored_tags": [
+        "curious",
+        "pressing"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Арика отсекает подозрение одним словом.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        112,
+        112
+      ],
+      "authored_tags": [
+        "flat",
+        "guarded"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить её короткий ответ.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        113,
+        113
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "detached",
+        "matter-of-fact"
+      ],
+      "direction": "Арика перечисляет эксперименты и испытания без желания вдаваться в подробности.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        114,
+        115
+      ],
+      "authored_tags": [
+        "detached",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "detached",
+        "matter-of-fact"
+      ],
+      "direction": "Арика перечисляет эксперименты и испытания без желания вдаваться в подробности.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        114,
+        115
+      ],
+      "authored_tags": [
+        "detached",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Сьюзи проверяет, была ли способность врождённой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        116,
+        116
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "grave",
+        "horrified"
+      ],
+      "direction": "Ретроспектива резко переходит от подростковой вины к боли, похожей на раскалённую кислоту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "grave",
+        "horrified"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "grave",
+        "horrified"
+      ],
+      "direction": "Ретроспектива резко переходит от подростковой вины к боли, похожей на раскалённую кислоту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "grave",
+        "horrified"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "grave",
+        "horrified"
+      ],
+      "direction": "Ретроспектива резко переходит от подростковой вины к боли, похожей на раскалённую кислоту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "grave",
+        "horrified"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "grave",
+        "horrified"
+      ],
+      "direction": "Ретроспектива резко переходит от подростковой вины к боли, похожей на раскалённую кислоту.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        117,
+        120
+      ],
+      "authored_tags": [
+        "grave",
+        "horrified"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Показать падение Арики и смену родительского гнева тревогой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Показать падение Арики и смену родительского гнева тревогой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Показать падение Арики и смену родительского гнева тревогой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "urgent",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Сжато передать субъективно бесконечные минуты боли и повторную потерю сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        124,
+        125
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Сжато передать субъективно бесконечные минуты боли и повторную потерю сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        124,
+        125
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Раскрыть последствия: разрушенная линия домов, сотни погибших и пробуждение Арики среди улицы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Раскрыть последствия: разрушенная линия домов, сотни погибших и пробуждение Арики среди улицы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Раскрыть последствия: разрушенная линия домов, сотни погибших и пробуждение Арики среди улицы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Раскрыть последствия: разрушенная линия домов, сотни погибших и пробуждение Арики среди улицы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Раскрыть последствия: разрушенная линия домов, сотни погибших и пробуждение Арики среди улицы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Холодно описать больницу, допрос без вопросов и её уход из запертой комнаты.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        131,
+        134
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "bleak"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Холодно описать больницу, допрос без вопросов и её уход из запертой комнаты.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        131,
+        134
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "bleak"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Холодно описать больницу, допрос без вопросов и её уход из запертой комнаты.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        131,
+        134
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "bleak"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Холодно описать больницу, допрос без вопросов и её уход из запертой комнаты.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        131,
+        134
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "bleak"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "dry",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть абсурд сломанного замка, который Арика принимает за открытый.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        135,
+        136
+      ],
+      "authored_tags": [
+        "dry",
+        "ominous"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "dry",
+        "ominous"
+      ],
+      "direction": "Подчеркнуть абсурд сломанного замка, который Арика принимает за открытый.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        135,
+        136
+      ],
+      "authored_tags": [
+        "dry",
+        "ominous"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Арика просто и без пафоса рассказывает о семье, исчезнувшей вместе с сотнями людей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        137,
+        140
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Арика просто и без пафоса рассказывает о семье, исчезнувшей вместе с сотнями людей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        137,
+        140
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Арика просто и без пафоса рассказывает о семье, исчезнувшей вместе с сотнями людей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        137,
+        140
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Арика просто и без пафоса рассказывает о семье, исчезнувшей вместе с сотнями людей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        137,
+        140
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Сьюзи потрясённо перечисляет подозрительные обстоятельства.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        141,
+        142
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Сьюзи потрясённо перечисляет подозрительные обстоятельства.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        141,
+        142
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Арика кратко объясняет, где поселилась.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        143,
+        143
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "guarded"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить её объяснение.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        144,
+        144
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "reflective",
+        "defensive"
+      ],
+      "direction": "Арика признаётся в новых физиологических изменениях, страхе, лжи и одиночестве, затем бросает Сьюзи вопрос и вспоминает торнадо.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        145,
+        153
+      ],
+      "authored_tags": [
+        "confessional",
+        "defensive"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Сьюзи с неловкой прямотой признаётся, что подозревала анорексию.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        154,
+        154
+      ],
+      "authored_tags": [
+        "dry",
+        "teasing"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить реплику Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        155,
+        155
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "skeptical",
+        "playful"
+      ],
+      "direction": "Сьюзи продолжает бытовое, но тревожное объяснение своей догадки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        156,
+        157
+      ],
+      "authored_tags": [
+        "skeptical",
+        "teasing"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "skeptical",
+        "playful"
+      ],
+      "direction": "Сьюзи продолжает бытовое, но тревожное объяснение своей догадки.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        156,
+        157
+      ],
+      "authored_tags": [
+        "skeptical",
+        "teasing"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Арика подтверждает догадку, описывает распад пищи, бессонницу, замедленное восприятие и злость.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        158,
+        165
+      ],
+      "authored_tags": [
+        "bitter",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "excited",
+        "ironic"
+      ],
+      "direction": "С живым, чуть самоироничным азартом рассказать о ночной борьбе с преступностью и случайном успехе.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        166,
+        172
+      ],
+      "authored_tags": [
+        "animated",
+        "ironic"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Сьюзи не верит услышанному.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        173,
+        173
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "excited",
+        "matter-of-fact"
+      ],
+      "direction": "Арика вспоминает первый настоящий налёт, страх, а затем стремительное обезоруживание грабителей.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        174,
+        180
+      ],
+      "authored_tags": [
+        "excited",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "conversational",
+        "dry"
+      ],
+      "direction": "Рассказ легко переходит от полицейского финала к типичному агенту ЦРУ и неизбежному согласию.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        181,
+        185
+      ],
+      "authored_tags": [
+        "conversational",
+        "wry"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "conversational",
+        "dry"
+      ],
+      "direction": "Рассказ легко переходит от полицейского финала к типичному агенту ЦРУ и неизбежному согласию.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        181,
+        185
+      ],
+      "authored_tags": [
+        "conversational",
+        "wry"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "conversational",
+        "dry"
+      ],
+      "direction": "Рассказ легко переходит от полицейского финала к типичному агенту ЦРУ и неизбежному согласию.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        181,
+        185
+      ],
+      "authored_tags": [
+        "conversational",
+        "wry"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "conversational",
+        "dry"
+      ],
+      "direction": "Рассказ легко переходит от полицейского финала к типичному агенту ЦРУ и неизбежному согласию.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        181,
+        185
+      ],
+      "authored_tags": [
+        "conversational",
+        "wry"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "conversational",
+        "dry"
+      ],
+      "direction": "Рассказ легко переходит от полицейского финала к типичному агенту ЦРУ и неизбежному согласию.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        181,
+        185
+      ],
+      "authored_tags": [
+        "conversational",
+        "wry"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Сьюзи спрашивает, что именно предложили Арике.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        186,
+        186
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "Арика перечисляет обещанные анонимность, деньги и смысл жизни с горькой лаконичностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        187,
+        189
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "Арика перечисляет обещанные анонимность, деньги и смысл жизни с горькой лаконичностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        187,
+        189
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "Арика перечисляет обещанные анонимность, деньги и смысл жизни с горькой лаконичностью.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        187,
+        189
+      ],
+      "authored_tags": [
+        "dry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Повествование задерживается на молчании Сьюзи и её подозрении, что всё было подстроено.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        190,
+        192
+      ],
+      "authored_tags": [
+        "suspicious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Повествование задерживается на молчании Сьюзи и её подозрении, что всё было подстроено.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        190,
+        192
+      ],
+      "authored_tags": [
+        "suspicious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "skeptical",
+        "reflective"
+      ],
+      "direction": "Повествование задерживается на молчании Сьюзи и её подозрении, что всё было подстроено.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        190,
+        192
+      ],
+      "authored_tags": [
+        "suspicious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "gentle",
+        "curious"
+      ],
+      "direction": "Сьюзи переводит разговор к детским мечтам.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        193,
+        193
+      ],
+      "authored_tags": [
+        "gentle",
+        "curious"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Обе смотрят друг на друга, не сразу находя ответ.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        194,
+        195
+      ],
+      "authored_tags": [
+        "awkward",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Обе смотрят друг на друга, не сразу находя ответ.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        194,
+        195
+      ],
+      "authored_tags": [
+        "awkward",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "hesitant",
+        "uncertain"
+      ],
+      "direction": "Арика признаётся, что не знает.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        196,
+        196
+      ],
+      "authored_tags": [
+        "hesitant",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить её ответ.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        197,
+        197
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Арика вспоминает интерес к истории и биологии, который обесценился после отставания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        198,
+        201
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Арика вспоминает интерес к истории и биологии, который обесценился после отставания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        198,
+        201
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Арика вспоминает интерес к истории и биологии, который обесценился после отставания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        198,
+        201
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "weary",
+        "sorrowful"
+      ],
+      "direction": "Арика вспоминает интерес к истории и биологии, который обесценился после отставания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        198,
+        201
+      ],
+      "authored_tags": [
+        "weary",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "gentle",
+        "curious"
+      ],
+      "direction": "Сьюзи мягко отводит очевидное объяснение и спрашивает о желании помогать людям.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        202,
+        204
+      ],
+      "authored_tags": [
+        "gentle",
+        "probing"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "gentle",
+        "curious"
+      ],
+      "direction": "Сьюзи мягко отводит очевидное объяснение и спрашивает о желании помогать людям.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        202,
+        204
+      ],
+      "authored_tags": [
+        "gentle",
+        "probing"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "gentle",
+        "curious"
+      ],
+      "direction": "Сьюзи мягко отводит очевидное объяснение и спрашивает о желании помогать людям.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        202,
+        204
+      ],
+      "authored_tags": [
+        "gentle",
+        "probing"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "hopeful",
+        "regretful"
+      ],
+      "direction": "Арика говорит о героической мечте, а затем горько объясняет, почему проект оказался не тем.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "hopeful",
+        "disillusioned"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "hopeful",
+        "regretful"
+      ],
+      "direction": "Арика говорит о героической мечте, а затем горько объясняет, почему проект оказался не тем.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "hopeful",
+        "disillusioned"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "hopeful",
+        "regretful"
+      ],
+      "direction": "Арика говорит о героической мечте, а затем горько объясняет, почему проект оказался не тем.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "hopeful",
+        "disillusioned"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "hopeful",
+        "regretful"
+      ],
+      "direction": "Арика говорит о героической мечте, а затем горько объясняет, почему проект оказался не тем.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "hopeful",
+        "disillusioned"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "hopeful",
+        "regretful"
+      ],
+      "direction": "Арика говорит о героической мечте, а затем горько объясняет, почему проект оказался не тем.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "hopeful",
+        "disillusioned"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "hopeful",
+        "regretful"
+      ],
+      "direction": "Арика говорит о героической мечте, а затем горько объясняет, почему проект оказался не тем.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        205,
+        210
+      ],
+      "authored_tags": [
+        "hopeful",
+        "disillusioned"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "hesitant",
+        "curious"
+      ],
+      "direction": "Сьюзи начинает осторожное возражение.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        211,
+        211
+      ],
+      "authored_tags": [
+        "hesitant",
+        "curious"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "playful"
+      ],
+      "direction": "Оформить её недоговорённость с лёгкой усмешкой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        212,
+        212
+      ],
+      "authored_tags": [
+        "descriptive",
+        "teasing"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Сьюзи завершает поддразнивание: Арика ничего не знает о супергероях.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        213,
+        213
+      ],
+      "authored_tags": [
+        "dry",
+        "teasing"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Показать, как Сьюзи выходит с двумя тяжёлыми чемоданами.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        214,
+        214
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Арика озадаченно спрашивает, не собиралась ли Сьюзи остаться.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        215,
+        215
+      ],
+      "authored_tags": [
+        "surprised",
+        "questioning"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Оформить её растерянный вопрос.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        216,
+        216
+      ],
+      "authored_tags": [
+        "descriptive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "reassuring",
+        "matter-of-fact"
+      ],
+      "direction": "Арика предлагает Сьюзи не ехать вместе с Чэном.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        217,
+        217
+      ],
+      "authored_tags": [
+        "reassuring",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "resigned",
+        "matter-of-fact"
+      ],
+      "direction": "Сьюзи сухо подтверждает, что знает это.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        218,
+        218
+      ],
+      "authored_tags": [
+        "resigned",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить её ответ.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        219,
+        219
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "confident",
+        "reassuring"
+      ],
+      "direction": "Арика убеждённо говорит, что Чэн вернётся.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        220,
+        221
+      ],
+      "authored_tags": [
+        "confident",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "confident",
+        "reassuring"
+      ],
+      "direction": "Арика убеждённо говорит, что Чэн вернётся.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        220,
+        221
+      ],
+      "authored_tags": [
+        "confident",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "uncertain",
+        "hesitant"
+      ],
+      "direction": "Сьюзи допускает это лишь неуверенно.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        222,
+        222
+      ],
+      "authored_tags": [
+        "uncertain",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "restrained"
+      ],
+      "direction": "Оформить осторожное согласие Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        223,
+        223
+      ],
+      "authored_tags": [
+        "descriptive",
+        "restrained"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "serious",
+        "concerned"
+      ],
+      "direction": "Сьюзи переводит разговор на реальную опасность для Арики и необходимость уйти.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        224,
+        225
+      ],
+      "authored_tags": [
+        "serious",
+        "warning"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "serious",
+        "concerned"
+      ],
+      "direction": "Сьюзи переводит разговор на реальную опасность для Арики и необходимость уйти.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        224,
+        225
+      ],
+      "authored_tags": [
+        "serious",
+        "warning"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Арика повторяет слово «рискую?», не веря в угрозу.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        226,
+        226
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Показать, как она поворачивается к окну.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        227,
+        227
+      ],
+      "authored_tags": [
+        "descriptive",
+        "alert"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "hesitant",
+        "concerned"
+      ],
+      "direction": "Арика начинает отрицать опасность, но обрывается.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        228,
+        228
+      ],
+      "authored_tags": [
+        "hesitant",
+        "concerned"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "В предельно замедленном восприятии раскрыть вспышку, снайпера, траекторию пули и считанные сантиметры до головы.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        229,
+        235
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "horrified",
+        "clinical"
+      ],
+      "direction": "С холодной точностью проследить трещины стекла и рефлекторный выбор Арики принять пулю собой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        236,
+        241
+      ],
+      "authored_tags": [
+        "horrified",
+        "clinical"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "horrified",
+        "clinical"
+      ],
+      "direction": "С холодной точностью проследить трещины стекла и рефлекторный выбор Арики принять пулю собой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        236,
+        241
+      ],
+      "authored_tags": [
+        "horrified",
+        "clinical"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "horrified",
+        "clinical"
+      ],
+      "direction": "С холодной точностью проследить трещины стекла и рефлекторный выбор Арики принять пулю собой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        236,
+        241
+      ],
+      "authored_tags": [
+        "horrified",
+        "clinical"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "horrified",
+        "clinical"
+      ],
+      "direction": "С холодной точностью проследить трещины стекла и рефлекторный выбор Арики принять пулю собой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        236,
+        241
+      ],
+      "authored_tags": [
+        "horrified",
+        "clinical"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "horrified",
+        "clinical"
+      ],
+      "direction": "С холодной точностью проследить трещины стекла и рефлекторный выбор Арики принять пулю собой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        236,
+        241
+      ],
+      "authored_tags": [
+        "horrified",
+        "clinical"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "horrified",
+        "clinical"
+      ],
+      "direction": "С холодной точностью проследить трещины стекла и рефлекторный выбор Арики принять пулю собой.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        236,
+        241
+      ],
+      "authored_tags": [
+        "horrified",
+        "clinical"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ускорить внутренний отсчёт, удар пули, боль и оглушение перед потерей сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        242,
+        246
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ускорить внутренний отсчёт, удар пули, боль и оглушение перед потерей сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        242,
+        246
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ускорить внутренний отсчёт, удар пули, боль и оглушение перед потерей сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        242,
+        246
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ускорить внутренний отсчёт, удар пули, боль и оглушение перед потерей сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        242,
+        246
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Ускорить внутренний отсчёт, удар пули, боль и оглушение перед потерей сознания.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        242,
+        246
+      ],
+      "authored_tags": [
+        "frantic",
+        "graphic"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "urgent",
+        "shocked"
+      ],
+      "direction": "Одновременно дать хлопок, вторжение солдата и запоздалую реакцию Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        247,
+        248
+      ],
+      "authored_tags": [
+        "urgent",
+        "shocked"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "urgent",
+        "shocked"
+      ],
+      "direction": "Одновременно дать хлопок, вторжение солдата и запоздалую реакцию Сьюзи.",
+      "annotation_batch": 12,
+      "annotation_range": [
+        247,
+        248
+      ],
+      "authored_tags": [
+        "urgent",
+        "shocked"
+      ]
+    }
+  ]
+}

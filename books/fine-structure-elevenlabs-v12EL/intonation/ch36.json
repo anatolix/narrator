@@ -1,0 +1,4588 @@
+{
+  "chapter": 36,
+  "source_sha256": "e81d3df5af404cd1a3b4e13bdf4671c86b76e250496aaffaa0d8154a9f63df79",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет главу и её обнадёживающее название.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        119,
+        120
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет главу и её обнадёживающее название.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        119,
+        120
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "ominous",
+        "confident"
+      ],
+      "direction": "Короткими фразами сообщает о присутствии врага и чувствует его разум.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "ominous",
+        "certain"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "ominous",
+        "confident"
+      ],
+      "direction": "Короткими фразами сообщает о присутствии врага и чувствует его разум.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "ominous",
+        "certain"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "ominous",
+        "confident"
+      ],
+      "direction": "Короткими фразами сообщает о присутствии врага и чувствует его разум.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "ominous",
+        "certain"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "questioning"
+      ],
+      "direction": "Резко уточняет, о ком именно идёт речь.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        124,
+        124
+      ],
+      "authored_tags": [
+        "questioning"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Называет Ксио злодеем и фиксирует сверхчувственное ощущение его сознания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "grave",
+        "recognizing"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Называет Ксио злодеем и фиксирует сверхчувственное ощущение его сознания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "grave",
+        "recognizing"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Называет Ксио злодеем и фиксирует сверхчувственное ощущение его сознания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "grave",
+        "recognizing"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Сообщает о движении к приёмопередатчику и требует выиграть время любой ценой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        128,
+        130
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Сообщает о движении к приёмопередатчику и требует выиграть время любой ценой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        128,
+        130
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Сообщает о движении к приёмопередатчику и требует выиграть время любой ценой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        128,
+        130
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко принимает распоряжение.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        131,
+        131
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Описывает Дэвиса внешне буднично, но постепенно выявляет чуждость в его мозге.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        132,
+        136
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Описывает Дэвиса внешне буднично, но постепенно выявляет чуждость в его мозге.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        132,
+        136
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Описывает Дэвиса внешне буднично, но постепенно выявляет чуждость в его мозге.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        132,
+        136
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Описывает Дэвиса внешне буднично, но постепенно выявляет чуждость в его мозге.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        132,
+        136
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Описывает Дэвиса внешне буднично, но постепенно выявляет чуждость в его мозге.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        132,
+        136
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Образ паразитического присутствия звучит тихо и тревожно.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        137,
+        137
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Ночью описывает шумный вычислительный центр и задаёт вопросы о странном присутствии Дэвиса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        138,
+        145
+      ],
+      "authored_tags": [
+        "measured",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "focused",
+        "reflective"
+      ],
+      "direction": "Ремарки переводят внимание на камеры, тёмные кабинеты и молчащий передатчик.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        146,
+        148
+      ],
+      "authored_tags": [
+        "focused",
+        "reflective"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "focused",
+        "reflective"
+      ],
+      "direction": "Ремарки переводят внимание на камеры, тёмные кабинеты и молчащий передатчик.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        146,
+        148
+      ],
+      "authored_tags": [
+        "focused",
+        "reflective"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "focused",
+        "reflective"
+      ],
+      "direction": "Ремарки переводят внимание на камеры, тёмные кабинеты и молчащий передатчик.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        146,
+        148
+      ],
+      "authored_tags": [
+        "focused",
+        "reflective"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Дэвис проверяет пустое помещение; спокойствие становится подозрительным.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Дэвис проверяет пустое помещение; спокойствие становится подозрительным.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Дэвис проверяет пустое помещение; спокойствие становится подозрительным.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Дэвис проверяет пустое помещение; спокойствие становится подозрительным.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Дэвис проверяет пустое помещение; спокойствие становится подозрительным.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Обычные действия в туалете перечислены сухо, создавая ложную бытовую нормальность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Обычные действия в туалете перечислены сухо, создавая ложную бытовую нормальность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Обычные действия в туалете перечислены сухо, создавая ложную бытовую нормальность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Обычные действия в туалете перечислены сухо, создавая ложную бытовую нормальность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Обычные действия в туалете перечислены сухо, создавая ложную бытовую нормальность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        154,
+        158
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "tense",
+        "curious"
+      ],
+      "direction": "Невидимое воздушное пятно ломает бытовой ритм и требует осторожного наблюдения.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        159,
+        159
+      ],
+      "authored_tags": [
+        "tense",
+        "curious"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "ominous",
+        "confident"
+      ],
+      "direction": "Дэвис спокойно заявляет, что видит Митча.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        160,
+        160
+      ],
+      "authored_tags": [
+        "ominous",
+        "certain"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "concerned",
+        "matter-of-fact"
+      ],
+      "direction": "Митч возвращается в трёхмерность, описанный как осторожный, вооружённый, но неуверенный.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        161,
+        165
+      ],
+      "authored_tags": [
+        "cautious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "concerned",
+        "matter-of-fact"
+      ],
+      "direction": "Митч возвращается в трёхмерность, описанный как осторожный, вооружённый, но неуверенный.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        161,
+        165
+      ],
+      "authored_tags": [
+        "cautious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "concerned",
+        "matter-of-fact"
+      ],
+      "direction": "Митч возвращается в трёхмерность, описанный как осторожный, вооружённый, но неуверенный.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        161,
+        165
+      ],
+      "authored_tags": [
+        "cautious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "concerned",
+        "matter-of-fact"
+      ],
+      "direction": "Митч возвращается в трёхмерность, описанный как осторожный, вооружённый, но неуверенный.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        161,
+        165
+      ],
+      "authored_tags": [
+        "cautious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "concerned",
+        "matter-of-fact"
+      ],
+      "direction": "Митч возвращается в трёхмерность, описанный как осторожный, вооружённый, но неуверенный.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        161,
+        165
+      ],
+      "authored_tags": [
+        "cautious",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Автор оценивает фанатизм Дэвиса и безнадёжность спасения других заражённых разумов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        166,
+        171
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Автор оценивает фанатизм Дэвиса и безнадёжность спасения других заражённых разумов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        166,
+        171
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Автор оценивает фанатизм Дэвиса и безнадёжность спасения других заражённых разумов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        166,
+        171
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Автор оценивает фанатизм Дэвиса и безнадёжность спасения других заражённых разумов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        166,
+        171
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Автор оценивает фанатизм Дэвиса и безнадёжность спасения других заражённых разумов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        166,
+        171
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Автор оценивает фанатизм Дэвиса и безнадёжность спасения других заражённых разумов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        166,
+        171
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "questioning",
+        "resolute"
+      ],
+      "direction": "Митч требует объяснить способ проникновения.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        172,
+        172
+      ],
+      "authored_tags": [
+        "questioning",
+        "resolute"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Авторская ремарка нейтрально вводит его вопрос.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        173,
+        173
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "explaining",
+        "concerned"
+      ],
+      "direction": "Дэвис начинает объяснение физического ограничения четырёхмерности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        174,
+        174
+      ],
+      "authored_tags": [
+        "explanatory",
+        "cautious"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Ремарка передаёт ответ и чужой низкий голос.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        175,
+        176
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Ремарка передаёт ответ и чужой низкий голос.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        175,
+        176
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ominous"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Дэвис спокойно доводит практическое объяснение до слышимых шагов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        177,
+        178
+      ],
+      "authored_tags": [
+        "explanatory"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Дэвис спокойно доводит практическое объяснение до слышимых шагов.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        177,
+        178
+      ],
+      "authored_tags": [
+        "explanatory"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "skeptical",
+        "angry"
+      ],
+      "direction": "Митч резко отвергает ложь и возвращает разговор к своему вопросу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        179,
+        181
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "skeptical",
+        "angry"
+      ],
+      "direction": "Митч резко отвергает ложь и возвращает разговор к своему вопросу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        179,
+        181
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "skeptical",
+        "angry"
+      ],
+      "direction": "Митч резко отвергает ложь и возвращает разговор к своему вопросу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        179,
+        181
+      ],
+      "authored_tags": [
+        "skeptical",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Дэвис опирается на раковину, и авторская пауза удерживает неустойчивость сцены.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        182,
+        182
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "questioning",
+        "serious"
+      ],
+      "direction": "Дэвис проверяет, изучал ли Митч Рецепт.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        183,
+        183
+      ],
+      "authored_tags": [
+        "questioning",
+        "serious"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Митч отвечает коротко и без притворства.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        184,
+        184
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "explaining",
+        "curious"
+      ],
+      "direction": "Дэвис лекционно раскрывает уровни языка Рецепта и уплотнение информации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        185,
+        190
+      ],
+      "authored_tags": [
+        "explanatory",
+        "curious"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "explaining",
+        "curious"
+      ],
+      "direction": "Дэвис лекционно раскрывает уровни языка Рецепта и уплотнение информации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        185,
+        190
+      ],
+      "authored_tags": [
+        "explanatory",
+        "curious"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "explaining",
+        "curious"
+      ],
+      "direction": "Дэвис лекционно раскрывает уровни языка Рецепта и уплотнение информации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        185,
+        190
+      ],
+      "authored_tags": [
+        "explanatory",
+        "curious"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "explaining",
+        "curious"
+      ],
+      "direction": "Дэвис лекционно раскрывает уровни языка Рецепта и уплотнение информации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        185,
+        190
+      ],
+      "authored_tags": [
+        "explanatory",
+        "curious"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "explaining",
+        "curious"
+      ],
+      "direction": "Дэвис лекционно раскрывает уровни языка Рецепта и уплотнение информации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        185,
+        190
+      ],
+      "authored_tags": [
+        "explanatory",
+        "curious"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "explaining",
+        "curious"
+      ],
+      "direction": "Дэвис лекционно раскрывает уровни языка Рецепта и уплотнение информации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        185,
+        190
+      ],
+      "authored_tags": [
+        "explanatory",
+        "curious"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Описание переходит от человеческого языка к абсолютному закону, с нарастающим благоговением.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        191,
+        193
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Описание переходит от человеческого языка к абсолютному закону, с нарастающим благоговением.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        191,
+        193
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "awed",
+        "ominous"
+      ],
+      "direction": "Описание переходит от человеческого языка к абсолютному закону, с нарастающим благоговением.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        191,
+        193
+      ],
+      "authored_tags": [
+        "awed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Автор фиксирует, как голос и лицо Дэвиса перестают принадлежать ему.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        194,
+        196
+      ],
+      "authored_tags": [
+        "ominous",
+        "surreal"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Автор фиксирует, как голос и лицо Дэвиса перестают принадлежать ему.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        194,
+        196
+      ],
+      "authored_tags": [
+        "ominous",
+        "surreal"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Автор фиксирует, как голос и лицо Дэвиса перестают принадлежать ему.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        194,
+        196
+      ],
+      "authored_tags": [
+        "ominous",
+        "surreal"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Дэвис раскрывает опасную возможность воплощать желания через высшую Структуру.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        197,
+        197
+      ],
+      "authored_tags": [
+        "grandiose",
+        "ominous"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Митч связывает способность Дэвиса с намеренным желанием.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        198,
+        198
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "horrified",
+        "tense"
+      ],
+      "direction": "Физический срыв Дэвиса и появление неонового существа поданы с нарастающим ужасом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "horrified",
+        "tense"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "horrified",
+        "tense"
+      ],
+      "direction": "Физический срыв Дэвиса и появление неонового существа поданы с нарастающим ужасом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "horrified",
+        "tense"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "horrified",
+        "tense"
+      ],
+      "direction": "Физический срыв Дэвиса и появление неонового существа поданы с нарастающим ужасом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "horrified",
+        "tense"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "horrified",
+        "tense"
+      ],
+      "direction": "Физический срыв Дэвиса и появление неонового существа поданы с нарастающим ужасом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "horrified",
+        "tense"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "ominous",
+        "questioning"
+      ],
+      "direction": "Дэвис продолжает лекцию о разрушительной силе пустого кубика.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        203,
+        203
+      ],
+      "authored_tags": [
+        "ominous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Митч отступает и теряет привычный контроль над телом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        204,
+        204
+      ],
+      "authored_tags": [
+        "shocked",
+        "physical"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Он требует узнать, что сказал Зыков.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        205,
+        205
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает, что ответ всё равно последует.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        206,
+        206
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "ominous",
+        "resolute"
+      ],
+      "direction": "Дэвис спокойно сообщает о знании и смертельной сделке.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        207,
+        208
+      ],
+      "authored_tags": [
+        "ominous",
+        "resolute"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "ominous",
+        "resolute"
+      ],
+      "direction": "Дэвис спокойно сообщает о знании и смертельной сделке.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        207,
+        208
+      ],
+      "authored_tags": [
+        "ominous",
+        "resolute"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "hesitant",
+        "angry"
+      ],
+      "direction": "Митч начинает возражение, ещё не успев его развернуть.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        209,
+        209
+      ],
+      "authored_tags": [
+        "hesitant",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Движение Дэвиса, молнии и идея незаконного вызова Вселенной нарастают как неизбежная катастрофа.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        210,
+        217
+      ],
+      "authored_tags": [
+        "ominous",
+        "escalating"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Митч приближается, касается мозга и мгновенно получает болезненный отпор.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        218,
+        221
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Митч приближается, касается мозга и мгновенно получает болезненный отпор.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        218,
+        221
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Митч приближается, касается мозга и мгновенно получает болезненный отпор.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        218,
+        221
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Митч приближается, касается мозга и мгновенно получает болезненный отпор.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        218,
+        221
+      ],
+      "authored_tags": [
+        "tense",
+        "resolute"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "shocked",
+        "sorrowful"
+      ],
+      "direction": "Короткий вскрик передаёт острую боль.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        222,
+        222
+      ],
+      "authored_tags": [
+        "startled",
+        "pained"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Автор объясняет цену запретных открытий и ужесточение космического наказания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        223,
+        227
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Автор объясняет цену запретных открытий и ужесточение космического наказания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        223,
+        227
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Автор объясняет цену запретных открытий и ужесточение космического наказания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        223,
+        227
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Автор объясняет цену запретных открытий и ужесточение космического наказания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        223,
+        227
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Автор объясняет цену запретных открытий и ужесточение космического наказания.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        223,
+        227
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "questioning",
+        "reflective"
+      ],
+      "direction": "Цепь вопросов ищет происхождение фоновой нейтральности и последствия её открытия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        228,
+        233
+      ],
+      "authored_tags": [
+        "questioning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "questioning",
+        "reflective"
+      ],
+      "direction": "Цепь вопросов ищет происхождение фоновой нейтральности и последствия её открытия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        228,
+        233
+      ],
+      "authored_tags": [
+        "questioning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "questioning",
+        "reflective"
+      ],
+      "direction": "Цепь вопросов ищет происхождение фоновой нейтральности и последствия её открытия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        228,
+        233
+      ],
+      "authored_tags": [
+        "questioning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "questioning",
+        "reflective"
+      ],
+      "direction": "Цепь вопросов ищет происхождение фоновой нейтральности и последствия её открытия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        228,
+        233
+      ],
+      "authored_tags": [
+        "questioning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "questioning",
+        "reflective"
+      ],
+      "direction": "Цепь вопросов ищет происхождение фоновой нейтральности и последствия её открытия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        228,
+        233
+      ],
+      "authored_tags": [
+        "questioning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "questioning",
+        "reflective"
+      ],
+      "direction": "Цепь вопросов ищет происхождение фоновой нейтральности и последствия её открытия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        228,
+        233
+      ],
+      "authored_tags": [
+        "questioning",
+        "reflective"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Площадь вводится живой, плотной городской панорамой без драматизации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        234,
+        236
+      ],
+      "authored_tags": [
+        "observant",
+        "conversational"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Площадь вводится живой, плотной городской панорамой без драматизации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        234,
+        236
+      ],
+      "authored_tags": [
+        "observant",
+        "conversational"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Площадь вводится живой, плотной городской панорамой без драматизации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        234,
+        236
+      ],
+      "authored_tags": [
+        "observant",
+        "conversational"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Арика вежливо обращается к людям, с будничной простотой скрывая невозможный замысел.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        237,
+        238
+      ],
+      "authored_tags": [
+        "conversational",
+        "curious"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Арика вежливо обращается к людям, с будничной простотой скрывая невозможный замысел.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        237,
+        238
+      ],
+      "authored_tags": [
+        "conversational",
+        "curious"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Автор сухо объясняет сложность восхождения и опасную привычность детских лазаний.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        239,
+        241
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Автор сухо объясняет сложность восхождения и опасную привычность детских лазаний.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        239,
+        241
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Автор сухо объясняет сложность восхождения и опасную привычность детских лазаний.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        239,
+        241
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "tense",
+        "focused"
+      ],
+      "direction": "Подъём описан подробно и собранно, с постепенным раскрытием невозможного манёвра.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        242,
+        245
+      ],
+      "authored_tags": [
+        "tense",
+        "focused"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "tense",
+        "focused"
+      ],
+      "direction": "Подъём описан подробно и собранно, с постепенным раскрытием невозможного манёвра.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        242,
+        245
+      ],
+      "authored_tags": [
+        "tense",
+        "focused"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "tense",
+        "focused"
+      ],
+      "direction": "Подъём описан подробно и собранно, с постепенным раскрытием невозможного манёвра.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        242,
+        245
+      ],
+      "authored_tags": [
+        "tense",
+        "focused"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "tense",
+        "focused"
+      ],
+      "direction": "Подъём описан подробно и собранно, с постепенным раскрытием невозможного манёвра.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        242,
+        245
+      ],
+      "authored_tags": [
+        "tense",
+        "focused"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "ironic",
+        "measured"
+      ],
+      "direction": "Парадокс о сложном виде подъёма произносится с сухой иронией.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        246,
+        246
+      ],
+      "authored_tags": [
+        "ironic",
+        "measured"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Толпа медленно вовлекается, камеры и взгляды усиливают публичность трюка.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        247,
+        249
+      ],
+      "authored_tags": [
+        "excited",
+        "observant"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Толпа медленно вовлекается, камеры и взгляды усиливают публичность трюка.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        247,
+        249
+      ],
+      "authored_tags": [
+        "excited",
+        "observant"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Толпа медленно вовлекается, камеры и взгляды усиливают публичность трюка.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        247,
+        249
+      ],
+      "authored_tags": [
+        "excited",
+        "observant"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "excited",
+        "skeptical"
+      ],
+      "direction": "Разношерстные выкрики толпы скачут от восторга и подбадривания к недоверию и фамильярности.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        250,
+        258
+      ],
+      "authored_tags": [
+        "excited",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Полиция страхует площадь, а автор объясняет физику невесомого подъёма.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        259,
+        262
+      ],
+      "authored_tags": [
+        "urgent",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Полиция страхует площадь, а автор объясняет физику невесомого подъёма.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        259,
+        262
+      ],
+      "authored_tags": [
+        "urgent",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Полиция страхует площадь, а автор объясняет физику невесомого подъёма.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        259,
+        262
+      ],
+      "authored_tags": [
+        "urgent",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Полиция страхует площадь, а автор объясняет физику невесомого подъёма.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        259,
+        262
+      ],
+      "authored_tags": [
+        "urgent",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Арика смотрит вниз, подавляет страх и удерживает иллюзию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        263,
+        266
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Арика смотрит вниз, подавляет страх и удерживает иллюзию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        263,
+        266
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Арика смотрит вниз, подавляет страх и удерживает иллюзию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        263,
+        266
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "tense",
+        "restrained"
+      ],
+      "direction": "Арика смотрит вниз, подавляет страх и удерживает иллюзию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        263,
+        266
+      ],
+      "authored_tags": [
+        "tense",
+        "restrained"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "ironic",
+        "excited"
+      ],
+      "direction": "Случайно уроненная туфля превращается в комический всплеск массового восторга.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        267,
+        268
+      ],
+      "authored_tags": [
+        "ironic",
+        "excited"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "ironic",
+        "excited"
+      ],
+      "direction": "Случайно уроненная туфля превращается в комический всплеск массового восторга.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        267,
+        268
+      ],
+      "authored_tags": [
+        "ironic",
+        "excited"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "На высоте Арика отдыхает, любуется видом и выбирает эффектную паузу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        269,
+        271
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "На высоте Арика отдыхает, любуется видом и выбирает эффектную паузу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        269,
+        271
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "На высоте Арика отдыхает, любуется видом и выбирает эффектную паузу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        269,
+        271
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Толпа и камеры спокойно накапливаются перед запланированным спуском.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        272,
+        275
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Толпа и камеры спокойно накапливаются перед запланированным спуском.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        272,
+        275
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Толпа и камеры спокойно накапливаются перед запланированным спуском.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        272,
+        275
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Толпа и камеры спокойно накапливаются перед запланированным спуском.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        272,
+        275
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Арика готовит публичный жест, бросает туфлю и оценивает масштаб зрителей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        276,
+        280
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Арика готовит публичный жест, бросает туфлю и оценивает масштаб зрителей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        276,
+        280
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Арика готовит публичный жест, бросает туфлю и оценивает масштаб зрителей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        276,
+        280
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Арика готовит публичный жест, бросает туфлю и оценивает масштаб зрителей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        276,
+        280
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Арика готовит публичный жест, бросает туфлю и оценивает масштаб зрителей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        276,
+        280
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Дрожь сменяется вопросами о миллионах, переменах и оправдании надежд.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Дрожь сменяется вопросами о миллионах, переменах и оправдании надежд.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Дрожь сменяется вопросами о миллионах, переменах и оправдании надежд.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Дрожь сменяется вопросами о миллионах, переменах и оправдании надежд.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "anticipatory",
+        "hushed"
+      ],
+      "direction": "Музыка Штрауса отмечает театральный переход к прыжку.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        285,
+        285
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "hushed"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "resolute",
+        "tense"
+      ],
+      "direction": "Арика делает шаги в пустоту, намеренно удерживая паузу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        286,
+        287
+      ],
+      "authored_tags": [
+        "resolute",
+        "tense"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "resolute",
+        "tense"
+      ],
+      "direction": "Арика делает шаги в пустоту, намеренно удерживая паузу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        286,
+        287
+      ],
+      "authored_tags": [
+        "resolute",
+        "tense"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "excited",
+        "awed"
+      ],
+      "direction": "Полёт превращается в публичное чудо: манёвры, овации и восторг толпы.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        288,
+        291
+      ],
+      "authored_tags": [
+        "excited",
+        "awed"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "excited",
+        "awed"
+      ],
+      "direction": "Полёт превращается в публичное чудо: манёвры, овации и восторг толпы.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        288,
+        291
+      ],
+      "authored_tags": [
+        "excited",
+        "awed"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "excited",
+        "awed"
+      ],
+      "direction": "Полёт превращается в публичное чудо: манёвры, овации и восторг толпы.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        288,
+        291
+      ],
+      "authored_tags": [
+        "excited",
+        "awed"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "excited",
+        "awed"
+      ],
+      "direction": "Полёт превращается в публичное чудо: манёвры, овации и восторг толпы.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        288,
+        291
+      ],
+      "authored_tags": [
+        "excited",
+        "awed"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "measured",
+        "commanding"
+      ],
+      "direction": "Она соизволяет опуститься и принимает внимание репортёров.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        292,
+        292
+      ],
+      "authored_tags": [
+        "measured",
+        "commanding"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "questioning",
+        "excited"
+      ],
+      "direction": "Сыплются короткие вопросы журналистов — от любопытства к сенсационным догадкам.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        293,
+        299
+      ],
+      "authored_tags": [
+        "questioning",
+        "excited"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Автор объясняет молчание Арики, её мотивы и считанные секунды до ареста.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        300,
+        303
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Автор объясняет молчание Арики, её мотивы и считанные секунды до ареста.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        300,
+        303
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Автор объясняет молчание Арики, её мотивы и считанные секунды до ареста.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        300,
+        303
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Автор объясняет молчание Арики, её мотивы и считанные секунды до ареста.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        300,
+        303
+      ],
+      "authored_tags": [
+        "measured",
+        "reflective"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "resolute",
+        "matter-of-fact"
+      ],
+      "direction": "Арика даёт короткий, неожиданно будничный ответ о береговой охране.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        304,
+        304
+      ],
+      "authored_tags": [
+        "resolute",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ремарка нейтрально фиксирует её заявление.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        305,
+        305
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "ironic",
+        "reflective"
+      ],
+      "direction": "Автор сухо замечает, что простая фраза привлекла внимание всего мира.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        306,
+        306
+      ],
+      "authored_tags": [
+        "ironic",
+        "reflective"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Переход к мужчине в кофейне медленно создаёт неподвижную, подозрительную атмосферу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        307,
+        314
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Объясняет космологическую развилку и решимость перекрыть путь во времени.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        315,
+        319
+      ],
+      "authored_tags": [
+        "grandiose",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Объясняет космологическую развилку и решимость перекрыть путь во времени.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        315,
+        319
+      ],
+      "authored_tags": [
+        "grandiose",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Объясняет космологическую развилку и решимость перекрыть путь во времени.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        315,
+        319
+      ],
+      "authored_tags": [
+        "grandiose",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Объясняет космологическую развилку и решимость перекрыть путь во времени.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        315,
+        319
+      ],
+      "authored_tags": [
+        "grandiose",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Объясняет космологическую развилку и решимость перекрыть путь во времени.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        315,
+        319
+      ],
+      "authored_tags": [
+        "grandiose",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Показывает самовольный план Косогорина и его ошибочную веру в Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        320,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Показывает самовольный план Косогорина и его ошибочную веру в Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        320,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Показывает самовольный план Косогорина и его ошибочную веру в Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        320,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Показывает самовольный план Косогорина и его ошибочную веру в Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        320,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Показывает самовольный план Косогорина и его ошибочную веру в Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        320,
+        324
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Разводит влияние Зыкова и ответственность Косогорина перед грядущей карой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        325,
+        327
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Разводит влияние Зыкова и ответственность Косогорина перед грядущей карой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        325,
+        327
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Разводит влияние Зыкова и ответственность Косогорина перед грядущей карой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        325,
+        327
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Внутренний крик, полицейское наблюдение и сообщение о кубике образуют скрытую угрозу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        328,
+        333
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Внутренний крик, полицейское наблюдение и сообщение о кубике образуют скрытую угрозу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        328,
+        333
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Внутренний крик, полицейское наблюдение и сообщение о кубике образуют скрытую угрозу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        328,
+        333
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Внутренний крик, полицейское наблюдение и сообщение о кубике образуют скрытую угрозу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        328,
+        333
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Внутренний крик, полицейское наблюдение и сообщение о кубике образуют скрытую угрозу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        328,
+        333
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Внутренний крик, полицейское наблюдение и сообщение о кубике образуют скрытую угрозу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        328,
+        333
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "grave",
+        "ironic"
+      ],
+      "direction": "Огромный гипотетический ущерб отодвигается как несущественный для истории.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        334,
+        334
+      ],
+      "authored_tags": [
+        "grave",
+        "ironic"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально переводит действие к связи Митча с Моксоном.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        335,
+        335
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Митч признаёт убийство, не понимает своих чувств и пытается отложить вину.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        336,
+        340
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Митч признаёт убийство, не понимает своих чувств и пытается отложить вину.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        336,
+        340
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Митч признаёт убийство, не понимает своих чувств и пытается отложить вину.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        336,
+        340
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Митч признаёт убийство, не понимает своих чувств и пытается отложить вину.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        336,
+        340
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "grave",
+        "uncertain"
+      ],
+      "direction": "Митч признаёт убийство, не понимает своих чувств и пытается отложить вину.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        336,
+        340
+      ],
+      "authored_tags": [
+        "grave",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "resolute",
+        "uncertain"
+      ],
+      "direction": "Он оценивает цель, оружие и готовность кавалерии, стараясь удержать уверенность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        341,
+        345
+      ],
+      "authored_tags": [
+        "resolute",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "resolute",
+        "uncertain"
+      ],
+      "direction": "Он оценивает цель, оружие и готовность кавалерии, стараясь удержать уверенность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        341,
+        345
+      ],
+      "authored_tags": [
+        "resolute",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "resolute",
+        "uncertain"
+      ],
+      "direction": "Он оценивает цель, оружие и готовность кавалерии, стараясь удержать уверенность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        341,
+        345
+      ],
+      "authored_tags": [
+        "resolute",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "resolute",
+        "uncertain"
+      ],
+      "direction": "Он оценивает цель, оружие и готовность кавалерии, стараясь удержать уверенность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        341,
+        345
+      ],
+      "authored_tags": [
+        "resolute",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "resolute",
+        "uncertain"
+      ],
+      "direction": "Он оценивает цель, оружие и готовность кавалерии, стараясь удержать уверенность.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        341,
+        345
+      ],
+      "authored_tags": [
+        "resolute",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "explaining",
+        "urgent"
+      ],
+      "direction": "Автор описывает аварийный сигнал и разрушительный план эвакуации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        346,
+        347
+      ],
+      "authored_tags": [
+        "explanatory",
+        "urgent"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "explaining",
+        "urgent"
+      ],
+      "direction": "Автор описывает аварийный сигнал и разрушительный план эвакуации.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        346,
+        347
+      ],
+      "authored_tags": [
+        "explanatory",
+        "urgent"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "resolute",
+        "reassuring"
+      ],
+      "direction": "Моксон коротко подтверждает готовность подкрепления.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        348,
+        348
+      ],
+      "authored_tags": [
+        "resolute",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "matter-of-fact",
+        "ironic"
+      ],
+      "direction": "Автор отделяет реальную операцию от официальной фикции.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        349,
+        351
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ironic"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "matter-of-fact",
+        "ironic"
+      ],
+      "direction": "Автор отделяет реальную операцию от официальной фикции.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        349,
+        351
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ironic"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "matter-of-fact",
+        "ironic"
+      ],
+      "direction": "Автор отделяет реальную операцию от официальной фикции.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        349,
+        351
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "ironic"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Голос Зыкова внезапно останавливает продвижение Митча.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        352,
+        352
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "ironic",
+        "menacing"
+      ],
+      "direction": "Зыков насмешливо напоминает о прежней смерти и уверен в своём превосходстве.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        353,
+        355
+      ],
+      "authored_tags": [
+        "ironic",
+        "menacing"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "ironic",
+        "menacing"
+      ],
+      "direction": "Зыков насмешливо напоминает о прежней смерти и уверен в своём превосходстве.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        353,
+        355
+      ],
+      "authored_tags": [
+        "ironic",
+        "menacing"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "ironic",
+        "menacing"
+      ],
+      "direction": "Зыков насмешливо напоминает о прежней смерти и уверен в своём превосходстве.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        353,
+        355
+      ],
+      "authored_tags": [
+        "ironic",
+        "menacing"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "tense",
+        "concerned"
+      ],
+      "direction": "Митч дрожит, изучает зал и крадучись приближается к передатчику.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        356,
+        362
+      ],
+      "authored_tags": [
+        "tense",
+        "cautious"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "matter-of-fact",
+        "menacing"
+      ],
+      "direction": "Зыков спокойно отмечает четырёхмерность Митча.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        363,
+        363
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "menacing"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Эхо голоса и почти полная тишина делают подземный зал угрожающим.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        364,
+        366
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Эхо голоса и почти полная тишина делают подземный зал угрожающим.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        364,
+        366
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Эхо голоса и почти полная тишина делают подземный зал угрожающим.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        364,
+        366
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "skeptical",
+        "accusing"
+      ],
+      "direction": "Митч парирует, напоминая о силе Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        367,
+        367
+      ],
+      "authored_tags": [
+        "skeptical",
+        "challenging"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Авторская ремарка фиксирует ответ Калруса.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        368,
+        368
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "resolute",
+        "matter-of-fact"
+      ],
+      "direction": "Митч перечисляет практические пределы своей силы без бравады.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        369,
+        370
+      ],
+      "authored_tags": [
+        "resolute",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "resolute",
+        "matter-of-fact"
+      ],
+      "direction": "Митч перечисляет практические пределы своей силы без бравады.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        369,
+        370
+      ],
+      "authored_tags": [
+        "resolute",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Автор показывает обход антенны и необычность оружия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        371,
+        372
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "measured",
+        "tense"
+      ],
+      "direction": "Автор показывает обход антенны и необычность оружия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        371,
+        372
+      ],
+      "authored_tags": [
+        "measured",
+        "tense"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "reflective",
+        "matter-of-fact"
+      ],
+      "direction": "Зыков начинает вспоминать недавнее знакомство.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        373,
+        373
+      ],
+      "authored_tags": [
+        "reflective",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ремарка нейтрально сопровождает его слова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        374,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Зыков с чёрной иронией раскрывает прежние планы мирового уничтожения и новый упрощённый расчёт.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        375,
+        379
+      ],
+      "authored_tags": [
+        "ironic",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Зыков с чёрной иронией раскрывает прежние планы мирового уничтожения и новый упрощённый расчёт.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        375,
+        379
+      ],
+      "authored_tags": [
+        "ironic",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Зыков с чёрной иронией раскрывает прежние планы мирового уничтожения и новый упрощённый расчёт.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        375,
+        379
+      ],
+      "authored_tags": [
+        "ironic",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Зыков с чёрной иронией раскрывает прежние планы мирового уничтожения и новый упрощённый расчёт.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        375,
+        379
+      ],
+      "authored_tags": [
+        "ironic",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Зыков с чёрной иронией раскрывает прежние планы мирового уничтожения и новый упрощённый расчёт.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        375,
+        379
+      ],
+      "authored_tags": [
+        "ironic",
+        "grandiose"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Митч замечает у Зыкова второй пистолет, усиливая дуэльное напряжение.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        380,
+        380
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "dry",
+        "dismissive"
+      ],
+      "direction": "Зыков обесценивает разницу коротким насмешливым вопросом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        381,
+        381
+      ],
+      "authored_tags": [
+        "dry",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Митч поднимает винтовку и просчитывает риск выстрела в двух измерениях.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        382,
+        386
+      ],
+      "authored_tags": [
+        "tense",
+        "analytical"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Митч поднимает винтовку и просчитывает риск выстрела в двух измерениях.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        382,
+        386
+      ],
+      "authored_tags": [
+        "tense",
+        "analytical"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Митч поднимает винтовку и просчитывает риск выстрела в двух измерениях.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        382,
+        386
+      ],
+      "authored_tags": [
+        "tense",
+        "analytical"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Митч поднимает винтовку и просчитывает риск выстрела в двух измерениях.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        382,
+        386
+      ],
+      "authored_tags": [
+        "tense",
+        "analytical"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Митч поднимает винтовку и просчитывает риск выстрела в двух измерениях.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        382,
+        386
+      ],
+      "authored_tags": [
+        "tense",
+        "analytical"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "measured",
+        "concerned"
+      ],
+      "direction": "Митч подводит итог с холодной ясностью, давая понять, что вывод очевиден.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "measured",
+        "warning"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Риторически уточняет, что именно вся затея с Рецептом и наукой была частью замысла.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        2,
+        2
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "resolute",
+        "ominous"
+      ],
+      "direction": "Без хвастовства перечисляет последовательное перекрытие путей и ловушку.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        3,
+        4
+      ],
+      "authored_tags": [
+        "resolute",
+        "ominous"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "resolute",
+        "ominous"
+      ],
+      "direction": "Без хвастовства перечисляет последовательное перекрытие путей и ловушку.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        3,
+        4
+      ],
+      "authored_tags": [
+        "resolute",
+        "ominous"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "accusing",
+        "desperate"
+      ],
+      "direction": "Зыков цепляется за жизнь и отрицает финальность происходящего.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        5,
+        5
+      ],
+      "authored_tags": [
+        "defiant",
+        "desperate"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Диктор сухо фиксирует самоубийственный выстрел без смакования.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        6,
+        6
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    }
+  ]
+}

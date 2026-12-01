@@ -1,0 +1,4221 @@
+{
+  "chapter": 21,
+  "source_sha256": "01f597b75bcfcc3e84c838cf1baaa776b9dc658c23bfb954e8a2b3443c2e5ad1",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Торжественно и тихо объявить новую главу и образ заката.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        464,
+        465
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Торжественно и тихо объявить новую главу и образ заката.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        464,
+        465
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно, почти наставительно построить платоновскую сцену пещеры, каждый образ выкладывая перед слушателем.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        466,
+        470
+      ],
+      "authored_tags": [
+        "measured",
+        "visual"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно, почти наставительно построить платоновскую сцену пещеры, каждый образ выкладывая перед слушателем.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        466,
+        470
+      ],
+      "authored_tags": [
+        "measured",
+        "visual"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно, почти наставительно построить платоновскую сцену пещеры, каждый образ выкладывая перед слушателем.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        466,
+        470
+      ],
+      "authored_tags": [
+        "measured",
+        "visual"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно, почти наставительно построить платоновскую сцену пещеры, каждый образ выкладывая перед слушателем.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        466,
+        470
+      ],
+      "authored_tags": [
+        "measured",
+        "visual"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно, почти наставительно построить платоновскую сцену пещеры, каждый образ выкладывая перед слушателем.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        466,
+        470
+      ],
+      "authored_tags": [
+        "measured",
+        "visual"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Постепенно объяснить замкнутый двумерный мир узников: от детства к языку, ограничениям тела и невозможности движения.",
+      "annotation_batch": 9,
+      "annotation_range": [
+        471,
+        478
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть аллегорию и вывод о недоступных измерениях.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        1,
+        3
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть аллегорию и вывод о недоступных измерениях.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        1,
+        3
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "Спокойно раскрыть аллегорию и вывод о недоступных измерениях.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        1,
+        3
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "awed",
+        "grave"
+      ],
+      "direction": "Освобождение Чэна — болезненное потрясение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        4,
+        4
+      ],
+      "authored_tags": [
+        "awed",
+        "grave"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Холодно довести аналогию до единственного глаза и пикселя.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        5,
+        10
+      ],
+      "authored_tags": [
+        "grim",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Холодно довести аналогию до единственного глаза и пикселя.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        5,
+        10
+      ],
+      "authored_tags": [
+        "grim",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Холодно довести аналогию до единственного глаза и пикселя.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        5,
+        10
+      ],
+      "authored_tags": [
+        "grim",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Холодно довести аналогию до единственного глаза и пикселя.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        5,
+        10
+      ],
+      "authored_tags": [
+        "grim",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Холодно довести аналогию до единственного глаза и пикселя.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        5,
+        10
+      ],
+      "authored_tags": [
+        "grim",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Холодно довести аналогию до единственного глаза и пикселя.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        5,
+        10
+      ],
+      "authored_tags": [
+        "grim",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Развернуть ослепительный фрактальный мир с нарастающим масштабом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        11,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "exaggerated"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Развернуть ослепительный фрактальный мир с нарастающим масштабом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        11,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "exaggerated"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Развернуть ослепительный фрактальный мир с нарастающим масштабом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        11,
+        13
+      ],
+      "authored_tags": [
+        "awed",
+        "exaggerated"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Коротко зафиксировать видение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        14,
+        14
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "awed"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Вернуть телесный ужас и кошмарное падение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "panicked",
+        "surreal"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Вернуть телесный ужас и кошмарное падение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "panicked",
+        "surreal"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "panicked"
+      ],
+      "direction": "Вернуть телесный ужас и кошмарное падение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        15,
+        17
+      ],
+      "authored_tags": [
+        "panicked",
+        "surreal"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "uncertain",
+        "tense"
+      ],
+      "direction": "Провести падение и жёсткое возвращение на крышу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        18,
+        22
+      ],
+      "authored_tags": [
+        "disoriented",
+        "tense"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "uncertain",
+        "tense"
+      ],
+      "direction": "Провести падение и жёсткое возвращение на крышу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        18,
+        22
+      ],
+      "authored_tags": [
+        "disoriented",
+        "tense"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "uncertain",
+        "tense"
+      ],
+      "direction": "Провести падение и жёсткое возвращение на крышу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        18,
+        22
+      ],
+      "authored_tags": [
+        "disoriented",
+        "tense"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "uncertain",
+        "tense"
+      ],
+      "direction": "Провести падение и жёсткое возвращение на крышу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        18,
+        22
+      ],
+      "authored_tags": [
+        "disoriented",
+        "tense"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "uncertain",
+        "tense"
+      ],
+      "direction": "Провести падение и жёсткое возвращение на крышу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        18,
+        22
+      ],
+      "authored_tags": [
+        "disoriented",
+        "tense"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Зеф испуганно спрашивает, было ли это взаправду.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        23,
+        23
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить голос и Зеф.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        24,
+        25
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить голос и Зеф.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        24,
+        25
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Передать контузию и катастрофическую невидимую угрозу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        26,
+        33
+      ],
+      "authored_tags": [
+        "disoriented",
+        "ominous"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "hesitant",
+        "alarmed"
+      ],
+      "direction": "Чэн выдавливает первое наблюдение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        34,
+        34
+      ],
+      "authored_tags": [
+        "stammering",
+        "frightened"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Отметить заикающееся бормотание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        35,
+        35
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "shocked",
+        "uncertain"
+      ],
+      "direction": "Чэн признаёт, что всё пошло не так.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        36,
+        36
+      ],
+      "authored_tags": [
+        "shaken",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Мёрфи требует сопоставить видения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        37,
+        38
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Мёрфи требует сопоставить видения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        37,
+        38
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос Мёрфи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        39,
+        39
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "panicked",
+        "anxious"
+      ],
+      "direction": "Зеф не может думать об увиденном.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        40,
+        41
+      ],
+      "authored_tags": [
+        "panicked",
+        "overwhelmed"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "panicked",
+        "anxious"
+      ],
+      "direction": "Зеф не может думать об увиденном.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        40,
+        41
+      ],
+      "authored_tags": [
+        "panicked",
+        "overwhelmed"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "gentle",
+        "concerned"
+      ],
+      "direction": "Тихо позвать Зеф обратно.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        42,
+        42
+      ],
+      "authored_tags": [
+        "gentle",
+        "concerned"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Муока спрашивает, что это.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        43,
+        43
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать измождённую пятёрку после взрыва.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        44,
+        49
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать измождённую пятёрку после взрыва.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        44,
+        49
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать измождённую пятёрку после взрыва.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        44,
+        49
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать измождённую пятёрку после взрыва.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        44,
+        49
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать измождённую пятёрку после взрыва.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        44,
+        49
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показать измождённую пятёрку после взрыва.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        44,
+        49
+      ],
+      "authored_tags": [
+        "descriptive",
+        "grave"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Исправить счёт на четверых; Митч исчез.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        50,
+        52
+      ],
+      "authored_tags": [
+        "corrective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Исправить счёт на четверых; Митч исчез.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        50,
+        52
+      ],
+      "authored_tags": [
+        "corrective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Исправить счёт на четверых; Митч исчез.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        50,
+        52
+      ],
+      "authored_tags": [
+        "corrective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "alarmed",
+        "questioning"
+      ],
+      "direction": "Чэн резко спрашивает, где Митч.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        53,
+        53
+      ],
+      "authored_tags": [
+        "alarmed",
+        "questioning"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Мёрфи требует рассказа.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        54,
+        54
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить требование.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        55,
+        55
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "insisting",
+        "urgent"
+      ],
+      "direction": "Повторить обращение с нажимом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        56,
+        57
+      ],
+      "authored_tags": [
+        "insistent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "insisting",
+        "urgent"
+      ],
+      "direction": "Повторить обращение с нажимом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        56,
+        57
+      ],
+      "authored_tags": [
+        "insistent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Обрывочный рассказ Чэна о битве и смерти.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        58,
+        63
+      ],
+      "authored_tags": [
+        "shaken",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Обрывочный рассказ Чэна о битве и смерти.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        58,
+        63
+      ],
+      "authored_tags": [
+        "shaken",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Обрывочный рассказ Чэна о битве и смерти.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        58,
+        63
+      ],
+      "authored_tags": [
+        "shaken",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Обрывочный рассказ Чэна о битве и смерти.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        58,
+        63
+      ],
+      "authored_tags": [
+        "shaken",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Обрывочный рассказ Чэна о битве и смерти.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        58,
+        63
+      ],
+      "authored_tags": [
+        "shaken",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "shocked",
+        "explaining"
+      ],
+      "direction": "Обрывочный рассказ Чэна о битве и смерти.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        58,
+        63
+      ],
+      "authored_tags": [
+        "shaken",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Жутко описать мерцание, срезы, голос и разряды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        64,
+        69
+      ],
+      "authored_tags": [
+        "surreal",
+        "ominous"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Жутко описать мерцание, срезы, голос и разряды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        64,
+        69
+      ],
+      "authored_tags": [
+        "surreal",
+        "ominous"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Жутко описать мерцание, срезы, голос и разряды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        64,
+        69
+      ],
+      "authored_tags": [
+        "surreal",
+        "ominous"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Жутко описать мерцание, срезы, голос и разряды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        64,
+        69
+      ],
+      "authored_tags": [
+        "surreal",
+        "ominous"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Жутко описать мерцание, срезы, голос и разряды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        64,
+        69
+      ],
+      "authored_tags": [
+        "surreal",
+        "ominous"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Жутко описать мерцание, срезы, голос и разряды.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        64,
+        69
+      ],
+      "authored_tags": [
+        "surreal",
+        "ominous"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "grave",
+        "angry"
+      ],
+      "direction": "Передать страх Чэна.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        70,
+        70
+      ],
+      "authored_tags": [
+        "grave",
+        "disgusted"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "urgent",
+        "alarmed"
+      ],
+      "direction": "Чэн требует уйти: Митч пробуждается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        71,
+        73
+      ],
+      "authored_tags": [
+        "urgent",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "urgent",
+        "alarmed"
+      ],
+      "direction": "Чэн требует уйти: Митч пробуждается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        71,
+        73
+      ],
+      "authored_tags": [
+        "urgent",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "urgent",
+        "alarmed"
+      ],
+      "direction": "Чэн требует уйти: Митч пробуждается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        71,
+        73
+      ],
+      "authored_tags": [
+        "urgent",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "alarmed",
+        "questioning"
+      ],
+      "direction": "Зеф в панике спрашивает, что случилось.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        74,
+        74
+      ],
+      "authored_tags": [
+        "frightened",
+        "questioning"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос Зеф.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        75,
+        75
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "horrified",
+        "questioning"
+      ],
+      "direction": "Мёрфи ужасается существу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        76,
+        76
+      ],
+      "authored_tags": [
+        "horrified",
+        "questioning"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить его вопрос.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        77,
+        77
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Митч не синхронизирован с реальностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        78,
+        79
+      ],
+      "authored_tags": [
+        "surreal",
+        "tense"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Митч не синхронизирован с реальностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        78,
+        79
+      ],
+      "authored_tags": [
+        "surreal",
+        "tense"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Речь Митча распадается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        80,
+        80
+      ],
+      "authored_tags": [
+        "broken",
+        "painful"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Зеф заслоняет Митча от света.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        81,
+        81
+      ],
+      "authored_tags": [
+        "protective",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "commanding",
+        "alarmed"
+      ],
+      "direction": "Чэн запрещает прикасаться.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        82,
+        82
+      ],
+      "authored_tags": [
+        "commanding",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "urgent",
+        "matter-of-fact"
+      ],
+      "direction": "Несколько голосов подхватывают запрет.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        83,
+        83
+      ],
+      "authored_tags": [
+        "urgent",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "urgent",
+        "precise"
+      ],
+      "direction": "Зеф зовёт скорую.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        84,
+        84
+      ],
+      "authored_tags": [
+        "urgent",
+        "practical"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить предложение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        85,
+        85
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "insisting",
+        "confident"
+      ],
+      "direction": "Чэн отсекает помощь.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        86,
+        86
+      ],
+      "authored_tags": [
+        "forceful",
+        "certain"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "tense",
+        "warm"
+      ],
+      "direction": "Падение, поддержка Зеф и молчание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        87,
+        91
+      ],
+      "authored_tags": [
+        "tense",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "tense",
+        "warm"
+      ],
+      "direction": "Падение, поддержка Зеф и молчание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        87,
+        91
+      ],
+      "authored_tags": [
+        "tense",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "tense",
+        "warm"
+      ],
+      "direction": "Падение, поддержка Зеф и молчание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        87,
+        91
+      ],
+      "authored_tags": [
+        "tense",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "tense",
+        "warm"
+      ],
+      "direction": "Падение, поддержка Зеф и молчание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        87,
+        91
+      ],
+      "authored_tags": [
+        "tense",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "tense",
+        "warm"
+      ],
+      "direction": "Падение, поддержка Зеф и молчание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        87,
+        91
+      ],
+      "authored_tags": [
+        "tense",
+        "compassionate"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "weary",
+        "hesitant"
+      ],
+      "direction": "Митч просит домой.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        92,
+        92
+      ],
+      "authored_tags": [
+        "weary",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "matter-of-fact",
+        "gentle"
+      ],
+      "direction": "Отметить первое связное слово.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        93,
+        93
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "tender"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Мягко описать прежний дружелюбный паб.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        94,
+        97
+      ],
+      "authored_tags": [
+        "nostalgic",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Мягко описать прежний дружелюбный паб.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        94,
+        97
+      ],
+      "authored_tags": [
+        "nostalgic",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Мягко описать прежний дружелюбный паб.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        94,
+        97
+      ],
+      "authored_tags": [
+        "nostalgic",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Мягко описать прежний дружелюбный паб.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        94,
+        97
+      ],
+      "authored_tags": [
+        "nostalgic",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "frustrated",
+        "dry"
+      ],
+      "direction": "Сухо перечислить коммерческую переделку.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        98,
+        102
+      ],
+      "authored_tags": [
+        "disappointed",
+        "dry"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "frustrated",
+        "dry"
+      ],
+      "direction": "Сухо перечислить коммерческую переделку.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        98,
+        102
+      ],
+      "authored_tags": [
+        "disappointed",
+        "dry"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "frustrated",
+        "dry"
+      ],
+      "direction": "Сухо перечислить коммерческую переделку.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        98,
+        102
+      ],
+      "authored_tags": [
+        "disappointed",
+        "dry"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "frustrated",
+        "dry"
+      ],
+      "direction": "Сухо перечислить коммерческую переделку.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        98,
+        102
+      ],
+      "authored_tags": [
+        "disappointed",
+        "dry"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "frustrated",
+        "dry"
+      ],
+      "direction": "Сухо перечислить коммерческую переделку.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        98,
+        102
+      ],
+      "authored_tags": [
+        "disappointed",
+        "dry"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Бытовая забота после ужаса.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        103,
+        108
+      ],
+      "authored_tags": [
+        "careful",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Бытовая забота после ужаса.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        103,
+        108
+      ],
+      "authored_tags": [
+        "careful",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Бытовая забота после ужаса.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        103,
+        108
+      ],
+      "authored_tags": [
+        "careful",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Бытовая забота после ужаса.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        103,
+        108
+      ],
+      "authored_tags": [
+        "careful",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Бытовая забота после ужаса.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        103,
+        108
+      ],
+      "authored_tags": [
+        "careful",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Бытовая забота после ужаса.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        103,
+        108
+      ],
+      "authored_tags": [
+        "careful",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "accusing",
+        "matter-of-fact"
+      ],
+      "direction": "Муока осуждающе формулирует способность.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        109,
+        109
+      ],
+      "authored_tags": [
+        "accusatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "skeptical"
+      ],
+      "direction": "Подчеркнуть подозрительный жест.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        110,
+        110
+      ],
+      "authored_tags": [
+        "descriptive",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "explaining",
+        "confident"
+      ],
+      "direction": "Зеф добавляет способность видеть.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        111,
+        111
+      ],
+      "authored_tags": [
+        "corrective",
+        "certain"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить добавление.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        112,
+        112
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Связать способности Митча с высшей размерностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        113,
+        117
+      ],
+      "authored_tags": [
+        "explanatory",
+        "measured"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Связать способности Митча с высшей размерностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        113,
+        117
+      ],
+      "authored_tags": [
+        "explanatory",
+        "measured"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Связать способности Митча с высшей размерностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        113,
+        117
+      ],
+      "authored_tags": [
+        "explanatory",
+        "measured"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Связать способности Митча с высшей размерностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        113,
+        117
+      ],
+      "authored_tags": [
+        "explanatory",
+        "measured"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Связать способности Митча с высшей размерностью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        113,
+        117
+      ],
+      "authored_tags": [
+        "explanatory",
+        "measured"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "emphatic",
+        "impatient"
+      ],
+      "direction": "Мёрфи резко прерывает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        118,
+        118
+      ],
+      "authored_tags": [
+        "emphatic",
+        "interrupting"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вмешательство.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        119,
+        119
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "skeptical",
+        "commanding"
+      ],
+      "direction": "Требовать постепенности и доказательств.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        120,
+        121
+      ],
+      "authored_tags": [
+        "skeptical",
+        "commanding"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "skeptical",
+        "commanding"
+      ],
+      "direction": "Требовать постепенности и доказательств.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        120,
+        121
+      ],
+      "authored_tags": [
+        "skeptical",
+        "commanding"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "dry",
+        "skeptical"
+      ],
+      "direction": "Муока сомневается в коллективности трипа.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        122,
+        122
+      ],
+      "authored_tags": [
+        "dry",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить замечание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        123,
+        123
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "defensive",
+        "confident"
+      ],
+      "direction": "Чэн напоминает о видении.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        124,
+        124
+      ],
+      "authored_tags": [
+        "defensive",
+        "certain"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        125,
+        125
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Объяснить битву и убийство злодея.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        126,
+        126
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "uncertain",
+        "ominous"
+      ],
+      "direction": "Зеф: оба застряли.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        127,
+        127
+      ],
+      "authored_tags": [
+        "uncertain",
+        "ominous"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить добавление.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        128,
+        128
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "reflective",
+        "frustrated"
+      ],
+      "direction": "Мысли ускользают при попытке рассказать.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        129,
+        131
+      ],
+      "authored_tags": [
+        "reflective",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "reflective",
+        "frustrated"
+      ],
+      "direction": "Мысли ускользают при попытке рассказать.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        129,
+        131
+      ],
+      "authored_tags": [
+        "reflective",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "reflective",
+        "frustrated"
+      ],
+      "direction": "Мысли ускользают при попытке рассказать.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        129,
+        131
+      ],
+      "authored_tags": [
+        "reflective",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "anxious",
+        "conversational"
+      ],
+      "direction": "Мёрфи говорит, что ему не нравится.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        132,
+        132
+      ],
+      "authored_tags": [
+        "uneasy",
+        "direct"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить признание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        133,
+        133
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "skeptical",
+        "explaining"
+      ],
+      "direction": "Перечислить естественные объяснения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        134,
+        135
+      ],
+      "authored_tags": [
+        "skeptical",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "skeptical",
+        "explaining"
+      ],
+      "direction": "Перечислить естественные объяснения.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        134,
+        135
+      ],
+      "authored_tags": [
+        "skeptical",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Зеф возражает фактом о свете.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        136,
+        136
+      ],
+      "authored_tags": [
+        "certain",
+        "corrective"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить возражение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        137,
+        137
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "resolute",
+        "confident"
+      ],
+      "direction": "Зеф доверяет наблюдениям.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        138,
+        138
+      ],
+      "authored_tags": [
+        "resolute",
+        "certain"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "reassuring",
+        "measured"
+      ],
+      "direction": "Чэн соглашается.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        139,
+        139
+      ],
+      "authored_tags": [
+        "conciliatory",
+        "measured"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить согласие.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        140,
+        140
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "confident",
+        "grave"
+      ],
+      "direction": "Подтвердить реальность вещи.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        141,
+        141
+      ],
+      "authored_tags": [
+        "certain",
+        "grave"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Муока требует основания.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        142,
+        142
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        143,
+        143
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "confident"
+      ],
+      "direction": "Чэн уже видел её.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        144,
+        144
+      ],
+      "authored_tags": [
+        "certain",
+        "revealing"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "shocked",
+        "urgent"
+      ],
+      "direction": "Муока уточняет где и когда.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        145,
+        147
+      ],
+      "authored_tags": [
+        "surprised",
+        "rapid"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "shocked",
+        "urgent"
+      ],
+      "direction": "Муока уточняет где и когда.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        145,
+        147
+      ],
+      "authored_tags": [
+        "surprised",
+        "rapid"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "shocked",
+        "urgent"
+      ],
+      "direction": "Муока уточняет где и когда.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        145,
+        147
+      ],
+      "authored_tags": [
+        "surprised",
+        "rapid"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Картошка временно разряжает разговор.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        148,
+        150
+      ],
+      "authored_tags": [
+        "casual",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Картошка временно разряжает разговор.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        148,
+        150
+      ],
+      "authored_tags": [
+        "casual",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Картошка временно разряжает разговор.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        148,
+        150
+      ],
+      "authored_tags": [
+        "casual",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "accusing",
+        "grave"
+      ],
+      "direction": "Чэн называет Митча аномалией.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        151,
+        151
+      ],
+      "authored_tags": [
+        "accusatory",
+        "grave"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить обращение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        152,
+        152
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "urgent",
+        "angry"
+      ],
+      "direction": "Связать Митча с поломкой Вселенной.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        153,
+        155
+      ],
+      "authored_tags": [
+        "urgent",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "urgent",
+        "angry"
+      ],
+      "direction": "Связать Митча с поломкой Вселенной.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        153,
+        155
+      ],
+      "authored_tags": [
+        "urgent",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "urgent",
+        "angry"
+      ],
+      "direction": "Связать Митча с поломкой Вселенной.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        153,
+        155
+      ],
+      "authored_tags": [
+        "urgent",
+        "confrontational"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "matter-of-fact",
+        "uncertain"
+      ],
+      "direction": "Митч коротко отрицает.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        156,
+        156
+      ],
+      "authored_tags": [
+        "flat",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        157,
+        157
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Допрос о Стихиях и людях.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        158,
+        159
+      ],
+      "authored_tags": [
+        "pressing",
+        "questioning"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Допрос о Стихиях и людях.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        158,
+        159
+      ],
+      "authored_tags": [
+        "pressing",
+        "questioning"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "uncertain",
+        "restrained"
+      ],
+      "direction": "Митч не понимает терминов.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        160,
+        160
+      ],
+      "authored_tags": [
+        "confused",
+        "guarded"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Общее непонимание.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        161,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "conversational",
+        "questioning"
+      ],
+      "direction": "Почему Митч всё ещё здесь.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        162,
+        162
+      ],
+      "authored_tags": [
+        "direct",
+        "questioning"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        163,
+        163
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Что мешает возвращению.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        164,
+        164
+      ],
+      "authored_tags": [
+        "pressing",
+        "questioning"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Глоток воды перед ответом.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        165,
+        165
+      ],
+      "authored_tags": [
+        "descriptive",
+        "measured"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Митч начинает описание без слов.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        166,
+        166
+      ],
+      "authored_tags": [
+        "awed",
+        "inadequate"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Родной мир нельзя описать обычной речью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "awed",
+        "inadequate"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Родной мир нельзя описать обычной речью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "awed",
+        "inadequate"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Родной мир нельзя описать обычной речью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "awed",
+        "inadequate"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Родной мир нельзя описать обычной речью.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        167,
+        170
+      ],
+      "authored_tags": [
+        "awed",
+        "inadequate"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Иерархия миров как живой организм.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        171,
+        178
+      ],
+      "authored_tags": [
+        "philosophical",
+        "awed"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Бытовым примером объяснить вмешательство высших миров.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        179,
+        186
+      ],
+      "authored_tags": [
+        "explanatory",
+        "conversational"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "reflective",
+        "confident"
+      ],
+      "direction": "Подвести к информации как субстанции.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "philosophical",
+        "certain"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "reflective",
+        "confident"
+      ],
+      "direction": "Подвести к информации как субстанции.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "philosophical",
+        "certain"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "reflective",
+        "confident"
+      ],
+      "direction": "Подвести к информации как субстанции.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "philosophical",
+        "certain"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "reflective",
+        "confident"
+      ],
+      "direction": "Подвести к информации как субстанции.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        187,
+        190
+      ],
+      "authored_tags": [
+        "philosophical",
+        "certain"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Длинную паузу оставить слышимой.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        191,
+        191
+      ],
+      "authored_tags": [
+        "reflective",
+        "hushed"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Муока произносит «мысль».",
+      "annotation_batch": 10,
+      "annotation_range": [
+        192,
+        192
+      ],
+      "authored_tags": [
+        "tentative",
+        "revelatory"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить поздний ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        193,
+        193
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "explaining",
+        "awed"
+      ],
+      "direction": "Мысль как фундаментальная сила.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        194,
+        200
+      ],
+      "authored_tags": [
+        "explanatory",
+        "awed"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "incredulous",
+        "angry"
+      ],
+      "direction": "Муока взрывается недоверием.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        201,
+        201
+      ],
+      "authored_tags": [
+        "incredulous",
+        "angry"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить возглас.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        202,
+        202
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "angry",
+        "grave"
+      ],
+      "direction": "Муока отстаивает пустоту Вселенной.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        203,
+        203
+      ],
+      "authored_tags": [
+        "angry",
+        "grave"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "gentle",
+        "explaining"
+      ],
+      "direction": "Митч раскрывает мир, чудовище и победу.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        204,
+        220
+      ],
+      "authored_tags": [
+        "patient",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коллективное подтверждение.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        221,
+        221
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "weary",
+        "hesitant"
+      ],
+      "direction": "Митч устало: всё ещё здесь.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        222,
+        222
+      ],
+      "authored_tags": [
+        "weary",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить добавление.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        223,
+        223
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Ловушка и исчезновение руки.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Ловушка и исчезновение руки.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Ловушка и исчезновение руки.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Отметить исчезновение руки.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        227,
+        227
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Малое перемещение и стена тюрьмы.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        228,
+        230
+      ],
+      "authored_tags": [
+        "measured",
+        "limited"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Малое перемещение и стена тюрьмы.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        228,
+        230
+      ],
+      "authored_tags": [
+        "measured",
+        "limited"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Малое перемещение и стена тюрьмы.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        228,
+        230
+      ],
+      "authored_tags": [
+        "measured",
+        "limited"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Муока спрашивает когда.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        231,
+        231
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        232,
+        232
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Пять измерений времени; объяснить трудно.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        233,
+        234
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Пять измерений времени; объяснить трудно.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        233,
+        234
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "concerned",
+        "questioning"
+      ],
+      "direction": "Зеф спрашивает о судьбе.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        235,
+        235
+      ],
+      "authored_tags": [
+        "concerned",
+        "questioning"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить вопрос.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        236,
+        236
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Митч допивает воду.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        237,
+        237
+      ],
+      "authored_tags": [
+        "descriptive",
+        "weary"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "weary",
+        "restrained"
+      ],
+      "direction": "Митч со вздохом остаётся.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        238,
+        238
+      ],
+      "authored_tags": [
+        "weary",
+        "restrained"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Оформить ответ.",
+      "annotation_batch": 10,
+      "annotation_range": [
+        239,
+        239
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    }
+  ]
+}

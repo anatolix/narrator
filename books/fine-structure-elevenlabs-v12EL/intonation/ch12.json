@@ -1,0 +1,3467 @@
+{
+  "chapter": 12,
+  "source_sha256": "f8b08afed07dc01a11e5d365cddb053adf140e6940afbb4e182a561629dfa0f7",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "measured"
+      ],
+      "direction": "Чётко объявить главу и дату, с холодной хроникальной интонацией.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        91,
+        92
+      ],
+      "authored_tags": [
+        "formal",
+        "measured"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "measured"
+      ],
+      "direction": "Чётко объявить главу и дату, с холодной хроникальной интонацией.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        91,
+        92
+      ],
+      "authored_tags": [
+        "formal",
+        "measured"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Последовательно перечислить причины не убивать Одиннадцатого, от ближайшего риска к глобальной катастрофе и утрате силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        93,
+        97
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Последовательно перечислить причины не убивать Одиннадцатого, от ближайшего риска к глобальной катастрофе и утрате силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        93,
+        97
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Последовательно перечислить причины не убивать Одиннадцатого, от ближайшего риска к глобальной катастрофе и утрате силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        93,
+        97
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Последовательно перечислить причины не убивать Одиннадцатого, от ближайшего риска к глобальной катастрофе и утрате силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        93,
+        97
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Последовательно перечислить причины не убивать Одиннадцатого, от ближайшего риска к глобальной катастрофе и утрате силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        93,
+        97
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Авторски показать прежние объяснения Чэна и его страх перед тем, что обещание нарушат.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Авторски показать прежние объяснения Чэна и его страх перед тем, что обещание нарушат.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Авторски показать прежние объяснения Чэна и его страх перед тем, что обещание нарушат.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        98,
+        100
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "questioning",
+        "dry"
+      ],
+      "direction": "Мрачный риторический вопрос с циничной нормализацией одной смерти.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        101,
+        101
+      ],
+      "authored_tags": [
+        "rhetorical",
+        "dry"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "serious",
+        "explaining"
+      ],
+      "direction": "Чэн возвращается к этической альтернативе без лозунгов.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        102,
+        102
+      ],
+      "authored_tags": [
+        "serious",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтральная атрибуция реплики Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        103,
+        103
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "explaining",
+        "concerned"
+      ],
+      "direction": "Чэн подробно и осторожно объясняет эксперимент, седативы и план удержания, признавая несовершенство мер.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        104,
+        107
+      ],
+      "authored_tags": [
+        "explanatory",
+        "cautious"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "explaining",
+        "concerned"
+      ],
+      "direction": "Чэн подробно и осторожно объясняет эксперимент, седативы и план удержания, признавая несовершенство мер.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        104,
+        107
+      ],
+      "authored_tags": [
+        "explanatory",
+        "cautious"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "explaining",
+        "concerned"
+      ],
+      "direction": "Чэн подробно и осторожно объясняет эксперимент, седативы и план удержания, признавая несовершенство мер.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        104,
+        107
+      ],
+      "authored_tags": [
+        "explanatory",
+        "cautious"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "explaining",
+        "concerned"
+      ],
+      "direction": "Чэн подробно и осторожно объясняет эксперимент, седативы и план удержания, признавая несовершенство мер.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        104,
+        107
+      ],
+      "authored_tags": [
+        "explanatory",
+        "cautious"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "conversational",
+        "precise"
+      ],
+      "direction": "Сводит задачу к простому инструктажу, проверяет понимание и отсылает к документам.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        108,
+        110
+      ],
+      "authored_tags": [
+        "direct",
+        "practical"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "conversational",
+        "precise"
+      ],
+      "direction": "Сводит задачу к простому инструктажу, проверяет понимание и отсылает к документам.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        108,
+        110
+      ],
+      "authored_tags": [
+        "direct",
+        "practical"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "conversational",
+        "precise"
+      ],
+      "direction": "Сводит задачу к простому инструктажу, проверяет понимание и отсылает к документам.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        108,
+        110
+      ],
+      "authored_tags": [
+        "direct",
+        "practical"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Спокойно описать, как Кавет перечитывает бумаги.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        111,
+        111
+      ],
+      "authored_tags": [
+        "observant",
+        "measured"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "weary",
+        "uncertain"
+      ],
+      "direction": "Кавет честно признаёт перегрузку, с лёгкой растерянностью.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        112,
+        112
+      ],
+      "authored_tags": [
+        "weary",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "reassuring",
+        "measured"
+      ],
+      "direction": "Чэн мягко принимает трудность Кавета.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        113,
+        113
+      ],
+      "authored_tags": [
+        "reassuring",
+        "measured"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить согласие Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        114,
+        114
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "conversational",
+        "questioning"
+      ],
+      "direction": "Чэн открывает пространство для вопросов спокойным рабочим тоном.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        115,
+        115
+      ],
+      "authored_tags": [
+        "inviting",
+        "questioning"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить закрытие папки перед новым вопросом.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        116,
+        116
+      ],
+      "authored_tags": [
+        "observant",
+        "measured"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "questioning",
+        "precise"
+      ],
+      "direction": "Кавет спрашивает, когда сможет увидеть самого Димасаланга.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        117,
+        117
+      ],
+      "authored_tags": [
+        "questioning",
+        "practical"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "confident",
+        "measured"
+      ],
+      "direction": "Чэн отвечает с многозначительной паузой, переводя взгляд на Моксона.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        118,
+        118
+      ],
+      "authored_tags": [
+        "knowing",
+        "measured"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует многозначительный взгляд Чэна на Моксона.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        119,
+        119
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Кивок Моксона — короткое молчаливое разрешение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        120,
+        120
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "formal"
+      ],
+      "direction": "Моксон закрывает совещание в официальном, не допускающем спора тоне.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        121,
+        121
+      ],
+      "authored_tags": [
+        "formal",
+        "final"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "insisting",
+        "conversational"
+      ],
+      "direction": "Чэн немедленно добавляет собственную необходимость поговорить с Димасалангом.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        122,
+        122
+      ],
+      "authored_tags": [
+        "insistent",
+        "direct"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить добавление Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        123,
+        123
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "commanding"
+      ],
+      "direction": "Моксон выдаёт разрешение как строго ограниченное расписание.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        124,
+        124
+      ],
+      "authored_tags": [
+        "authoritative",
+        "scheduled"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "urgent",
+        "frustrated"
+      ],
+      "direction": "Чэн настаивает на личном сообщении фактов и предупреждает об опасности искажённой передачи.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "urgent",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "urgent",
+        "frustrated"
+      ],
+      "direction": "Чэн настаивает на личном сообщении фактов и предупреждает об опасности искажённой передачи.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "urgent",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "urgent",
+        "frustrated"
+      ],
+      "direction": "Чэн настаивает на личном сообщении фактов и предупреждает об опасности искажённой передачи.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        125,
+        127
+      ],
+      "authored_tags": [
+        "urgent",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "dismissive",
+        "resolute"
+      ],
+      "direction": "Моксон снова обрывает разговор.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        128,
+        128
+      ],
+      "authored_tags": [
+        "dismissive",
+        "firm"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Авторски подчеркнуть свирепый взгляд, резкий подъём и уход Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        129,
+        129
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Медленно провести через пустой подвал и грандиозный аппарат, затем к усталому, мрачному одиночеству Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        130,
+        134
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Медленно провести через пустой подвал и грандиозный аппарат, затем к усталому, мрачному одиночеству Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        130,
+        134
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Медленно провести через пустой подвал и грандиозный аппарат, затем к усталому, мрачному одиночеству Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        130,
+        134
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Медленно провести через пустой подвал и грандиозный аппарат, затем к усталому, мрачному одиночеству Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        130,
+        134
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Медленно провести через пустой подвал и грандиозный аппарат, затем к усталому, мрачному одиночеству Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        130,
+        134
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "hushed",
+        "focused"
+      ],
+      "direction": "Тихо и сосредоточенно описать знакомое жужжание и осциллограмму.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        135,
+        135
+      ],
+      "authored_tags": [
+        "hushed",
+        "focused"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Ровно разъяснить техническую экономию записи, повтор цикла и автономность системы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        136,
+        139
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Ровно разъяснить техническую экономию записи, повтор цикла и автономность системы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        136,
+        139
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Ровно разъяснить техническую экономию записи, повтор цикла и автономность системы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        136,
+        139
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Ровно разъяснить техническую экономию записи, повтор цикла и автономность системы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        136,
+        139
+      ],
+      "authored_tags": [
+        "explaining",
+        "precise"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "reflective",
+        "anxious"
+      ],
+      "direction": "Уединённое наблюдение постепенно переходит к мысли о побеге.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        140,
+        140
+      ],
+      "authored_tags": [
+        "reflective",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "precise",
+        "awed"
+      ],
+      "direction": "Широкий научный обзор читать размеренно, с растущим ощущением безграничности послания и каталога возможностей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        141,
+        148
+      ],
+      "authored_tags": [
+        "analytical",
+        "awed"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Короткие названия физических областей подать как сухой, впечатляющий перечень.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "measured",
+        "cataloguing"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Короткие названия физических областей подать как сухой, впечатляющий перечень.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "measured",
+        "cataloguing"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Короткие названия физических областей подать как сухой, впечатляющий перечень.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "measured",
+        "cataloguing"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Короткие названия физических областей подать как сухой, впечатляющий перечень.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "measured",
+        "cataloguing"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Короткие названия физических областей подать как сухой, впечатляющий перечень.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        149,
+        153
+      ],
+      "authored_tags": [
+        "measured",
+        "cataloguing"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Отметить странные заголовки и надежду найти в них объяснение силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        154,
+        156
+      ],
+      "authored_tags": [
+        "curious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Отметить странные заголовки и надежду найти в них объяснение силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        154,
+        156
+      ],
+      "authored_tags": [
+        "curious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "curious",
+        "reflective"
+      ],
+      "direction": "Отметить странные заголовки и надежду найти в них объяснение силы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        154,
+        156
+      ],
+      "authored_tags": [
+        "curious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "uncertain",
+        "restrained"
+      ],
+      "direction": "Сдержанно признать отсутствие ключевой разгадки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        157,
+        157
+      ],
+      "authored_tags": [
+        "uncertain",
+        "restrained"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Спокойно описать международную работу и уникальное знание Чэна, без самодовольства.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        158,
+        160
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Спокойно описать международную работу и уникальное знание Чэна, без самодовольства.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        158,
+        160
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Спокойно описать международную работу и уникальное знание Чэна, без самодовольства.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        158,
+        160
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "focused",
+        "anticipatory"
+      ],
+      "direction": "Ночной рабочий ритм: Чэн сосредоточенно пишет гипотетический перевод.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        161,
+        161
+      ],
+      "authored_tags": [
+        "focused",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Формулу произнести ровно, сохраняя её загадочную лаконичность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        162,
+        162
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "enigmatic"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Пробуждение от сигналов и внезапное осознание опоздания ускоряют подачу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        163,
+        165
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Пробуждение от сигналов и внезапное осознание опоздания ускоряют подачу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        163,
+        165
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Пробуждение от сигналов и внезапное осознание опоздания ускоряют подачу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        163,
+        165
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "panicked",
+        "urgent"
+      ],
+      "direction": "Чэн буквально рвётся к двери; нарастание физической спешки и паники.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        166,
+        168
+      ],
+      "authored_tags": [
+        "panicked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "panicked",
+        "urgent"
+      ],
+      "direction": "Чэн буквально рвётся к двери; нарастание физической спешки и паники.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        166,
+        168
+      ],
+      "authored_tags": [
+        "panicked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "panicked",
+        "urgent"
+      ],
+      "direction": "Чэн буквально рвётся к двери; нарастание физической спешки и паники.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        166,
+        168
+      ],
+      "authored_tags": [
+        "panicked",
+        "urgent"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Короткая пауза перед внезапным воспоминанием.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        169,
+        169
+      ],
+      "authored_tags": [
+        "realizing",
+        "tense"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Холодно перечислить шансы побега, бессилие Восьмёрки и запертость базы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "ominous",
+        "analytical"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Холодно перечислить шансы побега, бессилие Восьмёрки и запертость базы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "ominous",
+        "analytical"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "ominous",
+        "precise"
+      ],
+      "direction": "Холодно перечислить шансы побега, бессилие Восьмёрки и запертость базы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "ominous",
+        "analytical"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "urgent",
+        "relieved"
+      ],
+      "direction": "Спешка сменяется техническим контролем и коротким облегчением от показателей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        173,
+        175
+      ],
+      "authored_tags": [
+        "hurried",
+        "relieved"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "urgent",
+        "relieved"
+      ],
+      "direction": "Спешка сменяется техническим контролем и коротким облегчением от показателей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        173,
+        175
+      ],
+      "authored_tags": [
+        "hurried",
+        "relieved"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "urgent",
+        "relieved"
+      ],
+      "direction": "Спешка сменяется техническим контролем и коротким облегчением от показателей.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        173,
+        175
+      ],
+      "authored_tags": [
+        "hurried",
+        "relieved"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "Самоиронично признать, что контроль потерян по собственной вине и убежище надёжно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        176,
+        177
+      ],
+      "authored_tags": [
+        "wry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "dry",
+        "reflective"
+      ],
+      "direction": "Самоиронично признать, что контроль потерян по собственной вине и убежище надёжно.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        176,
+        177
+      ],
+      "authored_tags": [
+        "wry",
+        "reflective"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "hushed",
+        "anticipatory"
+      ],
+      "direction": "Глубокий вдох и звонок в управление передать как собранную тревогу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        178,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "angry",
+        "commanding"
+      ],
+      "direction": "Моксон резко требует объяснений.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        179,
+        179
+      ],
+      "authored_tags": [
+        "angry",
+        "commanding"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Авторски синхронизировать экран с реальностью и внезапное складывание картины в голове.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        180,
+        181
+      ],
+      "authored_tags": [
+        "dramatic",
+        "realizing"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Авторски синхронизировать экран с реальностью и внезапное складывание картины в голове.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        180,
+        181
+      ],
+      "authored_tags": [
+        "dramatic",
+        "realizing"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Долгий взгляд Чэна — неподвижная пауза перед ужасным открытием.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        182,
+        182
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Подробное описание камеры и подвешенного пленника читать холодно, постепенно усиливая ощущение бесчеловечной подготовки.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        183,
+        191
+      ],
+      "authored_tags": [
+        "grave",
+        "observant"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "anticipatory",
+        "focused"
+      ],
+      "direction": "Мысли ускоряются, но голос ещё собирается для первого вопроса.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        192,
+        192
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "focused"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "shocked",
+        "angry"
+      ],
+      "direction": "Чэн резко требует объяснить увиденное.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        193,
+        193
+      ],
+      "authored_tags": [
+        "shocked",
+        "angry"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "defensive",
+        "detached"
+      ],
+      "direction": "Моксон юридически и без сочувствия ссылается на письменное согласие.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        194,
+        194
+      ],
+      "authored_tags": [
+        "defensive",
+        "cold"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально отмечает источник ответа Моксона.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        195,
+        195
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "defensive",
+        "detached"
+      ],
+      "direction": "Моксон продолжает юридически оправдывать жестокие меры и личную ответственность Димасаланга.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        196,
+        197
+      ],
+      "authored_tags": [
+        "defensive",
+        "cold"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "defensive",
+        "detached"
+      ],
+      "direction": "Моксон продолжает юридически оправдывать жестокие меры и личную ответственность Димасаланга.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        196,
+        197
+      ],
+      "authored_tags": [
+        "defensive",
+        "cold"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "impatient",
+        "commanding"
+      ],
+      "direction": "Он снова требует местонахождение Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        198,
+        198
+      ],
+      "authored_tags": [
+        "impatient",
+        "commanding"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "accusing",
+        "restrained"
+      ],
+      "direction": "Внутренний монолог Чэна перечисляет обман и похищение, сдерживая вслух обвинение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        199,
+        201
+      ],
+      "authored_tags": [
+        "accusatory",
+        "restrained"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "accusing",
+        "restrained"
+      ],
+      "direction": "Внутренний монолог Чэна перечисляет обман и похищение, сдерживая вслух обвинение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        199,
+        201
+      ],
+      "authored_tags": [
+        "accusatory",
+        "restrained"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "accusing",
+        "restrained"
+      ],
+      "direction": "Внутренний монолог Чэна перечисляет обман и похищение, сдерживая вслух обвинение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        199,
+        201
+      ],
+      "authored_tags": [
+        "accusatory",
+        "restrained"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "hushed",
+        "reflective"
+      ],
+      "direction": "Автор чётко отделяет невысказанные мысли Чэна от диалога.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        202,
+        203
+      ],
+      "authored_tags": [
+        "hushed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "hushed",
+        "reflective"
+      ],
+      "direction": "Автор чётко отделяет невысказанные мысли Чэна от диалога.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        202,
+        203
+      ],
+      "authored_tags": [
+        "hushed",
+        "reflective"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Время и первые движения Димасаланга создают точное предгрозовое ожидание.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        204,
+        205
+      ],
+      "authored_tags": [
+        "ominous",
+        "observant"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Время и первые движения Димасаланга создают точное предгрозовое ожидание.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        204,
+        205
+      ],
+      "authored_tags": [
+        "ominous",
+        "observant"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "angry",
+        "insisting"
+      ],
+      "direction": "Моксон снова требует узнать местонахождение Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        206,
+        206
+      ],
+      "authored_tags": [
+        "angry",
+        "insistent"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает повторный вопрос Моксона.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        207,
+        207
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Технический сигнал исчезает, а Чэн удерживает крик усилием воли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        208,
+        209
+      ],
+      "authored_tags": [
+        "tense",
+        "controlled"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Технический сигнал исчезает, а Чэн удерживает крик усилием воли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        208,
+        209
+      ],
+      "authored_tags": [
+        "tense",
+        "controlled"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Чэн сдержанно, но яростно перечисляет похищение, наркотики, цепи и неизбежную ярость.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        210,
+        212
+      ],
+      "authored_tags": [
+        "furious",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Чэн сдержанно, но яростно перечисляет похищение, наркотики, цепи и неизбежную ярость.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        210,
+        212
+      ],
+      "authored_tags": [
+        "furious",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Чэн сдержанно, но яростно перечисляет похищение, наркотики, цепи и неизбежную ярость.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        210,
+        212
+      ],
+      "authored_tags": [
+        "furious",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "ominous",
+        "anticipatory"
+      ],
+      "direction": "Димасаланг раскачивается, мерцание возвращает Чэну память о прежнем Рождении.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        213,
+        215
+      ],
+      "authored_tags": [
+        "ominous",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "ominous",
+        "anticipatory"
+      ],
+      "direction": "Димасаланг раскачивается, мерцание возвращает Чэну память о прежнем Рождении.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        213,
+        215
+      ],
+      "authored_tags": [
+        "ominous",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "ominous",
+        "anticipatory"
+      ],
+      "direction": "Димасаланг раскачивается, мерцание возвращает Чэну память о прежнем Рождении.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        213,
+        215
+      ],
+      "authored_tags": [
+        "ominous",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "hushed",
+        "alarmed"
+      ],
+      "direction": "Другой голос почти шёпотом сообщает о перемещении в зале детектора.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        216,
+        216
+      ],
+      "authored_tags": [
+        "hushed",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "hushed",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить, кому адресовано тихое сообщение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        217,
+        217
+      ],
+      "authored_tags": [
+        "hushed",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Моксон приказывает Куану оставаться на месте.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        218,
+        218
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально фиксирует приказ Моксона.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        219,
+        219
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Моксон отдаёт распоряжение отрезать Димасаланга от связи.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        220,
+        220
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "angry",
+        "resolute"
+      ],
+      "direction": "Чэн бросает обвинение как последнее предупреждение.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        221,
+        221
+      ],
+      "authored_tags": [
+        "angry",
+        "resolute"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Авторски зафиксировать источник уверенного заявления.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        222,
+        222
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "detached",
+        "dismissive"
+      ],
+      "direction": "Моксон отсекает предупреждение ледяным отрицанием.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        223,
+        223
+      ],
+      "authored_tags": [
+        "cold",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Повесив трубку, Чэн принимает решение без дальнейших слов.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        224,
+        224
+      ],
+      "authored_tags": [
+        "final",
+        "tense"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Точное время сменяется взрывным освобождением: металл визжит, осколки и камеры разлетаются.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        225,
+        228
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Точное время сменяется взрывным освобождением: металл визжит, осколки и камеры разлетаются.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        225,
+        228
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Точное время сменяется взрывным освобождением: металл визжит, осколки и камеры разлетаются.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        225,
+        228
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Точное время сменяется взрывным освобождением: металл визжит, осколки и камеры разлетаются.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        225,
+        228
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Перспектива Димасаланга становится животной и клаустрофобной, затем прорывается сквозь потолок.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        229,
+        231
+      ],
+      "authored_tags": [
+        "primal",
+        "urgent"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Перспектива Димасаланга становится животной и клаустрофобной, затем прорывается сквозь потолок.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        229,
+        231
+      ],
+      "authored_tags": [
+        "primal",
+        "urgent"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Перспектива Димасаланга становится животной и клаустрофобной, затем прорывается сквозь потолок.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        229,
+        231
+      ],
+      "authored_tags": [
+        "primal",
+        "urgent"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "panicked",
+        "ominous"
+      ],
+      "direction": "После прорыва спокойно, но с тяжёлым эхом описать камеру, сейсмограф и дрожь земли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        232,
+        235
+      ],
+      "authored_tags": [
+        "chaotic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "panicked",
+        "ominous"
+      ],
+      "direction": "После прорыва спокойно, но с тяжёлым эхом описать камеру, сейсмограф и дрожь земли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        232,
+        235
+      ],
+      "authored_tags": [
+        "chaotic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "panicked",
+        "ominous"
+      ],
+      "direction": "После прорыва спокойно, но с тяжёлым эхом описать камеру, сейсмограф и дрожь земли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        232,
+        235
+      ],
+      "authored_tags": [
+        "chaotic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "panicked",
+        "ominous"
+      ],
+      "direction": "После прорыва спокойно, но с тяжёлым эхом описать камеру, сейсмограф и дрожь земли.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        232,
+        235
+      ],
+      "authored_tags": [
+        "chaotic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Джейсон докладывает о конце с неверием и ошеломлением.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        236,
+        236
+      ],
+      "authored_tags": [
+        "stunned",
+        "final"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально уточнить, что Джейсон говорит в микрофон, оставаясь над бункером.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        237,
+        238
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "observant"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально уточнить, что Джейсон говорит в микрофон, оставаясь над бункером.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        237,
+        238
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "observant"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "incredulous",
+        "dry"
+      ],
+      "direction": "Джейсон отрицает событие и сухо сопоставляет чужие секунды со своими скучными часами.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        239,
+        241
+      ],
+      "authored_tags": [
+        "incredulous",
+        "dry"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "incredulous",
+        "dry"
+      ],
+      "direction": "Джейсон отрицает событие и сухо сопоставляет чужие секунды со своими скучными часами.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        239,
+        241
+      ],
+      "authored_tags": [
+        "incredulous",
+        "dry"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "incredulous",
+        "dry"
+      ],
+      "direction": "Джейсон отрицает событие и сухо сопоставляет чужие секунды со своими скучными часами.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        239,
+        241
+      ],
+      "authored_tags": [
+        "incredulous",
+        "dry"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Он раздражённо пытается понять, сработали ли фиксаторы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        242,
+        243
+      ],
+      "authored_tags": [
+        "confused",
+        "questioning"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Он раздражённо пытается понять, сработали ли фиксаторы.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        242,
+        243
+      ],
+      "authored_tags": [
+        "confused",
+        "questioning"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Чэн сообщает, что Одиннадцатого убили.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        244,
+        244
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает, что ответ звучит голосом Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        245,
+        245
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Чэн раскрывает обман и завершает сообщение о смерти короткой тяжёлой фразой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        246,
+        247
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "grave",
+        "shocked"
+      ],
+      "direction": "Чэн раскрывает обман и завершает сообщение о смерти короткой тяжёлой фразой.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        246,
+        247
+      ],
+      "authored_tags": [
+        "grave",
+        "shocked"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Арика не верит услышанному и требует подтверждения.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        248,
+        248
+      ],
+      "authored_tags": [
+        "disbelieving",
+        "questioning"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Авторская атрибуция вопроса Арики.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        249,
+        249
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Арика повторяет вопрос и сразу переводит ужас в страх за следующий год.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        250,
+        252
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Арика повторяет вопрос и сразу переводит ужас в страх за следующий год.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        250,
+        252
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "alarmed",
+        "urgent"
+      ],
+      "direction": "Арика повторяет вопрос и сразу переводит ужас в страх за следующий год.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        250,
+        252
+      ],
+      "authored_tags": [
+        "alarmed",
+        "urgent"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "resigned",
+        "focused"
+      ],
+      "direction": "Чэн обречённо отвечает: всё повторится.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        253,
+        253
+      ],
+      "authored_tags": [
+        "resigned",
+        "focused"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Автор показывает его лихорадочную работу по экранам.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        254,
+        254
+      ],
+      "authored_tags": [
+        "hurried",
+        "observant"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "impatient",
+        "measured"
+      ],
+      "direction": "Один процентный показатель звучит как холодный отсчёт.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        255,
+        255
+      ],
+      "authored_tags": [
+        "terse",
+        "measured"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Чэн объясняет военную логику противников и полное непонимание угрозы на базе.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        256,
+        259
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Чэн объясняет военную логику противников и полное непонимание угрозы на базе.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        256,
+        259
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Чэн объясняет военную логику противников и полное непонимание угрозы на базе.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        256,
+        259
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Чэн объясняет военную логику противников и полное непонимание угрозы на базе.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        256,
+        259
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Арика тихо проверяет, не исключён ли из этого незнания сам Чэн.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        260,
+        260
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Вздох Чэна отмечает усталость и тяжесть ответа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        261,
+        261
+      ],
+      "authored_tags": [
+        "weary",
+        "observant"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Чэн просит спасения и рисует десятилетия эскалации, переходя к отчаянному выводу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        262,
+        266
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Чэн просит спасения и рисует десятилетия эскалации, переходя к отчаянному выводу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        262,
+        266
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Чэн просит спасения и рисует десятилетия эскалации, переходя к отчаянному выводу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        262,
+        266
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Чэн просит спасения и рисует десятилетия эскалации, переходя к отчаянному выводу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        262,
+        266
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Чэн просит спасения и рисует десятилетия эскалации, переходя к отчаянному выводу.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        262,
+        266
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Процент растёт вместе с жужжанием дверей; Чэн понимает, что копирование не завершить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        267,
+        271
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Процент растёт вместе с жужжанием дверей; Чэн понимает, что копирование не завершить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        267,
+        271
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Процент растёт вместе с жужжанием дверей; Чэн понимает, что копирование не завершить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        267,
+        271
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Процент растёт вместе с жужжанием дверей; Чэн понимает, что копирование не завершить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        267,
+        271
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "tense",
+        "urgent"
+      ],
+      "direction": "Процент растёт вместе с жужжанием дверей; Чэн понимает, что копирование не завершить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        267,
+        271
+      ],
+      "authored_tags": [
+        "tense",
+        "urgent"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "resolute",
+        "impatient"
+      ],
+      "direction": "Коротко переключается на импровизированный план Б.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        272,
+        272
+      ],
+      "authored_tags": [
+        "resolute",
+        "terse"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Голос охраны рявкает приказ поднять руки и отойти.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        273,
+        273
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально указывает на источник резкого приказа.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        274,
+        274
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "accusing",
+        "pleading"
+      ],
+      "direction": "Чэн отказывается выдавать Двенадцатого, затем почти умоляет Джейсона вмешаться.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        275,
+        277
+      ],
+      "authored_tags": [
+        "defiant",
+        "pleading"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "accusing",
+        "pleading"
+      ],
+      "direction": "Чэн отказывается выдавать Двенадцатого, затем почти умоляет Джейсона вмешаться.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        275,
+        277
+      ],
+      "authored_tags": [
+        "defiant",
+        "pleading"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "accusing",
+        "pleading"
+      ],
+      "direction": "Чэн отказывается выдавать Двенадцатого, затем почти умоляет Джейсона вмешаться.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        275,
+        277
+      ],
+      "authored_tags": [
+        "defiant",
+        "pleading"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Удар и появление Джейсона подать как громкий, стремительный спасительный вход.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        278,
+        280
+      ],
+      "authored_tags": [
+        "explosive",
+        "dramatic"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Удар и появление Джейсона подать как громкий, стремительный спасительный вход.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        278,
+        280
+      ],
+      "authored_tags": [
+        "explosive",
+        "dramatic"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Удар и появление Джейсона подать как громкий, стремительный спасительный вход.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        278,
+        280
+      ],
+      "authored_tags": [
+        "explosive",
+        "dramatic"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "commanding",
+        "uncertain"
+      ],
+      "direction": "Джейсон требует немедленно объяснить происходящее.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        281,
+        281
+      ],
+      "authored_tags": [
+        "commanding",
+        "confused"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Чэн быстро объясняет, что никто не должен был узнать правду.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        282,
+        282
+      ],
+      "authored_tags": [
+        "urgent",
+        "confidential"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает, что это говорит Чэн.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        283,
+        283
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Чэн зовёт и себя, и Джейсона, и Арику немедленно уходить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        284,
+        285
+      ],
+      "authored_tags": [
+        "urgent",
+        "confidential"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "urgent",
+        "hushed"
+      ],
+      "direction": "Чэн зовёт и себя, и Джейсона, и Арику немедленно уходить.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        284,
+        285
+      ],
+      "authored_tags": [
+        "urgent",
+        "confidential"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "warm",
+        "menacing"
+      ],
+      "direction": "Солдат формально предлагает пройти с ними; вежливость скрывает приказ.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        286,
+        286
+      ],
+      "authored_tags": [
+        "polite",
+        "threatening"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор указывает, кто обращается к троим.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        287,
+        287
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "accusing",
+        "urgent"
+      ],
+      "direction": "Чэн резко отказывается, обращаясь к своим спутникам и охране.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        288,
+        288
+      ],
+      "authored_tags": [
+        "defiant",
+        "urgent"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует возражение Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        289,
+        289
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "ironic",
+        "confident"
+      ],
+      "direction": "Самоуверенная шутка о богах и личной симпатии разряжает опасность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        290,
+        291
+      ],
+      "authored_tags": [
+        "ironic",
+        "confident"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "ironic",
+        "confident"
+      ],
+      "direction": "Самоуверенная шутка о богах и личной симпатии разряжает опасность.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        290,
+        291
+      ],
+      "authored_tags": [
+        "ironic",
+        "confident"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "resolute",
+        "precise"
+      ],
+      "direction": "Авторски подчеркнуть безжалостное, заранее подготовленное действие Чэна.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        292,
+        292
+      ],
+      "authored_tags": [
+        "decisive",
+        "technical"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Поднятый пистолет и второй удар мгновенно обезоруживают охранников.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        293,
+        295
+      ],
+      "authored_tags": [
+        "sudden",
+        "violent"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Поднятый пистолет и второй удар мгновенно обезоруживают охранников.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        293,
+        295
+      ],
+      "authored_tags": [
+        "sudden",
+        "violent"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Поднятый пистолет и второй удар мгновенно обезоруживают охранников.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        293,
+        295
+      ],
+      "authored_tags": [
+        "sudden",
+        "violent"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "resolute",
+        "relieved"
+      ],
+      "direction": "Чэн коротко выбирает Англию как направление отхода.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        296,
+        296
+      ],
+      "authored_tags": [
+        "decisive",
+        "relieved"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает, что Чэн обращается к Джейсону и что Арика присоединяется.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        297,
+        297
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Последний удар закрывает сцену резким звуковым переходом.",
+      "annotation_batch": 5,
+      "annotation_range": [
+        298,
+        298
+      ],
+      "authored_tags": [
+        "explosive",
+        "transitioning"
+      ]
+    }
+  ]
+}

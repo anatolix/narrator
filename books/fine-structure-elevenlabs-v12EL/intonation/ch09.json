@@ -1,0 +1,2397 @@
+{
+  "chapter": 9,
+  "source_sha256": "39571b45e4e04d1a0ec68703c2b3ab1fd7171f67134bdeb09e1479781141799c",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "ironic"
+      ],
+      "direction": "Объявить главу и название с лёгкой улыбкой над почти магическим событием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        99,
+        100
+      ],
+      "authored_tags": [
+        "formal",
+        "ironic"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "ironic"
+      ],
+      "direction": "Объявить главу и название с лёгкой улыбкой над почти магическим событием.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        99,
+        100
+      ],
+      "authored_tags": [
+        "formal",
+        "ironic"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Тихо и постепенно наращивать скрытное приближение Митча, пока его тревога выдаёт себя.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        101,
+        106
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Тихо и постепенно наращивать скрытное приближение Митча, пока его тревога выдаёт себя.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        101,
+        106
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Тихо и постепенно наращивать скрытное приближение Митча, пока его тревога выдаёт себя.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        101,
+        106
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Тихо и постепенно наращивать скрытное приближение Митча, пока его тревога выдаёт себя.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        101,
+        106
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Тихо и постепенно наращивать скрытное приближение Митча, пока его тревога выдаёт себя.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        101,
+        106
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "anticipatory",
+        "tense"
+      ],
+      "direction": "Тихо и постепенно наращивать скрытное приближение Митча, пока его тревога выдаёт себя.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        101,
+        106
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "tense"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Замедлить идеальный момент столкновения, удерживая неизбежность.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        107,
+        107
+      ],
+      "authored_tags": [
+        "tense",
+        "suspenseful"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "shocked",
+        "apologetic"
+      ],
+      "direction": "Митч резко, но вежливо вскрикивает при столкновении.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        108,
+        108
+      ],
+      "authored_tags": [
+        "startled",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Передать прохождение сквозь тело и болезненный ужас Зеф с физической остротой.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        109,
+        110
+      ],
+      "authored_tags": [
+        "shocked",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Передать прохождение сквозь тело и болезненный ужас Зеф с физической остротой.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        109,
+        110
+      ],
+      "authored_tags": [
+        "shocked",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "apologetic",
+        "hesitant"
+      ],
+      "direction": "Митч снова извиняется, пытаясь разрядить испуг.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        111,
+        111
+      ],
+      "authored_tags": [
+        "apologetic",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить его жест примирения.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        112,
+        112
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "conversational",
+        "excited"
+      ],
+      "direction": "Митч поспешно представляется и объясняет ранний приход, стараясь звучать безобидно.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "conversational",
+        "eager"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "conversational",
+        "excited"
+      ],
+      "direction": "Митч поспешно представляется и объясняет ранний приход, стараясь звучать безобидно.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "conversational",
+        "eager"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "conversational",
+        "excited"
+      ],
+      "direction": "Митч поспешно представляется и объясняет ранний приход, стараясь звучать безобидно.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "conversational",
+        "eager"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "conversational",
+        "excited"
+      ],
+      "direction": "Митч поспешно представляется и объясняет ранний приход, стараясь звучать безобидно.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        113,
+        116
+      ],
+      "authored_tags": [
+        "conversational",
+        "eager"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать наклон Митча и его внешность, без карикатурного нажима.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        117,
+        118
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать наклон Митча и его внешность, без карикатурного нажима.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        117,
+        118
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать его наклон и внешность, без карикатурного нажима.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        119,
+        120
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Ровно показать его наклон и внешность, без карикатурного нажима.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        119,
+        120
+      ],
+      "authored_tags": [
+        "descriptive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Митч вежливо проверяет личность Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        121,
+        121
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "explaining",
+        "restrained"
+      ],
+      "direction": "Зеф нервно, но точно уточняет свою специализацию.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        122,
+        122
+      ],
+      "authored_tags": [
+        "corrective",
+        "restrained"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Повествование показывает её сжатую сумку и попытку восстановить дыхание.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        123,
+        124
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Повествование показывает её сжатую сумку и попытку восстановить дыхание.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        123,
+        124
+      ],
+      "authored_tags": [
+        "tense",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Митч терпеливо переводит сцену к демонстрации, с лёгким самодовольством.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        125,
+        126
+      ],
+      "authored_tags": [
+        "light",
+        "confident"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Митч терпеливо переводит сцену к демонстрации, с лёгким самодовольством.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        125,
+        126
+      ],
+      "authored_tags": [
+        "light",
+        "confident"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "incredulous",
+        "accusing"
+      ],
+      "direction": "Зеф потрясённо формулирует очевидное нарушение физики.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        127,
+        127
+      ],
+      "authored_tags": [
+        "incredulous",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Митч спокойно подтверждает.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        128,
+        128
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить его согласие.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        129,
+        129
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Митч буднично называет обе способности, будто демонстрирует простой навык.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        130,
+        131
+      ],
+      "authored_tags": [
+        "demonstrative",
+        "casual"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Митч буднично называет обе способности, будто демонстрирует простой навык.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        130,
+        131
+      ],
+      "authored_tags": [
+        "demonstrative",
+        "casual"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "playful"
+      ],
+      "direction": "Описать зрительный трюк с руками с сухим оттенком удивления.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        132,
+        132
+      ],
+      "authored_tags": [
+        "playful",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "alarmed",
+        "pleading"
+      ],
+      "direction": "Зеф просит прекратить, сбиваясь от настоящей тревоги.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        133,
+        133
+      ],
+      "authored_tags": [
+        "alarmed",
+        "pleading"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно отметить её просьбу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        134,
+        134
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Зеф предупреждает о возможной опасности, уже серьёзнее.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        135,
+        135
+      ],
+      "authored_tags": [
+        "concerned",
+        "warning"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "curious",
+        "desperate"
+      ],
+      "direction": "Митч с опасным любопытством превращает риск в собственный эксперимент.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        136,
+        138
+      ],
+      "authored_tags": [
+        "curious",
+        "reckless"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "curious",
+        "desperate"
+      ],
+      "direction": "Митч с опасным любопытством превращает риск в собственный эксперимент.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        136,
+        138
+      ],
+      "authored_tags": [
+        "curious",
+        "reckless"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "curious",
+        "desperate"
+      ],
+      "direction": "Митч с опасным любопытством превращает риск в собственный эксперимент.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        136,
+        138
+      ],
+      "authored_tags": [
+        "curious",
+        "reckless"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "concerned",
+        "questioning"
+      ],
+      "direction": "Зеф практично спрашивает, обращался ли он к врачу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        139,
+        139
+      ],
+      "authored_tags": [
+        "concerned",
+        "questioning"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "dry",
+        "questioning"
+      ],
+      "direction": "Митч отвечает скептически, с самоиронией.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        140,
+        140
+      ],
+      "authored_tags": [
+        "dry",
+        "questioning"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "matter-of-fact",
+        "resigned"
+      ],
+      "direction": "Авторски отметить, что Зеф вынуждена согласиться.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        141,
+        141
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "resigned"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Спокойно обрисовать оживлённый научный кафетерий и их уединение среди коллег.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Спокойно обрисовать оживлённый научный кафетерий и их уединение среди коллег.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Спокойно обрисовать оживлённый научный кафетерий и их уединение среди коллег.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Спокойно обрисовать оживлённый научный кафетерий и их уединение среди коллег.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "conversational",
+        "observant"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "conversational",
+        "resolute"
+      ],
+      "direction": "Митч непринуждённо начинает демонстрацию.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        146,
+        146
+      ],
+      "authored_tags": [
+        "casual",
+        "decisive"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить, как он садится с подносом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        147,
+        147
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "playful",
+        "explaining"
+      ],
+      "direction": "Митч легко объявляет первый простой опыт со стаканами.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        148,
+        149
+      ],
+      "authored_tags": [
+        "playful",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "playful",
+        "explaining"
+      ],
+      "direction": "Митч легко объявляет первый простой опыт со стаканами.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        148,
+        149
+      ],
+      "authored_tags": [
+        "playful",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Медленно и точно провести необычный предмет через второй, удерживая взгляд Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        150,
+        153
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "precise"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Медленно и точно провести необычный предмет через второй, удерживая взгляд Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        150,
+        153
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "precise"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Медленно и точно провести необычный предмет через второй, удерживая взгляд Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        150,
+        153
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "precise"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Медленно и точно провести необычный предмет через второй, удерживая взгляд Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        150,
+        153
+      ],
+      "authored_tags": [
+        "suspenseful",
+        "precise"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Зеф осторожно проверяет, не был ли это фокус.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        154,
+        154
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "matter-of-fact",
+        "awed"
+      ],
+      "direction": "Митч повторяет невозможность с приборами буднично, а повествование подчёркивает целый стол.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        155,
+        161
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "astonishing"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Митч рассказывает о внезапном возвращении знаний и поиске учёного с неловкой откровенностью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        162,
+        165
+      ],
+      "authored_tags": [
+        "confessional",
+        "reflective"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Митч рассказывает о внезапном возвращении знаний и поиске учёного с неловкой откровенностью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        162,
+        165
+      ],
+      "authored_tags": [
+        "confessional",
+        "reflective"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Митч рассказывает о внезапном возвращении знаний и поиске учёного с неловкой откровенностью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        162,
+        165
+      ],
+      "authored_tags": [
+        "confessional",
+        "reflective"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Митч рассказывает о внезапном возвращении знаний и поиске учёного с неловкой откровенностью.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        162,
+        165
+      ],
+      "authored_tags": [
+        "confessional",
+        "reflective"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Зеф настороженно спрашивает, кому ещё он показывался.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        166,
+        166
+      ],
+      "authored_tags": [
+        "suspicious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Зеф настороженно спрашивает, кому ещё он показывался.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        167,
+        167
+      ],
+      "authored_tags": [
+        "suspicious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить ответ Митча.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        168,
+        168
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "restrained",
+        "ironic"
+      ],
+      "direction": "Митч защищает секрет сухой иронией, вспоминая чужую славу и собственное нежелание стать экспонатом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        169,
+        175
+      ],
+      "authored_tags": [
+        "guarded",
+        "ironic"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно показать бытовую паузу с едой, ошибкой Митча и молчаливыми заметками Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        176,
+        178
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно показать бытовую паузу с едой, ошибкой Митча и молчаливыми заметками Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        176,
+        178
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Спокойно показать бытовую паузу с едой, ошибкой Митча и молчаливыми заметками Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        176,
+        178
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Показать, как Зеф молча допивает чай и делает заметки.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        179,
+        179
+      ],
+      "authored_tags": [
+        "descriptive",
+        "reflective"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить, что Зеф наконец заговорила.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        180,
+        180
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "skeptical",
+        "conversational"
+      ],
+      "direction": "Зеф начинает осторожно признавать впечатляющий масштаб происходящего.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        181,
+        181
+      ],
+      "authored_tags": [
+        "skeptical",
+        "conversational"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "hesitant",
+        "questioning"
+      ],
+      "direction": "Зеф сбивчиво признаёт масштаб события и осторожно подводит к вопросу о краже.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        182,
+        184
+      ],
+      "authored_tags": [
+        "hesitant",
+        "questioning"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "hesitant",
+        "questioning"
+      ],
+      "direction": "Зеф сбивчиво признаёт масштаб события и осторожно подводит к вопросу о краже.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        182,
+        184
+      ],
+      "authored_tags": [
+        "hesitant",
+        "questioning"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "hesitant",
+        "questioning"
+      ],
+      "direction": "Зеф сбивчиво признаёт масштаб события и осторожно подводит к вопросу о краже.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        182,
+        184
+      ],
+      "authored_tags": [
+        "hesitant",
+        "questioning"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить пожатие плеч Митча.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        185,
+        185
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "restrained",
+        "confident"
+      ],
+      "direction": "Митч уверенно заявляет, что его никогда бы не поймали.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        186,
+        186
+      ],
+      "authored_tags": [
+        "guarded",
+        "confident"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "precise",
+        "questioning"
+      ],
+      "direction": "Зеф рассудительно перечисляет ограничения способности и проверяет её бытовые последствия.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        187,
+        189
+      ],
+      "authored_tags": [
+        "practical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "precise",
+        "questioning"
+      ],
+      "direction": "Зеф рассудительно перечисляет ограничения способности и проверяет её бытовые последствия.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        187,
+        189
+      ],
+      "authored_tags": [
+        "practical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "precise",
+        "questioning"
+      ],
+      "direction": "Зеф рассудительно перечисляет ограничения способности и проверяет её бытовые последствия.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        187,
+        189
+      ],
+      "authored_tags": [
+        "practical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Митч спокойно объясняет усилие и невозможность дышать в нематериальном состоянии.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        190,
+        191
+      ],
+      "authored_tags": [
+        "explaining",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Митч спокойно объясняет усилие и невозможность дышать в нематериальном состоянии.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        190,
+        191
+      ],
+      "authored_tags": [
+        "explaining",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "relieved",
+        "curious"
+      ],
+      "direction": "Зеф принимает ограничение, затем осторожно предлагает идеи, осознавая, что они забегают вперёд.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        192,
+        194
+      ],
+      "authored_tags": [
+        "relieved",
+        "curious"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "relieved",
+        "curious"
+      ],
+      "direction": "Зеф принимает ограничение, затем осторожно предлагает идеи, осознавая, что они забегают вперёд.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        192,
+        194
+      ],
+      "authored_tags": [
+        "relieved",
+        "curious"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "relieved",
+        "curious"
+      ],
+      "direction": "Зеф принимает ограничение, затем осторожно предлагает идеи, осознавая, что они забегают вперёд.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        192,
+        194
+      ],
+      "authored_tags": [
+        "relieved",
+        "curious"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "reflective",
+        "anticipatory"
+      ],
+      "direction": "Митч небрежно признаётся в ещё одной способности, готовя новый поворот.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        195,
+        195
+      ],
+      "authored_tags": [
+        "confessional",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "matter-of-fact",
+        "shocked"
+      ],
+      "direction": "Ровно отметить признание и то, как оно окончательно сбивает Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        196,
+        197
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "surprised"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "matter-of-fact",
+        "shocked"
+      ],
+      "direction": "Ровно отметить признание и то, как оно окончательно сбивает Зеф.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        196,
+        197
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "surprised"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Зеф коротко и резко переспрашивает.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        198,
+        198
+      ],
+      "authored_tags": [
+        "shocked",
+        "questioning"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Митч ясно объясняет цветное зрение и его пределы, без хвастовства.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "confident",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Митч ясно объясняет цветное зрение и его пределы, без хвастовства.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "confident",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Митч ясно объясняет цветное зрение и его пределы, без хвастовства.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "confident",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "confident",
+        "explaining"
+      ],
+      "direction": "Митч ясно объясняет цветное зрение и его пределы, без хвастовства.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        199,
+        202
+      ],
+      "authored_tags": [
+        "confident",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "incredulous",
+        "precise"
+      ],
+      "direction": "Зеф ускоряется от отрицания к лихорадочному физическому объяснению.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        203,
+        205
+      ],
+      "authored_tags": [
+        "incredulous",
+        "technical"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "incredulous",
+        "precise"
+      ],
+      "direction": "Зеф ускоряется от отрицания к лихорадочному физическому объяснению.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        203,
+        205
+      ],
+      "authored_tags": [
+        "incredulous",
+        "technical"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "incredulous",
+        "precise"
+      ],
+      "direction": "Зеф ускоряется от отрицания к лихорадочному физическому объяснению.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        203,
+        205
+      ],
+      "authored_tags": [
+        "incredulous",
+        "technical"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "defensive",
+        "matter-of-fact"
+      ],
+      "direction": "Митч уточняет простоту цветного восприятия и подчёркивает масштаб способности.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        206,
+        209
+      ],
+      "authored_tags": [
+        "defensive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "defensive",
+        "matter-of-fact"
+      ],
+      "direction": "Митч уточняет простоту цветного восприятия и подчёркивает масштаб способности.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        206,
+        209
+      ],
+      "authored_tags": [
+        "defensive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "defensive",
+        "matter-of-fact"
+      ],
+      "direction": "Митч уточняет простоту цветного восприятия и подчёркивает масштаб способности.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        206,
+        209
+      ],
+      "authored_tags": [
+        "defensive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "defensive",
+        "matter-of-fact"
+      ],
+      "direction": "Митч уточняет простоту цветного восприятия и подчёркивает масштаб способности.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        206,
+        209
+      ],
+      "authored_tags": [
+        "defensive",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "awed",
+        "questioning"
+      ],
+      "direction": "Зеф с нарастающим изумлением проверяет, действительно ли изображение выглядит нормальным.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        210,
+        213
+      ],
+      "authored_tags": [
+        "astonished",
+        "questioning"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "awed",
+        "questioning"
+      ],
+      "direction": "Зеф с нарастающим изумлением проверяет, действительно ли изображение выглядит нормальным.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        210,
+        213
+      ],
+      "authored_tags": [
+        "astonished",
+        "questioning"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "awed",
+        "questioning"
+      ],
+      "direction": "Зеф с нарастающим изумлением проверяет, действительно ли изображение выглядит нормальным.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        210,
+        213
+      ],
+      "authored_tags": [
+        "astonished",
+        "questioning"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "awed",
+        "questioning"
+      ],
+      "direction": "Зеф с нарастающим изумлением проверяет, действительно ли изображение выглядит нормальным.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        210,
+        213
+      ],
+      "authored_tags": [
+        "astonished",
+        "questioning"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "restrained",
+        "defensive"
+      ],
+      "direction": "Показать, как Зеф складывает руки, пытаясь вернуть контроль.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        214,
+        214
+      ],
+      "authored_tags": [
+        "restrained",
+        "defensive"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "serious",
+        "anxious"
+      ],
+      "direction": "Митч защищает этические границы способности, но честно признаёт отталкивающий и пугающий вид людей изнутри.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        215,
+        223
+      ],
+      "authored_tags": [
+        "earnest",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "precise",
+        "accusing"
+      ],
+      "direction": "Зеф дотошно переформулирует невозможный механизм, проверяя Митча на противоречии.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "technical",
+        "challenging"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "precise",
+        "accusing"
+      ],
+      "direction": "Зеф дотошно переформулирует невозможный механизм, проверяя Митча на противоречии.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "technical",
+        "challenging"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "precise",
+        "accusing"
+      ],
+      "direction": "Зеф дотошно переформулирует невозможный механизм, проверяя Митча на противоречии.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        224,
+        226
+      ],
+      "authored_tags": [
+        "technical",
+        "challenging"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "shocked",
+        "reflective"
+      ],
+      "direction": "Митч признаёт, что никогда не рассматривал способность в таком ключе.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        227,
+        227
+      ],
+      "authored_tags": [
+        "surprised",
+        "reflective"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "reflective",
+        "measured"
+      ],
+      "direction": "Нейтрально описать, как она откидывается и смотрит в потолок.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        228,
+        228
+      ],
+      "authored_tags": [
+        "reflective",
+        "measured"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Зеф осознаёт огромную важность открытия, переходя от вопроса к потрясённому выводу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        229,
+        231
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Зеф осознаёт огромную важность открытия, переходя от вопроса к потрясённому выводу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        229,
+        231
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "awed",
+        "precise"
+      ],
+      "direction": "Зеф осознаёт огромную важность открытия, переходя от вопроса к потрясённому выводу.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        229,
+        231
+      ],
+      "authored_tags": [
+        "awed",
+        "analytical"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Повествование замедляется: Зеф думает, Митч заканчивает еду, а её мысли уходят к работе.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        232,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "quiet"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Повествование замедляется: Зеф думает, Митч заканчивает еду, а её мысли уходят к работе.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        232,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "quiet"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Повествование замедляется: Зеф думает, Митч заканчивает еду, а её мысли уходят к работе.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        232,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "quiet"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Повествование замедляется: Зеф думает, Митч заканчивает еду, а её мысли уходят к работе.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        232,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "quiet"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Повествование замедляется: Зеф думает, Митч заканчивает еду, а её мысли уходят к работе.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        232,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "quiet"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "hesitant",
+        "questioning"
+      ],
+      "direction": "Зеф возвращается к разговору с осторожным вводным оборотом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        237,
+        237
+      ],
+      "authored_tags": [
+        "hesitant",
+        "questioning"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно отметить её паузу перед вопросом.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        238,
+        238
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "curious",
+        "clinical"
+      ],
+      "direction": "Зеф прямо проверяет, обычен ли Митч физиологически.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        239,
+        239
+      ],
+      "authored_tags": [
+        "curious",
+        "clinical"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Митч отвечает с оговоркой, не обещая абсолютной уверенности.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        240,
+        240
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "guarded"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "resolute",
+        "curious"
+      ],
+      "direction": "Зеф деловито объявляет необходимость экспериментов.",
+      "annotation_batch": 4,
+      "annotation_range": [
+        241,
+        241
+      ],
+      "authored_tags": [
+        "decisive",
+        "curious"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "delivery_approved": true,
+  "full_human_listening": false,
+  "method": "Full final MP3 decoded and transcribed with scribe_v2; manual interpretation of every transcript difference",
+  "transcript_word_ratio": 0.9936708860759493,
+  "missing_or_repeated_phrases_detected": false,
+  "interpretation": [
+    "1/первая: spoken numeral",
+    "Доплера/Допплера: orthography",
+    "Икс-Джи/XG: transliteration",
+    "ровняя/равняя: unstressed spelling ambiguity",
+    "субквантовые/суб квантовые: ASR tokenization",
+    "подтверждения/подтверждение at318.92s: possible unstressed-ending ambiguity; not a confirmed synthesis error; no text change or resynthesis made"
+  ],
+  "limitations": "ASR is not proof of correct stress or expressive performance; complete human listening not performed."
+}
