@@ -1,0 +1,16 @@
+{
+  "chapter": 5,
+  "chunk": 96,
+  "source_chunk_sha256": "248af2d187e7c5925a82275af1b8b66161b9a79780e93cff4759d588f27010c1",
+  "source_master_sha256": "4b96b2a80d9ed31bd01b7c4a043f1147b1abb8678691c3fb11a105e2d3309111",
+  "prefix_text": "восклица́ет Но́та.",
+  "method": "Synthesize only missing attribution without emotion tags; independently verify two words, prepend with 0.10s silence to retained clip whose opening omission is confirmed by Scribe and Yandex. All107 other clips byte-identical.",
+  "new_tts_requests": 1,
+  "same_voice_and_model": true,
+  "omit_prefix_tags_only": [
+    "measured",
+    "awed"
+  ],
+  "full_asr_required": true,
+  "auto_approve": false
+}
