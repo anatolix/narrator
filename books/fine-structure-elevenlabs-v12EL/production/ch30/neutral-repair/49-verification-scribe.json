@@ -1,0 +1,30 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Не сработало",
+  "words": [
+    {
+      "text": "Не",
+      "start": 0.16,
+      "end": 0.3,
+      "type": "word",
+      "logprob": -0.6328181028366089
+    },
+    {
+      "text": " ",
+      "start": 0.3,
+      "end": 0.38,
+      "type": "spacing",
+      "logprob": -6.6756979322235566e-06
+    },
+    {
+      "text": "сработало",
+      "start": 0.4,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -0.003973062642065391
+    }
+  ],
+  "transcription_id": "ShGByprwkukGQfpwb8x0",
+  "audio_duration_secs": 1.44
+}

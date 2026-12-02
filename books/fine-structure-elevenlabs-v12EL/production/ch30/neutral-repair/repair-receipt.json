@@ -1,0 +1,12 @@
+{
+  "chapter": 30,
+  "neutral_chunks": [
+    39
+  ],
+  "unchanged_from_intermediate": 59,
+  "source_master_sha256": "5348d4785db9c605d9986fb52f40ac4880a2d247e8215f4c212f3f020e4480a3",
+  "new_master_sha256": "c8bae4a63d4ea83e73f3e5312aef54e8b32b2fee211e80f54d21121ffd92171c",
+  "commit": "def10640cf37a74e43d7cbc477f4cd61ae78aea6",
+  "review": "REQUIRED",
+  "full_human_listening": false
+}

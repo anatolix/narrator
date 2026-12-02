@@ -1,0 +1,18 @@
+{
+  "sha256": "12777675f173bef35c9ac64362b9721eae5c31c2ae4ae0a9ef2ebd1188af2061",
+  "bytes": 24284,
+  "payload": {
+    "text": "Не́ срабо́тала,",
+    "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "O3q9vbDADPhXsTsaP3vh",
+  "character_cost": "6",
+  "commit": "f498214b68e68b178a346e00c28835be27446045"
+}

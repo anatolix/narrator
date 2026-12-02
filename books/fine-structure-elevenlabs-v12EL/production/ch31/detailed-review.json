@@ -1,0 +1,123 @@
+{
+  "chapter": 31,
+  "audio_sha256": "bffb8b3bd6c70bc3f548e18cceed071584c73ca597aad015c1d309bd82ff8162",
+  "transcript_sha256": "5efbe8e715f4c91aee0b996f1bd61ae52fd60ab7f14e16a6927176e3697d3de7",
+  "quality_status": "accepted_with_explicit_pronunciation_warnings",
+  "diffs": [
+    {
+      "op": "replace",
+      "expected": "31",
+      "heard": "тридцать первая",
+      "before": "глава",
+      "after": "ради этого и жизни не жалко",
+      "expected_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "review": "Номер31 прочитан порядковым числительным тридцать первая."
+    },
+    {
+      "op": "replace",
+      "expected": "1 зеф берд",
+      "heard": "первая zeph bird",
+      "before": "этого и жизни не жалко часть",
+      "after": "блондинка голубые глаза волосы до талии",
+      "expected_range": [
+        9,
+        12
+      ],
+      "heard_range": [
+        10,
+        13
+      ],
+      "review": "Номер части1 прочитан первая; Зеф Бёрд записано латиницей Zeph Bird, не пропуск имени."
+    },
+    {
+      "op": "replace",
+      "expected": "сноу патрол",
+      "heard": "snow patrol",
+      "before": "вдвое большего веса она любила баха",
+      "after": "и отвратные гимны в антураже неоновых",
+      "expected_range": [
+        36,
+        38
+      ],
+      "heard_range": [
+        37,
+        39
+      ],
+      "review": "Сноу Патрол/Snow Patrol — латинская запись названия группы."
+    },
+    {
+      "op": "replace",
+      "expected": "клэнгерсов",
+      "heard": "klangers",
+      "before": "антураже неоновых танцев омаров лимонные меренги",
+      "after": "и супер марио по выходным она",
+      "expected_range": [
+        48,
+        49
+      ],
+      "heard_range": [
+        49,
+        50
+      ],
+      "review": "Клэнгерсов/Klangers — англоязычная запись названия; русское окончание ASR не сохраняет, точность окончания на слух не утверждается."
+    },
+    {
+      "op": "replace",
+      "expected": "супер марио",
+      "heard": "super mario",
+      "before": "танцев омаров лимонные меренги клэнгерсов и",
+      "after": "по выходным она ходила на рыбалку",
+      "expected_range": [
+        50,
+        52
+      ],
+      "heard_range": [
+        51,
+        53
+      ],
+      "review": "Супер Марио/Super Mario — латинская запись имени."
+    },
+    {
+      "op": "replace",
+      "expected": "берд",
+      "heard": "бэрд",
+      "before": "все что когда то было жозефиной",
+      "after": "уничтожено но похороны состоятся лишь через",
+      "expected_range": [
+        262,
+        263
+      ],
+      "heard_range": [
+        263,
+        264
+      ],
+      "review": "Берд/Бэрд — орфографическая передача гласной имени."
+    },
+    {
+      "op": "replace",
+      "expected": "чэн",
+      "heard": "чен",
+      "before": "оставаться ты обязан вернуть меня домой",
+      "after": "никогда еще я не испытывал к",
+      "expected_range": [
+        294,
+        295
+      ],
+      "heard_range": [
+        295,
+        296
+      ],
+      "review": "Чэн/Чен — орфографическая передача имени через э/е."
+    }
+  ],
+  "full_human_listening": false,
+  "confirmed_lexical_omissions_or_repetitions": false,
+  "resynthesis": false
+}

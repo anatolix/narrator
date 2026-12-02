@@ -1,0 +1,3 @@
+{
+  "49": "All repeated recognizers still normalize unstressed ending а/о. Recognition cannot settle phonetic difference; no more TTS. Retain exact-payload repair49 and disclose uncertainty; neutral49 candidate not applied."
+}

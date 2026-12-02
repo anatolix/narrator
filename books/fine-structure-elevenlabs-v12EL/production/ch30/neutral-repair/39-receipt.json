@@ -1,0 +1,18 @@
+{
+  "sha256": "1d1eee84ce0a58cd3189ebb46de3b60520f4818eafb9c215faedf2c232bcbe21",
+  "bytes": 31807,
+  "payload": {
+    "text": "Увы́, но не́т.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "zS4LoHEHcZH57uVobbm3",
+  "character_cost": "6",
+  "commit": "f498214b68e68b178a346e00c28835be27446045"
+}

@@ -1,0 +1,15 @@
+{
+  "chapter": 30,
+  "commit": "6e136a550748d213cfea243853be8616dada98ce",
+  "resynthesized_chunks": [
+    39,
+    49,
+    57
+  ],
+  "trimmed_chunks": [],
+  "other_chunks_unchanged": 57,
+  "original_audio_sha256": "57015db946f4f715d3c2f43b0ff1621044686a431885c90602e9beb16321e256",
+  "repaired_audio_sha256": "5348d4785db9c605d9986fb52f40ac4880a2d247e8215f4c212f3f020e4480a3",
+  "review": "REQUIRED",
+  "full_human_listening": false
+}
