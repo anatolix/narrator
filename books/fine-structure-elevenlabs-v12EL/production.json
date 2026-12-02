@@ -77,8 +77,18 @@
     "no_automatic_paid_post_retry": true
   },
   "chapter_02": {
-    "status": "PREPARED_FOR_SEQUENTIAL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch02/plan.json",
-    "human_md": "chapters/ch02/human.md"
+    "human_md": "chapters/ch02/human.md",
+    "pre_synthesis_commit": "6fb6428610d8910dabdcea5cb7c3bb1ed34568fd",
+    "delivery": {
+      "chapter": 2,
+      "path": "/Juno/fine structure A12EL/02 - О цифровых крайностях.mp3",
+      "size": 47755370,
+      "sha256": "45c0f2ffa82f8f810105cdda0f9eabb70d6884a93bbdbea4cc646940caee39fe",
+      "duration": 1989.773061,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }

@@ -1,0 +1,21 @@
+{
+  "chapter": 2,
+  "commit": "e878b92640f877cae1cd55a47b3b912386a1870a",
+  "remote_verified": true,
+  "plan_sha256": "1f6f9518c890a6fb28ce0c631a3ed9810c5a679131072dc7bbd79c5ed49fa147",
+  "runner_sha256": "579c70265d95be11478e9d5d28e8a8329a0cb883dee1c74e959a5707b6f80f21",
+  "files": {
+    "books/fine-structure-elevenlabs-v12EL/chapters/script-ch02.json": "7056bfda62f105f20b6f6e8e35f3b46dad0e77d1c3905177bc25bc404c7023cc",
+    "books/fine-structure-elevenlabs-v12EL/chapters/ch02/human.md": "d6b928926e714395d1ca7f509de087b79a05d4f3ec5f702d42fa906efd8cc0dd",
+    "books/fine-structure-elevenlabs-v12EL/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+    "src/elevenlabs_chapter_audio.py": "579c70265d95be11478e9d5d28e8a8329a0cb883dee1c74e959a5707b6f80f21",
+    "src/elevenlabs_sequential.py": "1ed0a632f234fe21156303e0a07f3a74529ea8ca88ea57d28c8549fa135dbd34",
+    "books/fine-structure-elevenlabs-v12EL/production/ch02/plan.json": "1f6f9518c890a6fb28ce0c631a3ed9810c5a679131072dc7bbd79c5ed49fa147",
+    "books/fine-structure-elevenlabs-v12EL/production/ch02/source-script.json": "7056bfda62f105f20b6f6e8e35f3b46dad0e77d1c3905177bc25bc404c7023cc",
+    "books/fine-structure-elevenlabs-v12EL/production/ch02/human.md": "d6b928926e714395d1ca7f509de087b79a05d4f3ec5f702d42fa906efd8cc0dd",
+    "books/fine-structure-elevenlabs-v12EL/production/ch02/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4"
+  },
+  "verified_at": 1796205766.2942164,
+  "repair_plan_sha256": "57510883de2db69d05f4cb8291729bf58fcfe5ad13523795f9da35359b2fdc9d",
+  "repair_script_sha256": "6623fa42b84adde00cd82b36ed7c18288d9c0e33fc3b0184f3dc47bde5731e71"
+}

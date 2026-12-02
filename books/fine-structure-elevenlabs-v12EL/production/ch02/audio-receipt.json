@@ -1,0 +1,17 @@
+{
+  "chapter": 2,
+  "status": "technical_qc_pass",
+  "file": "02 - О цифровых крайностях.mp3",
+  "sha256": "45c0f2ffa82f8f810105cdda0f9eabb70d6884a93bbdbea4cc646940caee39fe",
+  "bytes": 47755370,
+  "duration": 1989.773061,
+  "pcm_duration": 1989.74,
+  "chunks": 178,
+  "phrases": 410,
+  "source_script_sha256": "7056bfda62f105f20b6f6e8e35f3b46dad0e77d1c3905177bc25bc404c7023cc",
+  "source_stress_count": 2987,
+  "decode": "PASS",
+  "coverage": "All source phrase IDs represented in order; repaired ASR contains no repeated or missing lexical phrases; residual word/pronunciation findings are documented in detailed-review.json.",
+  "speech_content_qc": "reviewed_with_explicit_pronunciation_warnings",
+  "full_human_listening": false
+}
