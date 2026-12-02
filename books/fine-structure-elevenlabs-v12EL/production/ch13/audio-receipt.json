@@ -1,0 +1,17 @@
+{
+  "chapter": 13,
+  "status": "technical_qc_pass",
+  "file": "13 - Двое погибших в «инциденте с телепортом».mp3",
+  "sha256": "f1b8f59d8b5ecd9e60a4b8ef01da4753a0b09de048a625b585a46ca880551a14",
+  "bytes": 18073616,
+  "duration": 753.031837,
+  "pcm_duration": 753.0,
+  "chunks": 62,
+  "phrases": 164,
+  "source_script_sha256": "321289ba472935f874af7d3102d7424c1d233ef684c8b638d7d0402181be8c6d",
+  "source_stress_count": 1167,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

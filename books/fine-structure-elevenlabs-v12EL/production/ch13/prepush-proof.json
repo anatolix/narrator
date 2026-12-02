@@ -1,0 +1,30 @@
+{
+  "chapter": 13,
+  "commit": "1386d72fd10315d0df12fac25c1474191085c27b",
+  "remote_verified": true,
+  "plan_sha256": "c4fad88a17ee6ccbb6800fa255c10b0404c05d3cd1ed65124446c353b921e355",
+  "runner_sha256": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+  "files": {
+    "src/elevenlabs_chapter_audio.py": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+    "src/elevenlabs_sequential.py": "b3c6be2349c88b8d234cbf30e938a163b6d852d7a43a3f21f565445b2cede2d9",
+    "src/elevenlabs_parallel.py": "2633a0b00b4b8c5ef3fd4c64873a4c3b016b47c36c28a22fbb37a3c50c97f40c",
+    "src/tests/test_elevenlabs_parallel.py": "b3beb19e3ea3706a93e5a270f4d70fa32d65c3414c5316eb232aabb4fc112506",
+    "src/tests/test_elevenlabs_silent_separator.py": "c7caf4d19a40026759e34d20742f9902d96579c6004f7f00b92ea67bd4050c2d",
+    "books/fine-structure-elevenlabs-v12EL/PARALLEL.md": "aed7097cd81883dfd4ece16a9427cd6e4002ff185d313ee6aadb2fbd34c89b4b",
+    "books/fine-structure-elevenlabs-v12EL/video-rebuild-plan.json": "aaaadbcc2b74346a4a6be4afd5e43fc84b4401f03d3036fd2a5b8e3c2b1f687a",
+    "books/fine-structure-elevenlabs-v12EL/production/recovery-12-13/recovery-plan.json": "456242ad466e44c08a0e3c4b0ab0b8bee98294d898018ddaa7cd4fc1666d5808",
+    "books/fine-structure-elevenlabs-v12EL/production/recovery-12-13/resume.py": "8a6937ee9ae426ae90945172993f0dcae9bc455ab351743e0c2b688cd9e401a9",
+    "books/fine-structure-elevenlabs-v12EL/production/recovery-12-13/provider-audit.json": "bcbff6a1aec4fff1b73afce07b169132e13a76858119b57697074dc7c750cc0e",
+    "books/fine-structure-elevenlabs-v12EL/production/ch12/plan.json": "cc57d172fad00db3df9ab494b591ada0efecb74d49fc6e7436560a382f03af05",
+    "books/fine-structure-elevenlabs-v12EL/production/ch12/source-script.json": "6ab8e4f15a096b08ee34064930a70fd0cc8d73e033497a777edbf8fb2ff50ea6",
+    "books/fine-structure-elevenlabs-v12EL/production/ch12/human.md": "26360d222d3a23ebbf60df4b6892b6be85d2b4c55852753029af1439c7587881",
+    "books/fine-structure-elevenlabs-v12EL/production/ch12/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+    "books/fine-structure-elevenlabs-v12EL/production/ch13/plan.json": "c4fad88a17ee6ccbb6800fa255c10b0404c05d3cd1ed65124446c353b921e355",
+    "books/fine-structure-elevenlabs-v12EL/production/ch13/source-script.json": "321289ba472935f874af7d3102d7424c1d233ef684c8b638d7d0402181be8c6d",
+    "books/fine-structure-elevenlabs-v12EL/production/ch13/human.md": "112434f7f3518c8bde5ad8286dc8231a0acdf91df6013269b56e440f1103f0c9",
+    "books/fine-structure-elevenlabs-v12EL/production/ch13/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4"
+  },
+  "verified_at": 1796214256.4109504,
+  "recovery_commit": "1386d72fd10315d0df12fac25c1474191085c27b",
+  "original_proof": "/home/vellum/.local/share/vellum/assistants/juno/.vellum/workspace/art/fine-structure-elevenlabs/v12EL/recovery-12-13/ch13/prepush-proof.json"
+}
