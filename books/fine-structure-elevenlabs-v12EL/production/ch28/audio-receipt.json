@@ -1,0 +1,17 @@
+{
+  "chapter": 28,
+  "status": "technical_qc_pass",
+  "file": "28 - Младшие разряды.mp3",
+  "sha256": "00a53178fa319f4749d6add5842da0bcf5176fd735926a38e5dcab21fb0e8df9",
+  "bytes": 28208035,
+  "duration": 1175.301224,
+  "pcm_duration": 1175.26,
+  "chunks": 103,
+  "phrases": 288,
+  "source_script_sha256": "f8a01ce551556c1061a7e8b099fb00b65501b2fd241c5ea50542c1fbe4b25b06",
+  "source_stress_count": 1813,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
