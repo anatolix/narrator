@@ -1,0 +1,17 @@
+{
+  "chapter": 25,
+  "status": "technical_qc_pass",
+  "file": "25 - Череп и кости.mp3",
+  "sha256": "3fd06f777a2ba159198205ffe3d5e74bd41fe39d052ca12b8c821db232744b78",
+  "bytes": 31312004,
+  "duration": 1304.633469,
+  "pcm_duration": 1304.6,
+  "chunks": 109,
+  "phrases": 317,
+  "source_script_sha256": "be415f7680a94ee2af76d7204df320d1b1a22f6ffc9a9bb799f289ffcb17d305",
+  "source_stress_count": 1977,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

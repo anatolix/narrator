@@ -464,8 +464,18 @@
     "human_md": "chapters/ch24/human.md"
   },
   "chapter_25": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch25/plan.json",
-    "human_md": "chapters/ch25/human.md"
+    "human_md": "chapters/ch25/human.md",
+    "pre_synthesis_commit": "382cf80f935f55d905e505dd312378c517ff1c31",
+    "delivery": {
+      "chapter": 25,
+      "path": "/Juno/fine structure A12EL/25 - Череп и кости.mp3",
+      "size": 31312004,
+      "sha256": "3fd06f777a2ba159198205ffe3d5e74bd41fe39d052ca12b8c821db232744b78",
+      "duration": 1304.633469,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }
