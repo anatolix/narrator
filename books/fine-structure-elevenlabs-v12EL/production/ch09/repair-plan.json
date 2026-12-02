@@ -1,0 +1,12 @@
+{
+  "chapter": 9,
+  "reason": "Whole-chapter and isolated Scribe confirm Да Да in17 and Что Что in53. Cut within intervening silence, retain second utterance.",
+  "resynthesize_chunks": [],
+  "trim_start_seconds": {
+    "17": 0.8,
+    "53": 1.1
+  },
+  "new_tts_calls": 0,
+  "review_required": true,
+  "full_human_listening": false
+}
