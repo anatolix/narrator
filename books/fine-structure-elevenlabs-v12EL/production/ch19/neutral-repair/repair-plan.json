@@ -1,0 +1,8 @@
+{
+  "chapter": 19,
+  "chunk": 112,
+  "replacement_text": "Хе́. Непло́хо.",
+  "source_chunk_sha256": "f1692c3392d222d7b4c87d08071c744d22d3211c3daed1e59c9b5fa229dbb349",
+  "source_master_sha256": "74bbe5177901d0225890f9584c85f9b1927b8427b890d7facc8f38f884bb6517",
+  "reason": "Both recognizers omit Хе after exact-tag resynthesis; replace with exact spoken text without dry/amused tags and independently verify, no claim of human listening."
+}
