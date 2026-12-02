@@ -1,0 +1,11 @@
+{
+  "chapter": 16,
+  "resynthesize_chunks": [],
+  "trim_start_seconds": {
+    "77": 0.96
+  },
+  "reason": "Raw-clip Scribe confirms duplicated Нет (0.20-.48s,1.16-1.46s)",
+  "preserve_original_text_tags_voice_stress": true,
+  "review_required": true,
+  "blind_retry": false
+}

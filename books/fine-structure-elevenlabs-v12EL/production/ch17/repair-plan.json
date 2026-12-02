@@ -1,0 +1,11 @@
+{
+  "chapter": 17,
+  "resynthesize_chunks": [
+    8
+  ],
+  "trim_start_seconds": {},
+  "reason": "Both isolated Scribe and Yandex confirm gibberish instead of whole attribution: кричит разъярённый комендант, обращаясь к находящимся у него в подчинении учёным.",
+  "preserve_original_text_tags_voice_stress": true,
+  "review_required": true,
+  "blind_retry": false
+}
