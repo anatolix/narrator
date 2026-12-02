@@ -1,0 +1,10 @@
+{
+  "chapter": 10,
+  "chunk": 28,
+  "prefix_text": "кричи́т Эшмо́р.",
+  "source_chunk_sha256": "475a77062dca94b7d135823a2dfeb21c2cebfd90b64fbfe0eacbf4c5b0f93c7a",
+  "source_master_sha256": "195a54213698abd54751045531a52bd1fc6905608e4566a30f58f70bc2d16462",
+  "reason": "Whole master and isolated Scribe plus independent Yandex confirm missing opening attribution. Synthesize only missing words without emotion tags; independently verify before composition.",
+  "new_tts_requests": 1,
+  "full_human_listening": false
+}
