@@ -1,0 +1,11 @@
+{
+  "chapter": 21,
+  "reason": "Missing а before работники бара in clip48 confirmed by whole Scribe, independent Yandex and isolated Scribe.",
+  "resynthesize_chunks": [
+    48
+  ],
+  "trim_start_seconds": {},
+  "preserve_text_stress_tags_voices": true,
+  "review_required_before_delivery": true,
+  "full_human_listening": false
+}
