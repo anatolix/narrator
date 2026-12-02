@@ -1,0 +1,28 @@
+{
+  "chapter": 9,
+  "commit": "d5c02451c3b1ac0dff883374da84fcdca7aa9d99",
+  "resynthesized_chunks": [],
+  "trimmed_chunks": [
+    {
+      "chunk": 17,
+      "method": "trim_duplicate_word",
+      "trim_start_seconds": 0.8,
+      "original_sha256": "45232d47d982111e2ffb7ed88c2ad8e143286f5b63acf3e43c1805c045958be0",
+      "new_tts_calls": 0,
+      "sha256": "79f9566338744fd3951aa04bc7b52ff8807b767be2c1dc94eb267a5013157ff0"
+    },
+    {
+      "chunk": 53,
+      "method": "trim_duplicate_word",
+      "trim_start_seconds": 1.1,
+      "original_sha256": "e3a33a871d4c5cce2f5a2ce6328f193e4c8ff072815bf84c3d27cf2d46d331be",
+      "new_tts_calls": 0,
+      "sha256": "47b5ae0e8739a36896becb886b42eb4b51f97cd1c196f7c8e991dc69be557843"
+    }
+  ],
+  "other_chunks_unchanged": 69,
+  "original_audio_sha256": "9f00a84314aa57b76b23b013a06ce6821f15dc5e7d7abea54914a96d26adff5e",
+  "repaired_audio_sha256": "dfbdff71a3f9be9164d357c780ca7894fe2fdc5b09bcb5d595667e493db400bb",
+  "review": "REQUIRED",
+  "full_human_listening": false
+}
