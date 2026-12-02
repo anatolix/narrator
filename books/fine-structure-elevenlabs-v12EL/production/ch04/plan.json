@@ -1,0 +1,331 @@
+{
+  "version": "v12EL",
+  "chapter": 4,
+  "authorized_chapters": [
+    4
+  ],
+  "authorization": "2026-12-02: continue chapters sequentially; commit/push human.md and synthesis scripts before ElevenLabs; monitor credits",
+  "title": "04 — Объездчик каналов",
+  "output_name": "04 - Объездчик каналов.mp3",
+  "source_script_sha256": "2b0f7537029d112e7f7034a4c127ab95aa6f92ee49d9f1e9ae10c19eb55a9127",
+  "human_sha256": "199a34c7fc5f8eb964bf9a7d8f36b89976fd0f05af5d966e0814d17510bb505e",
+  "cast_sha256": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+  "model_id": "eleven_v4",
+  "language_code": "ru",
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128",
+  "chunks": [
+    {
+      "id": 1,
+      "source_block": 1,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        1,
+        2
+      ],
+      "text": "[formal] [anticipatory] Глава́ 4. [formal] [anticipatory] Объе́здчик кана́лов.",
+      "spoken_text": "Глава́ 4. Объе́здчик кана́лов.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 2,
+      "source_block": 2,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        3
+      ],
+      "text": "[ominous] [hushed] Го́д шестна́дцатый:",
+      "spoken_text": "Го́д шестна́дцатый:",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 3,
+      "source_block": 3,
+      "role": "ДЖЕЙСОН",
+      "segment_ids": [
+        4
+      ],
+      "text": "[alarmed] [hushed] Э́то вы́.",
+      "spoken_text": "Э́то вы́.",
+      "gap_after": 0.5,
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "voice_name": "Eric"
+    },
+    {
+      "id": 4,
+      "source_block": 4,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "text": "[tense] Я безуспе́шно пыта́юсь освободи́ться, но мне́ удаё́тся лишь ме́льком заме́тить тё́мные, остри́женные на арме́йский мане́р, во́лосы и уже́ ста́вший ку́льтовым боево́й костю́м. [tense] Бе́лый с тё́мно-си́ним. [ominous] [hushed] «Э́то произойдё́т зде́сь. [ominous] [hushed] И сейча́с».",
+      "spoken_text": "Я безуспе́шно пыта́юсь освободи́ться, но мне́ удаё́тся лишь ме́льком заме́тить тё́мные, остри́женные на арме́йский мане́р, во́лосы и уже́ ста́вший ку́льтовым боево́й костю́м. Бе́лый с тё́мно-си́ним. «Э́то произойдё́т зде́сь. И сейча́с».",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 5,
+      "source_block": 5,
+      "role": "РАССКАЗЧИК",
+      "segment_ids": [
+        9,
+        10
+      ],
+      "text": "[alarmed] [questioning] Я? [alarmed] [questioning] Почему́ я?",
+      "spoken_text": "Я? Почему́ я?",
+      "gap_after": 0.5,
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "voice_name": "River"
+    },
+    {
+      "id": 6,
+      "source_block": 6,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        11
+      ],
+      "text": "[matter-of-fact] [restrained] Раздраже́ние.",
+      "spoken_text": "Раздраже́ние.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 7,
+      "source_block": 7,
+      "role": "ДЖЕЙСОН",
+      "segment_ids": [
+        12
+      ],
+      "text": "[matter-of-fact] [reassuring] Мы́ не зна́ем.",
+      "spoken_text": "Мы́ не зна́ем.",
+      "gap_after": 0.5,
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "voice_name": "Eric"
+    },
+    {
+      "id": 8,
+      "source_block": 8,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        13
+      ],
+      "text": "[sorrowful] [tense] Я чу́вствую, как игла́ вхо́дит в мою́ ру́ку пря́мо че́рез руба́шку.",
+      "spoken_text": "Я чу́вствую, как игла́ вхо́дит в мою́ ру́ку пря́мо че́рез руба́шку.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 9,
+      "source_block": 9,
+      "role": "ДЖЕЙСОН",
+      "segment_ids": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "text": "[matter-of-fact] [reassuring] Э́то нарко́з. [explaining] [reassuring] Мы́ собира́емся ввести́ вас в са́мую глубо́кую ко́му, от кото́рой мо́жно очну́ться биологи́ческим путё́м. [explaining] [reassuring] Фу́нкции ва́шего мо́зга бу́дут си́льно заме́длены, и ни́же ше́и вы бу́дете бо́лее или ме́нее парализо́ваны. [explaining] [reassuring] Мину́т че́рез пятна́дцать э́то пройдё́т.",
+      "spoken_text": "Э́то нарко́з. Мы́ собира́емся ввести́ вас в са́мую глубо́кую ко́му, от кото́рой мо́жно очну́ться биологи́ческим путё́м. Фу́нкции ва́шего мо́зга бу́дут си́льно заме́длены, и ни́же ше́и вы бу́дете бо́лее или ме́нее парализо́ваны. Мину́т че́рез пятна́дцать э́то пройдё́т.",
+      "gap_after": 0.5,
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "voice_name": "Eric"
+    },
+    {
+      "id": 10,
+      "source_block": 10,
+      "role": "РАССКАЗЧИК",
+      "segment_ids": [
+        18
+      ],
+      "text": "[alarmed] [uncertain] Зде́сь в ра́диусе двух ми́ль не́т ничего́, кро́ме песка́, како́й вре́д мо́жет…",
+      "spoken_text": "Зде́сь в ра́диусе двух ми́ль не́т ничего́, кро́ме песка́, како́й вре́д мо́жет…",
+      "gap_after": 0.5,
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "voice_name": "River"
+    },
+    {
+      "id": 11,
+      "source_block": 11,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        19
+      ],
+      "text": "[sorrowful] [hushed] Пото́м мне́ начина́ет каза́ться, что все́ мои чу́вства оку́тывают не́сколькими слоя́ми изоляцио́нного пенопла́ста.",
+      "spoken_text": "Пото́м мне́ начина́ет каза́ться, что все́ мои чу́вства оку́тывают не́сколькими слоя́ми изоляцио́нного пенопла́ста.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 12,
+      "source_block": 12,
+      "role": "ДЖЕЙСОН",
+      "segment_ids": [
+        20,
+        21
+      ],
+      "text": "[reassuring] [uncertain] Пожа́луйста, про́сто дове́рьтесь мне́. [reassuring] [uncertain] Возмо́жно, да́же э́то не́ срабо́тает.",
+      "spoken_text": "Пожа́луйста, про́сто дове́рьтесь мне́. Возмо́жно, да́же э́то не́ срабо́тает.",
+      "gap_after": 0.5,
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "voice_name": "Eric"
+    },
+    {
+      "id": 13,
+      "source_block": 13,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        22,
+        23,
+        24
+      ],
+      "text": "[hushed] Ослепи́тельный бе́лый све́т, подра́гивая, вырыва́ется отку́да-то из-за грани́цы перифери́ческого зре́ния и остана́вливается пря́мо у меня́ пе́ред глаза́ми. [tense] Э́то Со́лнце. [tense] Я упа́л на песо́к.",
+      "spoken_text": "Ослепи́тельный бе́лый све́т, подра́гивая, вырыва́ется отку́да-то из-за грани́цы перифери́ческого зре́ния и остана́вливается пря́мо у меня́ пе́ред глаза́ми. Э́то Со́лнце. Я упа́л на песо́к.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 14,
+      "source_block": 14,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        25
+      ],
+      "text": "[anticipatory] Друго́й го́лос, с потре́скиванием:",
+      "spoken_text": "Друго́й го́лос, с потре́скиванием:",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 15,
+      "source_block": 15,
+      "role": "ГОЛОС",
+      "segment_ids": [
+        26,
+        27,
+        28
+      ],
+      "text": "[urgent] [commanding] Бре́нт ушё́л на глубину́. [urgent] [commanding] Три́дцать, отсчё́т продолжа́ется. [commanding] [urgent] Выдвига́йся.",
+      "spoken_text": "Бре́нт ушё́л на глубину́. Три́дцать, отсчё́т продолжа́ется. Выдвига́йся.",
+      "gap_after": 0.5,
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "voice_name": "Brian"
+    },
+    {
+      "id": 16,
+      "source_block": 16,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        29,
+        30
+      ],
+      "text": "[ominous] [hushed] Где́-то вдалеке́ послы́шался сверхзвуково́й уда́р. [ominous] [hushed] Наступа́ет неи́стовая тишина́; ка́жется, бу́дто она́ тя́нется це́лую ве́чность.",
+      "spoken_text": "Где́-то вдалеке́ послы́шался сверхзвуково́й уда́р. Наступа́ет неи́стовая тишина́; ка́жется, бу́дто она́ тя́нется це́лую ве́чность.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 17,
+      "source_block": 17,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        31,
+        32,
+        33
+      ],
+      "text": "[sorrowful] [hushed] Мои́ глаза́ горя́т огнё́м. [sorrowful] [hushed] Закры́ть их невозмо́жно. [sorrowful] [hushed] Голова́ боли́т, но бо́ль существу́ет отде́льно от меня́ самого́ — как бу́дто кто́-то передаё́т мне но́вости из сосе́дней ко́мнаты: «Для ва́с есть сообще́ние: пря́мо сейча́с у вас жу́ткая головна́я бо́ль…»",
+      "spoken_text": "Мои́ глаза́ горя́т огнё́м. Закры́ть их невозмо́жно. Голова́ боли́т, но бо́ль существу́ет отде́льно от меня́ самого́ — как бу́дто кто́-то передаё́т мне но́вости из сосе́дней ко́мнаты: «Для ва́с есть сообще́ние: пря́мо сейча́с у вас жу́ткая головна́я бо́ль…»",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 18,
+      "source_block": 18,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "text": "[tense] На то́, что́бы добра́ться до́ меня́, у него́ ухо́дит не́сколько мину́т. [tense] Я ви́жу мельча́йшие черты́ его́ лица́, его́ кулако́в. [tense] У него́ ка́рие глаза́, пря́мо ка́к у меня́. [sorrowful] [tense] По мои́м па́льцам пробега́ет су́дорога.",
+      "spoken_text": "На то́, что́бы добра́ться до́ меня́, у него́ ухо́дит не́сколько мину́т. Я ви́жу мельча́йшие черты́ его́ лица́, его́ кулако́в. У него́ ка́рие глаза́, пря́мо ка́к у меня́. По мои́м па́льцам пробега́ет су́дорога.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 19,
+      "source_block": 19,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        38
+      ],
+      "text": "[hushed] [ominous] А пото́м…",
+      "spoken_text": "А пото́м…",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 20,
+      "source_block": 20,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        39
+      ],
+      "text": "[weary] [uncertain] Я просыпа́юсь со спу́танными мы́слями; моё те́ло сли́плось с землё́й.",
+      "spoken_text": "Я просыпа́юсь со спу́танными мы́слями; моё те́ло сли́плось с землё́й.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 21,
+      "source_block": 21,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        40,
+        41,
+        42
+      ],
+      "text": "[weary] [uncertain] Подня́вшись, я не́сколько мину́т иду́ заплета́ющимся ша́гом, едва́ замеча́я бе́лые и си́ние лоскуты́, разбро́санные то ту́т, то та́м на почерне́вшем песке́. [weary] [uncertain] Взбира́юсь на ближа́йшую дю́ну. [resolute] [anticipatory] Взбира́юсь, подпры́гиваю, поднима́юсь в во́здух и лечу́.",
+      "spoken_text": "Подня́вшись, я не́сколько мину́т иду́ заплета́ющимся ша́гом, едва́ замеча́я бе́лые и си́ние лоскуты́, разбро́санные то ту́т, то та́м на почерне́вшем песке́. Взбира́юсь на ближа́йшую дю́ну. Взбира́юсь, подпры́гиваю, поднима́юсь в во́здух и лечу́.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    },
+    {
+      "id": 22,
+      "source_block": 22,
+      "role": "ДИКТОР",
+      "segment_ids": [
+        43
+      ],
+      "text": "[relieved] [warm] Сего́дня замеча́тельный де́нь.",
+      "spoken_text": "Сего́дня замеча́тельный де́нь.",
+      "gap_after": 0.5,
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "voice_name": "George"
+    }
+  ],
+  "estimated_text_characters": 3022,
+  "source_stress_count": 231
+}
