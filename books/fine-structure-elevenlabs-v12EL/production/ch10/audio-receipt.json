@@ -1,0 +1,17 @@
+{
+  "chapter": 10,
+  "status": "technical_qc_pass",
+  "file": "10 - Бумажная Вселенная.mp3",
+  "sha256": "db6028a1879c099bd0c28594801a275f388e1a65eab62a088afd51aef04e2161",
+  "bytes": 20410803,
+  "duration": 850.416327,
+  "pcm_duration": 850.38,
+  "chunks": 74,
+  "phrases": 171,
+  "source_script_sha256": "d055b679501de45e35bfbf7e81faf8cedd20faf0ceb869702b3181244014cee1",
+  "source_stress_count": 1304,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

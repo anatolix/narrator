@@ -249,9 +249,19 @@
     "human_listening_approved": false
   },
   "chapter_10": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch10/plan.json",
-    "human_md": "chapters/ch10/human.md"
+    "human_md": "chapters/ch10/human.md",
+    "pre_synthesis_commit": "193236622e82ab7f53a55ed799fcf5c622890cb0",
+    "delivery": {
+      "chapter": 10,
+      "path": "/Juno/fine structure A12EL/10 - Бумажная Вселенная.mp3",
+      "size": 20410803,
+      "sha256": "db6028a1879c099bd0c28594801a275f388e1a65eab62a088afd51aef04e2161",
+      "duration": 850.416327,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_11": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
