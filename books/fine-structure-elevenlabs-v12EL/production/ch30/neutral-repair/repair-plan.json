@@ -1,8 +1,7 @@
 {
   "chapter": 30,
   "chunks": [
-    39,
-    49
+    39
   ],
   "payloads": {
     "39": {
@@ -37,5 +36,8 @@
     "49": "13674fcd225e87e18438be2f52744c5552cca2ae20d66e5bf299b83a4b678634"
   },
   "source_master_sha256": "5348d4785db9c605d9986fb52f40ac4880a2d247e8215f4c212f3f020e4480a3",
-  "reason": "Two tagged attempts repeat extra speech in39 and normalize сработала to сработало in49. Remove only tags, preserve literal words/stresses/voices. Independent verification before applying whole clips; no blind retries."
+  "reason": "Two tagged attempts repeat extra speech in39 and normalize сработала to сработало in49. Remove only tags, preserve literal words/stresses/voices. Independent verification before applying whole clips; no blind retries.",
+  "not_applied": {
+    "49": "All repeated recognizers still normalize unstressed ending а/о. Recognition cannot settle phonetic difference; no more TTS. Retain exact-payload repair49 and disclose uncertainty; neutral49 candidate not applied."
+  }
 }

@@ -15,7 +15,7 @@ def gate():
 
 def setup():
  gate();out.mkdir(exist_ok=True);a.ROOT=job;a.PLAN=load(job/'plan.json');a.EXPECTED_CHAPTER=30;a.guard()
- spec=load(folder/'repair-plan.json');assert spec['chapter']==30 and spec['chunks']==[39,49]
+ spec=load(folder/'repair-plan.json');assert spec['chapter']==30 and spec['chunks']==[39]
  env={**os.environ,'GIT_SSH_COMMAND':f'ssh -i {W}/.ssh/id_ed25519 -o IdentitiesOnly=yes'}
  def git(*args):return subprocess.check_output(['git','-C',str(repo),*args],env=env)
  head=git('rev-parse','HEAD').decode().strip();assert git('ls-remote','origin','refs/heads/main').decode().split()[0]==head
@@ -61,13 +61,13 @@ def apply():
   duration=float(json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','json',str(candidate)]))['format']['duration'])
   shutil.copy2(candidate,f);old.update(sha256=sha(f),bytes=f.stat().st_size,duration=duration,request_id=pr['request_id'],repair={'method':'whole_clip_neutral_replacement','actual_payload':pr['payload'],'source_chunk_sha256':spec['source_chunk_sha256'][str(n)]});save(r,old)
  q.assemble(job,30)
- before=load(backup/'timeline.json');after=load(job/'timeline.json');assert [b['id'] for b,c in zip(before,after) if b['audio_sha256']!=c['audio_sha256']]==[39,49]
+ before=load(backup/'timeline.json');after=load(job/'timeline.json');assert [b['id'] for b,c in zip(before,after) if b['audio_sha256']!=c['audio_sha256']]==[39]
  save(out/'asr-started.json',{'audio_sha256':load(job/'audio-receipt.json')['sha256'],'time':time.time()})
  with (out/'transcribe.log').open('wb') as log:
   p=subprocess.run([sys.executable,'-u',str(q.runner),'transcribe','--job',str(job),'--chapter','30'],input=(W/'.secrets/elevenlabs_api_key').read_bytes(),stdout=log,stderr=subprocess.STDOUT,env=q.env)
  assert p.returncode==0,'No blind ASR retry'
  save(job/'transcript-audio.json',{'sha256':load(job/'audio-receipt.json')['sha256']});q.compare(job)
- rec={'chapter':30,'neutral_chunks':[39,49],'unchanged_from_intermediate':58,'source_master_sha256':spec['source_master_sha256'],'new_master_sha256':load(job/'audio-receipt.json')['sha256'],'commit':head,'review':'REQUIRED','full_human_listening':False}
+ rec={'chapter':30,'neutral_chunks':[39],'unchanged_from_intermediate':59,'source_master_sha256':spec['source_master_sha256'],'new_master_sha256':load(job/'audio-receipt.json')['sha256'],'commit':head,'review':'REQUIRED','full_human_listening':False}
  save(out/'repair-receipt.json',rec);print('REPAIR COMPLETE; full diff review required',flush=True)
 
 if __name__=='__main__':
