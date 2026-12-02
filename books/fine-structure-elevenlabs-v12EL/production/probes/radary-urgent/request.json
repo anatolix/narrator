@@ -1,0 +1,11 @@
+{
+  "text": "[urgent] Прове́рьте назе́мные рада́ры да́льнего обнаруже́ния",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model_id": "eleven_v4",
+  "language_code": "ru",
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128"
+}
