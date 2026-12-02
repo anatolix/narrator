@@ -1,0 +1,17 @@
+{
+  "chapter": 9,
+  "status": "technical_qc_pass",
+  "file": "09 - Совсем как магия.mp3",
+  "sha256": "dfbdff71a3f9be9164d357c780ca7894fe2fdc5b09bcb5d595667e493db400bb",
+  "bytes": 13875589,
+  "duration": 578.115918,
+  "pcm_duration": 578.08,
+  "chunks": 71,
+  "phrases": 143,
+  "source_script_sha256": "a37cbbee458666a9511c25dbf65bb6f982a2e9d139411608fc6e9133dd2b15b9",
+  "source_stress_count": 825,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
