@@ -310,5 +310,26 @@
     "character_count": 176279,
     "character_limit": 341089,
     "remaining": 164810
-  }
+  },
+  "ch20_existing_audio": {
+    "chapter": 20,
+    "status": "technical_qc_pass",
+    "file": "20 - Коротко о главном.mp3",
+    "sha256": "fabc3e91edef24533f464b2cb83b35668c0342a37960a200734fbf3db36a5ebe",
+    "bytes": 56398967,
+    "duration": 2349.923265,
+    "pcm_duration": 2349.88,
+    "chunks": 170,
+    "phrases": 512,
+    "source_script_sha256": "2c18ba82bef15c70a5827cc4133605d20637095d7720d0e96b9d69fbb4df4277",
+    "source_stress_count": 3653,
+    "decode": "PASS",
+    "coverage": "all source phrases in source order, no additions/omissions",
+    "speech_content_qc": "pending",
+    "full_human_listening": false
+  },
+  "asr20_uncertain": true,
+  "asr20_resolution": "No transcript ID was saved; public OpenAPI exposes retrieval by ID only, history lists TTS not STT. User approval requested before one repeat.",
+  "concurrent_recovery": "Heartbeat01a2378c-a9eb-75ce-888d-3b2506d6ec22 ran scratch/fs-v12el-recover-20-21.py foreground; 120s tool timeout during TRANSCRIBING20. Later scratch attempt blocked by queue lock. Parent recovery rejected changed state BEFORE started marker and any API call.",
+  "owner_conversation": "6188d093-aecc-41b7-9259-2a7dae849d36"
 }
