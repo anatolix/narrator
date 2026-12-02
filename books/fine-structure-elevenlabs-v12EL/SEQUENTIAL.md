@@ -1,3 +1,7 @@
+# SUPERSEDED Dec 2 14:37 UTC+3 — see PARALLEL.md
+
+The serial-only instructions below are historical. The old service is stopped.
+
 # Последовательная озвучка v12EL — с 2 декабря 2026
 
 Анатолий разрешил продолжать главы 2–42 **строго по одной**, контролировать кредиты ElevenLabs и предупреждать при малом остатке. Перед отправкой каждой главы в ElevenLabs её `human.md`, JSON, каст, план и код синтеза должны быть закоммичены и запушены. Новые покупки/смена тарифа не разрешены.

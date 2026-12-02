@@ -113,3 +113,7 @@ python -m unittest discover -s src/tests -p 'test_fine_structure_elevenlabs.py' 
 | 40 | [Читать](chapters/ch40/human.md) | [JSON](chapters/script-ch40.json) | 164 |
 | 41 | [Читать](chapters/ch41/human.md) | [JSON](chapters/script-ch41.json) | 463 |
 | 42 | [Читать](chapters/ch42/human.md) | [JSON](chapters/script-ch42.json) | 1678 |
+
+
+## Dec 2 parallel production update
+Whole-book parallel narration and subsequent video rebuilding authorized. See [PARALLEL.md](PARALLEL.md) and [video plan](video-rebuild-plan.json). Max two TTS streams, push-before-pay, aggregate credit guard, mandatory ASR review before delivery. No public uploads authorized.

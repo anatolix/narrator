@@ -46,14 +46,16 @@ class Queue:
   for (block,role),rs in itertools.groupby(s['segments'],key=lambda x:(x['source_block'],x['role'])):
    rows=list(rs);assert all(x['gap_after']==0 for x in rows[:-1]);c=cast['roles'][role];assert c['voice_id']
    chunks.append({'id':len(chunks)+1,'source_block':block,'role':role,'segment_ids':[x['id'] for x in rows],'text':' '.join(x['text'] for x in rows),'spoken_text':' '.join(x['spoken_text'] for x in rows),'gap_after':rows[-1]['gap_after'],'voice_id':c['voice_id'],'voice_name':c['voice_name']})
-  plan={'version':'v12EL','chapter':ch,'authorized_chapters':[ch],'authorization':'2026-12-02: continue chapters sequentially; commit/push human.md and synthesis scripts before ElevenLabs; monitor credits','title':f'{ch:02} — {title}','output_name':f'{ch:02} - {title}.mp3','source_script_sha256':sha(source),'human_sha256':sha(human),'cast_sha256':sha(castpath),'model_id':s['model_id'],'language_code':'ru','voice_settings':cast['voice_settings'],'output_format':'mp3_44100_128','chunks':chunks,'estimated_text_characters':sum(len(c['text']) for c in chunks),'source_stress_count':sum(c['spoken_text'].count('\u0301') for c in chunks)}
+  plan={'version':'v12EL','chapter':ch,'authorized_chapters':[ch],'authorization':getattr(self,'authorization','2026-12-02: continue chapters sequentially; commit/push human.md and synthesis scripts before ElevenLabs; monitor credits'),'title':f'{ch:02} — {title}','output_name':f'{ch:02} - {title}.mp3','source_script_sha256':sha(source),'human_sha256':sha(human),'cast_sha256':sha(castpath),'model_id':s['model_id'],'language_code':'ru','voice_settings':cast['voice_settings'],'output_format':'mp3_44100_128','chunks':chunks,'estimated_text_characters':sum(len(c['text']) for c in chunks),'source_stress_count':sum(c['spoken_text'].count('\u0301') for c in chunks)}
   if (job/'plan.json').exists():assert load(job/'plan.json')==plan,'Existing job plan changed: explicit reconciliation required'
   save(folder/'plan.json',plan)
   for src,name in [(source,'source-script.json'),(human,'human.md'),(castpath,'cast.json')]:shutil.copy2(src,folder/name)
-  state=load(self.project/'production.json');state[f'chapter_{ch:02}']={'status':'PREPARED_FOR_SEQUENTIAL_SYNTHESIS','plan':f'production/ch{ch:02}/plan.json','human_md':f'chapters/ch{ch:02}/human.md'};save(self.project/'production.json',state)
+  state=load(self.project/'production.json');state[f'chapter_{ch:02}']={'status':getattr(self,'prepared_status','PREPARED_FOR_SEQUENTIAL_SYNTHESIS'),'plan':f'production/ch{ch:02}/plan.json','human_md':f'chapters/ch{ch:02}/human.md'};save(self.project/'production.json',state)
   paths=[*folder.iterdir(),self.project/'production.json',source,human,castpath,self.runner,self.repo/'src/elevenlabs_sequential.py']
+  paths+=getattr(self,'publication_extras',[])
   commit=self.publish(paths,f'Prepare Fine Structure v12EL chapter {ch:02} before ElevenLabs synthesis')
   verify=[source,human,castpath,self.runner,self.repo/'src/elevenlabs_sequential.py',folder/'plan.json',folder/'source-script.json',folder/'human.md',folder/'cast.json']
+  verify+=getattr(self,'publication_extras',[])
   blobs={}
   for p in verify:
    rel=str(p.relative_to(self.repo));b=self.cmd(['git','-C',self.repo,'show',commit+':'+rel]);assert hashlib.sha256(b).hexdigest()==sha(p);blobs[rel]=sha(p)

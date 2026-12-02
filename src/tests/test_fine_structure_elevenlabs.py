@@ -53,7 +53,9 @@ class BookArtifactTests(unittest.TestCase):
    self.assertTrue(all(r['voice_id'] and r['voice_name'] for r in cast['roles'].values()))
    production=m.read_json(m.DEFAULT_OUTPUT/'production.json')
    self.assertEqual(production['authorized_synthesis_chapters'],list(range(1,43)))
-   self.assertEqual(production['execution_policy']['max_parallel_chapters'],1)
+   self.assertEqual(production['execution_policy']['max_parallel_chapters'],2)
+   self.assertEqual(production['execution_policy']['max_parallel_tts_requests'],2)
+   self.assertTrue(production['execution_policy']['require_asr_review_before_delivery'])
    self.assertTrue(production['execution_policy']['publish_before_api'])
   else:
    self.assertTrue(all(r['voice_id'] is None for r in cast['roles'].values()))

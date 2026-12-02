@@ -1,0 +1,15 @@
+# Fine Structure v12EL — parallel production
+
+Authorization Dec 2 14:37 UTC+3 supersedes serial-only restriction. Whole book + subsequent video rebuild authorized; publication on YouTube/VK is NOT authorized.
+
+- Service: `fs-v12el-parallel.service`, Restart=no. Old `fs-v12el-sequential.service` stopped safely at ch05 review gate. BOTH use same exclusive `queue.lock`; never start a second owner.
+- Runner: `src/elevenlabs_parallel.py`. Two simultaneous TTS streams in separate chapters; within each chapter sequential cached calls. Git/prepush, cloud assembly and delivery serialized. Same frozen chapter runner and voices.
+- State: `art/fine-structure-elevenlabs/v12EL/queue-state.json`; each chNN has its own files and paid-request marker.
+- Chapters01–04 already delivered, never re-synthesize. Ch05 had one targeted repair attempt but still has ASR omission «восклицает Нота»; requires targeted repair, NOT approval. It does not prevent synthesizing next pair; it MUST pass review before final completion/video.
+- Prepare/commit/push/remote-verify each chapter AND code before ANY TTS. Aggregate conservative budget reserved for whole pair plus1000 per chapter, quota checks every10 clips per worker and every30s globally. Below max(10000,20%limit), no next wave. No purchases/tier changes.
+- Each pair finishes TTS, cloud assembly and full ASR, then WAITING_ASR_REVIEW. Read EVERY diff, verify suspect clips; real omissions/repetitions must be repaired. No auto-approval by ratio. Review approval releases delivery and eventually the NEXT PAIR automatically.
+- Write `review.json` atomically only after review: `approved:true`, actual audio_sha256 from receipt, actual transcript_sha256, notes explaining all diffs, full_human_listening:false unless actually listened to all. Failed/stale reviews halt.
+- Defect repairs: do not run while PARALLEL_SYNTHESIZING (wait for review gate); commit/push before repair calls, preserve originals, guard pending-request markers, regenerate full ASR and review. Never rerun a one-shot repair blindly.
+- All events use `assistant conversations wake --persist` to parent6188d093-aecc-41b7-9259-2a7dae849d36. CLI timeout means uncertain delivery, not proof it failed; inspect live state.
+- On error: no automatic service restart. Check every pending paid request against cache/history. Partial jobs deliberately reject restart until reconciled.
+- Completed audio is NOT task completion: AUDIO_COMPLETE_VIDEO_PENDING wakes parent to implement/run `video-rebuild-plan.json`, rebuild all42 videos with new timing. Reuse illustrations, continuous approved master audio and switchable subtitles. Never publish or replace public videos without separate approval.
