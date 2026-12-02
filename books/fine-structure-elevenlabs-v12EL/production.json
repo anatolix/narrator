@@ -125,9 +125,19 @@
     "human_listening_approved": false
   },
   "chapter_05": {
-    "status": "PREPARED_FOR_SEQUENTIAL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch05/plan.json",
-    "human_md": "chapters/ch05/human.md"
+    "human_md": "chapters/ch05/human.md",
+    "pre_synthesis_commit": "7e79e3f9cc0c3e9c0735e0824afcaf5a52001485",
+    "delivery": {
+      "chapter": 5,
+      "path": "/Juno/fine structure A12EL/05 - Под гнётом земли.mp3",
+      "size": 28095814,
+      "sha256": "141911ff5f917427157ed5b0fcd72353a0bbc705294a0c86db2e01a83c20ea72",
+      "duration": 1170.625306,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "video_production": {
     "status": "AUTHORIZED_PENDING_AUDIO",

@@ -1,0 +1,17 @@
+{
+  "chapter": 5,
+  "status": "technical_qc_pass",
+  "file": "05 - Под гнётом земли.mp3",
+  "sha256": "141911ff5f917427157ed5b0fcd72353a0bbc705294a0c86db2e01a83c20ea72",
+  "bytes": 28095814,
+  "duration": 1170.625306,
+  "pcm_duration": 1170.58,
+  "chunks": 108,
+  "phrases": 277,
+  "source_script_sha256": "34570be11de38991f6191032e31cc7a7a156c242b87d2c9320e6a665bebe160d",
+  "source_stress_count": 1723,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

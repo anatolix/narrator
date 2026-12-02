@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "audio_sha256": "141911ff5f917427157ed5b0fcd72353a0bbc705294a0c86db2e01a83c20ea72",
+  "transcript_sha256": "3f9af7cdf3a6ab3432b8619c9759fc5fec2d0157e6a69f6b47b576fd97d518a0",
+  "quality_status": "accepted_with_explicit_pronunciation_warnings",
+  "notes": [
+    "5→пятая: correct spoken ordinal chapter number.",
+    "натренированны→натренированы: source spelling with doubled н; ASR spelling difference, no lexical loss.",
+    "Митчелл→Митчел: proper-name spelling/doubled consonant orthography.",
+    "не важно→неважно: orthographic segmentation, equivalent speech.",
+    "знание→знания: both Scribe and independent Yandex hear plural ending. Retained explicit inflection/pronunciation warning; not silently declared exact.",
+    "аркологии→оркологии: unstressed initial а/о spelling chosen by ASR; Yandex chunk36 has аркологии; previous Scribe also had аркологии on byte-identical clip.",
+    "жизней→жизни: both Scribe and independent Yandex hear жизни. Retained explicit ending warning; no phrase omission.",
+    "аркологии→оркологии: same unstressed а/о ASR orthography on unchanged audio.",
+    "аркологии→оркологии: same unstressed а/о ASR orthography on unchanged audio.",
+    "их→них: source contains ungrammatical некоторые из их; synthesized/recognized из них is grammatical normalization. Source remains unchanged; variation explicitly retained.",
+    "аркологии→оркологии: same unstressed а/о ASR orthography on unchanged audio.",
+    "горно-шахтных→горношахтных: hyphenation/tokenization only.",
+    "Missing восклицает Нота now present exactly once in whole-master ASR; no insert/delete diffs, repeated Нет remains absent.107 other clips identical to pre-prefix repair."
+  ],
+  "full_human_listening": false,
+  "review_commit": "fb2fd6b",
+  "reviewed_at": 1796212776.1426923
+}
