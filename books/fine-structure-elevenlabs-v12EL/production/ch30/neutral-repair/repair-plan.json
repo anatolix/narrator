@@ -1,0 +1,41 @@
+{
+  "chapter": 30,
+  "chunks": [
+    39,
+    49
+  ],
+  "payloads": {
+    "39": {
+      "text": "Увы́, но не́т.",
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    },
+    "49": {
+      "text": "Не́ срабо́тала,",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    }
+  },
+  "expected_normalized_text": {
+    "39": "увы но нет",
+    "49": "не сработала"
+  },
+  "source_chunk_sha256": {
+    "39": "99a61c21847b7763e5c28a45d725c73d8c98e8db555c45b3d9a6796e7a602f6e",
+    "49": "13674fcd225e87e18438be2f52744c5552cca2ae20d66e5bf299b83a4b678634"
+  },
+  "source_master_sha256": "5348d4785db9c605d9986fb52f40ac4880a2d247e8215f4c212f3f020e4480a3",
+  "reason": "Two tagged attempts repeat extra speech in39 and normalize сработала to сработало in49. Remove only tags, preserve literal words/stresses/voices. Independent verification before applying whole clips; no blind retries."
+}
