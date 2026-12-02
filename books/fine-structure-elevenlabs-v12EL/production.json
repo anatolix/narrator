@@ -399,9 +399,19 @@
     "human_listening_approved": false
   },
   "chapter_20": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch20/plan.json",
-    "human_md": "chapters/ch20/human.md"
+    "human_md": "chapters/ch20/human.md",
+    "pre_synthesis_commit": "d2a07c7bdb018bc301667fe12868958c01c6cbd2",
+    "delivery": {
+      "chapter": 20,
+      "path": "/Juno/fine structure A12EL/20 - Коротко о главном.mp3",
+      "size": 56404609,
+      "sha256": "ee3bfad8519ed7198aa7fcbbc14c432eabcea4d1cde055dd3dd99266317c14d9",
+      "duration": 2350.158367,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_21": {
     "status": "DELIVERED",

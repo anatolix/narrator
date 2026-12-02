@@ -1,0 +1,17 @@
+{
+  "chapter": 20,
+  "status": "technical_qc_pass",
+  "file": "20 - Коротко о главном.mp3",
+  "sha256": "ee3bfad8519ed7198aa7fcbbc14c432eabcea4d1cde055dd3dd99266317c14d9",
+  "bytes": 56404609,
+  "duration": 2350.158367,
+  "pcm_duration": 2350.12,
+  "chunks": 170,
+  "phrases": 512,
+  "source_script_sha256": "2c18ba82bef15c70a5827cc4133605d20637095d7720d0e96b9d69fbb4df4277",
+  "source_stress_count": 3653,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
