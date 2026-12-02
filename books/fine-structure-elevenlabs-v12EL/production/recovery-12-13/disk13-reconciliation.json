@@ -1,0 +1,18 @@
+{
+  "chapter": 13,
+  "cause": "Disk import POST response read timeout; server completed import",
+  "disk_metadata": {
+    "path": "disk:/Juno/fine structure A12EL/13 - Двое погибших в «инциденте с телепортом».mp3",
+    "name": "13 - Двое погибших в «инциденте с телепортом».mp3",
+    "size": 18073616,
+    "sha256": "f1b8f59d8b5ecd9e60a4b8ef01da4753a0b09de048a625b585a46ca880551a14",
+    "modified": "2026-12-02T12:51:06+00:00"
+  },
+  "local_audio_sha256": "f1b8f59d8b5ecd9e60a4b8ef01da4753a0b09de048a625b585a46ca880551a14",
+  "all_62_cache_entries_valid": true,
+  "pending_paid_requests": [],
+  "chapters_14_42_not_started": true,
+  "resume": "Restore original ParallelQueue entrypoint; it revalidates review and GETs existing destination, skips upload on matching SHA, finalizes delivery and continues chapters14+",
+  "tts_repeated": false,
+  "original_recovery_marker_preserved": true
+}

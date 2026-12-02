@@ -21,3 +21,9 @@ Authorization Dec 2 14:37 UTC+3 supersedes serial-only restriction. Whole book +
 - Same service `fs-v12el-parallel.service` resumes through one-shot `production/recovery-12-13/resume.py` under the SAME exclusive lock. It refuses a second run once `recovery-12-13/started.json` exists. 110 chapter12 clips and10 chapter13 clips verified unchanged; only ch13 clips12–62 are new paid calls, clip11 is local.
 - New runner/coordinator/recovery plan/tests and updated prepush proofs are published/verified BEFORE resume. Original rejected pending marker is archived, never discarded without evidence. No automatic retries.
 - After recovered12/13 assembly+fullASR it uses the usual review gate, delivery and then normal remaining waves. Do not restart the one-shot service blindly. The obsolete chapter05 warning is removed from new wake messages.
+
+## Disk delivery reconciliation after recovery
+
+Chapter13 import POST timed out waiting for the response, but Disk completed it at12:51:06UTC. A read-only native metadata check confirmed size18073616 and SHA f1b8f59d8b5ecd9e60a4b8ef01da4753a0b09de048a625b585a46ca880551a14. All62 cache entries and the approved review are valid; no pending paid requests; chapters14+ not started. Evidence: production/recovery-12-13/disk13-reconciliation.json.
+
+The one-shot recovery has completed synthesis and must NOT run again. After this audit, restore the original service entrypoint src/elevenlabs_parallel.py by removing only the runtime recovery.conf override (archived in scratch/fs-v12el-review-12-13/). Normal run() handles approved pending13: deliver() first GETs the destination and skips the upload when SHA matches, finalizes receipts, then resumes14+. Keep all recovery markers and caches. Future halts still require an audit, never blind restart.
