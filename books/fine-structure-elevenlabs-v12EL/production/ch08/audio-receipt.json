@@ -1,0 +1,17 @@
+{
+  "chapter": 8,
+  "status": "technical_qc_pass",
+  "file": "08 - Янтарь.mp3",
+  "sha256": "9b99161e80af0f39dd708218ec13a516619e1b98030373b0d208a1813eb3bb24",
+  "bytes": 17883590,
+  "duration": 745.116735,
+  "pcm_duration": 745.08,
+  "chunks": 74,
+  "phrases": 165,
+  "source_script_sha256": "a31591586ea138bc1e2714fb4974ac94c851ac59fb9c01334092983a04c53a02",
+  "source_stress_count": 1138,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
