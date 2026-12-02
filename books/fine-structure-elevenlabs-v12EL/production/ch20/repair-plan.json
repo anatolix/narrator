@@ -1,0 +1,11 @@
+{
+  "chapter": 20,
+  "reason": "Missing с in будто он с Зеф clip128: full Scribe, independent Yandex and isolated Scribe all omit it.",
+  "resynthesize_chunks": [
+    128
+  ],
+  "trim_start_seconds": {},
+  "preserve_text_stress_tags_voices": true,
+  "review_required_before_delivery": true,
+  "full_human_listening": false
+}
