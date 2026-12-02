@@ -1,0 +1,13 @@
+{
+  "chapter": 24,
+  "resynthesize_chunks": [
+    105
+  ],
+  "trim_start_seconds": {
+    "30": 1.0
+  },
+  "reason": "Raw30 repeats Вот at .28-.64 and1.38-1.74; trim1.0s. Source105 intentional и…и… reduced in full/isolated Scribe and Yandex; one exact-payload attempt to preserve stammer.",
+  "preserve_text_stress_tags_voices": true,
+  "review_required_before_delivery": true,
+  "full_human_listening": false
+}

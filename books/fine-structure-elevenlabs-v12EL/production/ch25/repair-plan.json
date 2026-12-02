@@ -1,0 +1,14 @@
+{
+  "chapter": 25,
+  "resynthesize_chunks": [
+    41
+  ],
+  "trim_start_seconds": {
+    "22": 1.1,
+    "37": 0.88
+  },
+  "reason": "Raw22 repeats Да .32-.68 and1.68-1.98; raw37 repeats Да .2-.44 and1.22-1.5. Trim1.10/.88. Clip41 пробираться heard продираться by Scribe/Yandex; one exact-payload repair.",
+  "preserve_text_stress_tags_voices": true,
+  "review_required_before_delivery": true,
+  "full_human_listening": false
+}
