@@ -1,0 +1,17 @@
+{
+  "chapter": 24,
+  "status": "technical_qc_pass",
+  "file": "24 - Яйцо Ула(часть 2).mp3",
+  "sha256": "a2d595cad0fa2d0b5b4d58dc8c2bbd00c7ce8b29ff40bfda28146a766b9ae184",
+  "bytes": 30648708,
+  "duration": 1276.995918,
+  "pcm_duration": 1276.96,
+  "chunks": 126,
+  "phrases": 272,
+  "source_script_sha256": "b95a2520ba893ee5fb790dc0b6d4c40520ee6e980d96576091381ef5c0be36b0",
+  "source_stress_count": 1903,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
