@@ -489,9 +489,19 @@
     "human_listening_approved": false
   },
   "chapter_26": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch26/plan.json",
-    "human_md": "chapters/ch26/human.md"
+    "human_md": "chapters/ch26/human.md",
+    "pre_synthesis_commit": "d8a8e14519ccedb32984512fbc9af5117343140f",
+    "delivery": {
+      "chapter": 26,
+      "path": "/Juno/fine structure A12EL/26 - Сцена боя(часть 1).mp3",
+      "size": 21663423,
+      "sha256": "3a01897d74f0b8a64de0d4eed9438cf9c399f5c9140b8012e6c9f56c0235f660",
+      "duration": 902.60898,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_27": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
