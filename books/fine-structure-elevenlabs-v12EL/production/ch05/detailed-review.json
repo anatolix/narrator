@@ -1,0 +1,204 @@
+{
+  "chapter": 5,
+  "audio_sha256": "141911ff5f917427157ed5b0fcd72353a0bbc705294a0c86db2e01a83c20ea72",
+  "transcript_sha256": "3f9af7cdf3a6ab3432b8619c9759fc5fec2d0157e6a69f6b47b576fd97d518a0",
+  "quality_status": "accepted_with_explicit_pronunciation_warnings",
+  "full_human_listening": false,
+  "diffs": [
+    {
+      "op": "replace",
+      "expected": "5",
+      "heard": "пятая",
+      "before": "глава",
+      "after": "под гнетом земли мы не станем",
+      "expected_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "review": "5→пятая: correct spoken ordinal chapter number."
+    },
+    {
+      "op": "replace",
+      "expected": "натренированны",
+      "heard": "натренированы",
+      "before": "ровно удержать свое оружие да они",
+      "after": "они двигаются быстро и с учетом",
+      "expected_range": [
+        234,
+        235
+      ],
+      "heard_range": [
+        234,
+        235
+      ],
+      "review": "натренированны→натренированы: source spelling with doubled н; ASR spelling difference, no lexical loss."
+    },
+    {
+      "op": "replace",
+      "expected": "митчелл",
+      "heard": "митчел",
+      "before": "самом деле комендант комендант вздыхает калрус",
+      "after": "калрус у меня уже очень давно",
+      "expected_range": [
+        464,
+        465
+      ],
+      "heard_range": [
+        464,
+        465
+      ],
+      "review": "Митчелл→Митчел: proper-name spelling/doubled consonant orthography."
+    },
+    {
+      "op": "replace",
+      "expected": "не важно",
+      "heard": "неважно",
+      "before": "но не вполне понимает их жаргон",
+      "after": "эксперт приступает к работе над стеклом",
+      "expected_range": [
+        590,
+        592
+      ],
+      "heard_range": [
+        590,
+        591
+      ],
+      "review": "не важно→неважно: orthographic segmentation, equivalent speech."
+    },
+    {
+      "op": "replace",
+      "expected": "знание",
+      "heard": "знания",
+      "before": "замечает калрус эти истории под запретом",
+      "after": "нельзя уничтожить калрус кивает все что",
+      "expected_range": [
+        734,
+        735
+      ],
+      "heard_range": [
+        733,
+        734
+      ],
+      "review": "знание→знания: both Scribe and independent Yandex hear plural ending. Retained explicit inflection/pronunciation warning; not silently declared exact."
+    },
+    {
+      "op": "replace",
+      "expected": "аркологии",
+      "heard": "оркологии",
+      "before": "не обманывал от мира вне этой",
+      "after": "ничего не осталось мы вынуждены жить",
+      "expected_range": [
+        754,
+        755
+      ],
+      "heard_range": [
+        753,
+        754
+      ],
+      "review": "аркологии→оркологии: unstressed initial а/о spelling chosen by ASR; Yandex chunk36 has аркологии; previous Scribe also had аркологии on byte-identical clip."
+    },
+    {
+      "op": "replace",
+      "expected": "жизней",
+      "heard": "жизни",
+      "before": "здесь до конца вашей жизни и",
+      "after": "ваших детей нет никакого солнца любовь",
+      "expected_range": [
+        767,
+        768
+      ],
+      "heard_range": [
+        766,
+        767
+      ],
+      "review": "жизней→жизни: both Scribe and independent Yandex hear жизни. Retained explicit ending warning; no phrase omission."
+    },
+    {
+      "op": "replace",
+      "expected": "аркологии",
+      "heard": "оркологии",
+      "before": "этаж самого высокого здания во всей",
+      "after": "которое представляет собой гигантский сталактит в",
+      "expected_range": [
+        1050,
+        1051
+      ],
+      "heard_range": [
+        1049,
+        1050
+      ],
+      "review": "аркологии→оркологии: same unstressed а/о ASR orthography on unchanged audio."
+    },
+    {
+      "op": "replace",
+      "expected": "аркологии",
+      "heard": "оркологии",
+      "before": "он ведет их к нижнему этажу",
+      "after": "после чего они отправляются в путь",
+      "expected_range": [
+        1241,
+        1242
+      ],
+      "heard_range": [
+        1240,
+        1241
+      ],
+      "review": "аркологии→оркологии: same unstressed а/о ASR orthography on unchanged audio."
+    },
+    {
+      "op": "replace",
+      "expected": "их",
+      "heard": "них",
+      "before": "больше людей сотнями тысячами некоторые из",
+      "after": "осознав происходящее начинают кричать и бросаться",
+      "expected_range": [
+        1262,
+        1263
+      ],
+      "heard_range": [
+        1261,
+        1262
+      ],
+      "review": "их→них: source contains ungrammatical некоторые из их; synthesized/recognized из них is grammatical normalization. Source remains unchanged; variation explicitly retained."
+    },
+    {
+      "op": "replace",
+      "expected": "аркологии",
+      "heard": "оркологии",
+      "before": "строения втиснувшегося в дальний южный угол",
+      "after": "где шестиугольный узор касается земли создается",
+      "expected_range": [
+        1291,
+        1292
+      ],
+      "heard_range": [
+        1290,
+        1291
+      ],
+      "review": "аркологии→оркологии: same unstressed а/о ASR orthography on unchanged audio."
+    },
+    {
+      "op": "replace",
+      "expected": "горно шахтных",
+      "heard": "горношахтных",
+      "before": "следы сажи и множество машин для",
+      "after": "работ калрус открывает ржавую панель и",
+      "expected_range": [
+        1378,
+        1380
+      ],
+      "heard_range": [
+        1377,
+        1378
+      ],
+      "review": "горно-шахтных→горношахтных: hyphenation/tokenization only."
+    }
+  ],
+  "repair_verified": "Missing восклицает Нота now present exactly once in whole-master ASR; no insert/delete diffs, repeated Нет remains absent.107 other clips identical to pre-prefix repair.",
+  "second_asr_dir": "scratch/fs-v12el-review-05-07",
+  "approval_not_yet_released": false
+}

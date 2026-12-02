@@ -1,0 +1,18 @@
+{
+  "sha256": "7d5d7df74cebc2aaf662022f3ac7cac977ffc7a0f2987051f962b26b111a4ade",
+  "bytes": 24284,
+  "payload": {
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128",
+    "text": "восклица́ет Но́та.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  "request_id": "3h8fGNtgYngJAymJuoMx",
+  "character_cost": "7",
+  "commit": "450797ae537c958615a5586fb93ffee89a0d4ea3"
+}
