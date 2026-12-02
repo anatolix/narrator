@@ -264,8 +264,18 @@
     "human_listening_approved": false
   },
   "chapter_11": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch11/plan.json",
-    "human_md": "chapters/ch11/human.md"
+    "human_md": "chapters/ch11/human.md",
+    "pre_synthesis_commit": "7e824533c4e8240a9edcf2227827cdbe605a33e9",
+    "delivery": {
+      "chapter": 11,
+      "path": "/Juno/fine structure A12EL/11 - Экспоненты.mp3",
+      "size": 21044623,
+      "sha256": "1057151520165c038f8bd9a396a73c12d492f0288c68d495db00bbca194f5ff8",
+      "duration": 876.826122,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }

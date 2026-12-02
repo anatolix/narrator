@@ -1,0 +1,17 @@
+{
+  "chapter": 11,
+  "status": "technical_qc_pass",
+  "file": "11 - Экспоненты.mp3",
+  "sha256": "1057151520165c038f8bd9a396a73c12d492f0288c68d495db00bbca194f5ff8",
+  "bytes": 21044623,
+  "duration": 876.826122,
+  "pcm_duration": 876.8,
+  "chunks": 80,
+  "phrases": 154,
+  "source_script_sha256": "f6fe1fff87d82541d17686e1e9cf3ce2326ccc95d575ab5eb1f9c10b052d5728",
+  "source_stress_count": 1342,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
