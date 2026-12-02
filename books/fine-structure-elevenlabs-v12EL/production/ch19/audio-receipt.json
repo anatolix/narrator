@@ -1,0 +1,17 @@
+{
+  "chapter": 19,
+  "status": "technical_qc_pass",
+  "file": "19 - Режим отказа.mp3",
+  "sha256": "74bbe5177901d0225890f9584c85f9b1927b8427b890d7facc8f38f884bb6517",
+  "bytes": 36064826,
+  "duration": 1502.667755,
+  "pcm_duration": 1502.64,
+  "chunks": 124,
+  "phrases": 369,
+  "source_script_sha256": "344784cff3a8a03e367891cb8e5ca3967c84686e147b0faee5adac3ddff8d32b",
+  "source_stress_count": 2316,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

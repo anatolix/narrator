@@ -384,8 +384,18 @@
     "human_listening_approved": false
   },
   "chapter_19": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch19/plan.json",
-    "human_md": "chapters/ch19/human.md"
+    "human_md": "chapters/ch19/human.md",
+    "pre_synthesis_commit": "598f7685d6fc30fc1855443bb00aec8307e6a789",
+    "delivery": {
+      "chapter": 19,
+      "path": "/Juno/fine structure A12EL/19 - Режим отказа.mp3",
+      "size": 36064826,
+      "sha256": "74bbe5177901d0225890f9584c85f9b1927b8427b890d7facc8f38f884bb6517",
+      "duration": 1502.667755,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }
