@@ -612,5 +612,10 @@
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
     "plan": "production/ch34/plan.json",
     "human_md": "chapters/ch34/human.md"
+  },
+  "chapter_35": {
+    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "plan": "production/ch35/plan.json",
+    "human_md": "chapters/ch35/human.md"
   }
 }
