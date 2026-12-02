@@ -1,0 +1,18 @@
+{
+  "sha256": "a1100a6927efcb7b57ad8b7c1e6b2c959a5cb0dad982e310d3e886de22a53613",
+  "bytes": 26792,
+  "payload": {
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128",
+    "text": "кричи́т Эшмо́р.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  "request_id": "pBfs94zLBxa0lKECCKfl",
+  "character_cost": "6",
+  "commit": "5855b402747b082225fc1277bc9701a7ebbfef8b"
+}
