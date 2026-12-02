@@ -1,0 +1,8 @@
+{
+  "chapter": 21,
+  "previous_review_sha256": "33c1703a7470dcfb85f6a1ba99504650e59241a66102860df0f5ce3b377c18ce",
+  "reason": "Diff29 independently confirmed missing by full Scribe, Yandex excerpt and isolated raw48 Scribe. Prior approval incorrectly dismissed it without evidence. Source typo \u043f\u043e\u043b\u043e\u0441\u0442\u044c\u044e and stammer also inaccurately described. Preserve review, withdraw approval until repair and fresh full ASR.",
+  "preserved_at": "art/fine-structure-elevenlabs/v12EL/ch21/review-withdrawn-unverified.json",
+  "audio_cache_changed": false,
+  "service_restarted": false
+}
