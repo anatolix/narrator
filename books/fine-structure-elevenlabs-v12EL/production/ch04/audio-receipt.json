@@ -1,0 +1,17 @@
+{
+  "chapter": 4,
+  "status": "technical_qc_pass",
+  "file": "04 - Объездчик каналов.mp3",
+  "sha256": "d54164a04657dbbe2e63a212cef18ca5c28c3e05f503284b0bb87706fa7e964a",
+  "bytes": 4011964,
+  "duration": 167.131429,
+  "pcm_duration": 167.08,
+  "chunks": 22,
+  "phrases": 43,
+  "source_script_sha256": "2b0f7537029d112e7f7034a4c127ab95aa6f92ee49d9f1e9ae10c19eb55a9127",
+  "source_stress_count": 231,
+  "decode": "PASS",
+  "coverage": "All source phrase IDs represented in order; full ASR matches normalized script except chapter numeral.",
+  "speech_content_qc": "PASS: only difference is chapter numeral spoken as ordinal; no missing/repeated words detected",
+  "full_human_listening": false
+}

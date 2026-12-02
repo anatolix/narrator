@@ -1,0 +1,24 @@
+{
+  "expected_words": 295,
+  "heard_words": 295,
+  "ratio": 0.9966101694915255,
+  "diffs": [
+    {
+      "op": "replace",
+      "expected": "4",
+      "heard": "четвертая",
+      "before": "глава",
+      "after": "объездчик каналов год шестнадцатый это вы",
+      "expected_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ]
+    }
+  ],
+  "audio_sha256": "d54164a04657dbbe2e63a212cef18ca5c28c3e05f503284b0bb87706fa7e964a",
+  "transcript_sha256": "e632c5683e3b362daf7dc50ed3c8b51787262cd75a8e47502237876792103111"
+}
