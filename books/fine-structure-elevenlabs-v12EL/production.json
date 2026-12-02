@@ -75,5 +75,10 @@
     "credit_min_reserve": 1000,
     "authorization_date": "2026-12-02",
     "no_automatic_paid_post_retry": true
+  },
+  "chapter_02": {
+    "status": "PREPARED_FOR_SEQUENTIAL_SYNTHESIS",
+    "plan": "production/ch02/plan.json",
+    "human_md": "chapters/ch02/human.md"
   }
 }
