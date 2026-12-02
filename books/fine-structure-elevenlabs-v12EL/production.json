@@ -534,8 +534,18 @@
     "human_listening_approved": false
   },
   "chapter_29": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch29/plan.json",
-    "human_md": "chapters/ch29/human.md"
+    "human_md": "chapters/ch29/human.md",
+    "pre_synthesis_commit": "59b7b99c17e62ba1be590fc09bd2570824e6f3b5",
+    "delivery": {
+      "chapter": 29,
+      "path": "/Juno/fine structure A12EL/29 - Вселенский хор.mp3",
+      "size": 46955383,
+      "sha256": "e6866ab8fc7e3999608755bd3faee4083915a8f94a0680c800a0317fec55dd39",
+      "duration": 1956.440816,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }
