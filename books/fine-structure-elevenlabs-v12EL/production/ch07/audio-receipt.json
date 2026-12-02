@@ -1,0 +1,17 @@
+{
+  "chapter": 7,
+  "status": "technical_qc_pass",
+  "file": "07 - Лишения астронома.mp3",
+  "sha256": "7639b103227ef755f3b1e0b765ff61abc8c2b1f1e09588abe1c48e8799636780",
+  "bytes": 5117884,
+  "duration": 213.211429,
+  "pcm_duration": 213.16,
+  "chunks": 18,
+  "phrases": 47,
+  "source_script_sha256": "9e4bb64ed5c3ee3d10404c6d310f2599cbdeb30b9a6b974dc8d3d09b92fc4ceb",
+  "source_stress_count": 317,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

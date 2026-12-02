@@ -1,0 +1,12 @@
+{
+  "approved": true,
+  "audio_sha256": "7639b103227ef755f3b1e0b765ff61abc8c2b1f1e09588abe1c48e8799636780",
+  "transcript_sha256": "67d7a761b0f75baad7435c2102953a0cc9a3b6f6bb0335b4c8624adab2584731",
+  "quality_status": "accepted_with_explicit_pronunciation_warnings",
+  "notes": [
+    "7→седьмая is expected ordinal reading. Лишения→лишение: source title is Лише́ния астроно́ма; both Scribe and independent Yandex transcribe singular лишение. Unstressed final vowel is ambiguous in speech, retained as explicit title-ending uncertainty rather than claiming exact pronunciation. All413 expected words represented; no lexical phrase omission/repetition detected."
+  ],
+  "full_human_listening": false,
+  "review_commit": "fb2fd6b",
+  "reviewed_at": 1796212776.1479928
+}
