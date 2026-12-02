@@ -549,9 +549,19 @@
     "human_listening_approved": false
   },
   "chapter_30": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch30/plan.json",
-    "human_md": "chapters/ch30/human.md"
+    "human_md": "chapters/ch30/human.md",
+    "pre_synthesis_commit": "6e136a550748d213cfea243853be8616dada98ce",
+    "delivery": {
+      "chapter": 30,
+      "path": "/Juno/fine structure A12EL/30 - Здесь должна быть притча о силе воображения.mp3",
+      "size": 28911511,
+      "sha256": "c8bae4a63d4ea83e73f3e5312aef54e8b32b2fee211e80f54d21121ffd92171c",
+      "duration": 1204.610612,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_31": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",

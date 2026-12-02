@@ -1,0 +1,17 @@
+{
+  "chapter": 30,
+  "status": "technical_qc_pass",
+  "file": "30 - Здесь должна быть притча о силе воображения.mp3",
+  "sha256": "c8bae4a63d4ea83e73f3e5312aef54e8b32b2fee211e80f54d21121ffd92171c",
+  "bytes": 28911511,
+  "duration": 1204.610612,
+  "pcm_duration": 1204.56,
+  "chunks": 60,
+  "phrases": 225,
+  "source_script_sha256": "9632a76832dd71ae1fc3bbeb5f731003436c33867592c5c46ca1a91f69f81eb4",
+  "source_stress_count": 1831,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
