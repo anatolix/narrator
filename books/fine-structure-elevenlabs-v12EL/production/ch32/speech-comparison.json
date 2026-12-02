@@ -1,0 +1,54 @@
+{
+  "expected_words": 305,
+  "heard_words": 306,
+  "ratio": 0.9885433715220949,
+  "diffs": [
+    {
+      "op": "replace",
+      "expected": "32",
+      "heard": "тридцать вторая",
+      "before": "глава",
+      "after": "ради этого и жизни не жалко",
+      "expected_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "2",
+      "heard": "вторая",
+      "before": "этого и жизни не жалко часть",
+      "after": "майк мерфи фотографии майка мерфи стали",
+      "expected_range": [
+        9,
+        10
+      ],
+      "heard_range": [
+        10,
+        11
+      ]
+    },
+    {
+      "op": "replace",
+      "expected": "изучения",
+      "heard": "изучению",
+      "before": "мерфи стали главным достижением проекта по",
+      "after": "фонового слоя ученый в очках и",
+      "expected_range": [
+        20,
+        21
+      ],
+      "heard_range": [
+        21,
+        22
+      ]
+    }
+  ],
+  "audio_sha256": "a274a0959ad7186939f6da8982ad805a05a120d084ddbaf634c60b8511c371d7",
+  "transcript_sha256": "7dddeba655e4302956389f8548053b9a88f286615021f6a2a7e73331109d68c7"
+}
