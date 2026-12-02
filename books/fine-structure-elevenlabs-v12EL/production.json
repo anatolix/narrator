@@ -309,9 +309,19 @@
     "human_listening_approved": false
   },
   "chapter_14": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch14/plan.json",
-    "human_md": "chapters/ch14/human.md"
+    "human_md": "chapters/ch14/human.md",
+    "pre_synthesis_commit": "842bd05540b2899ea7aa2d85720be24f1024e502",
+    "delivery": {
+      "chapter": 14,
+      "path": "/Juno/fine structure A12EL/14 - Четырёхмерный человек.mp3",
+      "size": 12517023,
+      "sha256": "d3b0913eb4e9db760360791f3aa4b4b6b7741da11e2df794faadd4e3dd01eb68",
+      "duration": 521.508571,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_15": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",

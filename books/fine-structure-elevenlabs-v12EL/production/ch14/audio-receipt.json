@@ -1,0 +1,17 @@
+{
+  "chapter": 14,
+  "status": "technical_qc_pass",
+  "file": "14 - Четырёхмерный человек.mp3",
+  "sha256": "d3b0913eb4e9db760360791f3aa4b4b6b7741da11e2df794faadd4e3dd01eb68",
+  "bytes": 12517023,
+  "duration": 521.508571,
+  "pcm_duration": 521.48,
+  "chunks": 54,
+  "phrases": 126,
+  "source_script_sha256": "552024daf6aede9fe1a3b296bce037fcbcfd525df5b1b2586874093e94f324e2",
+  "source_stress_count": 772,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
