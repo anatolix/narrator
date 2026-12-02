@@ -1,0 +1,12 @@
+{
+  "chapter": 2,
+  "reason": "Full-chapter ASR and isolated excerpts found duplicated Нет in chunks 10/115 and suspect mangled proper names or abbreviations in 34/38/63/76/129/152.",
+  "resynthesize_chunks": [34, 38, 63, 76, 129, 152],
+  "trim_start_seconds": {"10": 1.08, "115": 0.9},
+  "preserve_text_stress_tags_voices": true,
+  "preserve_original_cache_and_receipts": true,
+  "parallel_chapters": 1,
+  "paid_post_retry": false,
+  "review_required_before_delivery": true,
+  "full_human_listening": false
+}
