@@ -1,0 +1,613 @@
+{
+  "ch24-diff14.json": {
+    "chapter": 24,
+    "diff": 14,
+    "start": 1142.98,
+    "end": 1149.08,
+    "result": {
+      "result": "Кабеля на бегу александр замечает развешенные то здесь то там зеленые знаки авария"
+    }
+  },
+  "ch24-diff9.json": {
+    "chapter": 24,
+    "diff": 9,
+    "start": 852.2560000000001,
+    "end": 859.236,
+    "result": {
+      "result": "Персонал требующий доступа к бункеру эти вай включая службы экстренной помощи должен получить разрешение"
+    }
+  },
+  "ch24-diff8.json": {
+    "chapter": 24,
+    "diff": 8,
+    "start": 786.236,
+    "end": 796.276,
+    "result": {
+      "result": "Опасности риск биологической опасности риск миметической опасности позади находится испещренный предупреждениями арочный проем"
+    }
+  },
+  "raw24-30.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Вот, вот",
+    "words": [
+      {
+        "text": "Вот,",
+        "start": 0.28,
+        "end": 0.64,
+        "type": "word",
+        "logprob": -0.0003004442096425919
+      },
+      {
+        "text": " ",
+        "start": 0.64,
+        "end": 1.38,
+        "type": "spacing",
+        "logprob": -2.7418097943154862e-06
+      },
+      {
+        "text": "вот",
+        "start": 1.38,
+        "end": 1.74,
+        "type": "word",
+        "logprob": -2.7418097943154862e-06
+      }
+    ],
+    "transcription_id": "6lib9NCSDLeIjsroWJcE",
+    "audio_duration_secs": 2.0
+  },
+  "raw24-91.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Персонал, требующий доступа к бункеру ATY, включая службы экстренной помощи, должен получить разрешение оперативного командующего",
+    "words": [
+      {
+        "text": "Персонал,",
+        "start": 0.12,
+        "end": 0.66,
+        "type": "word",
+        "logprob": -0.0004256899159776771
+      },
+      {
+        "text": " ",
+        "start": 0.66,
+        "end": 0.9,
+        "type": "spacing",
+        "logprob": -0.00016926287207752466
+      },
+      {
+        "text": "требующий",
+        "start": 0.92,
+        "end": 1.42,
+        "type": "word",
+        "logprob": -0.00011347886336605168
+      },
+      {
+        "text": " ",
+        "start": 1.42,
+        "end": 1.48,
+        "type": "spacing",
+        "logprob": -9.77468371274881e-05
+      },
+      {
+        "text": "доступа",
+        "start": 1.48,
+        "end": 1.92,
+        "type": "word",
+        "logprob": -9.77468371274881e-05
+      },
+      {
+        "text": " ",
+        "start": 1.92,
+        "end": 1.94,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "к",
+        "start": 1.96,
+        "end": 2.0,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 2.0,
+        "end": 2.04,
+        "type": "spacing",
+        "logprob": -2.52720492426306e-05
+      },
+      {
+        "text": "бункеру",
+        "start": 2.04,
+        "end": 2.44,
+        "type": "word",
+        "logprob": -0.001408159289050153
+      },
+      {
+        "text": " ",
+        "start": 2.44,
+        "end": 2.58,
+        "type": "spacing",
+        "logprob": -0.20321592688560486
+      },
+      {
+        "text": "ATY,",
+        "start": 2.58,
+        "end": 3.12,
+        "type": "word",
+        "logprob": -0.10179760159189755
+      },
+      {
+        "text": " ",
+        "start": 3.12,
+        "end": 3.36,
+        "type": "spacing",
+        "logprob": -5.3165931603871286e-05
+      },
+      {
+        "text": "включая",
+        "start": 3.38,
+        "end": 3.82,
+        "type": "word",
+        "logprob": -5.3165931603871286e-05
+      },
+      {
+        "text": " ",
+        "start": 3.82,
+        "end": 3.92,
+        "type": "spacing",
+        "logprob": -2.9801878554280847e-05
+      },
+      {
+        "text": "службы",
+        "start": 3.92,
+        "end": 4.26,
+        "type": "word",
+        "logprob": -2.9801878554280847e-05
+      },
+      {
+        "text": " ",
+        "start": 4.26,
+        "end": 4.44,
+        "type": "spacing",
+        "logprob": -5.5549986427649856e-05
+      },
+      {
+        "text": "экстренной",
+        "start": 4.44,
+        "end": 4.88,
+        "type": "word",
+        "logprob": -2.8323522076334485e-05
+      },
+      {
+        "text": " ",
+        "start": 4.88,
+        "end": 4.98,
+        "type": "spacing",
+        "logprob": -1.5139465176616795e-05
+      },
+      {
+        "text": "помощи,",
+        "start": 4.98,
+        "end": 5.42,
+        "type": "word",
+        "logprob": -5.04034994394585e-05
+      },
+      {
+        "text": " ",
+        "start": 5.42,
+        "end": 5.72,
+        "type": "spacing",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": "должен",
+        "start": 5.72,
+        "end": 6.04,
+        "type": "word",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": " ",
+        "start": 6.04,
+        "end": 6.12,
+        "type": "spacing",
+        "logprob": -4.649054244509898e-05
+      },
+      {
+        "text": "получить",
+        "start": 6.12,
+        "end": 6.48,
+        "type": "word",
+        "logprob": -4.649054244509898e-05
+      },
+      {
+        "text": " ",
+        "start": 6.48,
+        "end": 6.52,
+        "type": "spacing",
+        "logprob": -0.0001102625101339072
+      },
+      {
+        "text": "разрешение",
+        "start": 6.54,
+        "end": 7.2,
+        "type": "word",
+        "logprob": -0.0001102625101339072
+      },
+      {
+        "text": " ",
+        "start": 7.2,
+        "end": 7.26,
+        "type": "spacing",
+        "logprob": -0.0005594118847511709
+      },
+      {
+        "text": "оперативного",
+        "start": 7.28,
+        "end": 7.92,
+        "type": "word",
+        "logprob": -0.0002477607774077721
+      },
+      {
+        "text": " ",
+        "start": 7.92,
+        "end": 7.98,
+        "type": "spacing",
+        "logprob": -0.00025185750564560294
+      },
+      {
+        "text": "командующего",
+        "start": 7.98,
+        "end": 8.74,
+        "type": "word",
+        "logprob": -0.0001564038425385661
+      }
+    ],
+    "transcription_id": "Jd5A47GSULef1DxKK7OI",
+    "audio_duration_secs": 8.88
+  },
+  "raw24-105.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "То есть кто-то засунул туда свою руку и им пришлось отпилить?",
+    "words": [
+      {
+        "text": "То",
+        "start": 0.22,
+        "end": 0.3,
+        "type": "word",
+        "logprob": -0.00026973424246534705
+      },
+      {
+        "text": " ",
+        "start": 0.3,
+        "end": 0.38,
+        "type": "spacing",
+        "logprob": -2.145764938177308e-06
+      },
+      {
+        "text": "есть",
+        "start": 0.38,
+        "end": 0.64,
+        "type": "word",
+        "logprob": -2.145764938177308e-06
+      },
+      {
+        "text": " ",
+        "start": 0.64,
+        "end": 0.82,
+        "type": "spacing",
+        "logprob": -1.5020257706055418e-05
+      },
+      {
+        "text": "кто-то",
+        "start": 0.82,
+        "end": 1.3,
+        "type": "word",
+        "logprob": -8.404197728850704e-06
+      },
+      {
+        "text": " ",
+        "start": 1.3,
+        "end": 1.36,
+        "type": "spacing",
+        "logprob": -6.651657167822123e-05
+      },
+      {
+        "text": "засунул",
+        "start": 1.36,
+        "end": 1.84,
+        "type": "word",
+        "logprob": -7.051799184409901e-05
+      },
+      {
+        "text": " ",
+        "start": 1.84,
+        "end": 1.9,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "туда",
+        "start": 1.9,
+        "end": 2.12,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 2.12,
+        "end": 2.18,
+        "type": "spacing",
+        "logprob": -1.6689286894688848e-06
+      },
+      {
+        "text": "свою",
+        "start": 2.18,
+        "end": 2.44,
+        "type": "word",
+        "logprob": -1.6689286894688848e-06
+      },
+      {
+        "text": " ",
+        "start": 2.44,
+        "end": 2.5,
+        "type": "spacing",
+        "logprob": -4.887569048150908e-06
+      },
+      {
+        "text": "руку",
+        "start": 2.5,
+        "end": 2.84,
+        "type": "word",
+        "logprob": -4.887569048150908e-06
+      },
+      {
+        "text": " ",
+        "start": 2.84,
+        "end": 3.08,
+        "type": "spacing",
+        "logprob": -0.002809151541441679
+      },
+      {
+        "text": "и",
+        "start": 3.08,
+        "end": 3.22,
+        "type": "word",
+        "logprob": -0.002809151541441679
+      },
+      {
+        "text": " ",
+        "start": 3.22,
+        "end": 3.22,
+        "type": "spacing",
+        "logprob": -0.007394681219011545
+      },
+      {
+        "text": "им",
+        "start": 4.12,
+        "end": 4.24,
+        "type": "word",
+        "logprob": -0.007394681219011545
+      },
+      {
+        "text": " ",
+        "start": 4.24,
+        "end": 4.3,
+        "type": "spacing",
+        "logprob": -5.960446742392378e-06
+      },
+      {
+        "text": "пришлось",
+        "start": 4.3,
+        "end": 4.76,
+        "type": "word",
+        "logprob": -5.960446742392378e-06
+      },
+      {
+        "text": " ",
+        "start": 4.76,
+        "end": 4.8,
+        "type": "spacing",
+        "logprob": -2.861018856492592e-06
+      },
+      {
+        "text": "отпилить?",
+        "start": 4.8,
+        "end": 5.42,
+        "type": "word",
+        "logprob": -0.011235901941492758
+      }
+    ],
+    "transcription_id": "2gh50cjrTNZpAOFLrp8I",
+    "audio_duration_secs": 5.84
+  },
+  "ch24-diff12.json": {
+    "chapter": 24,
+    "diff": 12,
+    "start": 913.7760000000001,
+    "end": 922.7959999999999,
+    "result": {
+      "result": "С собственным отражением американская спутниковая технология похожа на продвинутую модель спутника или просто большой"
+    }
+  },
+  "ch24-diff13.json": {
+    "chapter": 24,
+    "diff": 13,
+    "start": 1041.136,
+    "end": 1048.356,
+    "result": {
+      "result": "Кто то засунул туда свою руку и им пришлось отпилить начинает было руло"
+    }
+  },
+  "after-repair/stammer105-yandex.json": {
+    "result": "Свою руку и им пришлось"
+  },
+  "after-repair/raw24-105.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "То есть кто-то засунул туда свою руку и им пришлось отпилить?",
+    "words": [
+      {
+        "text": "То",
+        "start": 0.2,
+        "end": 0.3,
+        "type": "word",
+        "logprob": -0.00034278715611435473
+      },
+      {
+        "text": " ",
+        "start": 0.3,
+        "end": 0.36,
+        "type": "spacing",
+        "logprob": -8.34461570775602e-06
+      },
+      {
+        "text": "есть",
+        "start": 0.36,
+        "end": 0.62,
+        "type": "word",
+        "logprob": -8.34461570775602e-06
+      },
+      {
+        "text": " ",
+        "start": 0.62,
+        "end": 0.84,
+        "type": "spacing",
+        "logprob": -0.00010966652916977182
+      },
+      {
+        "text": "кто-то",
+        "start": 0.86,
+        "end": 1.36,
+        "type": "word",
+        "logprob": -5.6224036256935506e-05
+      },
+      {
+        "text": " ",
+        "start": 1.36,
+        "end": 1.44,
+        "type": "spacing",
+        "logprob": -6.651657167822123e-05
+      },
+      {
+        "text": "засунул",
+        "start": 1.44,
+        "end": 1.96,
+        "type": "word",
+        "logprob": -6.064144171042634e-05
+      },
+      {
+        "text": " ",
+        "start": 1.96,
+        "end": 2.02,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "туда",
+        "start": 2.02,
+        "end": 2.26,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 2.26,
+        "end": 2.32,
+        "type": "spacing",
+        "logprob": -3.099436753473128e-06
+      },
+      {
+        "text": "свою",
+        "start": 2.32,
+        "end": 2.6,
+        "type": "word",
+        "logprob": -3.099436753473128e-06
+      },
+      {
+        "text": " ",
+        "start": 2.6,
+        "end": 2.66,
+        "type": "spacing",
+        "logprob": -9.417489309271332e-06
+      },
+      {
+        "text": "руку",
+        "start": 2.66,
+        "end": 3.02,
+        "type": "word",
+        "logprob": -9.417489309271332e-06
+      },
+      {
+        "text": " ",
+        "start": 3.02,
+        "end": 3.12,
+        "type": "spacing",
+        "logprob": -0.01815464347600937
+      },
+      {
+        "text": "и",
+        "start": 3.18,
+        "end": 3.32,
+        "type": "word",
+        "logprob": -0.01815464347600937
+      },
+      {
+        "text": " ",
+        "start": 3.32,
+        "end": 3.32,
+        "type": "spacing",
+        "logprob": -0.07157246023416519
+      },
+      {
+        "text": "им",
+        "start": 4.2,
+        "end": 4.32,
+        "type": "word",
+        "logprob": -0.07157246023416519
+      },
+      {
+        "text": " ",
+        "start": 4.32,
+        "end": 4.38,
+        "type": "spacing",
+        "logprob": -6.318072337307967e-06
+      },
+      {
+        "text": "пришлось",
+        "start": 4.38,
+        "end": 4.84,
+        "type": "word",
+        "logprob": -6.318072337307967e-06
+      },
+      {
+        "text": " ",
+        "start": 4.84,
+        "end": 4.88,
+        "type": "spacing",
+        "logprob": -2.50339189733495e-06
+      },
+      {
+        "text": "отпилить?",
+        "start": 4.88,
+        "end": 5.5,
+        "type": "word",
+        "logprob": -0.0007982354712415448
+      }
+    ],
+    "transcription_id": "a0tMdLfaZX35qLQZioRc",
+    "audio_duration_secs": 5.92
+  },
+  "after-repair/ch24-diff13.json": {
+    "chapter": 24,
+    "diff": 13,
+    "start": 939.0400000000001,
+    "end": 947.04,
+    "result": {
+      "result": "Нужно отсюда выбираться руло фотографирует каждый заколок снимок яйца она делает дважды так как в то"
+    }
+  }
+}
