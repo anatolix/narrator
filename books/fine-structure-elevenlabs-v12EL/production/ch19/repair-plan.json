@@ -1,0 +1,14 @@
+{
+  "chapter": 19,
+  "resynthesize_chunks": [
+    23,
+    112
+  ],
+  "trim_start_seconds": {
+    "86": 0.96
+  },
+  "reason": "Clip23 Наука heard as ну-ка by Scribe/Yandex; clip112 missing Хе in isolated ASR; raw86 duplicates Нет (.22-.64 and1.20-1.64).",
+  "preserve_original_text_tags_voice_stress": true,
+  "review_required": true,
+  "blind_retry": false
+}

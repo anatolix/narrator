@@ -1,0 +1,11 @@
+{
+  "chapter": 18,
+  "resynthesize_chunks": [],
+  "trim_start_seconds": {
+    "94": 0.96
+  },
+  "reason": "Raw Scribe confirms duplicate Досада in clip94 (.14-.72 and1.16-1.74).",
+  "preserve_original_text_tags_voice_stress": true,
+  "review_required": true,
+  "blind_retry": false
+}
