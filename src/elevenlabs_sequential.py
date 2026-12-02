@@ -28,8 +28,19 @@ class Queue:
  def warn(self,message,kind):
   self.cmd([self.cli,'notifications','send','--title','Fine Structure — ElevenLabs','--message',message,'--conversation-id',self.conversation,'--channels','vellum','--dedupe-key','fs-v12el-'+kind,'--json'],timeout=90)
  def quota(self):
-  r=requests.get('https://api.elevenlabs.io/v1/user/subscription',headers={'xi-api-key':(self.w/'.secrets/elevenlabs_api_key').read_text().strip()},timeout=45,allow_redirects=False)
-  assert r.status_code==200,'Quota HTTP '+str(r.status_code);d=r.json();return {'character_count':d['character_count'],'character_limit':d['character_limit'],'remaining':d['character_limit']-d['character_count'],'time':time.time()}
+  key=(self.w/'.secrets/elevenlabs_api_key').read_text().strip()
+  last=None
+  for attempt in range(5):
+   try:
+    r=requests.get('https://api.elevenlabs.io/v1/user/subscription',headers={'xi-api-key':key},timeout=45,allow_redirects=False)
+    if r.status_code==200:
+     d=r.json();return {'character_count':d['character_count'],'character_limit':d['character_limit'],'remaining':d['character_limit']-d['character_count'],'time':time.time()}
+    last='Quota HTTP '+str(r.status_code)
+    if r.status_code<500:break
+   except requests.exceptions.RequestException as e:
+    last='Quota request error '+str(e)
+   time.sleep(min(30,2**attempt*2))
+  raise AssertionError(last or 'Quota check failed with no response')
  def low(self,q,needed=0):return q['remaining']<max(10000,int(.2*q['character_limit'])) or q['remaining']<needed+1000
  def publish(self,paths,message):
   assert not self.git('diff','--cached','--name-only'),'Other staged changes: stop rather than include them'
