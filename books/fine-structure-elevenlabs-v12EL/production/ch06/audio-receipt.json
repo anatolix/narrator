@@ -1,0 +1,17 @@
+{
+  "chapter": 6,
+  "status": "technical_qc_pass",
+  "file": "06 - Тафофобия.mp3",
+  "sha256": "d2b2c103c7c32fdb08c16cf8cdc801993f1f4a02eb17ec690b8c3faabbc46c08",
+  "bytes": 22896599,
+  "duration": 953.991837,
+  "pcm_duration": 953.96,
+  "chunks": 98,
+  "phrases": 202,
+  "source_script_sha256": "6e70293eeda1afbff4988ff012e25370ec89c7165eda909046e64ae6ce129bcc",
+  "source_stress_count": 1388,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

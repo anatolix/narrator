@@ -1,0 +1,21 @@
+{
+  "approved": true,
+  "audio_sha256": "d2b2c103c7c32fdb08c16cf8cdc801993f1f4a02eb17ec690b8c3faabbc46c08",
+  "transcript_sha256": "411e7568c2ac4658a9fb37e4380a3b28b2855d6055d5531b5c649c1d40ac8e30",
+  "quality_status": "accepted_with_explicit_pronunciation_warnings",
+  "notes": [
+    "6→шестая: expected spoken ordinal chapter number.",
+    "Уаабззз→вабз: nonlexical sound imitation; Scribe renders the sound approximately, independent Yandex omits it. Not evidence of missing lexical text; exact expression not verified by human listening.",
+    "Э→ээ: elongated hesitation, equivalent vocalization.",
+    "Муока→Моока: name pronunciation uncertainty. Independent Yandex hears Мооко in raw chunk21. Retain an explicit residual pronunciation warning; not claiming exact name fidelity.",
+    "Муоке→Мооке: same Muoka name-vowel uncertainty, not a missing or added character/phrase.",
+    "Муока→Моока: repeated same name-vowel uncertainty; retained warning.",
+    "Муока→Моока: repeated same name-vowel uncertainty; retained warning.",
+    "Эдриана→Эдриена: independent Yandex STT of chunk54 hears Эдриана as intended; Scribe vowel transcription difference.",
+    "неприспособленный→не приспособленный: orthographic word segmentation, equivalent speech.",
+    "о-о→о: stretched interjection is tokenized as two о in source. Independent Yandex of chunk96 hears И это о это какой же. No missing lexical word; no corrective synthesis warranted."
+  ],
+  "full_human_listening": false,
+  "review_commit": "fb2fd6b",
+  "reviewed_at": 1796212776.1467354
+}
