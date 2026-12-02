@@ -1,0 +1,10 @@
+{
+  "chapter": 29,
+  "chunk": 56,
+  "replacement_text": "произно́сит Митч, кре́пко сжима́я чё́рный предме́т, кото́рый, как ему ка́жется, лишь наполови́ну нахо́дится в его́ рука́х. Реа́льное простра́нство и во́здух ста́ли неопису́емо далеки́. Он зна́ет, что уже́ не сва́лится обра́тно. Он зна́ет, что́ уже́ набра́л необходи́мую для отры́ва ско́рость. Тепе́рь Ми́тчу лишь остаё́тся доказа́ть, что он впра́ве подня́ться ещё́ вы́ше.",
+  "expected_normalized_text": "произносит митч крепко сжимая черный предмет который как ему кажется лишь наполовину находится в его руках реальное пространство и воздух стали неописуемо далеки он знает что уже не свалится обратно он знает что уже набрал необходимую для отрыва скорость теперь митчу лишь остается доказать что он вправе подняться еще выше",
+  "source_chunk_sha256": "15a87b4ce549b300cca4650062fb7e76b123cfac0e8057bd1a1e64abdd4ed04c",
+  "source_master_sha256": "cd656d8d6c2bf4ba3e8bfbcac09bcfcd5594b617924f69848f4a9c8c1723a0f4",
+  "reason": "Two tagged attempts corrupt clip56 with repeated sentences and missing/mangled opening. Remove only resolute tags, same literal text/stresses/voice; independently verify before whole-clip replacement.",
+  "review_required": true
+}
