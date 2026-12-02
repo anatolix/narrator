@@ -1,0 +1,5 @@
+{
+  "status": "DIAGNOSTIC_ONLY_NOT_APPLIED",
+  "reason": "Existing repaired clip112 has a laugh event at0.04–1.18s; Хе is expressive chuckle, ordinary lexical ASR omits it. Neutral probe also recognized only Неплохо. No approval or apply marker; do not apply this probe.",
+  "human_listening": false
+}

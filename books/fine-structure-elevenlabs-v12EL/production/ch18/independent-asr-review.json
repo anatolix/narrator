@@ -1,0 +1,476 @@
+{
+  "ch18-raw115-yandex.json": {
+    "result": "Это последняя"
+  },
+  "ch18-raw95-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Ана",
+    "words": [
+      {
+        "text": "Ана",
+        "start": 0.22,
+        "end": 0.6,
+        "type": "word",
+        "logprob": -0.3263307511806488
+      }
+    ],
+    "transcription_id": "JvMn4djSM4pkNLsu3Z8G",
+    "audio_duration_secs": 1.12
+  },
+  "ch18-raw94-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Досада, досада",
+    "words": [
+      {
+        "text": "Досада,",
+        "start": 0.14,
+        "end": 0.72,
+        "type": "word",
+        "logprob": -0.0006224066590740611
+      },
+      {
+        "text": " ",
+        "start": 0.72,
+        "end": 1.16,
+        "type": "spacing",
+        "logprob": -3.576272320060525e-06
+      },
+      {
+        "text": "досада",
+        "start": 1.16,
+        "end": 1.74,
+        "type": "word",
+        "logprob": -2.8092586565738504e-05
+      }
+    ],
+    "transcription_id": "KPT4lWXAfFGsfIKn81t3",
+    "audio_duration_secs": 2.08
+  },
+  "ch18-raw32-yandex.json": {
+    "result": "Потому что я сбилась со счета без шуток мне стало интересно если верить моим текущим документам то я родилась 51 год тому назад но у меня уже заготовлены новые по ним мне снова будет 20"
+  },
+  "ch18-raw66-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "И если вы исчезнете, то новых может уже и не появиться. Если бы ты прожил столько же, сколько я, то понял бы, как ужасна Вселенная, в которой не осталось людей",
+    "words": [
+      {
+        "text": "И",
+        "start": 0.32,
+        "end": 0.38,
+        "type": "word",
+        "logprob": -0.07967371493577957
+      },
+      {
+        "text": " ",
+        "start": 0.38,
+        "end": 0.42,
+        "type": "spacing",
+        "logprob": -1.0728830375228426e-06
+      },
+      {
+        "text": "если",
+        "start": 0.44,
+        "end": 0.64,
+        "type": "word",
+        "logprob": -1.0728830375228426e-06
+      },
+      {
+        "text": " ",
+        "start": 0.64,
+        "end": 0.68,
+        "type": "spacing",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": "вы",
+        "start": 0.68,
+        "end": 0.76,
+        "type": "word",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": " ",
+        "start": 0.76,
+        "end": 0.82,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "исчезнете,",
+        "start": 0.82,
+        "end": 1.56,
+        "type": "word",
+        "logprob": -0.004728097299744149
+      },
+      {
+        "text": " ",
+        "start": 1.56,
+        "end": 2.1,
+        "type": "spacing",
+        "logprob": -7.152555099310121e-07
+      },
+      {
+        "text": "то",
+        "start": 2.1,
+        "end": 2.2,
+        "type": "word",
+        "logprob": -7.152555099310121e-07
+      },
+      {
+        "text": " ",
+        "start": 2.2,
+        "end": 2.26,
+        "type": "spacing",
+        "logprob": -1.645074735279195e-05
+      },
+      {
+        "text": "новых",
+        "start": 2.26,
+        "end": 2.6,
+        "type": "word",
+        "logprob": -1.645074735279195e-05
+      },
+      {
+        "text": " ",
+        "start": 2.6,
+        "end": 2.66,
+        "type": "spacing",
+        "logprob": -4.172316494077677e-06
+      },
+      {
+        "text": "может",
+        "start": 2.66,
+        "end": 2.94,
+        "type": "word",
+        "logprob": -4.172316494077677e-06
+      },
+      {
+        "text": " ",
+        "start": 2.94,
+        "end": 3.0,
+        "type": "spacing",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": "уже",
+        "start": 3.0,
+        "end": 3.16,
+        "type": "word",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": " ",
+        "start": 3.16,
+        "end": 3.2,
+        "type": "spacing",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": "и",
+        "start": 3.2,
+        "end": 3.24,
+        "type": "word",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": " ",
+        "start": 3.24,
+        "end": 3.28,
+        "type": "spacing",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": "не",
+        "start": 3.28,
+        "end": 3.38,
+        "type": "word",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": " ",
+        "start": 3.38,
+        "end": 3.42,
+        "type": "spacing",
+        "logprob": -0.0004409771354403347
+      },
+      {
+        "text": "появиться.",
+        "start": 3.42,
+        "end": 4.04,
+        "type": "word",
+        "logprob": -0.00022053625143314548
+      },
+      {
+        "text": " ",
+        "start": 4.04,
+        "end": 4.04,
+        "type": "spacing",
+        "logprob": -4.529942543740617e-06
+      },
+      {
+        "text": "Если",
+        "start": 4.78,
+        "end": 4.98,
+        "type": "word",
+        "logprob": -4.529942543740617e-06
+      },
+      {
+        "text": " ",
+        "start": 4.98,
+        "end": 5.0,
+        "type": "spacing",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": "бы",
+        "start": 5.0,
+        "end": 5.08,
+        "type": "word",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": " ",
+        "start": 5.08,
+        "end": 5.12,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "ты",
+        "start": 5.14,
+        "end": 5.22,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 5.22,
+        "end": 5.28,
+        "type": "spacing",
+        "logprob": -0.0001357701694360003
+      },
+      {
+        "text": "прожил",
+        "start": 5.28,
+        "end": 5.62,
+        "type": "word",
+        "logprob": -0.00011314180786333357
+      },
+      {
+        "text": " ",
+        "start": 5.62,
+        "end": 5.72,
+        "type": "spacing",
+        "logprob": -3.2186455882765586e-06
+      },
+      {
+        "text": "столько",
+        "start": 5.72,
+        "end": 6.06,
+        "type": "word",
+        "logprob": -3.2186455882765586e-06
+      },
+      {
+        "text": " ",
+        "start": 6.06,
+        "end": 6.1,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "же,",
+        "start": 6.1,
+        "end": 6.18,
+        "type": "word",
+        "logprob": -2.0265525980297148e-06
+      },
+      {
+        "text": " ",
+        "start": 6.18,
+        "end": 6.26,
+        "type": "spacing",
+        "logprob": -0.007711403537541628
+      },
+      {
+        "text": "сколько",
+        "start": 6.26,
+        "end": 6.62,
+        "type": "word",
+        "logprob": -0.007711403537541628
+      },
+      {
+        "text": " ",
+        "start": 6.62,
+        "end": 6.7,
+        "type": "spacing",
+        "logprob": -1.1920928244535389e-07
+      },
+      {
+        "text": "я,",
+        "start": 6.7,
+        "end": 6.82,
+        "type": "word",
+        "logprob": -4.17232396188183e-07
+      },
+      {
+        "text": " ",
+        "start": 6.82,
+        "end": 6.84,
+        "type": "spacing",
+        "logprob": -9.536738616588991e-07
+      },
+      {
+        "text": "то",
+        "start": 7.38,
+        "end": 7.52,
+        "type": "word",
+        "logprob": -9.536738616588991e-07
+      },
+      {
+        "text": " ",
+        "start": 7.52,
+        "end": 7.6,
+        "type": "spacing",
+        "logprob": -1.6927575416048057e-05
+      },
+      {
+        "text": "понял",
+        "start": 7.6,
+        "end": 7.9,
+        "type": "word",
+        "logprob": -1.6927575416048057e-05
+      },
+      {
+        "text": " ",
+        "start": 7.9,
+        "end": 7.96,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "бы,",
+        "start": 7.96,
+        "end": 8.039,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 8.039,
+        "end": 8.119,
+        "type": "spacing",
+        "logprob": -8.344646857949556e-07
+      },
+      {
+        "text": "как",
+        "start": 8.119,
+        "end": 8.3,
+        "type": "word",
+        "logprob": -8.344646857949556e-07
+      },
+      {
+        "text": " ",
+        "start": 8.3,
+        "end": 8.36,
+        "type": "spacing",
+        "logprob": -1.0728830375228426e-06
+      },
+      {
+        "text": "ужасна",
+        "start": 8.36,
+        "end": 8.86,
+        "type": "word",
+        "logprob": -0.0011577912370626109
+      },
+      {
+        "text": " ",
+        "start": 8.86,
+        "end": 8.9,
+        "type": "spacing",
+        "logprob": -0.2015186846256256
+      },
+      {
+        "text": "Вселенная,",
+        "start": 8.9,
+        "end": 9.5,
+        "type": "word",
+        "logprob": -0.06046499900762683
+      },
+      {
+        "text": " ",
+        "start": 9.5,
+        "end": 9.58,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "в",
+        "start": 9.58,
+        "end": 9.62,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 9.62,
+        "end": 9.66,
+        "type": "spacing",
+        "logprob": -2.861018856492592e-06
+      },
+      {
+        "text": "которой",
+        "start": 9.66,
+        "end": 10.0,
+        "type": "word",
+        "logprob": -2.861018856492592e-06
+      },
+      {
+        "text": " ",
+        "start": 10.0,
+        "end": 10.04,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "не",
+        "start": 10.04,
+        "end": 10.12,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 10.12,
+        "end": 10.18,
+        "type": "spacing",
+        "logprob": -0.0003090619284193963
+      },
+      {
+        "text": "осталось",
+        "start": 10.18,
+        "end": 10.66,
+        "type": "word",
+        "logprob": -0.0003090619284193963
+      },
+      {
+        "text": " ",
+        "start": 10.66,
+        "end": 10.7,
+        "type": "spacing",
+        "logprob": -2.3841830625315197e-06
+      },
+      {
+        "text": "людей",
+        "start": 10.7,
+        "end": 11.14,
+        "type": "word",
+        "logprob": -2.3841830625315197e-06
+      }
+    ],
+    "transcription_id": "UQb7qDcaTsCkResj4csk",
+    "audio_duration_secs": 11.28
+  }
+}

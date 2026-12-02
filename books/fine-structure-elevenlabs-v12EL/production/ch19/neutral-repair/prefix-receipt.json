@@ -1,0 +1,18 @@
+{
+  "sha256": "cc187dae122b967d5016b271364ec124e8361d40587470e78fe2a7b65c42e43d",
+  "bytes": 28046,
+  "payload": {
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128",
+    "text": "Хе́. Непло́хо.",
+    "voice_id": "iP95p4xoKVk53GoZ742B"
+  },
+  "request_id": "PhTPz8iNy9BztSA17jkD",
+  "character_cost": "6",
+  "commit": "e6f9824948eff2826a716ca89ea83dc190660ca4"
+}

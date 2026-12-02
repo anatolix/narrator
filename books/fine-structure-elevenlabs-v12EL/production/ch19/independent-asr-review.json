@@ -1,0 +1,159 @@
+{
+  "ch19-raw87-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Нет, он прав!",
+    "words": [
+      {
+        "text": "Нет,",
+        "start": 0.24,
+        "end": 0.6,
+        "type": "word",
+        "logprob": -0.0008020814202609472
+      },
+      {
+        "text": " ",
+        "start": 0.6,
+        "end": 0.94,
+        "type": "spacing",
+        "logprob": -6.556489552167477e-06
+      },
+      {
+        "text": "он",
+        "start": 0.94,
+        "end": 1.06,
+        "type": "word",
+        "logprob": -6.556489552167477e-06
+      },
+      {
+        "text": " ",
+        "start": 1.06,
+        "end": 1.16,
+        "type": "spacing",
+        "logprob": -5.125986263010418e-06
+      },
+      {
+        "text": "прав!",
+        "start": 1.16,
+        "end": 1.62,
+        "type": "word",
+        "logprob": -0.03212542234796274
+      }
+    ],
+    "transcription_id": "zVCDqFYNMifkKLzb9GIB",
+    "audio_duration_secs": 1.92
+  },
+  "ch19-raw23-yandex.json": {
+    "result": "Ну ка впрочем никогда не развивается ради самой себя пусть на деле все должно быть иначе мне бы и самому этого хотелось но просто представьте себе потенциал возможность за секунду с четвертью преодолеть расстояние от земли до луны не пересекая разделяющего их пространства или оснастить подобным устройством космический телескоп предназначенный для улавливания"
+  },
+  "ch19-raw51-yandex.json": {
+    "result": "Когда том решил все бросить то признался мне что боится возмездия со стороны куда более могущественного существа чем он сам он приводит факты невероятно точно выверенные по времени удары молнии кажущиеся невозможными случаи телепортации я относился к этому скептически потому считаю что моя работа обязывает оставаться скептиком до тех пор пока не"
+  },
+  "ch19-raw86-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Нет, нет!",
+    "words": [
+      {
+        "text": "Нет,",
+        "start": 0.22,
+        "end": 0.64,
+        "type": "word",
+        "logprob": -0.035958018896053545
+      },
+      {
+        "text": " ",
+        "start": 0.64,
+        "end": 1.18,
+        "type": "spacing",
+        "logprob": -3.2543604902457446e-05
+      },
+      {
+        "text": "нет!",
+        "start": 1.2,
+        "end": 1.64,
+        "type": "word",
+        "logprob": -0.0317586768160254
+      }
+    ],
+    "transcription_id": "rMDWhVPTKrwl5ucMA228",
+    "audio_duration_secs": 2.0
+  },
+  "ch19-raw112-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Неплохо",
+    "words": [
+      {
+        "text": "Неплохо",
+        "start": 1.52,
+        "end": 2.1,
+        "type": "word",
+        "logprob": -0.000411962012841676
+      }
+    ],
+    "transcription_id": "3Wcch25eh6wEZtmJhNG3",
+    "audio_duration_secs": 2.48
+  },
+  "ch19-raw84-yandex.json": {
+    "result": "Иература и давление на это не влияют как и глубина универсальные законы одинаковы в любой точек пространства иначе они бы не назывались"
+  },
+  "fixed/ch19-diff15.json": {
+    "result": "В кулере пусто судя по грохотанию пластиковых бутылок которые ему удается найти"
+  },
+  "fixed/ch19-raw23-yandex.json": {
+    "result": "Наука впрочем никогда не развивается ради самой себя пусть на деле все должно быть иначе мне бы и самому этого хотелось но просто представьте себе потенциал возможно"
+  },
+  "fixed/ch19-raw112-events.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "[смеется] Неплохо",
+    "words": [
+      {
+        "text": "[смеется]",
+        "start": 0.04,
+        "end": 1.18,
+        "type": "audio_event",
+        "logprob": -0.17139481149150101
+      },
+      {
+        "text": " ",
+        "start": 1.18,
+        "end": 1.38,
+        "type": "spacing",
+        "logprob": -0.008709066547453403
+      },
+      {
+        "text": "Неплохо",
+        "start": 1.42,
+        "end": 2.02,
+        "type": "word",
+        "logprob": -0.002502865050895967
+      }
+    ],
+    "transcription_id": "5jwCMDZQRIfYfx7cWzBW",
+    "audio_duration_secs": 2.32
+  },
+  "fixed/ch19-diff3.json": {
+    "result": "Угодно все сводится лишь к вычислениями и приложению необходимого количества энергии когда информация"
+  },
+  "fixed/ch19-raw112-scribe.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Неплохо",
+    "words": [
+      {
+        "text": "Неплохо",
+        "start": 1.42,
+        "end": 2.02,
+        "type": "word",
+        "logprob": -0.0032166931809050375
+      }
+    ],
+    "transcription_id": "3POG9Aa8yczHoIaaln0v",
+    "audio_duration_secs": 2.32
+  },
+  "fixed/ch19-raw112-yandex.json": {
+    "result": "Неплохо"
+  }
+}
