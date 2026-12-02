@@ -1,0 +1,17 @@
+{
+  "chapter": 15,
+  "status": "technical_qc_pass",
+  "file": "15 - Тысяча девятьсот семидесятый — (…часть 1).mp3",
+  "sha256": "e5d8ac60ba8140765c3d734ff1647df890d06322192060f720833939249ca5d4",
+  "bytes": 22633342,
+  "duration": 943.020408,
+  "pcm_duration": 942.98,
+  "chunks": 73,
+  "phrases": 170,
+  "source_script_sha256": "1d6c66a5a2980c7d5c463bd03d2bb7e36c5f91d82a32eb0222c143055c79ddf9",
+  "source_stress_count": 1388,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
