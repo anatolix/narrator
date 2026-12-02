@@ -307,5 +307,10 @@
       "verification": "Disk native SHA256 and size match"
     },
     "human_listening_approved": false
+  },
+  "chapter_14": {
+    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "plan": "production/ch14/plan.json",
+    "human_md": "chapters/ch14/human.md"
   }
 }
