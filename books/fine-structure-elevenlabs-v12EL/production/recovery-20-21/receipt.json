@@ -1,0 +1,16 @@
+{
+  "commit": "ccf2ed4acaa1afcce6b9f31f1424ae15b32e2dba",
+  "cached_clips_unchanged": 288,
+  "new_tts_requests": 0,
+  "asr20_repeat_authorization": {
+    "approved": true,
+    "audio_sha256": "fabc3e91edef24533f464b2cb83b35668c0342a37960a200734fbf3db36a5ebe",
+    "user_authorization": "поправь и проверь. А почему вообще буквы и слова теряются?",
+    "scope": "One ASR20 repeat possibly already billed; no TTS20 repeat. Explicit interpretation disclosed in parent conversation."
+  },
+  "review": "REQUIRED",
+  "chapters": [
+    20,
+    21
+  ]
+}
