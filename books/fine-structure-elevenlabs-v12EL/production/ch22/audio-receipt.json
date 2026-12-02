@@ -1,0 +1,17 @@
+{
+  "chapter": 22,
+  "status": "technical_qc_pass",
+  "file": "22 - Покидая реальный мир.mp3",
+  "sha256": "cb4163de611d75b154be82e218d50d47035acf9cdcf4216030707bd6d3e8238d",
+  "bytes": 14466173,
+  "duration": 602.723265,
+  "pcm_duration": 602.68,
+  "chunks": 82,
+  "phrases": 184,
+  "source_script_sha256": "526ba99267c80a4b8b0bda9dcb457dc4d1d364cc9c09d5d5dde69ede0ab74bca",
+  "source_stress_count": 902,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}

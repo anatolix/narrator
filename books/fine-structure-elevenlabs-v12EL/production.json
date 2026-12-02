@@ -429,9 +429,19 @@
     "human_listening_approved": false
   },
   "chapter_22": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch22/plan.json",
-    "human_md": "chapters/ch22/human.md"
+    "human_md": "chapters/ch22/human.md",
+    "pre_synthesis_commit": "3d9938dedae00cbe74e99539b3141d06d77b9f94",
+    "delivery": {
+      "chapter": 22,
+      "path": "/Juno/fine structure A12EL/22 - Покидая реальный мир.mp3",
+      "size": 14466173,
+      "sha256": "cb4163de611d75b154be82e218d50d47035acf9cdcf4216030707bd6d3e8238d",
+      "duration": 602.723265,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_23": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
