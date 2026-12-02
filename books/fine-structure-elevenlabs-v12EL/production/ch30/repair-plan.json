@@ -1,0 +1,16 @@
+{
+  "chapter": 30,
+  "resynthesize_chunks": [
+    39,
+    49,
+    57
+  ],
+  "trim_start_seconds": {},
+  "reason": {
+    "39": "Full and raw Scribe plus Yandex confirm extra speech in Увы, но нет. Exact payload retry, not unsafe trim across corrupted utterance.",
+    "49": "Both recognizers give Не сработало instead of source Не сработала. Exact payload retry.",
+    "57": "Full/raw Scribe and Yandex omit initial произносит она; raw starts В ее глазах at0.16s. Exact payload retry."
+  },
+  "unchanged_chunks": 57,
+  "scope": "Same text/stress/tags/voices; preserve originals; full ASR then review, no automatic approval"
+}
