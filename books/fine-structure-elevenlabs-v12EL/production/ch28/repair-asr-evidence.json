@@ -1,0 +1,241 @@
+{
+  "raw28-70.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Три",
+    "words": [
+      {
+        "text": "Три",
+        "start": 0.18,
+        "end": 0.5,
+        "type": "word",
+        "logprob": -0.4259648025035858
+      }
+    ],
+    "transcription_id": "4n5WCCLO1UGyYaNQfGcx",
+    "audio_duration_secs": 0.88
+  },
+  "raw28-40.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Ты правда в это веришь?",
+    "words": [
+      {
+        "text": "Ты",
+        "start": 0.16,
+        "end": 0.34,
+        "type": "word",
+        "logprob": -9.452849917579442e-05
+      },
+      {
+        "text": " ",
+        "start": 0.34,
+        "end": 0.5,
+        "type": "spacing",
+        "logprob": -0.003197202691808343
+      },
+      {
+        "text": "правда",
+        "start": 0.5,
+        "end": 0.86,
+        "type": "word",
+        "logprob": -0.003197202691808343
+      },
+      {
+        "text": " ",
+        "start": 0.86,
+        "end": 0.88,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "в",
+        "start": 0.88,
+        "end": 0.9,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 0.9,
+        "end": 0.94,
+        "type": "spacing",
+        "logprob": -1.5497195136049413e-06
+      },
+      {
+        "text": "это",
+        "start": 0.94,
+        "end": 1.12,
+        "type": "word",
+        "logprob": -1.5497195136049413e-06
+      },
+      {
+        "text": " ",
+        "start": 1.12,
+        "end": 1.18,
+        "type": "spacing",
+        "logprob": -7.510157047363464e-06
+      },
+      {
+        "text": "веришь?",
+        "start": 1.18,
+        "end": 1.58,
+        "type": "word",
+        "logprob": -9.502589234346357e-06
+      }
+    ],
+    "transcription_id": "RSdIPljGUEusOjS44c2R",
+    "audio_duration_secs": 1.92
+  },
+  "ch28-diff11.json": {
+    "chapter": 28,
+    "diff": 11,
+    "start": 419.844,
+    "end": 427.204,
+    "result": {
+      "result": "Почему ты спрашиваешь вот это уравнение клика модуль в квадратных скобках математически"
+    }
+  },
+  "ch28-diff25.json": {
+    "chapter": 28,
+    "diff": 25,
+    "start": 801.248,
+    "end": 808.0079999999999,
+    "result": {
+      "result": "В это я верить не хочу Я понимаю что дела плохи"
+    }
+  },
+  "ch28-diff20.json": {
+    "chapter": 28,
+    "diff": 20,
+    "start": 667.104,
+    "end": 675.1039999999999,
+    "result": {
+      "result": "Наверху все иначе замечает мерфи калрус говорил что там действуют другие правила"
+    }
+  },
+  "ch28-diff23.json": {
+    "chapter": 28,
+    "diff": 23,
+    "start": 743.928,
+    "end": 749.428,
+    "result": {
+      "result": "Все это не более чем наблюдение верить во что то значит быть уверенным"
+    }
+  },
+  "ch28-diff14.json": {
+    "chapter": 28,
+    "diff": 14,
+    "start": 475.324,
+    "end": 484.064,
+    "result": {
+      "result": "Ты и правда в это веришь говорит чен как и есть ты пытаешься примирить 2 непримиримых понятия"
+    }
+  },
+  "ch28-diff13.json": {
+    "chapter": 28,
+    "diff": 13,
+    "start": 472.724,
+    "end": 478.904,
+    "result": {
+      "result": "Сомневается в его словах ты правда в это веришь говорит чен"
+    }
+  },
+  "ch28-diff7.json": {
+    "chapter": 28,
+    "diff": 7,
+    "start": 269.96,
+    "end": 276.32,
+    "result": {
+      "result": "Сложная нанотехнология то мой ответ да зевс 1 из таких встречается если ты с"
+    }
+  },
+  "raw28-42.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Как и есть",
+    "words": [
+      {
+        "text": "Как",
+        "start": 0.26,
+        "end": 0.44,
+        "type": "word",
+        "logprob": -7.533743337262422e-05
+      },
+      {
+        "text": " ",
+        "start": 0.44,
+        "end": 0.48,
+        "type": "spacing",
+        "logprob": -0.0001419681793777272
+      },
+      {
+        "text": "и",
+        "start": 0.48,
+        "end": 0.56,
+        "type": "word",
+        "logprob": -0.0001419681793777272
+      },
+      {
+        "text": " ",
+        "start": 0.56,
+        "end": 0.68,
+        "type": "spacing",
+        "logprob": -4.768370445162873e-07
+      },
+      {
+        "text": "есть",
+        "start": 0.68,
+        "end": 1.02,
+        "type": "word",
+        "logprob": -4.768370445162873e-07
+      }
+    ],
+    "transcription_id": "oBgVOMwxNdWelFfhCScb",
+    "audio_duration_secs": 1.44
+  },
+  "after-repair/raw28-42.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Так и есть",
+    "words": [
+      {
+        "text": "Так",
+        "start": 0.2,
+        "end": 0.38,
+        "type": "word",
+        "logprob": -5.972207145532593e-05
+      },
+      {
+        "text": " ",
+        "start": 0.38,
+        "end": 0.44,
+        "type": "spacing",
+        "logprob": -7.271740287251305e-06
+      },
+      {
+        "text": "и",
+        "start": 0.44,
+        "end": 0.52,
+        "type": "word",
+        "logprob": -7.271740287251305e-06
+      },
+      {
+        "text": " ",
+        "start": 0.52,
+        "end": 0.64,
+        "type": "spacing",
+        "logprob": -1.5497195136049413e-06
+      },
+      {
+        "text": "есть",
+        "start": 0.64,
+        "end": 0.96,
+        "type": "word",
+        "logprob": -1.5497195136049413e-06
+      }
+    ],
+    "transcription_id": "FMloFbdKci8YymILkD6U",
+    "audio_duration_secs": 1.44
+  }
+}

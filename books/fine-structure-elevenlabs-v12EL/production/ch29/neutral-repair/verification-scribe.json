@@ -1,0 +1,702 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Произносит Митч, крепко сжимая черный предмет, который, как ему кажется, лишь наполовину находится в его руках. Реальное пространство и воздух стали неописуемо далеки. Он знает, что уже не свалится обратно. Он знает, что уже набрал необходимую для отрыва скорость. Теперь Митчу лишь остается доказать, что он вправе подняться еще выше",
+  "words": [
+    {
+      "text": "Произносит",
+      "start": 0.08,
+      "end": 0.66,
+      "type": "word",
+      "logprob": -0.02790138932687114
+    },
+    {
+      "text": " ",
+      "start": 0.66,
+      "end": 0.76,
+      "type": "spacing",
+      "logprob": -0.00026258357684127986
+    },
+    {
+      "text": "Митч,",
+      "start": 0.76,
+      "end": 1.04,
+      "type": "word",
+      "logprob": -0.0004376776414574124
+    },
+    {
+      "text": " ",
+      "start": 1.04,
+      "end": 1.38,
+      "type": "spacing",
+      "logprob": -0.00013541258522309363
+    },
+    {
+      "text": "крепко",
+      "start": 1.38,
+      "end": 1.76,
+      "type": "word",
+      "logprob": -9.075189363253837e-05
+    },
+    {
+      "text": " ",
+      "start": 1.76,
+      "end": 1.82,
+      "type": "spacing",
+      "logprob": -0.0001401803019689396
+    },
+    {
+      "text": "сжимая",
+      "start": 1.82,
+      "end": 2.28,
+      "type": "word",
+      "logprob": -0.0001844237970847947
+    },
+    {
+      "text": " ",
+      "start": 2.28,
+      "end": 2.34,
+      "type": "spacing",
+      "logprob": -0.08899878710508347
+    },
+    {
+      "text": "черный",
+      "start": 2.34,
+      "end": 2.66,
+      "type": "word",
+      "logprob": -0.08899878710508347
+    },
+    {
+      "text": " ",
+      "start": 2.66,
+      "end": 2.7,
+      "type": "spacing",
+      "logprob": -1.2397689715726301e-05
+    },
+    {
+      "text": "предмет,",
+      "start": 2.7,
+      "end": 3.2,
+      "type": "word",
+      "logprob": -1.1309913645618508e-05
+    },
+    {
+      "text": " ",
+      "start": 3.2,
+      "end": 3.54,
+      "type": "spacing",
+      "logprob": -4.184158387943171e-05
+    },
+    {
+      "text": "который,",
+      "start": 3.54,
+      "end": 3.86,
+      "type": "word",
+      "logprob": -3.760975971545122e-05
+    },
+    {
+      "text": " ",
+      "start": 3.86,
+      "end": 3.94,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "как",
+      "start": 3.94,
+      "end": 4.08,
+      "type": "word",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": " ",
+      "start": 4.08,
+      "end": 4.14,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "ему",
+      "start": 4.14,
+      "end": 4.3,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": " ",
+      "start": 4.3,
+      "end": 4.36,
+      "type": "spacing",
+      "logprob": -1.5497195136049413e-06
+    },
+    {
+      "text": "кажется,",
+      "start": 4.36,
+      "end": 4.78,
+      "type": "word",
+      "logprob": -1.6987307986937594e-06
+    },
+    {
+      "text": " ",
+      "start": 4.78,
+      "end": 5.08,
+      "type": "spacing",
+      "logprob": -7.64102369430475e-05
+    },
+    {
+      "text": "лишь",
+      "start": 5.08,
+      "end": 5.24,
+      "type": "word",
+      "logprob": -7.64102369430475e-05
+    },
+    {
+      "text": " ",
+      "start": 5.24,
+      "end": 5.3,
+      "type": "spacing",
+      "logprob": -0.0002348147245356813
+    },
+    {
+      "text": "наполовину",
+      "start": 5.3,
+      "end": 5.9,
+      "type": "word",
+      "logprob": -9.752599573857879e-05
+    },
+    {
+      "text": " ",
+      "start": 5.9,
+      "end": 5.94,
+      "type": "spacing",
+      "logprob": -4.255681051290594e-05
+    },
+    {
+      "text": "находится",
+      "start": 5.94,
+      "end": 6.44,
+      "type": "word",
+      "logprob": -4.255681051290594e-05
+    },
+    {
+      "text": " ",
+      "start": 6.44,
+      "end": 6.46,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "в",
+      "start": 6.46,
+      "end": 6.48,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": " ",
+      "start": 6.48,
+      "end": 6.56,
+      "type": "spacing",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": "его",
+      "start": 6.56,
+      "end": 6.7,
+      "type": "word",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": " ",
+      "start": 6.7,
+      "end": 6.74,
+      "type": "spacing",
+      "logprob": -0.0001110968878492713
+    },
+    {
+      "text": "руках.",
+      "start": 6.74,
+      "end": 7.18,
+      "type": "word",
+      "logprob": -9.353441146231489e-05
+    },
+    {
+      "text": " ",
+      "start": 7.18,
+      "end": 7.18,
+      "type": "spacing",
+      "logprob": -4.291525328881107e-06
+    },
+    {
+      "text": "Реальное",
+      "start": 7.92,
+      "end": 8.4,
+      "type": "word",
+      "logprob": -4.7385578909597825e-06
+    },
+    {
+      "text": " ",
+      "start": 8.4,
+      "end": 8.44,
+      "type": "spacing",
+      "logprob": -4.51792984677013e-05
+    },
+    {
+      "text": "пространство",
+      "start": 8.44,
+      "end": 9.24,
+      "type": "word",
+      "logprob": -4.51792984677013e-05
+    },
+    {
+      "text": " ",
+      "start": 9.24,
+      "end": 9.3,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "и",
+      "start": 9.3,
+      "end": 9.38,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 9.38,
+      "end": 9.44,
+      "type": "spacing",
+      "logprob": -1.3470558769768104e-05
+    },
+    {
+      "text": "воздух",
+      "start": 9.44,
+      "end": 9.88,
+      "type": "word",
+      "logprob": -1.3470558769768104e-05
+    },
+    {
+      "text": " ",
+      "start": 9.88,
+      "end": 10.16,
+      "type": "spacing",
+      "logprob": -1.6212332411669195e-05
+    },
+    {
+      "text": "стали",
+      "start": 10.16,
+      "end": 10.42,
+      "type": "word",
+      "logprob": -1.6212332411669195e-05
+    },
+    {
+      "text": " ",
+      "start": 10.42,
+      "end": 10.48,
+      "type": "spacing",
+      "logprob": -3.421248038648628e-05
+    },
+    {
+      "text": "неописуемо",
+      "start": 10.48,
+      "end": 11.24,
+      "type": "word",
+      "logprob": -0.0005218280890403548
+    },
+    {
+      "text": " ",
+      "start": 11.24,
+      "end": 11.28,
+      "type": "spacing",
+      "logprob": -0.00045134371612221
+    },
+    {
+      "text": "далеки.",
+      "start": 11.28,
+      "end": 11.78,
+      "type": "word",
+      "logprob": -0.00026155507008037863
+    },
+    {
+      "text": " ",
+      "start": 11.78,
+      "end": 11.78,
+      "type": "spacing",
+      "logprob": -7.390948667307384e-06
+    },
+    {
+      "text": "Он",
+      "start": 12.48,
+      "end": 12.62,
+      "type": "word",
+      "logprob": -7.390948667307384e-06
+    },
+    {
+      "text": " ",
+      "start": 12.62,
+      "end": 12.7,
+      "type": "spacing",
+      "logprob": -3.933898824470816e-06
+    },
+    {
+      "text": "знает,",
+      "start": 12.7,
+      "end": 13.06,
+      "type": "word",
+      "logprob": -3.2782490203923467e-06
+    },
+    {
+      "text": " ",
+      "start": 13.06,
+      "end": 13.16,
+      "type": "spacing",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": "что",
+      "start": 13.16,
+      "end": 13.28,
+      "type": "word",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": " ",
+      "start": 13.28,
+      "end": 13.34,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "уже",
+      "start": 13.34,
+      "end": 13.5,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 13.5,
+      "end": 13.54,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "не",
+      "start": 13.54,
+      "end": 13.64,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 13.64,
+      "end": 13.7,
+      "type": "spacing",
+      "logprob": -0.0007899263291619718
+    },
+    {
+      "text": "свалится",
+      "start": 13.7,
+      "end": 14.14,
+      "type": "word",
+      "logprob": -0.0005530535981961293
+    },
+    {
+      "text": " ",
+      "start": 14.14,
+      "end": 14.2,
+      "type": "spacing",
+      "logprob": -1.0728830375228426e-06
+    },
+    {
+      "text": "обратно.",
+      "start": 14.2,
+      "end": 14.7,
+      "type": "word",
+      "logprob": -1.281498882121923e-06
+    },
+    {
+      "text": " ",
+      "start": 14.7,
+      "end": 15.26,
+      "type": "spacing",
+      "logprob": -4.768360213347478e-06
+    },
+    {
+      "text": "Он",
+      "start": 15.26,
+      "end": 15.36,
+      "type": "word",
+      "logprob": -4.768360213347478e-06
+    },
+    {
+      "text": " ",
+      "start": 15.36,
+      "end": 15.48,
+      "type": "spacing",
+      "logprob": -5.364403477869928e-06
+    },
+    {
+      "text": "знает,",
+      "start": 15.48,
+      "end": 15.84,
+      "type": "word",
+      "logprob": -4.549809072310988e-06
+    },
+    {
+      "text": " ",
+      "start": 15.84,
+      "end": 15.92,
+      "type": "spacing",
+      "logprob": -1.1920922133867862e-06
+    },
+    {
+      "text": "что",
+      "start": 15.92,
+      "end": 16.059,
+      "type": "word",
+      "logprob": -1.1920922133867862e-06
+    },
+    {
+      "text": " ",
+      "start": 16.059,
+      "end": 16.12,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "уже",
+      "start": 16.12,
+      "end": 16.28,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": " ",
+      "start": 16.28,
+      "end": 16.32,
+      "type": "spacing",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": "набрал",
+      "start": 16.32,
+      "end": 16.68,
+      "type": "word",
+      "logprob": -1.8298312549328937e-05
+    },
+    {
+      "text": " ",
+      "start": 16.68,
+      "end": 16.74,
+      "type": "spacing",
+      "logprob": -0.00017641419253777713
+    },
+    {
+      "text": "необходимую",
+      "start": 16.74,
+      "end": 17.44,
+      "type": "word",
+      "logprob": -0.0001295366698121308
+    },
+    {
+      "text": " ",
+      "start": 17.44,
+      "end": 17.5,
+      "type": "spacing",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": "для",
+      "start": 17.5,
+      "end": 17.62,
+      "type": "word",
+      "logprob": -5.960462772236497e-07
+    },
+    {
+      "text": " ",
+      "start": 17.62,
+      "end": 17.66,
+      "type": "spacing",
+      "logprob": -3.6477376852417365e-05
+    },
+    {
+      "text": "отрыва",
+      "start": 17.66,
+      "end": 18.0,
+      "type": "word",
+      "logprob": -2.9801866427684825e-05
+    },
+    {
+      "text": " ",
+      "start": 18.0,
+      "end": 18.08,
+      "type": "spacing",
+      "logprob": -1.7762025890988298e-05
+    },
+    {
+      "text": "скорость.",
+      "start": 18.08,
+      "end": 18.6,
+      "type": "word",
+      "logprob": -1.5854694822792226e-05
+    },
+    {
+      "text": " ",
+      "start": 18.6,
+      "end": 18.6,
+      "type": "spacing",
+      "logprob": -8.702239938429557e-06
+    },
+    {
+      "text": "Теперь",
+      "start": 19.24,
+      "end": 19.6,
+      "type": "word",
+      "logprob": -8.702239938429557e-06
+    },
+    {
+      "text": " ",
+      "start": 19.6,
+      "end": 19.82,
+      "type": "spacing",
+      "logprob": -5.8530047681415454e-05
+    },
+    {
+      "text": "Митчу",
+      "start": 19.82,
+      "end": 20.1,
+      "type": "word",
+      "logprob": -5.600220392807387e-05
+    },
+    {
+      "text": " ",
+      "start": 20.1,
+      "end": 20.14,
+      "type": "spacing",
+      "logprob": -2.706014311115723e-05
+    },
+    {
+      "text": "лишь",
+      "start": 20.14,
+      "end": 20.3,
+      "type": "word",
+      "logprob": -2.706014311115723e-05
+    },
+    {
+      "text": " ",
+      "start": 20.3,
+      "end": 20.34,
+      "type": "spacing",
+      "logprob": -0.0019493164727464318
+    },
+    {
+      "text": "остается",
+      "start": 20.34,
+      "end": 20.84,
+      "type": "word",
+      "logprob": -0.0019493164727464318
+    },
+    {
+      "text": " ",
+      "start": 20.84,
+      "end": 20.88,
+      "type": "spacing",
+      "logprob": -0.00012635385792236775
+    },
+    {
+      "text": "доказать,",
+      "start": 20.9,
+      "end": 21.46,
+      "type": "word",
+      "logprob": -3.513843773185322e-05
+    },
+    {
+      "text": " ",
+      "start": 21.46,
+      "end": 21.76,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "что",
+      "start": 21.76,
+      "end": 21.86,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 21.86,
+      "end": 21.9,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "он",
+      "start": 21.92,
+      "end": 22.02,
+      "type": "word",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": " ",
+      "start": 22.02,
+      "end": 22.1,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "вправе",
+      "start": 22.1,
+      "end": 22.52,
+      "type": "word",
+      "logprob": -0.007086527984938584
+    },
+    {
+      "text": " ",
+      "start": 22.52,
+      "end": 22.58,
+      "type": "spacing",
+      "logprob": -4.768360213347478e-06
+    },
+    {
+      "text": "подняться",
+      "start": 22.58,
+      "end": 23.06,
+      "type": "word",
+      "logprob": -2.8610165827558376e-06
+    },
+    {
+      "text": " ",
+      "start": 23.06,
+      "end": 23.18,
+      "type": "spacing",
+      "logprob": -0.0019293281948193908
+    },
+    {
+      "text": "еще",
+      "start": 23.18,
+      "end": 23.48,
+      "type": "word",
+      "logprob": -0.0019293281948193908
+    },
+    {
+      "text": " ",
+      "start": 23.48,
+      "end": 23.52,
+      "type": "spacing",
+      "logprob": -3.576272320060525e-06
+    },
+    {
+      "text": "выше",
+      "start": 23.52,
+      "end": 23.9,
+      "type": "word",
+      "logprob": -3.576272320060525e-06
+    }
+  ],
+  "transcription_id": "oWGWCb7djhHcJan1t8KC",
+  "audio_duration_secs": 24.16
+}
