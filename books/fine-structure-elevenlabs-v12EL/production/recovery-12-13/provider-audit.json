@@ -1,0 +1,13 @@
+{
+  "time": 1796214763.4081085,
+  "scanned": 200,
+  "matching_successful_history_entries": [],
+  "rejected_request_id": "bc4b95901802aac9cc628f565f4e0afe",
+  "http_status": 400,
+  "error": "input_text_empty",
+  "pending": {
+    "chunk": 11,
+    "started": 1796214313.9626248,
+    "payload_sha256": "eef8c2691a9b9dbe9bfa6ba21d680cb2c28c020e1a5ab6c02a243b625479a1cf"
+  }
+}

@@ -28,9 +28,29 @@ def guard():
 def payload(c):return {'text':c['text'],'voice_id':c['voice_id'],'model_id':PLAN['model_id'],'language_code':PLAN['language_code'],'voice_settings':PLAN['voice_settings'],'output_format':PLAN['output_format']}
 def entry(c):
  p=payload(c);k=hashlib.sha256(json.dumps(p,sort_keys=True,ensure_ascii=False).encode()).hexdigest();return p,ROOT/'cache'/f'{k}.mp3',ROOT/'cache'/f'{k}.json'
+def is_silent_separator(c):
+ # Frozen scripts explicitly use [] for a nonspoken editorial separator.
+ return c['spoken_text'].strip()=='[]'
 def valid(c):
  p,a,r=entry(c)
  return a.exists() and r.exists() and json.loads(r.read_text())['payload']==p and json.loads(r.read_text())['sha256']==sha(a)
+def render_silent_separator(c):
+ assert is_silent_separator(c), 'Never silence lexical content'
+ p,a,r=entry(c);a.parent.mkdir(exist_ok=True)
+ # The cache is independently decodable, but assembly uses ONLY the scripted gap.
+ # No provider request, spoken words or extra silence are invented.
+ run(['ffmpeg','-v','error','-y','-f','lavfi','-i','anullsrc=r=44100:cl=mono','-t','0.5','-c:a','libmp3lame','-b:a','128k',str(a)])
+ write(r,{'payload':p,'sha256':sha(a),'bytes':a.stat().st_size,'duration':0.5,
+  'request_id':None,'character_cost':'0','created':time.time(),'local_silence':True,
+  'assembly_audio_frames':0,'scripted_gap_seconds':c['gap_after'],
+  'note':'Nonspoken [] separator; local silent placeholder, not a provider response; assembly retains only gap_after'})
+def chunk_pcm(c):
+ _,audio,receipt=entry(c)
+ if is_silent_separator(c):
+  assert json.loads(receipt.read_text()).get('local_silence') is True, 'Separator must have explicit local provenance'
+  return b''
+ assert not json.loads(receipt.read_text()).get('local_silence'), 'Never discard lexical audio'
+ return run(['ffmpeg','-v','error','-i',str(audio),'-f','s16le','-ac','1','-ar','44100','-'])
 def synthesize(allow):
  assert allow,'--allow-synthesis required';guard();proof=json.loads((ROOT/'prepush-proof.json').read_text());assert proof['chapter']==EXPECTED_CHAPTER and proof['remote_verified'] is True;assert proof['plan_sha256']==sha(ROOT/'plan.json') and proof['runner_sha256']==sha(__file__), 'Committed inputs drifted';key=sys.stdin.read().strip();assert key
  ses=requests.Session();ses.headers['xi-api-key']=key
@@ -44,6 +64,9 @@ def synthesize(allow):
   assert valid(old),'UNCERTAIN_PAID_REQUEST: inspect ElevenLabs history before retrying'
   pending.unlink()
  for idx,c in enumerate(missing):
+  if is_silent_separator(c):
+   render_silent_separator(c);receipt.setdefault('local_silent_separators',[]).append(c['id']);write(ROOT/'synthesis-receipt.json',receipt)
+   print('Local silent separator',c['id'],'gap',c['gap_after'],flush=True);continue
   if idx%10==0:
    qresp=ses.get('https://api.elevenlabs.io/v1/user/subscription',timeout=40);qresp.raise_for_status();q=qresp.json();remaining=q['character_limit']-q['character_count']
    write(ROOT/'quota-live.json',{'character_count':q['character_count'],'character_limit':q['character_limit'],'remaining':remaining,'time':time.time(),'next_chunk':c['id']})
@@ -70,7 +93,7 @@ def assemble():
  with wave.open(str(wav),'wb') as out:
   out.setnchannels(1);out.setsampwidth(2);out.setframerate(rate)
   for c in PLAN['chunks']:
-   _,a,_=entry(c);pcm=run(['ffmpeg','-v','error','-i',str(a),'-f','s16le','-ac','1','-ar',str(rate),'-']);count=len(pcm)//2;gap=round(rate*c['gap_after'])
+   _,a,_=entry(c);pcm=chunk_pcm(c);count=len(pcm)//2;gap=round(rate*c['gap_after'])
    timeline.append({**c,'start':frames/rate,'duration':count/rate,'gap_frames':gap,'audio_sha256':sha(a)});out.writeframes(pcm);out.writeframes(b'\0\0'*gap);frames+=count+gap
  output=ROOT/PLAN['output_name']
  run(['ffmpeg','-v','error','-y','-i',str(wav),'-af','loudnorm=I=-16:TP=-1.5:LRA=11','-ar','44100','-ac','1','-c:a','libmp3lame','-b:a','192k','-metadata','title='+PLAN['title'],'-metadata','artist=Сэм Хьюз (qntm)','-metadata','album=Тонкая структура — v12EL',str(output)])

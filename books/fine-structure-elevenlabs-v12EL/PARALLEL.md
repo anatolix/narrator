@@ -13,3 +13,11 @@ Authorization Dec 2 14:37 UTC+3 supersedes serial-only restriction. Whole book +
 - All events use `assistant conversations wake --persist` to parent6188d093-aecc-41b7-9259-2a7dae849d36. CLI timeout means uncertain delivery, not proof it failed; inspect live state.
 - On error: no automatic service restart. Check every pending paid request against cache/history. Partial jobs deliberately reject restart until reconciled.
 - Completed audio is NOT task completion: AUDIO_COMPLETE_VIDEO_PENDING wakes parent to implement/run `video-rebuild-plan.json`, rebuild all42 videos with new timing. Reuse illustrations, continuous approved master audio and switchable subtitles. Never publish or replace public videos without separate approval.
+
+## Audited recovery of chapters12–13 (Dec2)
+
+- Chapter13 clip11 was `[measured] []`, an explicitly nonspoken separator. ElevenLabs returned HTTP400/input_text_empty; history audit found no successful generation. Marker and all original job files retained in `art/fine-structure-elevenlabs/v12EL/recovery-12-13/`.
+- Runner now handles exact standalone `[]` locally: cache has explicit local-silence provenance, NO TTS, assembly includes ONLY original `gap_after` (0.5s), not the cache placeholder duration. All four such separators (ch13, twice ch16, ch42) keep their frozen source text. No lexical text is silenced.
+- Same service `fs-v12el-parallel.service` resumes through one-shot `production/recovery-12-13/resume.py` under the SAME exclusive lock. It refuses a second run once `recovery-12-13/started.json` exists. 110 chapter12 clips and10 chapter13 clips verified unchanged; only ch13 clips12–62 are new paid calls, clip11 is local.
+- New runner/coordinator/recovery plan/tests and updated prepush proofs are published/verified BEFORE resume. Original rejected pending marker is archived, never discarded without evidence. No automatic retries.
+- After recovered12/13 assembly+fullASR it uses the usual review gate, delivery and then normal remaining waves. Do not restart the one-shot service blindly. The obsolete chapter05 warning is removed from new wake messages.

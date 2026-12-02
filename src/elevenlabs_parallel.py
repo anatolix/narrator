@@ -26,7 +26,7 @@ class ParallelQueue(Queue):
     def __init__(self, w, conversation):
         super().__init__(w, conversation)  # SAME exclusive lock as old sequential queue
         self.publication_extras = [self.repo/'src/elevenlabs_parallel.py',
-            self.repo/'src/tests/test_elevenlabs_parallel.py', self.project/'PARALLEL.md',
+            self.repo/'src/tests/test_elevenlabs_parallel.py', self.repo/'src/tests/test_elevenlabs_silent_separator.py', self.project/'PARALLEL.md',
             self.project/'video-rebuild-plan.json']
 
     def wake(self, reason):
@@ -98,11 +98,9 @@ class ParallelQueue(Queue):
         self.ssh(f'if test -f {remote}/OWNED_BY_SEQUENTIAL; then rm -rf -- {remote}; fi')
 
     def review_gate(self, required):
-        self.status('WAITING_ASR_REVIEW', chapters=required, pending_reviews=self.pending(),
-            legacy_repair_chapter=5)
+        self.status('WAITING_ASR_REVIEW', chapters=required, pending_reviews=self.pending())
         self.wake('Review every difference for the pending chapters, repairing real defects before approval. '
-            'Chapter 05 still needs attention: its second ASR continued to omit «восклицает Нота». '
-            'Writing valid review.json permits delivery. Do not waive this defect.')
+            'Writing valid review.json permits delivery. Trust current chapter receipts; do not waive omissions.')
         while True:
             for ch in self.pending():
                 if (self.root/f'ch{ch:02}'/'review.json').exists(): self.finish_reviewed(ch)
