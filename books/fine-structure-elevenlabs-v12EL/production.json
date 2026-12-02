@@ -369,9 +369,19 @@
     "human_listening_approved": false
   },
   "chapter_18": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch18/plan.json",
-    "human_md": "chapters/ch18/human.md"
+    "human_md": "chapters/ch18/human.md",
+    "pre_synthesis_commit": "598f7685d6fc30fc1855443bb00aec8307e6a789",
+    "delivery": {
+      "chapter": 18,
+      "path": "/Juno/fine structure A12EL/18 - Тысяча девятьсот семидесятый — (…часть 4).mp3",
+      "size": 35737617,
+      "sha256": "cb4132dd8351915003f4167840c9ae134a687607c022c7b389cf15016c1860ae",
+      "duration": 1489.031837,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_19": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
