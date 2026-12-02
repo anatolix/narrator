@@ -1,0 +1,17 @@
+{
+  "chapter": 3,
+  "status": "technical_qc_pass",
+  "file": "03 - Сила удвоения.mp3",
+  "sha256": "80f43511ee119f64d292876cf478f018a9ad65a3566f540d989524d27f659609",
+  "bytes": 41031437,
+  "duration": 1709.609796,
+  "pcm_duration": 1709.56,
+  "chunks": 70,
+  "phrases": 295,
+  "source_script_sha256": "673ccefbf6c871b1559683d1fbef1a9438eab5b7a94df4e8ffd7830114530771",
+  "source_stress_count": 2659,
+  "decode": "PASS",
+  "coverage": "All source phrase IDs represented in order; not a claim of phonetic identity.",
+  "speech_content_qc": "all_18_differences_reviewed; no missing/repeated phrases detected; residual ending and source-grammar findings documented",
+  "full_human_listening": false
+}
