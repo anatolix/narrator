@@ -444,8 +444,18 @@
     "human_listening_approved": false
   },
   "chapter_23": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch23/plan.json",
-    "human_md": "chapters/ch23/human.md"
+    "human_md": "chapters/ch23/human.md",
+    "pre_synthesis_commit": "4e3dc98fdadc5d0670945103a7c854170f4b23e1",
+    "delivery": {
+      "chapter": 23,
+      "path": "/Juno/fine structure A12EL/23 - Яйцо Ула(часть 1).mp3",
+      "size": 12710735,
+      "sha256": "ac1f8ab26d1abde76e9e4f52002ebcad80b214cc96a5a247db58c0f8ad1f5163",
+      "duration": 529.580408,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }
