@@ -1,0 +1,8 @@
+{
+  "chapter": 17,
+  "chunk": 8,
+  "replacement_text": "кричи́т разъярё́нный коменда́нт, обраща́ясь к находя́щимся у него́ в подчине́нии учё́ным.",
+  "source_chunk_sha256": "337f8d0aa85448145e839c63db07f07954e63b2795f5fbf1755ad2e8410470da",
+  "source_master_sha256": "fa2e52f733dbcb28456ec26ca75fa2263f5226723afc953e71b7b744e84a13fa",
+  "reason": "Two urgent generations are gibberish, independently confirmed. Replace whole clip with exact spoken text without urgent tag; retain original frozen script and audit actual payload."
+}

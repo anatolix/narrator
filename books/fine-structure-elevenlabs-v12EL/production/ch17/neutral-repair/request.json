@@ -1,0 +1,11 @@
+{
+  "model_id": "eleven_v4",
+  "language_code": "ru",
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128",
+  "text": "кричи́т разъярё́нный коменда́нт, обраща́ясь к находя́щимся у него́ в подчине́нии учё́ным.",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb"
+}
