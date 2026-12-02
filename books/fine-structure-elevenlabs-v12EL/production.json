@@ -504,8 +504,18 @@
     "human_listening_approved": false
   },
   "chapter_27": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch27/plan.json",
-    "human_md": "chapters/ch27/human.md"
+    "human_md": "chapters/ch27/human.md",
+    "pre_synthesis_commit": "c8ca8ae22a5b1369dacd95f72408c4025ccb2bda",
+    "delivery": {
+      "chapter": 27,
+      "path": "/Juno/fine structure A12EL/27 - Сцена боя(часть 2).mp3",
+      "size": 38405196,
+      "sha256": "d68157c802bfc0bc56c22b2a44a13a0faf898b7b56a9d97c44d4af0c54d1af43",
+      "duration": 1600.182857,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }

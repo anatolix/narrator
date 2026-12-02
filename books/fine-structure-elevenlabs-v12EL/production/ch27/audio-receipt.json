@@ -1,0 +1,17 @@
+{
+  "chapter": 27,
+  "status": "technical_qc_pass",
+  "file": "27 - Сцена боя(часть 2).mp3",
+  "sha256": "d68157c802bfc0bc56c22b2a44a13a0faf898b7b56a9d97c44d4af0c54d1af43",
+  "bytes": 38405196,
+  "duration": 1600.182857,
+  "pcm_duration": 1600.14,
+  "chunks": 87,
+  "phrases": 305,
+  "source_script_sha256": "ef758ca3ce18958f0702959623ee4c3a7dba4a39c1eef67f650b34d97ec162f8",
+  "source_stress_count": 2590,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
