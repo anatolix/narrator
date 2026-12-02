@@ -1,0 +1,111 @@
+{
+  "ch17-raw8.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Крить, крятина, кричить, кратя, крыть, кретить, кратя",
+    "words": [
+      {
+        "text": "Крить,",
+        "start": 0.08,
+        "end": 0.44,
+        "type": "word",
+        "logprob": -0.03726609996131932
+      },
+      {
+        "text": " ",
+        "start": 0.44,
+        "end": 0.7,
+        "type": "spacing",
+        "logprob": -0.8723084926605225
+      },
+      {
+        "text": "крятина,",
+        "start": 0.7,
+        "end": 1.2,
+        "type": "word",
+        "logprob": -0.14060583151876926
+      },
+      {
+        "text": " ",
+        "start": 1.2,
+        "end": 1.72,
+        "type": "spacing",
+        "logprob": -0.011875291354954243
+      },
+      {
+        "text": "кричить,",
+        "start": 1.72,
+        "end": 2.26,
+        "type": "word",
+        "logprob": -0.011057598516345024
+      },
+      {
+        "text": " ",
+        "start": 2.26,
+        "end": 2.8,
+        "type": "spacing",
+        "logprob": -0.06522900611162186
+      },
+      {
+        "text": "кратя,",
+        "start": 2.8,
+        "end": 3.3,
+        "type": "word",
+        "logprob": -0.03467748135638734
+      },
+      {
+        "text": " ",
+        "start": 3.3,
+        "end": 3.96,
+        "type": "spacing",
+        "logprob": -0.06688699126243591
+      },
+      {
+        "text": "крыть,",
+        "start": 3.96,
+        "end": 4.38,
+        "type": "word",
+        "logprob": -0.03345271426163284
+      },
+      {
+        "text": " ",
+        "start": 4.38,
+        "end": 4.92,
+        "type": "spacing",
+        "logprob": -0.06456886231899261
+      },
+      {
+        "text": "кретить,",
+        "start": 4.92,
+        "end": 5.4,
+        "type": "word",
+        "logprob": -0.02725823058608512
+      },
+      {
+        "text": " ",
+        "start": 5.4,
+        "end": 5.78,
+        "type": "spacing",
+        "logprob": -0.0019514580490067601
+      },
+      {
+        "text": "кратя",
+        "start": 5.78,
+        "end": 6.06,
+        "type": "word",
+        "logprob": -0.24830639481078834
+      }
+    ],
+    "transcription_id": "Q6D6V9Jl9mG8Y3eCJERu",
+    "audio_duration_secs": 6.08
+  },
+  "ch17-fixed8-yandex.json": {
+    "result": "Крыть крытят раскуляться крыть меня отстой крыть развернулся у него в подчинению"
+  },
+  "ch17-raw8-yandex.json": {
+    "result": "Крить крятина кричить кратя крыть кретить"
+  },
+  "ch17-raw42-yandex.json": {
+    "result": "Вы знакомы с легендой о проклятом китайском городе и трека"
+  }
+}

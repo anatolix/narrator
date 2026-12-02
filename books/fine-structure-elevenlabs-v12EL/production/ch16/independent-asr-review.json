@@ -1,0 +1,1072 @@
+{
+  "ch16-raw17.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Юин объясняет, что несколько лет назад, путешествуя за границей, нашла сто пятьдесят таких журналов в коттедже на заброшенной солнечной ферме. Как и в большинстве письменных источников, дошедших до этой эпохи, бумага в действительности представляет собой тонкий пластик, бионеразлагаемый. Акс, к сожалению, не в состоянии предложить что-либо в обмен на полную коллекцию мертвого фермера",
+    "words": [
+      {
+        "text": "Юин",
+        "start": 0.28,
+        "end": 0.46,
+        "type": "word",
+        "logprob": -0.47306636193146306
+      },
+      {
+        "text": " ",
+        "start": 0.46,
+        "end": 0.52,
+        "type": "spacing",
+        "logprob": -3.4450891689630225e-05
+      },
+      {
+        "text": "объясняет,",
+        "start": 0.52,
+        "end": 1.14,
+        "type": "word",
+        "logprob": -1.9025502444947052e-05
+      },
+      {
+        "text": " ",
+        "start": 1.14,
+        "end": 1.24,
+        "type": "spacing",
+        "logprob": -5.960446742392378e-06
+      },
+      {
+        "text": "что",
+        "start": 1.24,
+        "end": 1.5,
+        "type": "word",
+        "logprob": -5.960446742392378e-06
+      },
+      {
+        "text": " ",
+        "start": 1.5,
+        "end": 1.56,
+        "type": "spacing",
+        "logprob": -1.7523612768854946e-05
+      },
+      {
+        "text": "несколько",
+        "start": 1.56,
+        "end": 1.98,
+        "type": "word",
+        "logprob": -1.7523612768854946e-05
+      },
+      {
+        "text": " ",
+        "start": 1.98,
+        "end": 2.0,
+        "type": "spacing",
+        "logprob": -7.152555099310121e-07
+      },
+      {
+        "text": "лет",
+        "start": 2.0,
+        "end": 2.16,
+        "type": "word",
+        "logprob": -7.152555099310121e-07
+      },
+      {
+        "text": " ",
+        "start": 2.16,
+        "end": 2.22,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "назад,",
+        "start": 2.22,
+        "end": 2.62,
+        "type": "word",
+        "logprob": -9.338034487882396e-07
+      },
+      {
+        "text": " ",
+        "start": 2.62,
+        "end": 2.82,
+        "type": "spacing",
+        "logprob": -5.960462772236497e-07
+      },
+      {
+        "text": "путешествуя",
+        "start": 2.82,
+        "end": 3.46,
+        "type": "word",
+        "logprob": -0.0003552871374304025
+      },
+      {
+        "text": " ",
+        "start": 3.46,
+        "end": 3.5,
+        "type": "spacing",
+        "logprob": -7.033323527139146e-06
+      },
+      {
+        "text": "за",
+        "start": 3.5,
+        "end": 3.58,
+        "type": "word",
+        "logprob": -7.033323527139146e-06
+      },
+      {
+        "text": " ",
+        "start": 3.58,
+        "end": 3.62,
+        "type": "spacing",
+        "logprob": -0.01308721024543047
+      },
+      {
+        "text": "границей,",
+        "start": 3.62,
+        "end": 4.14,
+        "type": "word",
+        "logprob": -0.0043643769864098025
+      },
+      {
+        "text": " ",
+        "start": 4.14,
+        "end": 4.5,
+        "type": "spacing",
+        "logprob": -8.940656698541716e-06
+      },
+      {
+        "text": "нашла",
+        "start": 4.5,
+        "end": 4.82,
+        "type": "word",
+        "logprob": -5.006772516935598e-06
+      },
+      {
+        "text": " ",
+        "start": 4.82,
+        "end": 4.92,
+        "type": "spacing",
+        "logprob": -0.0076871528290212154
+      },
+      {
+        "text": "сто",
+        "start": 4.92,
+        "end": 5.1,
+        "type": "word",
+        "logprob": -0.0076871528290212154
+      },
+      {
+        "text": " ",
+        "start": 5.1,
+        "end": 5.18,
+        "type": "spacing",
+        "logprob": -0.0013002045452594757
+      },
+      {
+        "text": "пятьдесят",
+        "start": 5.18,
+        "end": 5.82,
+        "type": "word",
+        "logprob": -0.0005812462729611272
+      },
+      {
+        "text": " ",
+        "start": 5.82,
+        "end": 5.88,
+        "type": "spacing",
+        "logprob": -7.450303382938728e-05
+      },
+      {
+        "text": "таких",
+        "start": 5.88,
+        "end": 6.16,
+        "type": "word",
+        "logprob": -7.450303382938728e-05
+      },
+      {
+        "text": " ",
+        "start": 6.16,
+        "end": 6.2,
+        "type": "spacing",
+        "logprob": -0.00015507926582358778
+      },
+      {
+        "text": "журналов",
+        "start": 6.2,
+        "end": 6.72,
+        "type": "word",
+        "logprob": -9.741627911807882e-05
+      },
+      {
+        "text": " ",
+        "start": 6.72,
+        "end": 6.88,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "в",
+        "start": 6.88,
+        "end": 6.92,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 6.92,
+        "end": 6.98,
+        "type": "spacing",
+        "logprob": -0.001116010476835072
+      },
+      {
+        "text": "коттедже",
+        "start": 6.98,
+        "end": 7.4,
+        "type": "word",
+        "logprob": -0.00047937124418240273
+      },
+      {
+        "text": " ",
+        "start": 7.4,
+        "end": 7.46,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "на",
+        "start": 7.46,
+        "end": 7.52,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 7.52,
+        "end": 7.56,
+        "type": "spacing",
+        "logprob": -1.6689286894688848e-06
+      },
+      {
+        "text": "заброшенной",
+        "start": 7.56,
+        "end": 8.16,
+        "type": "word",
+        "logprob": -5.131115513925331e-05
+      },
+      {
+        "text": " ",
+        "start": 8.16,
+        "end": 8.26,
+        "type": "spacing",
+        "logprob": -0.0030163289047777653
+      },
+      {
+        "text": "солнечной",
+        "start": 8.26,
+        "end": 8.76,
+        "type": "word",
+        "logprob": -0.0016811953832479452
+      },
+      {
+        "text": " ",
+        "start": 8.76,
+        "end": 8.86,
+        "type": "spacing",
+        "logprob": -1.3112935448589269e-05
+      },
+      {
+        "text": "ферме.",
+        "start": 8.86,
+        "end": 9.26,
+        "type": "word",
+        "logprob": -6.9140954792601406e-06
+      },
+      {
+        "text": " ",
+        "start": 9.26,
+        "end": 9.86,
+        "type": "spacing",
+        "logprob": -1.5497195136049413e-06
+      },
+      {
+        "text": "Как",
+        "start": 9.86,
+        "end": 10.02,
+        "type": "word",
+        "logprob": -1.5497195136049413e-06
+      },
+      {
+        "text": " ",
+        "start": 10.02,
+        "end": 10.04,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "и",
+        "start": 10.04,
+        "end": 10.1,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 10.1,
+        "end": 10.14,
+        "type": "spacing",
+        "logprob": -3.576278118089249e-07
+      },
+      {
+        "text": "в",
+        "start": 10.14,
+        "end": 10.18,
+        "type": "word",
+        "logprob": -3.576278118089249e-07
+      },
+      {
+        "text": " ",
+        "start": 10.18,
+        "end": 10.22,
+        "type": "spacing",
+        "logprob": -4.7444173105759546e-05
+      },
+      {
+        "text": "большинстве",
+        "start": 10.22,
+        "end": 10.8,
+        "type": "word",
+        "logprob": -4.7444173105759546e-05
+      },
+      {
+        "text": " ",
+        "start": 10.8,
+        "end": 10.86,
+        "type": "spacing",
+        "logprob": -0.00017391123401466757
+      },
+      {
+        "text": "письменных",
+        "start": 10.88,
+        "end": 11.3,
+        "type": "word",
+        "logprob": -0.0001217378638102673
+      },
+      {
+        "text": " ",
+        "start": 11.3,
+        "end": 11.36,
+        "type": "spacing",
+        "logprob": -4.637133679352701e-05
+      },
+      {
+        "text": "источников,",
+        "start": 11.36,
+        "end": 12.04,
+        "type": "word",
+        "logprob": -4.391137140787164e-05
+      },
+      {
+        "text": " ",
+        "start": 12.04,
+        "end": 12.14,
+        "type": "spacing",
+        "logprob": -6.997340824455023e-05
+      },
+      {
+        "text": "дошедших",
+        "start": 12.14,
+        "end": 12.6,
+        "type": "word",
+        "logprob": -2.0577882665406833e-05
+      },
+      {
+        "text": " ",
+        "start": 12.6,
+        "end": 12.64,
+        "type": "spacing",
+        "logprob": -3.576278118089249e-07
+      },
+      {
+        "text": "до",
+        "start": 12.64,
+        "end": 12.74,
+        "type": "word",
+        "logprob": -3.576278118089249e-07
+      },
+      {
+        "text": " ",
+        "start": 12.74,
+        "end": 12.78,
+        "type": "spacing",
+        "logprob": -5.006777428206988e-06
+      },
+      {
+        "text": "этой",
+        "start": 12.8,
+        "end": 12.96,
+        "type": "word",
+        "logprob": -5.006777428206988e-06
+      },
+      {
+        "text": " ",
+        "start": 12.96,
+        "end": 13.0,
+        "type": "spacing",
+        "logprob": -3.516612196108326e-05
+      },
+      {
+        "text": "эпохи,",
+        "start": 13.0,
+        "end": 13.44,
+        "type": "word",
+        "logprob": -2.342427342227893e-05
+      },
+      {
+        "text": " ",
+        "start": 13.44,
+        "end": 13.9,
+        "type": "spacing",
+        "logprob": -0.0018152202246710658
+      },
+      {
+        "text": "бумага",
+        "start": 13.9,
+        "end": 14.52,
+        "type": "word",
+        "logprob": -0.0006082523150325869
+      },
+      {
+        "text": " ",
+        "start": 14.52,
+        "end": 14.58,
+        "type": "spacing",
+        "logprob": -1.7881377516459906e-06
+      },
+      {
+        "text": "в",
+        "start": 14.58,
+        "end": 14.62,
+        "type": "word",
+        "logprob": -1.7881377516459906e-06
+      },
+      {
+        "text": " ",
+        "start": 14.62,
+        "end": 14.66,
+        "type": "spacing",
+        "logprob": -0.00037055302527733147
+      },
+      {
+        "text": "действительности",
+        "start": 14.66,
+        "end": 15.38,
+        "type": "word",
+        "logprob": -0.00016238516939637293
+      },
+      {
+        "text": " ",
+        "start": 15.38,
+        "end": 15.44,
+        "type": "spacing",
+        "logprob": -0.00013243274588603526
+      },
+      {
+        "text": "представляет",
+        "start": 15.44,
+        "end": 16.079,
+        "type": "word",
+        "logprob": -0.00013243274588603526
+      },
+      {
+        "text": " ",
+        "start": 16.079,
+        "end": 16.14,
+        "type": "spacing",
+        "logprob": -7.152555099310121e-07
+      },
+      {
+        "text": "собой",
+        "start": 16.14,
+        "end": 16.42,
+        "type": "word",
+        "logprob": -7.152555099310121e-07
+      },
+      {
+        "text": " ",
+        "start": 16.42,
+        "end": 16.56,
+        "type": "spacing",
+        "logprob": -2.8013790142722428e-05
+      },
+      {
+        "text": "тонкий",
+        "start": 16.56,
+        "end": 16.94,
+        "type": "word",
+        "logprob": -1.4424127414258692e-05
+      },
+      {
+        "text": " ",
+        "start": 16.94,
+        "end": 16.98,
+        "type": "spacing",
+        "logprob": -5.960446742392378e-06
+      },
+      {
+        "text": "пластик,",
+        "start": 16.98,
+        "end": 17.48,
+        "type": "word",
+        "logprob": -0.00022133241998290032
+      },
+      {
+        "text": " ",
+        "start": 17.48,
+        "end": 17.86,
+        "type": "spacing",
+        "logprob": -0.02829354628920555
+      },
+      {
+        "text": "бионеразлагаемый.",
+        "start": 17.86,
+        "end": 18.96,
+        "type": "word",
+        "logprob": -0.05723731733013772
+      },
+      {
+        "text": " ",
+        "start": 18.96,
+        "end": 19.56,
+        "type": "spacing",
+        "logprob": -0.12264616042375565
+      },
+      {
+        "text": "Акс,",
+        "start": 19.6,
+        "end": 19.84,
+        "type": "word",
+        "logprob": -0.03623343258965406
+      },
+      {
+        "text": " ",
+        "start": 19.84,
+        "end": 19.98,
+        "type": "spacing",
+        "logprob": -1.1920922133867862e-06
+      },
+      {
+        "text": "к",
+        "start": 19.98,
+        "end": 20.0,
+        "type": "word",
+        "logprob": -1.1920922133867862e-06
+      },
+      {
+        "text": " ",
+        "start": 20.0,
+        "end": 20.06,
+        "type": "spacing",
+        "logprob": -1.7523612768854946e-05
+      },
+      {
+        "text": "сожалению,",
+        "start": 20.06,
+        "end": 20.64,
+        "type": "word",
+        "logprob": -1.821501209633425e-05
+      },
+      {
+        "text": " ",
+        "start": 20.64,
+        "end": 20.82,
+        "type": "spacing",
+        "logprob": -2.0265558760002023e-06
+      },
+      {
+        "text": "не",
+        "start": 20.82,
+        "end": 20.9,
+        "type": "word",
+        "logprob": -2.0265558760002023e-06
+      },
+      {
+        "text": " ",
+        "start": 20.9,
+        "end": 20.92,
+        "type": "spacing",
+        "logprob": -8.344646857949556e-07
+      },
+      {
+        "text": "в",
+        "start": 20.92,
+        "end": 20.94,
+        "type": "word",
+        "logprob": -8.344646857949556e-07
+      },
+      {
+        "text": " ",
+        "start": 20.94,
+        "end": 20.98,
+        "type": "spacing",
+        "logprob": -5.8887653722194955e-05
+      },
+      {
+        "text": "состоянии",
+        "start": 21.0,
+        "end": 21.64,
+        "type": "word",
+        "logprob": -5.8887653722194955e-05
+      },
+      {
+        "text": " ",
+        "start": 21.64,
+        "end": 21.68,
+        "type": "spacing",
+        "logprob": -0.0002177716523874551
+      },
+      {
+        "text": "предложить",
+        "start": 21.68,
+        "end": 22.2,
+        "type": "word",
+        "logprob": -0.0002177716523874551
+      },
+      {
+        "text": " ",
+        "start": 22.2,
+        "end": 22.26,
+        "type": "spacing",
+        "logprob": -1.311301275563892e-06
+      },
+      {
+        "text": "что-либо",
+        "start": 22.26,
+        "end": 22.7,
+        "type": "word",
+        "logprob": -2.986123456594214e-05
+      },
+      {
+        "text": " ",
+        "start": 22.7,
+        "end": 22.74,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "в",
+        "start": 22.74,
+        "end": 22.76,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 22.76,
+        "end": 22.82,
+        "type": "spacing",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": "обмен",
+        "start": 22.82,
+        "end": 23.32,
+        "type": "word",
+        "logprob": -2.3841855067985307e-07
+      },
+      {
+        "text": " ",
+        "start": 23.32,
+        "end": 23.38,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "на",
+        "start": 23.38,
+        "end": 23.46,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 23.46,
+        "end": 23.58,
+        "type": "spacing",
+        "logprob": -2.777537883957848e-05
+      },
+      {
+        "text": "полную",
+        "start": 23.58,
+        "end": 23.98,
+        "type": "word",
+        "logprob": -2.777537883957848e-05
+      },
+      {
+        "text": " ",
+        "start": 23.98,
+        "end": 24.02,
+        "type": "spacing",
+        "logprob": -3.814624506048858e-05
+      },
+      {
+        "text": "коллекцию",
+        "start": 24.02,
+        "end": 24.52,
+        "type": "word",
+        "logprob": -2.5629512132733605e-05
+      },
+      {
+        "text": " ",
+        "start": 24.52,
+        "end": 24.58,
+        "type": "spacing",
+        "logprob": -0.031645767390728
+      },
+      {
+        "text": "мертвого",
+        "start": 24.58,
+        "end": 25.02,
+        "type": "word",
+        "logprob": -0.011874523873528275
+      },
+      {
+        "text": " ",
+        "start": 25.02,
+        "end": 25.12,
+        "type": "spacing",
+        "logprob": -2.992108420585282e-05
+      },
+      {
+        "text": "фермера",
+        "start": 25.12,
+        "end": 25.56,
+        "type": "word",
+        "logprob": -2.9852966690668836e-05
+      }
+    ],
+    "transcription_id": "agig08KDCv5GxJzxZVbt",
+    "audio_duration_secs": 25.76
+  },
+  "ch16-raw26-yandex.json": {
+    "result": "Голос мира а оне куль на кошках катаклизмах и будущем оротианской науки"
+  },
+  "ch16-raw78.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Отвечает Акс, вставая и откладывая журнал в сторону",
+    "words": [
+      {
+        "text": "Отвечает",
+        "start": 0.26,
+        "end": 0.76,
+        "type": "word",
+        "logprob": -0.0049576604906178545
+      },
+      {
+        "text": " ",
+        "start": 0.76,
+        "end": 0.94,
+        "type": "spacing",
+        "logprob": -0.5761061906814575
+      },
+      {
+        "text": "Акс,",
+        "start": 0.94,
+        "end": 1.22,
+        "type": "word",
+        "logprob": -0.46505904150762944
+      },
+      {
+        "text": " ",
+        "start": 1.22,
+        "end": 1.46,
+        "type": "spacing",
+        "logprob": -6.556489552167477e-06
+      },
+      {
+        "text": "вставая",
+        "start": 1.46,
+        "end": 2.02,
+        "type": "word",
+        "logprob": -4.819447700096394e-06
+      },
+      {
+        "text": " ",
+        "start": 2.02,
+        "end": 2.16,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "и",
+        "start": 2.16,
+        "end": 2.2,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 2.2,
+        "end": 2.26,
+        "type": "spacing",
+        "logprob": -1.5497195136049413e-06
+      },
+      {
+        "text": "откладывая",
+        "start": 2.26,
+        "end": 2.82,
+        "type": "word",
+        "logprob": -2.233951538528345e-05
+      },
+      {
+        "text": " ",
+        "start": 2.82,
+        "end": 2.86,
+        "type": "spacing",
+        "logprob": -4.827859811484814e-05
+      },
+      {
+        "text": "журнал",
+        "start": 2.86,
+        "end": 3.24,
+        "type": "word",
+        "logprob": -4.827859811484814e-05
+      },
+      {
+        "text": " ",
+        "start": 3.24,
+        "end": 3.28,
+        "type": "spacing",
+        "logprob": 0.0
+      },
+      {
+        "text": "в",
+        "start": 3.28,
+        "end": 3.3,
+        "type": "word",
+        "logprob": 0.0
+      },
+      {
+        "text": " ",
+        "start": 3.3,
+        "end": 3.4,
+        "type": "spacing",
+        "logprob": -9.059865078597795e-06
+      },
+      {
+        "text": "сторону",
+        "start": 3.4,
+        "end": 3.84,
+        "type": "word",
+        "logprob": -9.059865078597795e-06
+      }
+    ],
+    "transcription_id": "nsTPmK4xmlZZRBV1p2tc",
+    "audio_duration_secs": 4.0
+  },
+  "ch16-raw17-yandex.json": {
+    "result": "Ювен объясняет что несколько лет назад путешествуя за границей нашла 150 таких журналов в коттедже на заброшенной солнечной ферме как и в большинстве письменных источников дошедших до этой эпохи бумага в действительности представляет собой тонкий пластик бионеразлагаемый акс к сожалению не в состоянии предложить что либо в обмен на полную коллекцию мертвого фермера"
+  },
+  "ch16-raw26.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Голос мира о Они Кулля о кошках, катаклизмах и будущем аратианской науки",
+    "words": [
+      {
+        "text": "Голос",
+        "start": 0.14,
+        "end": 0.52,
+        "type": "word",
+        "logprob": -0.002325380881620731
+      },
+      {
+        "text": " ",
+        "start": 0.52,
+        "end": 0.58,
+        "type": "spacing",
+        "logprob": -0.005976070184260607
+      },
+      {
+        "text": "мира",
+        "start": 0.6,
+        "end": 0.98,
+        "type": "word",
+        "logprob": -0.005976070184260607
+      },
+      {
+        "text": " ",
+        "start": 0.98,
+        "end": 1.18,
+        "type": "spacing",
+        "logprob": -0.003692833473905921
+      },
+      {
+        "text": "о",
+        "start": 1.18,
+        "end": 1.24,
+        "type": "word",
+        "logprob": -0.003692833473905921
+      },
+      {
+        "text": " ",
+        "start": 1.24,
+        "end": 1.3,
+        "type": "spacing",
+        "logprob": -0.49574291706085205
+      },
+      {
+        "text": "Они",
+        "start": 1.3,
+        "end": 1.48,
+        "type": "word",
+        "logprob": -0.49574291706085205
+      },
+      {
+        "text": " ",
+        "start": 1.48,
+        "end": 1.62,
+        "type": "spacing",
+        "logprob": -0.07513274997472763
+      },
+      {
+        "text": "Кулля",
+        "start": 1.62,
+        "end": 1.96,
+        "type": "word",
+        "logprob": -0.5274508878588676
+      },
+      {
+        "text": " ",
+        "start": 1.96,
+        "end": 2.0,
+        "type": "spacing",
+        "logprob": -0.002514060353860259
+      },
+      {
+        "text": "о",
+        "start": 2.0,
+        "end": 2.04,
+        "type": "word",
+        "logprob": -0.002514060353860259
+      },
+      {
+        "text": " ",
+        "start": 2.04,
+        "end": 2.16,
+        "type": "spacing",
+        "logprob": -2.3841830625315197e-06
+      },
+      {
+        "text": "кошках,",
+        "start": 2.16,
+        "end": 2.66,
+        "type": "word",
+        "logprob": -0.00013657996156065825
+      },
+      {
+        "text": " ",
+        "start": 2.66,
+        "end": 2.84,
+        "type": "spacing",
+        "logprob": -2.1219027985353023e-05
+      },
+      {
+        "text": "катаклизмах",
+        "start": 2.84,
+        "end": 3.6,
+        "type": "word",
+        "logprob": -0.0005220027166856767
+      },
+      {
+        "text": " ",
+        "start": 3.6,
+        "end": 3.76,
+        "type": "spacing",
+        "logprob": -5.876845170860179e-05
+      },
+      {
+        "text": "и",
+        "start": 3.76,
+        "end": 3.82,
+        "type": "word",
+        "logprob": -5.876845170860179e-05
+      },
+      {
+        "text": " ",
+        "start": 3.82,
+        "end": 3.94,
+        "type": "spacing",
+        "logprob": -0.6223036050796509
+      },
+      {
+        "text": "будущем",
+        "start": 3.94,
+        "end": 4.46,
+        "type": "word",
+        "logprob": -0.6223036050796509
+      },
+      {
+        "text": " ",
+        "start": 4.46,
+        "end": 4.52,
+        "type": "spacing",
+        "logprob": -0.13164784014225006
+      },
+      {
+        "text": "аратианской",
+        "start": 4.52,
+        "end": 5.18,
+        "type": "word",
+        "logprob": -0.03595252424780814
+      },
+      {
+        "text": " ",
+        "start": 5.18,
+        "end": 5.22,
+        "type": "spacing",
+        "logprob": -1.7523612768854946e-05
+      },
+      {
+        "text": "науки",
+        "start": 5.22,
+        "end": 5.68,
+        "type": "word",
+        "logprob": -1.7523612768854946e-05
+      }
+    ],
+    "transcription_id": "HtWK2z9c1cUypDL33V8l",
+    "audio_duration_secs": 6.0
+  },
+  "ch16-raw76-yandex.json": {
+    "result": "Ну это вполне логично кипа в полицейском управлении увзны как раз высотой в 18 лет слушай я собираюсь привести ее сюда без лишнего шума ты хочешь в этом участвовать не будет конфликта интересов"
+  },
+  "ch16-raw77.json": {
+    "language_code": "rus",
+    "language_probability": 1.0,
+    "text": "Нет, нет",
+    "words": [
+      {
+        "text": "Нет,",
+        "start": 0.2,
+        "end": 0.48,
+        "type": "word",
+        "logprob": -0.06318334689422045
+      },
+      {
+        "text": " ",
+        "start": 0.48,
+        "end": 0.5,
+        "type": "spacing",
+        "logprob": -2.0146166207268834e-05
+      },
+      {
+        "text": "нет",
+        "start": 1.16,
+        "end": 1.46,
+        "type": "word",
+        "logprob": -2.0146166207268834e-05
+      }
+    ],
+    "transcription_id": "ocVvaL13L7tNxH1LRdfB",
+    "audio_duration_secs": 1.68
+  },
+  "ch16-raw23-yandex.json": {
+    "result": "В заголовке статьи ему удается распознать только 1 слово в переводе сентского оно означает катаклизм"
+  }
+}
