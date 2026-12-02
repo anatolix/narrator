@@ -1,0 +1,17 @@
+{
+  "chapter": 33,
+  "status": "technical_qc_pass",
+  "file": "33 - Ради этого и жизни не жалко(часть 3).mp3",
+  "sha256": "b1dabc565b56971ef1e421ddeccdc8df23c01cbffe6efcf215d9986ff69187dd",
+  "bytes": 4636425,
+  "duration": 193.149388,
+  "pcm_duration": 193.1,
+  "chunks": 7,
+  "phrases": 22,
+  "source_script_sha256": "5b5c5323f4cd1f5990cf3312775df52c02db1b9eac2144af51b1a4521e306848",
+  "source_stress_count": 314,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
