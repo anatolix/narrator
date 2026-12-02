@@ -52,8 +52,9 @@ class BookArtifactTests(unittest.TestCase):
   if cast['status'].startswith('ASSIGNED'):
    self.assertTrue(all(r['voice_id'] and r['voice_name'] for r in cast['roles'].values()))
    production=m.read_json(m.DEFAULT_OUTPUT/'production.json')
-   self.assertEqual(production['authorized_synthesis_chapters'],[1])
-   self.assertFalse(production['other_chapters_synthesis_allowed'])
+   self.assertEqual(production['authorized_synthesis_chapters'],list(range(1,43)))
+   self.assertEqual(production['execution_policy']['max_parallel_chapters'],1)
+   self.assertTrue(production['execution_policy']['publish_before_api'])
   else:
    self.assertTrue(all(r['voice_id'] is None for r in cast['roles'].values()))
  def test_human_md_for_every_chapter(self):

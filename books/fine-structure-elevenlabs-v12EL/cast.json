@@ -1,5 +1,5 @@
 {
-  "status": "ASSIGNED_CH01_SYNTHESIS_ONLY",
+  "status": "ASSIGNED_SEQUENTIAL_SYNTHESIS",
   "roles": {
     "ГОЛОС": {
       "voice_id": "nPczCjzI2devNBz1zQrb",
@@ -1194,7 +1194,48 @@
   },
   "assignment_date": "2026-12-01",
   "authorized_synthesis_chapters": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
   ],
   "cloned_voices_used": false,
   "voice_settings": {
@@ -1203,5 +1244,5 @@
   },
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "note": "User authorized voice assignment for the book and synthesis of chapter 1 only. Later chapters remain disabled. These are stock voices, not philosopher clones. No promise of 62 unique voices."
+  "note": "Dec2: user authorized further chapters strictly sequentially with credit monitoring and commit/push before every chapter. Stock voices unchanged."
 }
