@@ -1,0 +1,9 @@
+{
+  "chapter": 20,
+  "chunk": 128,
+  "replacement_text": "То́м расска́зывает до́лгую и всё́ бо́лее обескура́живающую исто́рию о телепортацио́нной нау́ке и А́нне Пу́л. Ма́йку Мёрфи сказа́ть почти́ не́чего. А Митч Ка́лрус постепе́нно отдаля́ется от диску́ссии, кото́рая стано́вится всё ме́нее поня́тной для неспециали́ста, и в ито́ге, вы́брав ме́сто, отку́да открыва́ется наилу́чший ви́д, уса́живается на кры́ше СПП, где развлека́ет себя́ игро́й на Пэ-Эс-Пэ-консо́ли. До поры́, до вре́мени он позволя́ет остальны́м ду́мать, бу́дто о́н с Зеф, что вполне́ соотве́тствует действи́тельности, е́сли, коне́чно, не вдава́ться в ча́стности.",
+  "source_chunk_sha256": "29cc56c3346889b28e410b38b0bed89d7f5b272891418edddcb8c99569e76f89",
+  "source_master_sha256": "ee3bfad8519ed7198aa7fcbbc14c432eabcea4d1cde055dd3dd99266317c14d9",
+  "reason": "Exact-payload retry: full Scribe hears с, isolated Scribe and Yandex still omit it. Do not rubberstamp; try same literal text and voice without dry tags, independently verify before whole-clip replacement.",
+  "review_required": true
+}
