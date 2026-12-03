@@ -1,0 +1,54 @@
+{
+  "delivered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "pending": {
+    "34": {
+      "verified_cached_clips": 127,
+      "master_sha256": "0a4246904153fea42b6201bbe87a9ee5f5e21092641438b205c0fb6e4749e4be",
+      "transcript_sha256": "166669ba593b15da14a6e4dcb8c0aaa3b5b4087c39f46883ef6a52b34fd1ea50",
+      "diffs": 59
+    },
+    "35": {
+      "verified_cached_clips": 30,
+      "master_sha256": "4028b1f11db7bdb062c0e335c5cec9ab8e72de7bc97686f69a5cb86912b62719",
+      "transcript_sha256": "08233a6e4b71ea2363f7af74113b9adde36c8f0c93931d0882dd32e5bd7f1aca",
+      "diffs": 46
+    }
+  },
+  "pending_requests": [],
+  "queue_lock": "free",
+  "future_chapter_dirs": []
+}

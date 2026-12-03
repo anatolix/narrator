@@ -39,3 +39,9 @@ Normal restarts reject these partial jobs deliberately. Resume the SAME service 
 Before the committed recovery began, a separate heartbeat launched a foreground scratch recovery. It built chapter20's master, then hit a120s tool timeout during ASR. No transcript/ID was saved. Parent's guarded recovery rejected the changed state before its started marker or any API call. Never run scratch/fs-v12el-recover-20-21.py again. Parent conversation6188d093 is the sole recovery owner; heartbeat turns must not manipulate this queue.
 
 Revised recovery reuses the already SHA-verified20 master, assembles+transcribes21 once, then WAITING_ASR_RECOVERY_APPROVAL. No blind chapter20 ASR repeat: require recovery-20-21/asr20-approval.json with approved:true, matching audio_sha256 and verbatim user_authorization. The user was explicitly asked because the interrupted ASR may have been billed. All new ASR requests also receive durable pre-request markers. After both transcripts, normal per-diff review/delivery gate remains mandatory; no audio approval is implied by permission to repeat ASR.
+
+## Dec3 reboot at chapter34/35 review gate
+
+The server reboot stopped the old transient recovery20/21-owned service cleanly while WAITING_ASR_REVIEW34/35; no paid request was in flight. Audit verified both final audio/transcript hashes and all157 cache clips (34:127,35:30); no pending-request.json, no reviews, no36+ partial jobs, lock free. Chapters1–33 delivery receipts match production records.
+
+After explicit user approval, the SAME service name was recreated using the NORMAL `src/elevenlabs_parallel.py --workspace <workspace> --conversation 6188d093-aecc-41b7-9259-2a7dae849d36`, Restart=no. It resumes existing34/35 through its review gate WITHOUT TTS or ASR repeats. The recovery20/21 entrypoint is historical and MUST NOT run again. A future reboot still requires live marker/cache audit, not a blind restart.

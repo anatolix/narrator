@@ -1,0 +1,23 @@
+{
+  "chapter": 34,
+  "commit": "84ec2ff6abdddce6a43676850024c9c39f9c660d",
+  "resynthesized_chunks": [
+    35,
+    50
+  ],
+  "trimmed_chunks": [
+    {
+      "chunk": 89,
+      "method": "trim_duplicate_word",
+      "trim_start_seconds": 1.35,
+      "original_sha256": "bdca604353c74fb8404003e094bd43fc0869751f92791539d110d4faf319065a",
+      "new_tts_calls": 0,
+      "sha256": "26d86af76f4d5573342847b19fba8afc437b2940eca49bf2a4ecfb196bb00bd5"
+    }
+  ],
+  "other_chunks_unchanged": 124,
+  "original_audio_sha256": "0a4246904153fea42b6201bbe87a9ee5f5e21092641438b205c0fb6e4749e4be",
+  "repaired_audio_sha256": "eb2643ab3a55f57f204398429a1e45360b012d895d2353ba6c6891ec7954403a",
+  "review": "REQUIRED",
+  "full_human_listening": false
+}
