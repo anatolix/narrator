@@ -1,0 +1,26 @@
+{
+  "chapter": 38,
+  "commit": "4f7a57120071a9f0ccd2f40fd88b8b5d15f91749",
+  "remote_verified": true,
+  "plan_sha256": "382748dcae08843c2a6064c98c208088e5ff47787f75f31cfcaf02681a78117b",
+  "runner_sha256": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+  "files": {
+    "books/fine-structure-elevenlabs-v12EL/chapters/script-ch38.json": "81f4849c58e8a07662f838b3efddfe1d31920cc60fe95f8b5f89011960c859b8",
+    "books/fine-structure-elevenlabs-v12EL/chapters/ch38/human.md": "00deb7a32147f16dfb02bdb5b69e7c85ee5cf348f2f28b90248a7db6ff2be2dc",
+    "books/fine-structure-elevenlabs-v12EL/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+    "src/elevenlabs_chapter_audio.py": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+    "src/elevenlabs_sequential.py": "517125ee7f726afa6aa7d2e8b05d5b7a4a70a123e49ef46b8f3b92e7542e6271",
+    "books/fine-structure-elevenlabs-v12EL/production/ch38/plan.json": "382748dcae08843c2a6064c98c208088e5ff47787f75f31cfcaf02681a78117b",
+    "books/fine-structure-elevenlabs-v12EL/production/ch38/source-script.json": "81f4849c58e8a07662f838b3efddfe1d31920cc60fe95f8b5f89011960c859b8",
+    "books/fine-structure-elevenlabs-v12EL/production/ch38/human.md": "00deb7a32147f16dfb02bdb5b69e7c85ee5cf348f2f28b90248a7db6ff2be2dc",
+    "books/fine-structure-elevenlabs-v12EL/production/ch38/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+    "src/elevenlabs_parallel.py": "2633a0b00b4b8c5ef3fd4c64873a4c3b016b47c36c28a22fbb37a3c50c97f40c",
+    "src/tests/test_elevenlabs_parallel.py": "b3beb19e3ea3706a93e5a270f4d70fa32d65c3414c5316eb232aabb4fc112506",
+    "src/tests/test_elevenlabs_silent_separator.py": "c7caf4d19a40026759e34d20742f9902d96579c6004f7f00b92ea67bd4050c2d",
+    "books/fine-structure-elevenlabs-v12EL/PARALLEL.md": "34a2cfd1c135c23d61e407d88c56691a7b5138fdbb817638b7987b51c9b2c059",
+    "books/fine-structure-elevenlabs-v12EL/video-rebuild-plan.json": "aaaadbcc2b74346a4a6be4afd5e43fc84b4401f03d3036fd2a5b8e3c2b1f687a"
+  },
+  "verified_at": 1796286689.9225945,
+  "repair_plan_sha256": "93e930b4bcd72e7ac8e001efb15237656ea691d2ca1502d60378abef22c7b780",
+  "repair_script_sha256": "0cecc5701b137f8c5b59ed43d84621071825e4aa1db6656f43ba2514da59c434"
+}

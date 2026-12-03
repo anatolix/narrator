@@ -1,0 +1,17 @@
+{
+  "chapter": 38,
+  "status": "technical_qc_pass",
+  "file": "38 - Мир на краю(часть 2).mp3",
+  "sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+  "bytes": 21498541,
+  "duration": 895.738776,
+  "pcm_duration": 895.69,
+  "chunks": 67,
+  "phrases": 183,
+  "source_script_sha256": "81f4849c58e8a07662f838b3efddfe1d31920cc60fe95f8b5f89011960c859b8",
+  "source_stress_count": 1330,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
