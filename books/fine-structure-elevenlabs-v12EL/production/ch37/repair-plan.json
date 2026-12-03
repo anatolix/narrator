@@ -1,0 +1,23 @@
+{
+  "chapter": 37,
+  "resynthesize_chunks": [
+    46
+  ],
+  "trim_start_seconds": {},
+  "remove_interval_seconds": {
+    "3": [
+      10.65,
+      11.72
+    ]
+  },
+  "source_audio_sha256": "4e877be4ec38a43ea8e33dbe00fdfeb91f40d87a8a9e3fd663411c349eedc6b7",
+  "unchanged_chunks": 84,
+  "exact_payload_texts": {
+    "46": "[tense] У его́ ко́йки нахо́дятся тро́е. [tense] Оди́н — невероя́тно высо́кий, широкопле́чий мужчи́на со све́тлой бородо́й и длинноство́льным кинети́ческим ору́жием. [tense] О́н оде́т в гру́зный чё́рный пиджа́к и брю́ки, покры́тые че́м-то наподо́бие лё́гкой брони́, сде́ланной из ко́жаных чешу́ек в не́сколько сантиме́тров ширино́й. [tense] Опусти́в глаза́, Митч понима́ет, что оде́т точно та́к же. [tense] Неподалё́ку на компью́терной консо́ли лежи́т иденти́чного ви́да пистоле́т."
+  },
+  "review_required_after_full_asr": true,
+  "reason": {
+    "3": "Extra Черт full+rawScribe+Yandex. First11.04–11.44,next12.00–12.34; remove10.65–11.72 in adjacent silence",
+    "46": "Potential initial У omission all3 ASR and unstable койки/койке; do not waive. Exact payload regeneration followed by full review. ASR alone is not claimed human perceptual proof."
+  }
+}
