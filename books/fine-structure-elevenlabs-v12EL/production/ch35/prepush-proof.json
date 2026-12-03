@@ -1,0 +1,24 @@
+{
+  "chapter": 35,
+  "commit": "b34f1a1c5ee82c45cb5af93609eb0a285493a0c2",
+  "remote_verified": true,
+  "plan_sha256": "65a438199042fd3f854e5c2a95a2a80c77f85e04f54469cefb3a096b82bfe66e",
+  "runner_sha256": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+  "files": {
+    "books/fine-structure-elevenlabs-v12EL/chapters/script-ch35.json": "fd5c0e205e6af265ae9e05f23c6ca19160593e9834bdc806b1523d9242ca256c",
+    "books/fine-structure-elevenlabs-v12EL/chapters/ch35/human.md": "a7657bceb5d08c2509f064fc96e02083a10cee3ddc649dc9d539ba0b6a9ce210",
+    "books/fine-structure-elevenlabs-v12EL/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+    "src/elevenlabs_chapter_audio.py": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+    "src/elevenlabs_sequential.py": "517125ee7f726afa6aa7d2e8b05d5b7a4a70a123e49ef46b8f3b92e7542e6271",
+    "books/fine-structure-elevenlabs-v12EL/production/ch35/plan.json": "65a438199042fd3f854e5c2a95a2a80c77f85e04f54469cefb3a096b82bfe66e",
+    "books/fine-structure-elevenlabs-v12EL/production/ch35/source-script.json": "fd5c0e205e6af265ae9e05f23c6ca19160593e9834bdc806b1523d9242ca256c",
+    "books/fine-structure-elevenlabs-v12EL/production/ch35/human.md": "a7657bceb5d08c2509f064fc96e02083a10cee3ddc649dc9d539ba0b6a9ce210",
+    "books/fine-structure-elevenlabs-v12EL/production/ch35/cast.json": "956f768a87cc17267ed37f297d5b7e7987bed626481d47895eb7933572c3c7d4",
+    "src/elevenlabs_parallel.py": "2633a0b00b4b8c5ef3fd4c64873a4c3b016b47c36c28a22fbb37a3c50c97f40c",
+    "src/tests/test_elevenlabs_parallel.py": "b3beb19e3ea3706a93e5a270f4d70fa32d65c3414c5316eb232aabb4fc112506",
+    "src/tests/test_elevenlabs_silent_separator.py": "c7caf4d19a40026759e34d20742f9902d96579c6004f7f00b92ea67bd4050c2d",
+    "books/fine-structure-elevenlabs-v12EL/PARALLEL.md": "57d91e9e85636971c082656afc653fe8f2b2e5ca7276a79a8da9d7c8c747fd4d",
+    "books/fine-structure-elevenlabs-v12EL/video-rebuild-plan.json": "aaaadbcc2b74346a4a6be4afd5e43fc84b4401f03d3036fd2a5b8e3c2b1f687a"
+  },
+  "verified_at": 1796244779.2301316
+}

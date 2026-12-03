@@ -1,0 +1,17 @@
+{
+  "chapter": 35,
+  "status": "technical_qc_pass",
+  "file": "35 - Хаотик.mp3",
+  "sha256": "4028b1f11db7bdb062c0e335c5cec9ab8e72de7bc97686f69a5cb86912b62719",
+  "bytes": 20785063,
+  "duration": 866.011429,
+  "pcm_duration": 865.96,
+  "chunks": 30,
+  "phrases": 101,
+  "source_script_sha256": "fd5c0e205e6af265ae9e05f23c6ca19160593e9834bdc806b1523d9242ca256c",
+  "source_stress_count": 1288,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
