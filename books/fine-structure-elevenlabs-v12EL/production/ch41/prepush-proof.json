@@ -1,0 +1,17 @@
+{
+  "chapter": 41,
+  "commit": "c7cf40fea3e914ee777f0a682d85ef9abd136cd4",
+  "remote_verified": true,
+  "plan_sha256": "cdb92d276df208dab7e921572ce1af605ae291ea4bb3be809292404ddd5e3a79",
+  "runner_sha256": "4e4b86c07958061f938aeb961f3a213910db85dbe0b3ec903f6b9f13bfda2ea7",
+  "files": {
+    "books/fine-structure-elevenlabs-v12EL/production/ch41/plan.json": "cdb92d276df208dab7e921572ce1af605ae291ea4bb3be809292404ddd5e3a79",
+    "books/fine-structure-elevenlabs-v12EL/production/ch41/source-script.json": "c86c00c236a693fdc052f01824f0cbd47e3b8ec644324213a197e2d086b06bda",
+    "books/fine-structure-elevenlabs-v12EL/production/ch41/human.md": "e8b35d1aa2cfa363d41761c775b90e181d81cf0303d3bcb50043d7769ae034f0",
+    "books/fine-structure-elevenlabs-v12EL/chapters/script-ch41.json": "c86c00c236a693fdc052f01824f0cbd47e3b8ec644324213a197e2d086b06bda",
+    "books/fine-structure-elevenlabs-v12EL/chapters/ch41/human.md": "e8b35d1aa2cfa363d41761c775b90e181d81cf0303d3bcb50043d7769ae034f0"
+  },
+  "verified_at": 1796319498.3378952,
+  "prior_proof": "acronym-expansion/before/prepush-proof.json",
+  "candidate_synthesis_commit": "216a79da8e9273c29a60bcd14f4e6395d81c459b"
+}

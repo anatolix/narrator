@@ -714,8 +714,18 @@
     "human_listening_approved": false
   },
   "chapter_41": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch41/plan.json",
-    "human_md": "chapters/ch41/human.md"
+    "human_md": "chapters/ch41/human.md",
+    "pre_synthesis_commit": "c7cf40fea3e914ee777f0a682d85ef9abd136cd4",
+    "delivery": {
+      "chapter": 41,
+      "path": "/Juno/fine structure A12EL/41 - Мир на краю(часть 5).mp3",
+      "size": 83044494,
+      "sha256": "ff3d1d87b5776b0b7431667f94643f7056efef8ec2534f21afadb3f11d2f2cb7",
+      "duration": 3460.153469,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }

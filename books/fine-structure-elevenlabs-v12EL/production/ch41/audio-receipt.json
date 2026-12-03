@@ -1,0 +1,17 @@
+{
+  "chapter": 41,
+  "status": "technical_qc_pass",
+  "file": "41 - Мир на краю(часть 5).mp3",
+  "sha256": "ff3d1d87b5776b0b7431667f94643f7056efef8ec2534f21afadb3f11d2f2cb7",
+  "bytes": 83044494,
+  "duration": 3460.153469,
+  "pcm_duration": 3460.12,
+  "chunks": 166,
+  "phrases": 463,
+  "source_script_sha256": "c86c00c236a693fdc052f01824f0cbd47e3b8ec644324213a197e2d086b06bda",
+  "source_stress_count": 5398,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
