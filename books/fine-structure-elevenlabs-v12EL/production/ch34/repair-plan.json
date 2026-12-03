@@ -1,0 +1,22 @@
+{
+  "chapter": 34,
+  "resynthesize_chunks": [
+    35,
+    50
+  ],
+  "trim_start_seconds": {
+    "89": 1.35
+  },
+  "reason": {
+    "35": "кричит omitted in full Scribe, Yandex and isolated Scribe",
+    "50": "орёт corrupted to орать/радь/храть across full, Yandex and isolated Scribe",
+    "89": "extra Нет confirmed full, Yandex and raw Scribe; first Нет0.48–0.78, next1.52–1.80; cut1.35 in intervening silence"
+  },
+  "unchanged_chunks": 124,
+  "source_audio_sha256": "0a4246904153fea42b6201bbe87a9ee5f5e21092641438b205c0fb6e4749e4be",
+  "exact_payload_texts": {
+    "35": "[panicked] кричи́т Чэн, пыта́ясь заглуши́ть какофо́нию; у него́ на глаза́х экра́н ноутбу́ка заполня́ют во́семь коло́нок с показа́ниями да́тчиков.",
+    "50": "[panicked] орё́т Митч, стара́ясь перекрича́ть звон у себя́ в уша́х. [panicked] Разверну́вшись, он ви́дит Чэ́на, пыта́ющегося все́ми си́лами удержа́ть бью́щуюся в конву́льсиях же́нщину, кото́рая вот-во́т перероди́тся в Стихи́ю."
+  },
+  "review_required_after_full_asr": true
+}
