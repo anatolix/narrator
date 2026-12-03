@@ -471,7 +471,7 @@
   "audio_sha256": "1d67b623f80651bafb8d692f39d6702ddffad6cc8d8132e87945f47149f0b739",
   "transcript_sha256": "cf4aa541e887c65a2d5b9b1519e324061119fe822e6b7a3c8c291b27049f4117",
   "chapter": 40,
-  "approved": false,
+  "approved": true,
   "full_human_listening": false,
   "source_text_changed": false,
   "quality_status": "accepted_with_explicit_pronunciation_warnings",

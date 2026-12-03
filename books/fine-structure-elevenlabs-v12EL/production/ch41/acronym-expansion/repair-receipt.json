@@ -1,0 +1,13 @@
+{
+  "chapter": 41,
+  "changed_chunks": [
+    87
+  ],
+  "unchanged_from_previous": 165,
+  "source_master_sha256": "e0060910266aae40597b67b4415ee9db25a4acd022d0fd6eb040406e61ad356d",
+  "new_master_sha256": "ff3d1d87b5776b0b7431667f94643f7056efef8ec2534f21afadb3f11d2f2cb7",
+  "new_source_sha256": "c86c00c236a693fdc052f01824f0cbd47e3b8ec644324213a197e2d086b06bda",
+  "commit": "c7cf40fea3e914ee777f0a682d85ef9abd136cd4",
+  "review": "REQUIRED",
+  "full_human_listening": false
+}
