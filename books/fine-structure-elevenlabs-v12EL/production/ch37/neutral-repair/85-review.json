@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "audio_sha256": "371b037ccca6f65c424e99775663078af11051b1e3f43d46eaa82a3f7e90f879",
+  "heard_text": "кричит стоящая рядом с ним женщина",
+  "raw_scribe_text": "Кричит стоящая рядом с ним женщина",
+  "independent_yandex": {
+    "result": "Кричит стоящая рядом с ним женщина",
+    "parts": [
+      {
+        "result": "Кричит стоящая рядом с ним женщина"
+      }
+    ],
+    "note": "split <=25s; boundaries can split words, inspect with full Scribe"
+  },
+  "explicit_normalizations": {},
+  "full_human_listening": false,
+  "notes": "Both independent ASR exact source кричит стоящая рядом с ним женщина; wholeclip replacement, no text edits."
+}

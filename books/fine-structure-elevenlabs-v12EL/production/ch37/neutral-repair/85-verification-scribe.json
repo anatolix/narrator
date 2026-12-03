@@ -1,0 +1,86 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Кричит стоящая рядом с ним женщина",
+  "words": [
+    {
+      "text": "Кричит",
+      "start": 0.06,
+      "end": 0.48,
+      "type": "word",
+      "logprob": -0.027037973022136914
+    },
+    {
+      "text": " ",
+      "start": 0.48,
+      "end": 0.58,
+      "type": "spacing",
+      "logprob": -0.0006680640508420765
+    },
+    {
+      "text": "стоящая",
+      "start": 0.58,
+      "end": 1.14,
+      "type": "word",
+      "logprob": -0.0003843564526765216
+    },
+    {
+      "text": " ",
+      "start": 1.14,
+      "end": 1.18,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "рядом",
+      "start": 1.18,
+      "end": 1.48,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": " ",
+      "start": 1.48,
+      "end": 1.56,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "с",
+      "start": 1.56,
+      "end": 1.58,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 1.58,
+      "end": 1.64,
+      "type": "spacing",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": "ним",
+      "start": 1.64,
+      "end": 1.82,
+      "type": "word",
+      "logprob": -2.50339189733495e-06
+    },
+    {
+      "text": " ",
+      "start": 1.82,
+      "end": 1.88,
+      "type": "spacing",
+      "logprob": -6.437280717364047e-06
+    },
+    {
+      "text": "женщина",
+      "start": 1.9,
+      "end": 2.46,
+      "type": "word",
+      "logprob": -6.437280717364047e-06
+    }
+  ],
+  "transcription_id": "NmtN3wZmT5jUJ4uwIcq2",
+  "audio_duration_secs": 2.64
+}

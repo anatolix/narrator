@@ -1,0 +1,18 @@
+{
+  "sha256": "371b037ccca6f65c424e99775663078af11051b1e3f43d46eaa82a3f7e90f879",
+  "bytes": 43510,
+  "payload": {
+    "text": "кричи́т стоя́щая ря́дом с ним же́нщина.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "679zt2FkHqRysE1BHKXr",
+  "character_cost": "16",
+  "commit": "df6afa5c7513a1dfa4f948a4d1aee0bf79f958de"
+}
