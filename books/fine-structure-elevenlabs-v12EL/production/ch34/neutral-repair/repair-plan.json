@@ -1,0 +1,41 @@
+{
+  "chapter": 34,
+  "chunks": [
+    35,
+    50
+  ],
+  "source_master_sha256": "eb2643ab3a55f57f204398429a1e45360b012d895d2353ba6c6891ec7954403a",
+  "source_chunk_sha256": {
+    "35": "3bd765c3b5ad76229dd05b83e2a9053ea5f699289b19837c4aadb5a3a7ba5953",
+    "50": "bb158f24973b728b4568002b3e0511032ca3126717a9cd90594ebc1548c43739"
+  },
+  "payloads": {
+    "35": {
+      "text": "кричи́т Чэн, пыта́ясь заглуши́ть какофо́нию; у него́ на глаза́х экра́н ноутбу́ка заполня́ют во́семь коло́нок с показа́ниями да́тчиков.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    },
+    "50": {
+      "text": "орё́т Митч, стара́ясь перекрича́ть звон у себя́ в уша́х. Разверну́вшись, он ви́дит Чэ́на, пыта́ющегося все́ми си́лами удержа́ть бью́щуюся в конву́льсиях же́нщину, кото́рая вот-во́т перероди́тся в Стихи́ю.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    }
+  },
+  "expected_normalized_text": {
+    "35": "кричит чэн пытаясь заглушить какофонию у него на глазах экран ноутбука заполняют восемь колонок с показаниями датчиков",
+    "50": "орет митч стараясь перекричать звон у себя в ушах развернувшись он видит чэна пытающегося всеми силами удержать бьющуюся в конвульсиях женщину которая вот вот переродится в стихию"
+  },
+  "reason": "Both panicked-tagged attempts omit кричит35; repeat50 now omits first clause and repeats second. Remove only tags; retain all literal words, stress and voices. Verify candidates before whole-clip replacement."
+}
