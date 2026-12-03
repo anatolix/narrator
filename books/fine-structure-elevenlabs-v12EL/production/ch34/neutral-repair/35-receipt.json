@@ -1,0 +1,18 @@
+{
+  "sha256": "905b1f4244d911e7943af14fbef8a1baef45db07bb46d161999cef4cac784755",
+  "bytes": 141731,
+  "payload": {
+    "text": "кричи́т Чэн, пыта́ясь заглуши́ть какофо́нию; у него́ на глаза́х экра́н ноутбу́ка заполня́ют во́семь коло́нок с показа́ниями да́тчиков.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "PR3GnFJuIs5Lz4ciVUUs",
+  "character_cost": "54",
+  "commit": "9ca9d9ddc1e3fb35d0f9d106b558af8f0b92a92c"
+}

@@ -1,0 +1,18 @@
+{
+  "sha256": "98f2074a9d44b98cc75459e66ec2ffd7028ddb086772cc038c42c1960c149150",
+  "bytes": 207350,
+  "payload": {
+    "text": "орё́т Митч, стара́ясь перекрича́ть звон у себя́ в уша́х. Разверну́вшись, он ви́дит Чэ́на, пыта́ющегося все́ми си́лами удержа́ть бью́щуюся в конву́льсиях же́нщину, кото́рая вот-во́т перероди́тся в Стихи́ю.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "gVNx0VjUSGDFj2edXy41",
+  "character_cost": "82",
+  "commit": "9ca9d9ddc1e3fb35d0f9d106b558af8f0b92a92c"
+}

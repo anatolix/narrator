@@ -1,0 +1,240 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Кричит Чен, пытаясь заглушить какофонию. У него на глазах экран ноутбука заполняют восемь колонок с показаниями датчиков",
+  "words": [
+    {
+      "text": "Кричит",
+      "start": 0.04,
+      "end": 0.52,
+      "type": "word",
+      "logprob": -0.012515414707308992
+    },
+    {
+      "text": " ",
+      "start": 0.52,
+      "end": 0.62,
+      "type": "spacing",
+      "logprob": -0.0001479277852922678
+    },
+    {
+      "text": "Чен,",
+      "start": 0.62,
+      "end": 0.92,
+      "type": "word",
+      "logprob": -0.0004833446741940861
+    },
+    {
+      "text": " ",
+      "start": 0.92,
+      "end": 1.16,
+      "type": "spacing",
+      "logprob": -0.0003383779258001596
+    },
+    {
+      "text": "пытаясь",
+      "start": 1.16,
+      "end": 1.58,
+      "type": "word",
+      "logprob": -0.0001495028970696564
+    },
+    {
+      "text": " ",
+      "start": 1.58,
+      "end": 1.6,
+      "type": "spacing",
+      "logprob": -6.6756979322235566e-06
+    },
+    {
+      "text": "заглушить",
+      "start": 1.6,
+      "end": 2.12,
+      "type": "word",
+      "logprob": -1.8040114254189473e-05
+    },
+    {
+      "text": " ",
+      "start": 2.12,
+      "end": 2.16,
+      "type": "spacing",
+      "logprob": -0.011728380806744099
+    },
+    {
+      "text": "какофонию.",
+      "start": 2.16,
+      "end": 2.86,
+      "type": "word",
+      "logprob": -0.0047572912422765515
+    },
+    {
+      "text": " ",
+      "start": 2.86,
+      "end": 3.44,
+      "type": "spacing",
+      "logprob": -6.198863957251888e-06
+    },
+    {
+      "text": "У",
+      "start": 3.44,
+      "end": 3.48,
+      "type": "word",
+      "logprob": -6.198863957251888e-06
+    },
+    {
+      "text": " ",
+      "start": 3.48,
+      "end": 3.54,
+      "type": "spacing",
+      "logprob": -3.6954811548639555e-06
+    },
+    {
+      "text": "него",
+      "start": 3.54,
+      "end": 3.72,
+      "type": "word",
+      "logprob": -3.6954811548639555e-06
+    },
+    {
+      "text": " ",
+      "start": 3.72,
+      "end": 3.76,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "на",
+      "start": 3.76,
+      "end": 3.84,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 3.84,
+      "end": 3.88,
+      "type": "spacing",
+      "logprob": -3.9934315282152966e-05
+    },
+    {
+      "text": "глазах",
+      "start": 3.88,
+      "end": 4.3,
+      "type": "word",
+      "logprob": -2.6166002498939633e-05
+    },
+    {
+      "text": " ",
+      "start": 4.3,
+      "end": 4.38,
+      "type": "spacing",
+      "logprob": -2.90866428258596e-05
+    },
+    {
+      "text": "экран",
+      "start": 4.38,
+      "end": 4.7,
+      "type": "word",
+      "logprob": -2.90866428258596e-05
+    },
+    {
+      "text": " ",
+      "start": 4.7,
+      "end": 4.74,
+      "type": "spacing",
+      "logprob": -2.098061486321967e-05
+    },
+    {
+      "text": "ноутбука",
+      "start": 4.74,
+      "end": 5.32,
+      "type": "word",
+      "logprob": -1.5944077318863492e-05
+    },
+    {
+      "text": " ",
+      "start": 5.32,
+      "end": 5.56,
+      "type": "spacing",
+      "logprob": -0.00025138078490272164
+    },
+    {
+      "text": "заполняют",
+      "start": 5.56,
+      "end": 6.12,
+      "type": "word",
+      "logprob": -0.00014866282435832545
+    },
+    {
+      "text": " ",
+      "start": 6.12,
+      "end": 6.22,
+      "type": "spacing",
+      "logprob": -9.536697689327411e-06
+    },
+    {
+      "text": "восемь",
+      "start": 6.24,
+      "end": 6.6,
+      "type": "word",
+      "logprob": -8.006852709740997e-06
+    },
+    {
+      "text": " ",
+      "start": 6.6,
+      "end": 6.66,
+      "type": "spacing",
+      "logprob": -0.004411251749843359
+    },
+    {
+      "text": "колонок",
+      "start": 6.66,
+      "end": 7.14,
+      "type": "word",
+      "logprob": -0.002525211155443685
+    },
+    {
+      "text": " ",
+      "start": 7.14,
+      "end": 7.18,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "с",
+      "start": 7.18,
+      "end": 7.24,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 7.24,
+      "end": 7.28,
+      "type": "spacing",
+      "logprob": -1.7523612768854946e-05
+    },
+    {
+      "text": "показаниями",
+      "start": 7.28,
+      "end": 7.96,
+      "type": "word",
+      "logprob": -7.138039985544641e-05
+    },
+    {
+      "text": " ",
+      "start": 7.96,
+      "end": 8.02,
+      "type": "spacing",
+      "logprob": -1.1920922133867862e-06
+    },
+    {
+      "text": "датчиков",
+      "start": 8.02,
+      "end": 8.6,
+      "type": "word",
+      "logprob": -9.909200315405542e-06
+    }
+  ],
+  "transcription_id": "t7DGd5kaK86nBMM3Co7A",
+  "audio_duration_secs": 8.8
+}

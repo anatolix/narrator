@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "audio_sha256": "905b1f4244d911e7943af14fbef8a1baef45db07bb46d161999cef4cac784755",
+  "heard_text": "кричит чэн пытаясь заглушить какофонию у него на глазах экран ноутбука заполняют восемь колонок с показаниями датчиков",
+  "scribe_text": "Кричит Чен, пытаясь заглушить какофонию. У него на глазах экран ноутбука заполняют восемь колонок с показаниями датчиков",
+  "yandex_text": "Кричит чен пытаясь заглушить какофонию у него на глазах экран ноутбука заполняют 8 колонок с показаниями датчиков",
+  "normalization_only": [
+    "Чен→Чэн",
+    "8→восемь"
+  ],
+  "full_human_listening": false,
+  "note": "Both independent ASR preserve all lexical words and repaired initial attribution exactly once; whole clip replacement allowed, no prefix splicing."
+}
