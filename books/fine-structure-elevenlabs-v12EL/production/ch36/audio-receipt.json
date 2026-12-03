@@ -1,0 +1,17 @@
+{
+  "chapter": 36,
+  "status": "technical_qc_pass",
+  "file": "36 - Это не конец, я всё ещё жив.mp3",
+  "sha256": "533250172b84f5cf28c5fe550307deae5b601191eac7b9d88edecdaeebd5189a",
+  "bytes": 40624575,
+  "duration": 1692.656327,
+  "pcm_duration": 1692.62,
+  "chunks": 96,
+  "phrases": 274,
+  "source_script_sha256": "f704af27b0742facdf54db0d3ffc8bce899aba76ab65335212677b6f48c03fb7",
+  "source_stress_count": 2652,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
