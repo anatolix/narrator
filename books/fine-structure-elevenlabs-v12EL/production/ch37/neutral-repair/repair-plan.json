@@ -1,11 +1,13 @@
 {
   "chapter": 37,
   "chunks": [
-    46
+    46,
+    85
   ],
   "source_master_sha256": "f2aeb330ffc042071490e9cd41c5b65bbca5749c91450c77a076ad09a0a0a7c9",
   "source_chunk_sha256": {
-    "46": "5de4d4d9c0187c901b0d30621200093e9027c95430fcc43e0cb3fdbd3b31dd79"
+    "46": "5de4d4d9c0187c901b0d30621200093e9027c95430fcc43e0cb3fdbd3b31dd79",
+    "85": "db8947a77ebff453ecb1c30fc6505e35c5d00197564ec2a5ee649a8e41dcfb3c"
   },
   "payloads": {
     "46": {
@@ -18,10 +20,22 @@
         "similarity_boost": 0.75
       },
       "output_format": "mp3_44100_128"
+    },
+    "85": {
+      "text": "кричи́т стоя́щая ря́дом с ним же́нщина.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
     }
   },
   "expected_normalized_text": {
-    "46": "у его койки находятся трое один невероятно высокий широкоплечий мужчина со светлой бородой и длинноствольным кинетическим оружием он одет в грузный черный пиджак и брюки покрытые чем то наподобие легкой брони сделанной из кожаных чешуек в несколько сантиметров шириной опустив глаза митч понимает что одет точно так же неподалеку на компьютерной консоли лежит идентичного вида пистолет"
+    "46": "у его койки находятся трое один невероятно высокий широкоплечий мужчина со светлой бородой и длинноствольным кинетическим оружием он одет в грузный черный пиджак и брюки покрытые чем то наподобие легкой брони сделанной из кожаных чешуек в несколько сантиметров шириной опустив глаза митч понимает что одет точно так же неподалеку на компьютерной консоли лежит идентичного вида пистолет",
+    "85": "кричит стоящая рядом с ним женщина"
   },
-  "reason": "Exact tagged retry did not resolve suspected phonetic defect. Remove ONLY performance tags; unchanged words, stress marks, voice and settings. Candidate must pass independent review BEFORE wholeclip replacement. No audio approval yet."
+  "reason": "Exact tagged retry did not resolve suspected phonetic defect. Remove ONLY performance tags; unchanged words, stress marks, voice and settings. Candidate must pass independent review BEFORE wholeclip replacement. No audio approval yet. Additional85: initial full ASR missed defect, intermediate full+rawScribe+Yandex give критит vs кричит. Neutral candidate removes tense tag only. Do not retry46."
 }
