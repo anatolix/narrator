@@ -609,9 +609,19 @@
     "human_listening_approved": false
   },
   "chapter_34": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch34/plan.json",
-    "human_md": "chapters/ch34/human.md"
+    "human_md": "chapters/ch34/human.md",
+    "pre_synthesis_commit": "84ec2ff6abdddce6a43676850024c9c39f9c660d",
+    "delivery": {
+      "chapter": 34,
+      "path": "/Juno/fine structure A12EL/34 - Утечки не было.mp3",
+      "size": 38710510,
+      "sha256": "1d9ac11576277420f239d34d13aacf799553df561a6b76484eb15da496633674",
+      "duration": 1612.90449,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   },
   "chapter_35": {
     "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",

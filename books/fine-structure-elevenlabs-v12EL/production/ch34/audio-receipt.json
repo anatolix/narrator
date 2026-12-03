@@ -1,0 +1,17 @@
+{
+  "chapter": 34,
+  "status": "technical_qc_pass",
+  "file": "34 - Утечки не было.mp3",
+  "sha256": "1d9ac11576277420f239d34d13aacf799553df561a6b76484eb15da496633674",
+  "bytes": 38710510,
+  "duration": 1612.90449,
+  "pcm_duration": 1612.87,
+  "chunks": 127,
+  "phrases": 335,
+  "source_script_sha256": "ac896542706c49d916aeba7746e33f2a2954d8be75685eb79775784c91d4186e",
+  "source_stress_count": 2525,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
