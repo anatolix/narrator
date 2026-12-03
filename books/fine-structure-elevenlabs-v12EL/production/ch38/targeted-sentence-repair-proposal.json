@@ -1,0 +1,23 @@
+{
+  "status": "DECLINED_NOT_EXECUTED_USER_ACCEPTED_EXISTING_DEFECT",
+  "reason": "User confirmed показаны in final master excerpt",
+  "proposal": "Synthesize only the original sentence beginning На… на следующих двух снимках показано, unchanged words and stress, same voice/settings, without performance tags. Check candidate separately and let Anatoly hear it before any replacement. If accepted, replace the complete sentence at natural pauses, not a single vowel; rebuild and recheck full master. No blind retries.",
+  "guards": [
+    "Keep chapters38/39 unapproved",
+    "No paid request before plan and guarded script committed/pushed/remote verified",
+    "Preserve originals and receipts",
+    "No queue restart",
+    "No source wording changes"
+  ],
+  "user_decision": {
+    "heard": "показаны",
+    "expected": "показано",
+    "excerpt": "scratch/fs-v12el-review-38-39/final/ch38-diff13.ogg",
+    "master_sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+    "scope": "one short excerpt, not whole chapter",
+    "supersedes": "Earlier assistant listening assessment of neutral clip40; defect NOT fixed.",
+    "disposition": "explicitly_accept_as_is",
+    "selected_option_id": "accept_defect",
+    "selected_option_label": "Оставить «показаны» как есть"
+  }
+}

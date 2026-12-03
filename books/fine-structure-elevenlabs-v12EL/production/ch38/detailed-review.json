@@ -225,7 +225,7 @@
         689,
         690
       ],
-      "review": "Показано/показаны: после точного повтора и нейтрального исправления raw Scribe слышит показано, но полный финальный Scribe и Yandex по-прежнему показаны. Короткий кандидат прослушан, однако противоречие не закрыто: требуется ухо пользователя, глава НЕ утверждена. Не объявлять окончание надёжно исправленным."
+      "review": "Подтверждённый ухом Анатолия дефект «показаны» вместо «показано». Анатолий явно выбрал «Оставить „показаны“ как есть». Принято с дефектом, НЕ исправлено; пересинтеза отменена."
     },
     {
       "op": "replace",
@@ -535,8 +535,8 @@
   "audio_sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
   "transcript_sha256": "b13c83aa03b44ccbcf22d320669469b4835accb3891b4a54265a0fd3725b5c0a",
   "chapter": 38,
-  "quality_status": "awaiting_user_listening_on_one_ending",
-  "approved": false,
+  "quality_status": "accepted_with_user_accepted_known_defect_and_pronunciation_warnings",
+  "approved": true,
   "full_human_listening": false,
   "source_text_changed": false,
   "changed_chunks_vs_original": [
@@ -544,9 +544,38 @@
     40
   ],
   "unchanged_chunks_vs_original": 65,
-  "repair_summary": "Extra Я in38 removed by trim1.25s; raw and whole Scribe now one Я.40 exact-payload retry failed; neutral wholeclip applied after raw Scribe+shortclip listening; final ASR disagreement on показано/показаны UNRESOLVED. No more blind synthesis.",
+  "repair_summary": "Extra Я in38 removed by trim1.25s. Clip40 exact retry and neutral wholeclip did NOT fix показаны for показано. Anatoly confirmed показаны by listening and explicitly chose to retain it as-is. No further synthesis or audio edits.",
   "remaining_uncertainties": [
-    "Показано/показаны needs user ear BEFORE approval",
     "Бразилиа ending, telescope acronym pronunciation, траекторий ending, Чжан consonant spelling remain explicitly noted"
+  ],
+  "user_listening_decision": {
+    "heard": "показаны",
+    "expected": "показано",
+    "excerpt": "scratch/fs-v12el-review-38-39/final/ch38-diff13.ogg",
+    "master_sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+    "scope": "one short excerpt, not whole chapter",
+    "supersedes": "Earlier assistant listening assessment of neutral clip40; defect NOT fixed.",
+    "disposition": "explicitly_accept_as_is",
+    "selected_option_id": "accept_defect",
+    "selected_option_label": "Оставить «показаны» как есть"
+  },
+  "accepted_known_defects": [
+    {
+      "chunk": 40,
+      "expected": "показано",
+      "heard": "показаны",
+      "accepted_by": "Anatoly",
+      "evidence": {
+        "heard": "показаны",
+        "expected": "показано",
+        "excerpt": "scratch/fs-v12el-review-38-39/final/ch38-diff13.ogg",
+        "master_sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+        "scope": "one short excerpt, not whole chapter",
+        "supersedes": "Earlier assistant listening assessment of neutral clip40; defect NOT fixed.",
+        "disposition": "explicitly_accept_as_is",
+        "selected_option_id": "accept_defect",
+        "selected_option_label": "Оставить «показаны» как есть"
+      }
+    }
   ]
 }

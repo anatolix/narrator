@@ -8,5 +8,6 @@
   "listening_review": "Listened to this short candidate: показано and telescope name present; original38 clip duplicate Я also listened. NOT whole-chapter listening.",
   "independent_asr_agreement": false,
   "warning": "Scribe now exact показано; Yandex still показаны and omits telescope name. Disagreement explicitly preserved; not claimed two-ASR exact. Candidate listening supports показано.",
-  "full_human_listening": false
+  "full_human_listening": false,
+  "superseded_listening_assessment": "Anatoly confirmed показаны in final master excerpt; earlier assistant assessment показано was wrong. User explicitly accepted defect as-is. Not a successful pronunciation repair."
 }

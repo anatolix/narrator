@@ -307,5 +307,6 @@
     "Линисд/Линист/ленист: оглушение конечного д и безударные гласные в имени",
     "Исходная грамматическая ошибка в действием сохранена; Yandex подтверждает исходное окончание"
   ],
-  "repair_summary": "No resynthesis or audio edits. All18 differences individually reviewed; five independent Yandex excerpts and raw Scribe59; all62 cached clips validated, master/transcript/source SHA verified."
+  "repair_summary": "No resynthesis or audio edits. All18 differences individually reviewed; five independent Yandex excerpts and raw Scribe59; all62 cached clips validated, master/transcript/source SHA verified.",
+  "approved": true
 }
