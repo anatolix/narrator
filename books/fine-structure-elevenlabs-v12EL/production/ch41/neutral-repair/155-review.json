@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "audio_sha256": "d26afc3b8a2f80a156fc66d719d7479f60860ae53f47e8f16594b77c5b45324b",
+  "heard_text": "кричит калрус поворачиваясь лицом к трем людям в вертолете",
+  "scribe_text": "Кричит Калрус, поворачиваясь лицом к трем людям в вертолете",
+  "yandex_text": "Кричит калрус поворачиваясь лицом к 3 людям в вертолете",
+  "normalization": "Punctuation, stress, ё; only Yandex digit3 -> трем in clip155. All words exact.",
+  "independent_asr_agreement": true,
+  "full_human_listening": false
+}

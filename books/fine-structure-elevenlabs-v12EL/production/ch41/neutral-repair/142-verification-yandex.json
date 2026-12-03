@@ -1,0 +1,9 @@
+{
+  "result": "Кричит кто то пытаясь пересилить гул вертолетных роторов",
+  "parts": [
+    {
+      "result": "Кричит кто то пытаясь пересилить гул вертолетных роторов"
+    }
+  ],
+  "note": "split <=25s; boundaries can split words, inspect with full Scribe"
+}

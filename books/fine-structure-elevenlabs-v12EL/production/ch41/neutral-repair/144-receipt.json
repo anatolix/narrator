@@ -1,0 +1,18 @@
+{
+  "sha256": "183717d2ce22d7bb45697d3b63bb08a05bab14bc695d33193529b36ba027de5f",
+  "bytes": 29300,
+  "payload": {
+    "text": "кричи́т в отве́т Ка́лрус.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "hoJCgNTLGjkYH4FBXRHc",
+  "character_cost": "10",
+  "commit": "6fc62ecc6817273e150ff0d314fdbff43ad12d03"
+}

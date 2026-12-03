@@ -1,0 +1,9 @@
+{
+  "result": "Кричит калрус поворачиваясь лицом к 3 людям в вертолете",
+  "parts": [
+    {
+      "result": "Кричит калрус поворачиваясь лицом к 3 людям в вертолете"
+    }
+  ],
+  "note": "split <=25s; boundaries can split words, inspect with full Scribe"
+}

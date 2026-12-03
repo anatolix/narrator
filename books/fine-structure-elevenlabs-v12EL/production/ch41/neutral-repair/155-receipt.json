@@ -1,0 +1,18 @@
+{
+  "sha256": "d26afc3b8a2f80a156fc66d719d7479f60860ae53f47e8f16594b77c5b45324b",
+  "bytes": 67752,
+  "payload": {
+    "text": "кричи́т Ка́лрус, повора́чиваясь лицо́м к трём лю́дям в вертолё́те.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "KMkcDD3Z9VCLgJ7DnAFT",
+  "character_cost": "26",
+  "commit": "6fc62ecc6817273e150ff0d314fdbff43ad12d03"
+}

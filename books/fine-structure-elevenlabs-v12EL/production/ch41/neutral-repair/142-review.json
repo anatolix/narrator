@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "audio_sha256": "1b19a356e280a2005f13a38e2b135c1680134c9a407976bd3e022e7977cf9fc2",
+  "heard_text": "кричит кто то пытаясь пересилить гул вертолетных роторов",
+  "scribe_text": "Кричит кто-то, пытаясь пересилить гул вертолетных роторов",
+  "yandex_text": "Кричит кто то пытаясь пересилить гул вертолетных роторов",
+  "normalization": "Punctuation, stress, ё; only Yandex digit3 -> трем in clip155. All words exact.",
+  "independent_asr_agreement": true,
+  "full_human_listening": false
+}

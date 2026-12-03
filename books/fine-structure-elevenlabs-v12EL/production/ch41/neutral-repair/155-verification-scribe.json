@@ -1,0 +1,128 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Кричит Калрус, поворачиваясь лицом к трем людям в вертолете",
+  "words": [
+    {
+      "text": "Кричит",
+      "start": 0.06,
+      "end": 0.44,
+      "type": "word",
+      "logprob": -0.00486720399112528
+    },
+    {
+      "text": " ",
+      "start": 0.44,
+      "end": 0.54,
+      "type": "spacing",
+      "logprob": -0.11580231040716171
+    },
+    {
+      "text": "Калрус,",
+      "start": 0.54,
+      "end": 1.02,
+      "type": "word",
+      "logprob": -0.053569669444446584
+    },
+    {
+      "text": " ",
+      "start": 1.02,
+      "end": 1.3,
+      "type": "spacing",
+      "logprob": -4.339123915997334e-05
+    },
+    {
+      "text": "поворачиваясь",
+      "start": 1.3,
+      "end": 1.96,
+      "type": "word",
+      "logprob": -3.919139075710868e-05
+    },
+    {
+      "text": " ",
+      "start": 1.96,
+      "end": 2.02,
+      "type": "spacing",
+      "logprob": -4.339123915997334e-05
+    },
+    {
+      "text": "лицом",
+      "start": 2.02,
+      "end": 2.38,
+      "type": "word",
+      "logprob": -4.339123915997334e-05
+    },
+    {
+      "text": " ",
+      "start": 2.38,
+      "end": 2.46,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "к",
+      "start": 2.46,
+      "end": 2.52,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 2.52,
+      "end": 2.56,
+      "type": "spacing",
+      "logprob": -0.0023221212904900312
+    },
+    {
+      "text": "трем",
+      "start": 2.56,
+      "end": 2.8,
+      "type": "word",
+      "logprob": -0.0017419187931864144
+    },
+    {
+      "text": " ",
+      "start": 2.8,
+      "end": 2.86,
+      "type": "spacing",
+      "logprob": -2.7179348762729205e-05
+    },
+    {
+      "text": "людям",
+      "start": 2.86,
+      "end": 3.16,
+      "type": "word",
+      "logprob": -2.7179348762729205e-05
+    },
+    {
+      "text": " ",
+      "start": 3.16,
+      "end": 3.2,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "в",
+      "start": 3.2,
+      "end": 3.24,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 3.24,
+      "end": 3.28,
+      "type": "spacing",
+      "logprob": -5.602820692729438e-06
+    },
+    {
+      "text": "вертолете",
+      "start": 3.28,
+      "end": 3.92,
+      "type": "word",
+      "logprob": -0.0007092258714591379
+    }
+  ],
+  "transcription_id": "UrOswfUJNqAgxJYiEFng",
+  "audio_duration_secs": 4.16
+}

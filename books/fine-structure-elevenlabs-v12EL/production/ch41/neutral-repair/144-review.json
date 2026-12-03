@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "audio_sha256": "183717d2ce22d7bb45697d3b63bb08a05bab14bc695d33193529b36ba027de5f",
+  "heard_text": "кричит в ответ калрус",
+  "scribe_text": "Кричит в ответ Калрус",
+  "yandex_text": "Кричит в ответ калрус",
+  "normalization": "Punctuation, stress, ё; only Yandex digit3 -> трем in clip155. All words exact.",
+  "independent_asr_agreement": true,
+  "full_human_listening": false
+}
