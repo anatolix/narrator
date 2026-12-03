@@ -1,0 +1,27 @@
+{
+  "chapter": 37,
+  "chunks": [
+    46
+  ],
+  "source_master_sha256": "f2aeb330ffc042071490e9cd41c5b65bbca5749c91450c77a076ad09a0a0a7c9",
+  "source_chunk_sha256": {
+    "46": "5de4d4d9c0187c901b0d30621200093e9027c95430fcc43e0cb3fdbd3b31dd79"
+  },
+  "payloads": {
+    "46": {
+      "text": "У его́ ко́йки нахо́дятся тро́е. Оди́н — невероя́тно высо́кий, широкопле́чий мужчи́на со све́тлой бородо́й и длинноство́льным кинети́ческим ору́жием. О́н оде́т в гру́зный чё́рный пиджа́к и брю́ки, покры́тые че́м-то наподо́бие лё́гкой брони́, сде́ланной из ко́жаных чешу́ек в не́сколько сантиме́тров ширино́й. Опусти́в глаза́, Митч понима́ет, что оде́т точно та́к же. Неподалё́ку на компью́терной консо́ли лежи́т иденти́чного ви́да пистоле́т.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    }
+  },
+  "expected_normalized_text": {
+    "46": "у его койки находятся трое один невероятно высокий широкоплечий мужчина со светлой бородой и длинноствольным кинетическим оружием он одет в грузный черный пиджак и брюки покрытые чем то наподобие легкой брони сделанной из кожаных чешуек в несколько сантиметров шириной опустив глаза митч понимает что одет точно так же неподалеку на компьютерной консоли лежит идентичного вида пистолет"
+  },
+  "reason": "Exact tagged retry did not resolve suspected phonetic defect. Remove ONLY performance tags; unchanged words, stress marks, voice and settings. Candidate must pass independent review BEFORE wholeclip replacement. No audio approval yet."
+}
