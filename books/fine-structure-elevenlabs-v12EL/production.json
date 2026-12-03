@@ -654,8 +654,18 @@
     "human_listening_approved": false
   },
   "chapter_37": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch37/plan.json",
-    "human_md": "chapters/ch37/human.md"
+    "human_md": "chapters/ch37/human.md",
+    "pre_synthesis_commit": "5bc6f673c3551c9a73cbab0f62f0a45be5c99ea9",
+    "delivery": {
+      "chapter": 37,
+      "path": "/Juno/fine structure A12EL/37 - Мир на краю(часть 1).mp3",
+      "size": 31632380,
+      "sha256": "d8cd6bee6dc93ae6d5aabaf1d1c7c08811382f7ec76f68c517ec7eafed90ff7c",
+      "duration": 1317.982041,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }

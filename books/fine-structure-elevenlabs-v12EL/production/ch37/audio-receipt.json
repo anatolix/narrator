@@ -1,0 +1,17 @@
+{
+  "chapter": 37,
+  "status": "technical_qc_pass",
+  "file": "37 - Мир на краю(часть 1).mp3",
+  "sha256": "d8cd6bee6dc93ae6d5aabaf1d1c7c08811382f7ec76f68c517ec7eafed90ff7c",
+  "bytes": 31632380,
+  "duration": 1317.982041,
+  "pcm_duration": 1317.93,
+  "chunks": 86,
+  "phrases": 227,
+  "source_script_sha256": "3a9fc5e2fd7ecc71e7d0e4b882d4ff2b36de6a262af3cdc09878c513977e1362",
+  "source_stress_count": 1993,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
