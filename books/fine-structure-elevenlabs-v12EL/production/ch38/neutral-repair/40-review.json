@@ -1,0 +1,12 @@
+{
+  "approved": true,
+  "audio_sha256": "5fadd89ca7bd7b36701a0192adb0ea2933da3bfe3a7fbbf5ecb29fc50e4ab9f5",
+  "heard_text": "я не знаю думаю их могли потерять вряд ли кто то знал что вы их носите мне жаль на на следующих двух снимках показано еще несколько сверхновых взорвавшихся впереди предыдущих практически межзвездный двигатель который задействуется раз в несколько дней а это последний снимок который удалось сделать эл сит локал эс си прежде чем на объекте стало невозможно сфокусироваться",
+  "original_scribe_text": "Я не знаю. Думаю, их могли потерять. Вряд ли кто-то знал, что вы их носите. Мне жаль. На, на следующих двух снимках показано еще несколько сверхновых, взорвавшихся впереди предыдущих. Практически межзвездный двигатель, который задействуется раз в несколько дней. А это последний снимок, который удалось сделать LSIT Local SC, прежде чем на объекте стало невозможно сфокусироваться",
+  "yandex_result": "Я не знаю думаю их могли потерять вряд ли кто то знал что вы их носите мне жаль на на следующих 2 снимках показаны еще несколько сверхновых взорвавшихся впереди предыдущих практически межзвездный двигатель который задействуется раз в несколько дней а это последний снимок который удалось сделать Прежде чем на объекте стало невозможно сфокусироваться",
+  "normalization": "Only Latin LSIT Local SC -> source Эл Сит Локал Эс Си; punctuation/stress/ё normalization. No lexical deletion/rewrite.",
+  "listening_review": "Listened to this short candidate: показано and telescope name present; original38 clip duplicate Я also listened. NOT whole-chapter listening.",
+  "independent_asr_agreement": false,
+  "warning": "Scribe now exact показано; Yandex still показаны and omits telescope name. Disagreement explicitly preserved; not claimed two-ASR exact. Candidate listening supports показано.",
+  "full_human_listening": false
+}
