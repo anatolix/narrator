@@ -1,0 +1,55 @@
+{
+  "chapter": 41,
+  "chunks": [
+    142,
+    144,
+    155
+  ],
+  "source_master_sha256": "27d28737e412d5979a1b0feeb675259a51d2cac367fa60cb6f5fc78219059ee7",
+  "source_chunk_sha256": {
+    "142": "d7919ed41dde26aaec71ece543920843d40b4ac646b0d4df889237ce6aba7fa7",
+    "144": "8296eacc96bf69ab27b0a8e11b70fd5dd3e893021ceec98d21cbaa37cad0f83f",
+    "155": "cecd166a16546c5736941c82eb7356c93f978583a022b9630db7ecadb31e797e"
+  },
+  "payloads": {
+    "142": {
+      "text": "кричи́т кто́-то, пыта́ясь переси́лить гул вертолё́тных ро́торов.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    },
+    "144": {
+      "text": "кричи́т в отве́т Ка́лрус.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    },
+    "155": {
+      "text": "кричи́т Ка́лрус, повора́чиваясь лицо́м к трём лю́дям в вертолё́те.",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model_id": "eleven_v4",
+      "language_code": "ru",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      },
+      "output_format": "mp3_44100_128"
+    }
+  },
+  "expected_normalized_text": {
+    "142": "кричит кто то пытаясь пересилить гул вертолетных роторов",
+    "144": "кричит в ответ калрус",
+    "155": "кричит калрус поворачиваясь лицом к трем людям в вертолете"
+  },
+  "reason": "Three short narrator attributions corrupted/omitted under urgent tags, confirmed full/raw Scribe and independent Yandex. Remove only performance tags; same words/stress/voice/settings. Candidate verified BEFORE wholeclip replacement. No blind exact-tag repeat."
+}
