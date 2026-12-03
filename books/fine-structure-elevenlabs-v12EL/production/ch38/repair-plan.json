@@ -1,0 +1,19 @@
+{
+  "chapter": 38,
+  "resynthesize_chunks": [
+    40
+  ],
+  "trim_start_seconds": {
+    "38": 1.25
+  },
+  "source_audio_sha256": "7044855985a0a0b008e3116be20ed946f545f5e9cc1d7643b36fee6362158b87",
+  "unchanged_chunks": 65,
+  "exact_payload_texts": {
+    "40": "[apologetic] [matter-of-fact] Я не зна́ю. [apologetic] [matter-of-fact] Ду́маю, их могли́ потеря́ть. [apologetic] [matter-of-fact] Вря́д ли кто́-то зна́л, что вы́ их но́сите. [apologetic] [matter-of-fact] Мне́ жа́ль. [precise] [ominous] На… на сле́дующих двух сни́мках пока́зано ещё не́сколько сверхно́вых, взорва́вшихся впереди́ предыду́щих. [precise] [ominous] Практи́чески межзвё́здный дви́гатель, кото́рый заде́йствуется раз в не́сколько дне́й. [precise] [ominous] А э́то — после́дний сни́мок, кото́рый удало́сь сде́лать Эл-Си́т Ло́кал-Эс-Си, пре́жде че́м на объе́кте ста́ло невозмо́жно сфокуси́роваться."
+  },
+  "review_required_after_full_asr": true,
+  "reason": {
+    "38": "Extra Я: full/raw Scribe, Yandex and short-clip listening. First0.44–0.80,next1.78–2.04; cut1.25 in silence.",
+    "40": "Показаны instead of source показано. Exact-payload targeted retry; all other source words/voices/tags unchanged."
+  }
+}
