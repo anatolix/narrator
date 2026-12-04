@@ -1,0 +1,7 @@
+{
+  "checked": 1796396386.2295687,
+  "failure": "playlist() asserted no nextPageToken; traceback confirms line64",
+  "live": "43 items: completed1..9, new10 PynaSRTwbLg then old10 oPHtOcYp4uo, untouched11..42; new10 public processed captions serving",
+  "fix": "Read all pages with repeated-token and duplicate-item guards; fake two-page test PASS",
+  "resume": "same unit lock state, reuse upload and existing playlist insertion; old10 not yet deleted"
+}

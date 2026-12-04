@@ -60,8 +60,17 @@ class Runner:
  def api(self,res,params=None,body=None,method='GET'):
   return self.check(self.request(method,BASE+res,params=params,json=body))
  def playlist(self):
-  p=self.api('playlistItems',{'part':'snippet,contentDetails','playlistId':self.pl,'maxResults':50})
-  assert not p.get('nextPageToken');return p['items']
+  items=[];page=None;seen=set()
+  for _ in range(10):
+   params={'part':'snippet,contentDetails','playlistId':self.pl,'maxResults':50}
+   if page:params['pageToken']=page
+   p=self.api('playlistItems',params);items.extend(p['items']);page=p.get('nextPageToken')
+   if not page:
+    assert len({x['id'] for x in items})==len(items), 'Duplicate playlist entries across pages'
+    return items
+   assert page not in seen, 'Repeated pagination token'
+   seen.add(page)
+  raise Halt('Unexpected playlist pagination length')
  def ids(self):return [x['contentDetails']['videoId'] for x in self.playlist()]
  def wait_ids(self,target,allowed):
   for _ in range(20):
@@ -190,7 +199,12 @@ if __name__=='__main__':
    except AssertionError:pass
    else:raise AssertionError('unsafe playlist accepted')
   rs['1']['done']=True;rs['2']={'id':'new2'};assert expected(old,rs)==['new1']+old[1:];assert expected(old,rs,2)==['new1','new2']+old[2:]
-  print('Playlist guards PASS');sys.exit(0)
+  mock=Runner.__new__(Runner);mock.pl='test';calls=[]
+  def fake(res,params):
+   calls.append(params)
+   return {'items':[{'id':'b'}]} if params.get('pageToken')=='next' else {'items':[{'id':'a'}],'nextPageToken':'next'}
+  mock.api=fake;assert mock.playlist()==[{'id':'a'},{'id':'b'}];assert len(calls)==2
+  print('Playlist guards and pagination PASS');sys.exit(0)
  ROOT.mkdir(exist_ok=True);lock=(ROOT/'queue.lock').open('a');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
  r=Runner()
  try:r.run()
