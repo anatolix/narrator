@@ -80,8 +80,8 @@
     },
     {
       "chunk": 452,
-      "status": "awaiting_user_ear",
-      "approved": false,
+      "status": "accepted_by_user_listening",
+      "approved": true,
       "audio_sha256": "a9b67e8892615685a4d37b0e41e2c0807a3ad98125704db9deb16f9881d88a30"
     },
     {
@@ -121,17 +121,15 @@
       "audio_sha256": "92ccc26bd845cd1ec82d1580696b1ddf7cd7ae0753dbb3781390f735ed06d249"
     }
   ],
-  "approved_candidates": 18,
+  "approved_candidates": 19,
   "rejected": [
     52
   ],
-  "awaiting_user_ear": [
-    452
-  ],
+  "awaiting_user_ear": [],
   "other_original_clips_user_question": [
     553,
     558
   ],
   "apply_permitted": false,
-  "reason": "All20 apply guard must remain closed;52 rejected and452 unresolved. heard_text retains actual normalized Scribe, not fabricated source equality."
+  "reason": "452 explicitly accepted by user.52 still rejected;553/558 original-clip question unresolved. Chapter not approved."
 }

@@ -1,6 +1,6 @@
 {
-  "approved": false,
-  "status": "awaiting_user_ear",
+  "approved": true,
+  "status": "accepted_by_user_listening",
   "audio_sha256": "a9b67e8892615685a4d37b0e41e2c0807a3ad98125704db9deb16f9881d88a30",
   "expected_text": "та что справа",
   "heard_text": "та что справа",
@@ -8,7 +8,12 @@
   "yandex_text": "Да что справа",
   "independent_asr_agreement": false,
   "full_human_listening": false,
-  "candidate_human_listening": false,
-  "note": "HOLD: neutral candidate Scribe Та, что справа, but Yandex Да что справа. Initial consonant cannot be declared fixed from conflicting engines. User ear needed before replacement.",
-  "replacement_applied": false
+  "candidate_human_listening": true,
+  "note": "User accepted candidate452 after hearing linked clip. Scribe Та / Yandex Да disagreement retained as evidence; no longer a blocker. No whole-chapter listening or approval implied.",
+  "replacement_applied": false,
+  "user_acceptance": {
+    "by": "Anatoly",
+    "text": "Тамчто справа ок",
+    "scope": "candidate452 only; accepted as heard, no claim of two-ASR agreement"
+  }
 }
