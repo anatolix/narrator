@@ -1,0 +1,483 @@
+{
+  "chapter": 16,
+  "file": "16 - Тысяча девятьсот семидесятый — (…часть 2).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch16/16 - Тысяча девятьсот семидесятый — (…часть 2).mp3",
+  "audio_sha256": "48d6df17b21bf27e894d5522dce964690e34d8d89ed2bcba087babc933a3264b",
+  "audio_bytes": 23851484,
+  "duration": 993.776327,
+  "source_sha256": "fed7d3aae12ac2586fd6edf44904820c11de3ff5a40775c06ab4f3fba1d20cba",
+  "transcript_sha256": "a9d8c06d385c1ddbf3290820d90f8d8d72370bc13043c0ddabe3685296eb6c5a",
+  "timeline_sha256": "cec47c6f203ca48860ec9b5e8ca1dc9101eb3579b8d305bcffbed23be740fd9f",
+  "subtitle_sha256": "3b358e5f13bde9800be9b4ec5a25194b4e985f5c37e271ecca944ec9beba549b",
+  "subtitle_cues": 228,
+  "source_word_count": 1975,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch16-s01.jpg",
+      "anchor": "Изначально «Книжные руины» представляли собой банальный двухэтажный параллепипед",
+      "source_word_index": 19,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 13.72,
+      "start": 0.0,
+      "timing_method": "exact_chunk_boundary",
+      "review": "Исправленная орфография параллелепипед",
+      "end": 262.64,
+      "frame_start": 0,
+      "frame_end": 525,
+      "image_sha256": "88b0af9c66f28fc1b04aabb42b5dbdd7558581749a95fd28eca72d0d87995b1f"
+    },
+    {
+      "scene": 2,
+      "image": "ch16-s02.jpg",
+      "anchor": "Пролистывая журнал по пути домой, Акс находит в нём фотографию",
+      "source_word_index": 510,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 262.64,
+      "start": 262.64,
+      "end": 487.384,
+      "frame_start": 525,
+      "frame_end": 975,
+      "image_sha256": "85af0d8dd3b3ab7dd2c7bfa3bb194bb57f052203d680f89281e8c2b89a0352f9"
+    },
+    {
+      "scene": 3,
+      "image": "ch16-s03.jpg",
+      "anchor": "Это чистое золото, отвечает Кулла.",
+      "source_word_index": 959,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 487.384,
+      "start": 487.384,
+      "end": 820.772,
+      "frame_start": 975,
+      "frame_end": 1642,
+      "image_sha256": "1b3db799bbe69d30db19db02f4f81085fb06e34bdc92194a950cfd3bd9026001"
+    },
+    {
+      "scene": 4,
+      "image": "ch16-s04.jpg",
+      "anchor": "На следующий день после завершения перевода Иллу подходит к Аксу",
+      "source_word_index": 1656,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 820.772,
+      "start": 820.772,
+      "end": 993.776327,
+      "frame_start": 1642,
+      "frame_end": 1988,
+      "image_sha256": "92558949d9879eaeb06e3fd7d8d2f753e52b804ea6a20f8ebbf2bdbdd4200963"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "16",
+      "heard": "шестнадцатая",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        6,
+        7
+      ],
+      "heard_range": [
+        6,
+        7
+      ],
+      "source": "2",
+      "heard": "вторая",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        42,
+        43
+      ],
+      "heard_range": [
+        42,
+        43
+      ],
+      "source": "помещения",
+      "heard": "помещение",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        123,
+        124
+      ],
+      "heard_range": [
+        123,
+        124
+      ],
+      "source": "акс",
+      "heard": "aks",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        280,
+        281
+      ],
+      "heard_range": [
+        280,
+        281
+      ],
+      "source": "акс",
+      "heard": "aks",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        356,
+        357
+      ],
+      "heard_range": [
+        356,
+        357
+      ],
+      "source": "акс",
+      "heard": "aks",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        391,
+        394
+      ],
+      "heard_range": [
+        391,
+        393
+      ],
+      "source": "ика лгасс хунэтн",
+      "heard": "икалгас хюнет",
+      "span_seconds": 1.0
+    },
+    {
+      "source_range": [
+        411,
+        412
+      ],
+      "heard_range": [
+        410,
+        411
+      ],
+      "source": "древнеэтнском",
+      "heard": "древнеетноском",
+      "span_seconds": 0.84
+    },
+    {
+      "source_range": [
+        493,
+        495
+      ],
+      "heard_range": [
+        492,
+        494
+      ],
+      "source": "бионеразлагаемый акс",
+      "heard": "биоразлагаемый aks",
+      "span_seconds": 1.979
+    },
+    {
+      "source_range": [
+        515,
+        516
+      ],
+      "heard_range": [
+        514,
+        515
+      ],
+      "source": "акс",
+      "heard": "aks",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        536,
+        537
+      ],
+      "heard_range": [
+        535,
+        536
+      ],
+      "source": "головой",
+      "heard": "головной",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        575,
+        576
+      ],
+      "heard_range": [
+        574,
+        575
+      ],
+      "source": "который",
+      "heard": "которое",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        625,
+        626
+      ],
+      "heard_range": [
+        624,
+        625
+      ],
+      "source": "акс",
+      "heard": "aks",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        638,
+        639
+      ],
+      "heard_range": [
+        637,
+        638
+      ],
+      "source": "орота",
+      "heard": "арота",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        663,
+        664
+      ],
+      "heard_range": [
+        662,
+        663
+      ],
+      "source": "орот",
+      "heard": "арот",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        690,
+        691
+      ],
+      "heard_range": [
+        689,
+        690
+      ],
+      "source": "оротианского",
+      "heard": "аротианского",
+      "span_seconds": 0.72
+    },
+    {
+      "source_range": [
+        704,
+        705
+      ],
+      "heard_range": [
+        703,
+        704
+      ],
+      "source": "оротианской",
+      "heard": "аротианской",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        724,
+        725
+      ],
+      "heard_range": [
+        723,
+        724
+      ],
+      "source": "оротианская",
+      "heard": "аратианская",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        731,
+        732
+      ],
+      "heard_range": [
+        730,
+        731
+      ],
+      "source": "орот",
+      "heard": "арод",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        846,
+        847
+      ],
+      "heard_range": [
+        845,
+        846
+      ],
+      "source": "этнского",
+      "heard": "эндского",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        900,
+        901
+      ],
+      "heard_range": [
+        899,
+        900
+      ],
+      "source": "этнского",
+      "heard": "эцного",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        957,
+        958
+      ],
+      "heard_range": [
+        956,
+        957
+      ],
+      "source": "оротианской",
+      "heard": "аратианской",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        1023,
+        1024
+      ],
+      "heard_range": [
+        1022,
+        1023
+      ],
+      "source": "который",
+      "heard": "которые",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        1403,
+        1404
+      ],
+      "heard_range": [
+        1402,
+        1403
+      ],
+      "source": "станут",
+      "heard": "стану",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        1449,
+        1450
+      ],
+      "heard_range": [
+        1448,
+        1449
+      ],
+      "source": "лгасс",
+      "heard": "лгас",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        1647,
+        1649
+      ],
+      "heard_range": [
+        1646,
+        1648
+      ],
+      "source": "даллман лиффи",
+      "heard": "далман лифи",
+      "span_seconds": 0.78
+    },
+    {
+      "source_range": [
+        1677,
+        1678
+      ],
+      "heard_range": [
+        1676,
+        1677
+      ],
+      "source": "гилландом",
+      "heard": "гиландом",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        1729,
+        1732
+      ],
+      "heard_range": [
+        1728,
+        1731
+      ],
+      "source": "ика лгасс хунэтн",
+      "heard": "икал гас хунетн",
+      "span_seconds": 1.1
+    },
+    {
+      "source_range": [
+        1896,
+        1897
+      ],
+      "heard_range": [
+        1895,
+        1896
+      ],
+      "source": "технологии",
+      "heard": "технологий",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        1937,
+        1938
+      ],
+      "heard_range": [
+        1936,
+        1938
+      ],
+      "source": "увзны",
+      "heard": "у взни",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1947,
+        1948
+      ],
+      "heard_range": [
+        1947,
+        1948
+      ],
+      "source": "привести",
+      "heard": "привезти",
+      "span_seconds": 0.44
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

@@ -1,0 +1,249 @@
+{
+  "chapter": 14,
+  "file": "14 - Четырёхмерный человек.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch14/14 - Четырёхмерный человек.mp3",
+  "audio_sha256": "d3b0913eb4e9db760360791f3aa4b4b6b7741da11e2df794faadd4e3dd01eb68",
+  "audio_bytes": 12517023,
+  "duration": 521.508571,
+  "source_sha256": "552024daf6aede9fe1a3b296bce037fcbcfd525df5b1b2586874093e94f324e2",
+  "transcript_sha256": "01591498e23e95cfc3bff47e1b25b3c8f9a31e0c0f75b0eb56fe5bed9ba03085",
+  "timeline_sha256": "04d62961286bb5ac915d7673f56b959d10ee1da48f2f0396fb09d936e5a854ca",
+  "subtitle_sha256": "c1eb95ef5783329679835ea231228053b57bbbf7e541e4afd03e0892963c10bb",
+  "subtitle_cues": 131,
+  "source_word_count": 1050,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch14-s01.jpg",
+      "anchor": "Водолазное снаряжение, произносит Джозефина Берд, поворачиваясь в своём кресле",
+      "source_word_index": 6,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 6.84,
+      "start": 0.0,
+      "timing_method": "exact_chunk_boundary",
+      "review": "Жозефина вместо старого Джозефина; сцена начинается с реплики",
+      "end": 521.508571,
+      "frame_start": 0,
+      "frame_end": 1043,
+      "image_sha256": "3d3ccf85b5d93d557f7bd430d67a9818d4610353c1c942032e626d0d07c84c40"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "14",
+      "heard": "четырнадцатая",
+      "span_seconds": 0.92
+    },
+    {
+      "source_range": [
+        143,
+        144
+      ],
+      "heard_range": [
+        143,
+        144
+      ],
+      "source": "зеф",
+      "heard": "ксев",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        166,
+        167
+      ],
+      "heard_range": [
+        166,
+        167
+      ],
+      "source": "зеф",
+      "heard": "ксев",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        324,
+        325
+      ],
+      "heard_range": [
+        324,
+        325
+      ],
+      "source": "зеф",
+      "heard": "ксев",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        333,
+        336
+      ],
+      "heard_range": [
+        333,
+        334
+      ],
+      "source": "х а а",
+      "heard": "ха",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        391,
+        392
+      ],
+      "heard_range": [
+        389,
+        390
+      ],
+      "source": "зеф",
+      "heard": "ксев",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        520,
+        521
+      ],
+      "heard_range": [
+        518,
+        519
+      ],
+      "source": "ха",
+      "heard": "хм",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        576,
+        577
+      ],
+      "heard_range": [
+        574,
+        575
+      ],
+      "source": "преступления",
+      "heard": "преступление",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        662,
+        663
+      ],
+      "heard_range": [
+        660,
+        661
+      ],
+      "source": "зеф",
+      "heard": "ксев",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        819,
+        820
+      ],
+      "heard_range": [
+        817,
+        818
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        842,
+        843
+      ],
+      "heard_range": [
+        840,
+        841
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        845,
+        846
+      ],
+      "heard_range": [
+        843,
+        844
+      ],
+      "source": "соответствует",
+      "heard": "соответствуют",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        875,
+        876
+      ],
+      "heard_range": [
+        873,
+        874
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        879,
+        880
+      ],
+      "heard_range": [
+        877,
+        878
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        906,
+        907
+      ],
+      "heard_range": [
+        904,
+        905
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        1036,
+        1037
+      ],
+      "heard_range": [
+        1034,
+        1035
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

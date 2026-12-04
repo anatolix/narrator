@@ -1,0 +1,247 @@
+{
+  "chapter": 18,
+  "file": "18 - Тысяча девятьсот семидесятый — (…часть 4).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch18/18 - Тысяча девятьсот семидесятый — (…часть 4).mp3",
+  "audio_sha256": "cb4132dd8351915003f4167840c9ae134a687607c022c7b389cf15016c1860ae",
+  "audio_bytes": 35737617,
+  "duration": 1489.031837,
+  "source_sha256": "dd6befc4e2843c43d1c9e222c5d5a69599f07ed5ee8603fb5df73522a496c14b",
+  "transcript_sha256": "f1237562def963335858b62dbac44dc35264d2abcf7a8757056a8c44c10c6d17",
+  "timeline_sha256": "4ca3e8265e2542686b5a851720185090a326c9996440285eb9f97422e3c71f95",
+  "subtitle_sha256": "4d613ea52ffbbd009d5ae0ea13995a33d1d1c213547faa707de0246ac6f2fb9d",
+  "subtitle_cues": 363,
+  "source_word_count": 2859,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch18-s01.jpg",
+      "anchor": "Парадная дверь «Книжных руин» открыта.",
+      "source_word_index": 9,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 9.08,
+      "start": 0.0,
+      "end": 103.82,
+      "frame_start": 0,
+      "frame_end": 208,
+      "image_sha256": "56406c1880f77539c8a71955761a5eb8f8ce3d2135bc6ef7f16c2377e5e50026"
+    },
+    {
+      "scene": 2,
+      "image": "ch18-s02.jpg",
+      "anchor": "В комнате за дверью довольно темно, учитывая время суток.",
+      "source_word_index": 165,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 103.82,
+      "start": 103.82,
+      "end": 398.164,
+      "frame_start": 208,
+      "frame_end": 796,
+      "image_sha256": "4bc36aeaff87acbbac39e2c297b2ace347a31a400c9d45d0fae0615d87d00edb"
+    },
+    {
+      "scene": 3,
+      "image": "ch18-s03.jpg",
+      "anchor": "Иллу ведёт её вниз по лестнице и подводит к машине.",
+      "source_word_index": 746,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 398.164,
+      "start": 398.164,
+      "end": 815.996,
+      "frame_start": 796,
+      "frame_end": 1632,
+      "image_sha256": "4d009fd684522783d832d92559647afe56b56d03c7ace87d7c57bc4023534218"
+    },
+    {
+      "scene": 4,
+      "image": "ch18-s04.jpg",
+      "anchor": "В это время года ночь в Антарктиде не наступает.",
+      "source_word_index": 1597,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 815.996,
+      "start": 815.996,
+      "end": 931.896,
+      "frame_start": 1632,
+      "frame_end": 1864,
+      "image_sha256": "4f67eb729d456f132d10057e7e7742b6c0b732bab4496049f50605b8822c1a28"
+    },
+    {
+      "scene": 5,
+      "image": "ch18-s05.jpg",
+      "anchor": "В расположенном за стеной коридоре царит непроглядная тьма.",
+      "source_word_index": 1821,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 931.896,
+      "start": 931.896,
+      "end": 1489.031837,
+      "frame_start": 1864,
+      "frame_end": 2978,
+      "image_sha256": "aa78a866f181b4e722864b834dbd6f0df45d4b9aac019dddb2dc281e709292b9"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "18",
+      "heard": "восемнадцатая",
+      "span_seconds": 0.98
+    },
+    {
+      "source_range": [
+        6,
+        7
+      ],
+      "heard_range": [
+        6,
+        7
+      ],
+      "source": "4",
+      "heard": "четвертая",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        50,
+        51
+      ],
+      "heard_range": [
+        50,
+        51
+      ],
+      "source": "хмм",
+      "heard": "хм",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        253,
+        255
+      ],
+      "heard_range": [
+        253,
+        254
+      ],
+      "source": "на бок",
+      "heard": "набок",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        702,
+        703
+      ],
+      "heard_range": [
+        702,
+        703
+      ],
+      "source": "пеллоэ",
+      "heard": "пелоэ",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        940,
+        941
+      ],
+      "heard_range": [
+        940,
+        941
+      ],
+      "source": "осмотрительное",
+      "heard": "осмотрительная",
+      "span_seconds": 0.78
+    },
+    {
+      "source_range": [
+        1147,
+        1148
+      ],
+      "heard_range": [
+        1147,
+        1148
+      ],
+      "source": "похоже",
+      "heard": "похож",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1215,
+        1216
+      ],
+      "heard_range": [
+        1215,
+        1215
+      ],
+      "source": "и",
+      "heard": "",
+      "span_seconds": 1.18
+    },
+    {
+      "source_range": [
+        1525,
+        1527
+      ],
+      "heard_range": [
+        1524,
+        1525
+      ],
+      "source": "с ходу",
+      "heard": "сходу",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1848,
+        1849
+      ],
+      "heard_range": [
+        1846,
+        1847
+      ],
+      "source": "проходит",
+      "heard": "проходят",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        2448,
+        2449
+      ],
+      "heard_range": [
+        2446,
+        2447
+      ],
+      "source": "бум",
+      "heard": "бумм",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        2450,
+        2451
+      ],
+      "heard_range": [
+        2448,
+        2449
+      ],
+      "source": "последняя",
+      "heard": "последнее",
+      "span_seconds": 0.74
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

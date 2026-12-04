@@ -1,0 +1,221 @@
+{
+  "chapter": 33,
+  "file": "33 - Ради этого и жизни не жалко(часть 3).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch33/33 - Ради этого и жизни не жалко(часть 3).mp3",
+  "audio_sha256": "b1dabc565b56971ef1e421ddeccdc8df23c01cbffe6efcf215d9986ff69187dd",
+  "audio_bytes": 4636425,
+  "duration": 193.149388,
+  "source_sha256": "5b5c5323f4cd1f5990cf3312775df52c02db1b9eac2144af51b1a4521e306848",
+  "transcript_sha256": "cf64a2f097982f088dfcdf05c43166d25caffb05eb61afa5ecadeffcaba861e2",
+  "timeline_sha256": "99e7d52bde93bc7455903b770432ae590aaa0b05d706d6a939ebdcd4027ae08c",
+  "subtitle_sha256": "17908099478aefeda53964f27cb936893a750c6c811c29052f27984796450237",
+  "subtitle_cues": 42,
+  "source_word_count": 410,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch33-s01.jpg",
+      "anchor": "Полноватый подросток с колючими волосами и образом жизни затворника.",
+      "source_word_index": 12,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 7.8,
+      "start": 0.0,
+      "end": 66.22,
+      "frame_start": 0,
+      "frame_end": 132,
+      "image_sha256": "f2bda3be106eec18b3d2550e720cd62e0ecc7b2e9270f326374adad241d10643"
+    },
+    {
+      "scene": 2,
+      "image": "ch33-s02.jpg",
+      "anchor": "Джим Аккер прожил настолько недолгую жизнь, что её определяющим моментом.",
+      "source_word_index": 135,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 66.22,
+      "start": 66.22,
+      "end": 127.9,
+      "frame_start": 132,
+      "frame_end": 256,
+      "image_sha256": "fcac8b97ebf978c8006644934b7ff810c7e4ff3f9a0f589569366cfef982b4a7"
+    },
+    {
+      "scene": 3,
+      "image": "ch33-s03.jpg",
+      "anchor": "Захватывая разум Аккера, Михаил Зыков даже не подозревал.",
+      "source_word_index": 270,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 127.9,
+      "start": 127.9,
+      "end": 193.149388,
+      "frame_start": 256,
+      "frame_end": 386,
+      "image_sha256": "869e75066848554573cd39051b08aac2f2b7b952e1f1fa442447dbe1a2815cd1"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "33",
+      "heard": "тридцать третья",
+      "span_seconds": 0.92
+    },
+    {
+      "source_range": [
+        9,
+        10
+      ],
+      "heard_range": [
+        10,
+        11
+      ],
+      "source": "3",
+      "heard": "третья",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        11,
+        12
+      ],
+      "heard_range": [
+        12,
+        13
+      ],
+      "source": "аккер",
+      "heard": "акер",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        136,
+        137
+      ],
+      "heard_range": [
+        137,
+        138
+      ],
+      "source": "аккер",
+      "heard": "акер",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        261,
+        262
+      ],
+      "heard_range": [
+        262,
+        263
+      ],
+      "source": "тебибайт",
+      "heard": "тибибайт",
+      "span_seconds": 0.7
+    },
+    {
+      "source_range": [
+        272,
+        273
+      ],
+      "heard_range": [
+        273,
+        274
+      ],
+      "source": "аккера",
+      "heard": "акера",
+      "span_seconds": 0.399
+    },
+    {
+      "source_range": [
+        312,
+        313
+      ],
+      "heard_range": [
+        313,
+        314
+      ],
+      "source": "аккеру",
+      "heard": "акеру",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        340,
+        341
+      ],
+      "heard_range": [
+        341,
+        342
+      ],
+      "source": "аккер",
+      "heard": "акер",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        368,
+        369
+      ],
+      "heard_range": [
+        369,
+        370
+      ],
+      "source": "аккера",
+      "heard": "акера",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        390,
+        391
+      ],
+      "heard_range": [
+        391,
+        392
+      ],
+      "source": "аккера",
+      "heard": "акера",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        393,
+        394
+      ],
+      "heard_range": [
+        394,
+        395
+      ],
+      "source": "предупреждение",
+      "heard": "предупреждения",
+      "span_seconds": 0.8
+    },
+    {
+      "source_range": [
+        397,
+        400
+      ],
+      "heard_range": [
+        398,
+        400
+      ],
+      "source": "чэну ю куану",
+      "heard": "ченю юквану",
+      "span_seconds": 0.72
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

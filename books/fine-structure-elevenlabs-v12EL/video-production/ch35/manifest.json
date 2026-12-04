@@ -1,0 +1,682 @@
+{
+  "chapter": 35,
+  "file": "35 - Хаотик.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch35/35 - Хаотик.mp3",
+  "audio_sha256": "4028b1f11db7bdb062c0e335c5cec9ab8e72de7bc97686f69a5cb86912b62719",
+  "audio_bytes": 20785063,
+  "duration": 866.011429,
+  "source_sha256": "fd5c0e205e6af265ae9e05f23c6ca19160593e9834bdc806b1523d9242ca256c",
+  "transcript_sha256": "08233a6e4b71ea2363f7af74113b9adde36c8f0c93931d0882dd32e5bd7f1aca",
+  "timeline_sha256": "72b6b0505bb59edfd41904398034b0bf65fc5910811c59ceef8f5316eec60c0c",
+  "subtitle_sha256": "92e055c98979a702eb2417d5630c14dce8d6a1e314308660498ba7529b92edee",
+  "subtitle_cues": 177,
+  "source_word_count": 1672,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch35-s01.jpg",
+      "anchor": "Тарцальская Лаборатория Паравооружения была построена в 1973 году",
+      "source_word_index": 3,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 3.62,
+      "start": 0.0,
+      "timing_method": "exact_chunk_boundary",
+      "review": "1973 раскрыто словами",
+      "end": 326.88,
+      "frame_start": 0,
+      "frame_end": 654,
+      "image_sha256": "f44a675247552666847ae9ddc0a0fe16530f92b4862474c524ce9c539931fd45"
+    },
+    {
+      "scene": 2,
+      "image": "ch35-s02.jpg",
+      "anchor": "В один из январских или февральских дней 1988 года",
+      "source_word_index": 609,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 326.88,
+      "start": 326.88,
+      "timing_method": "exact_chunk_boundary",
+      "review": "1988 раскрыто словами",
+      "end": 522.98,
+      "frame_start": 654,
+      "frame_end": 1046,
+      "image_sha256": "8dee1e80df443047c16cd44a76a7bed317ca94c5e58120d5b99fb6c002faa09e"
+    },
+    {
+      "scene": 3,
+      "image": "ch35-s03.jpg",
+      "anchor": "1 июля 1988 г. приговорённый судом за убийство",
+      "source_word_index": 1000,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 522.98,
+      "start": 522.98,
+      "timing_method": "exact_chunk_boundary",
+      "review": "1 июля 1988 раскрыто словами; начинаем с Первого",
+      "end": 648.576,
+      "frame_start": 1046,
+      "frame_end": 1297,
+      "image_sha256": "4f9330743632b492ea92ae33f53470c3e5c1e331c6e4c4da30fb189976e18666"
+    },
+    {
+      "scene": 4,
+      "image": "ch35-s04.jpg",
+      "anchor": "В июле прошлого года пара походников",
+      "source_word_index": 1238,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 648.576,
+      "start": 648.576,
+      "end": 866.011429,
+      "frame_start": 1297,
+      "frame_end": 1732,
+      "image_sha256": "7f274c26c61d6f928d561f12679891df543b79fc5de85ce408b9e021e46e13f1"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "35",
+      "heard": "тридцать пятая",
+      "span_seconds": 0.9
+    },
+    {
+      "source_range": [
+        3,
+        4
+      ],
+      "heard_range": [
+        4,
+        5
+      ],
+      "source": "тарцальская",
+      "heard": "тарталья",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        5,
+        6
+      ],
+      "heard_range": [
+        6,
+        8
+      ],
+      "source": "паравооружения",
+      "heard": "парового оружия",
+      "span_seconds": 0.96
+    },
+    {
+      "source_range": [
+        9,
+        13
+      ],
+      "heard_range": [
+        11,
+        12
+      ],
+      "source": "тысяча девятьсот семьдесят третьем",
+      "heard": "1973",
+      "span_seconds": 1.8
+    },
+    {
+      "source_range": [
+        137,
+        141
+      ],
+      "heard_range": [
+        136,
+        137
+      ],
+      "source": "тысяча девятьсот восемьдесят первому",
+      "heard": "1981",
+      "span_seconds": 1.94
+    },
+    {
+      "source_range": [
+        142,
+        143
+      ],
+      "heard_range": [
+        138,
+        139
+      ],
+      "source": "тарцаль",
+      "heard": "торцаль",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        178,
+        179
+      ],
+      "heard_range": [
+        174,
+        175
+      ],
+      "source": "меметического",
+      "heard": "миметического",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        191,
+        192
+      ],
+      "heard_range": [
+        187,
+        188
+      ],
+      "source": "оружия",
+      "heard": "оружие",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        197,
+        198
+      ],
+      "heard_range": [
+        193,
+        194
+      ],
+      "source": "оружия",
+      "heard": "оружие",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        222,
+        223
+      ],
+      "heard_range": [
+        218,
+        219
+      ],
+      "source": "преонной",
+      "heard": "прионной",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        231,
+        232
+      ],
+      "heard_range": [
+        227,
+        228
+      ],
+      "source": "чжана",
+      "heard": "джона",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        233,
+        234
+      ],
+      "heard_range": [
+        229,
+        230
+      ],
+      "source": "косогорина",
+      "heard": "косагорина",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        236,
+        237
+      ],
+      "heard_range": [
+        232,
+        233
+      ],
+      "source": "преонной",
+      "heard": "прионной",
+      "span_seconds": 0.541
+    },
+    {
+      "source_range": [
+        277,
+        278
+      ],
+      "heard_range": [
+        273,
+        274
+      ],
+      "source": "меметическое",
+      "heard": "миметическое",
+      "span_seconds": 0.72
+    },
+    {
+      "source_range": [
+        330,
+        331
+      ],
+      "heard_range": [
+        326,
+        327
+      ],
+      "source": "восемнадцатым",
+      "heard": "18",
+      "span_seconds": 0.72
+    },
+    {
+      "source_range": [
+        333,
+        334
+      ],
+      "heard_range": [
+        329,
+        330
+      ],
+      "source": "восемнадцатым",
+      "heard": "18",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        335,
+        339
+      ],
+      "heard_range": [
+        331,
+        332
+      ],
+      "source": "тысяча девятьсот восемьдесят восьмого",
+      "heard": "1988",
+      "span_seconds": 1.88
+    },
+    {
+      "source_range": [
+        340,
+        341
+      ],
+      "heard_range": [
+        333,
+        334
+      ],
+      "source": "тарцальская",
+      "heard": "торцальская",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        348,
+        350
+      ],
+      "heard_range": [
+        341,
+        348
+      ],
+      "source": "88 0009",
+      "heard": "восемь восемь дефис ноль ноль ноль девять",
+      "span_seconds": 3.38
+    },
+    {
+      "source_range": [
+        352,
+        353
+      ],
+      "heard_range": [
+        350,
+        351
+      ],
+      "source": "прямостоящий",
+      "heard": "прямостоячий",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        362,
+        364
+      ],
+      "heard_range": [
+        360,
+        366
+      ],
+      "source": "88 0009",
+      "heard": "восемь восемь ноль ноль ноль девять",
+      "span_seconds": 2.16
+    },
+    {
+      "source_range": [
+        371,
+        372
+      ],
+      "heard_range": [
+        373,
+        374
+      ],
+      "source": "восемнадцатого",
+      "heard": "18",
+      "span_seconds": 0.76
+    },
+    {
+      "source_range": [
+        391,
+        394
+      ],
+      "heard_range": [
+        393,
+        394
+      ],
+      "source": "эй ти уай",
+      "heard": "aty",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        504,
+        506
+      ],
+      "heard_range": [
+        504,
+        506
+      ],
+      "source": "самая ранняя",
+      "heard": "самое раннее",
+      "span_seconds": 0.98
+    },
+    {
+      "source_range": [
+        541,
+        543
+      ],
+      "heard_range": [
+        541,
+        542
+      ],
+      "source": "не стертыми",
+      "heard": "нестертыми",
+      "span_seconds": 0.76
+    },
+    {
+      "source_range": [
+        561,
+        562
+      ],
+      "heard_range": [
+        560,
+        561
+      ],
+      "source": "тарцальской",
+      "heard": "торцальской",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        616,
+        620
+      ],
+      "heard_range": [
+        615,
+        616
+      ],
+      "source": "тысяча девятьсот восемьдесят восьмого",
+      "heard": "1988",
+      "span_seconds": 1.82
+    },
+    {
+      "source_range": [
+        622,
+        623
+      ],
+      "heard_range": [
+        618,
+        619
+      ],
+      "source": "тарцальской",
+      "heard": "торцальской",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        674,
+        675
+      ],
+      "heard_range": [
+        670,
+        672
+      ],
+      "source": "низкодетализированные",
+      "heard": "низко детализированные",
+      "span_seconds": 1.1
+    },
+    {
+      "source_range": [
+        814,
+        815
+      ],
+      "heard_range": [
+        811,
+        812
+      ],
+      "source": "ул",
+      "heard": "уль",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        922,
+        926
+      ],
+      "heard_range": [
+        919,
+        920
+      ],
+      "source": "тысяча девятьсот восемьдесят восьмого",
+      "heard": "1988",
+      "span_seconds": 1.92
+    },
+    {
+      "source_range": [
+        1002,
+        1006
+      ],
+      "heard_range": [
+        996,
+        997
+      ],
+      "source": "тысяча девятьсот восемьдесят восьмого",
+      "heard": "1988",
+      "span_seconds": 1.88
+    },
+    {
+      "source_range": [
+        1211,
+        1215
+      ],
+      "heard_range": [
+        1202,
+        1203
+      ],
+      "source": "тысяча девятьсот девяносто первого",
+      "heard": "1991",
+      "span_seconds": 1.64
+    },
+    {
+      "source_range": [
+        1226,
+        1230
+      ],
+      "heard_range": [
+        1214,
+        1215
+      ],
+      "source": "тысяча девятьсот девяносто второму",
+      "heard": "1992",
+      "span_seconds": 1.74
+    },
+    {
+      "source_range": [
+        1253,
+        1254
+      ],
+      "heard_range": [
+        1238,
+        1240
+      ],
+      "source": "паравооружения",
+      "heard": "по перевооружению",
+      "span_seconds": 1.02
+    },
+    {
+      "source_range": [
+        1285,
+        1289
+      ],
+      "heard_range": [
+        1271,
+        1272
+      ],
+      "source": "тысяча девятьсот восемьдесят девятого",
+      "heard": "1989",
+      "span_seconds": 1.94
+    },
+    {
+      "source_range": [
+        1393,
+        1394
+      ],
+      "heard_range": [
+        1376,
+        1377
+      ],
+      "source": "лпфиск",
+      "heard": "лпфск",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        1395,
+        1398
+      ],
+      "heard_range": [
+        1378,
+        1379
+      ],
+      "source": "две тысячи пятом",
+      "heard": "2005",
+      "span_seconds": 0.8
+    },
+    {
+      "source_range": [
+        1400,
+        1401
+      ],
+      "heard_range": [
+        1381,
+        1382
+      ],
+      "source": "косогорин",
+      "heard": "касагорин",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        1409,
+        1410
+      ],
+      "heard_range": [
+        1390,
+        1391
+      ],
+      "source": "ф",
+      "heard": "f",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        1425,
+        1426
+      ],
+      "heard_range": [
+        1406,
+        1407
+      ],
+      "source": "лпфиск",
+      "heard": "лпфск",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        1436,
+        1438
+      ],
+      "heard_range": [
+        1417,
+        1418
+      ],
+      "source": "эка саванта",
+      "heard": "экосаванта",
+      "span_seconds": 0.7
+    },
+    {
+      "source_range": [
+        1442,
+        1445
+      ],
+      "heard_range": [
+        1422,
+        1423
+      ],
+      "source": "две тысячи седьмого",
+      "heard": "2007",
+      "span_seconds": 0.92
+    },
+    {
+      "source_range": [
+        1490,
+        1494
+      ],
+      "heard_range": [
+        1468,
+        1469
+      ],
+      "source": "тысяча девятьсот девяносто восьмым",
+      "heard": "1998",
+      "span_seconds": 1.66
+    },
+    {
+      "source_range": [
+        1495,
+        1498
+      ],
+      "heard_range": [
+        1470,
+        1471
+      ],
+      "source": "две тысячи третьим",
+      "heard": "2003",
+      "span_seconds": 0.84
+    },
+    {
+      "source_range": [
+        1518,
+        1519
+      ],
+      "heard_range": [
+        1491,
+        1492
+      ],
+      "source": "одиннадцатого",
+      "heard": "11",
+      "span_seconds": 0.6
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

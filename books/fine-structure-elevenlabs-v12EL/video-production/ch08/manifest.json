@@ -1,0 +1,117 @@
+{
+  "chapter": 8,
+  "file": "08 - Янтарь.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch08/08 - Янтарь.mp3",
+  "audio_sha256": "9b99161e80af0f39dd708218ec13a516619e1b98030373b0d208a1813eb3bb24",
+  "audio_bytes": 17883590,
+  "duration": 745.116735,
+  "source_sha256": "a31591586ea138bc1e2714fb4974ac94c851ac59fb9c01334092983a04c53a02",
+  "transcript_sha256": "4c65b378dc32f4384a25dbcef9bd6367c7b6508459c0d0512d49228f427f1be0",
+  "timeline_sha256": "5e5a169aece8b48f87989125d596fe56a16eaeb78af25cfc6739ff796d9e3e16",
+  "subtitle_sha256": "1be90798219b57226b356ce966cde42f5906636500773daf268994739f36df06",
+  "subtitle_cues": 186,
+  "source_word_count": 1471,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch08-s01.jpg",
+      "anchor": "Доктор Эдриан Эшмор — долговязый, рыжеволосый и",
+      "source_word_index": 3,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 3.72,
+      "start": 0.0,
+      "end": 318.54,
+      "frame_start": 0,
+      "frame_end": 637,
+      "image_sha256": "c8407a1ff28604f0e8c07047fab79dbce3bdf3bb6d06d5c949f2fd531f1de982"
+    },
+    {
+      "scene": 2,
+      "image": "ch08-s02.jpg",
+      "anchor": "Буйство цветов и звуков, суетящихся в запертом",
+      "source_word_index": 631,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 318.54,
+      "start": 318.54,
+      "end": 472.744,
+      "frame_start": 637,
+      "frame_end": 945,
+      "image_sha256": "d6a2763fd255607b0094d13b132fe49c08a503b5d6ba4f9c00dfe08ec31a37ec"
+    },
+    {
+      "scene": 3,
+      "image": "ch08-s03.jpg",
+      "anchor": "Чуть позже Эшмор и Хэддон встречаются с доктором",
+      "source_word_index": 929,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 472.744,
+      "start": 472.744,
+      "end": 745.116735,
+      "frame_start": 945,
+      "frame_end": 1490,
+      "image_sha256": "dbd6a39e41bc0a3dbcbcae557a746b09192d24a7c9c3c2f1898f6098e74e6976"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "8",
+      "heard": "восьмая",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        41,
+        42
+      ],
+      "heard_range": [
+        41,
+        42
+      ],
+      "source": "пул",
+      "heard": "пуль",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        641,
+        642
+      ],
+      "heard_range": [
+        641,
+        642
+      ],
+      "source": "пул",
+      "heard": "пуль",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        719,
+        720
+      ],
+      "heard_range": [
+        719,
+        720
+      ],
+      "source": "флюоресцентных",
+      "heard": "флуоресцентных",
+      "span_seconds": 0.76
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

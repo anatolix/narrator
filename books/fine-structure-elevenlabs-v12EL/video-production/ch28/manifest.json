@@ -1,0 +1,496 @@
+{
+  "chapter": 28,
+  "file": "28 - Младшие разряды.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch28/28 - Младшие разряды.mp3",
+  "audio_sha256": "00a53178fa319f4749d6add5842da0bcf5176fd735926a38e5dcab21fb0e8df9",
+  "audio_bytes": 28208035,
+  "duration": 1175.301224,
+  "source_sha256": "f8a01ce551556c1061a7e8b099fb00b65501b2fd241c5ea50542c1fbe4b25b06",
+  "transcript_sha256": "29873058152d512e6fc255e670c8b05f0709ce8df1d64fc633f31a92115af771",
+  "timeline_sha256": "212af35b83146f43156e4bd701b3000bb1326942b181a0c5ce0036cd308f5e22",
+  "subtitle_sha256": "b246b8052955f72f9109048d6571cb493bf6e0b5bd227699318b969bd7a56004",
+  "subtitle_cues": 296,
+  "source_word_count": 2469,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch28-s01.jpg",
+      "anchor": "Дорогая, всё кончено,",
+      "source_word_index": 5,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 5.04,
+      "start": 0.0,
+      "end": 143.34,
+      "frame_start": 0,
+      "frame_end": 287,
+      "image_sha256": "ee41e2fe23164eba8e49cf4eb3150e4603b1273668094974f159d7e41d09b960"
+    },
+    {
+      "scene": 2,
+      "image": "ch28-s02.jpg",
+      "anchor": "Я думаю, Пауль Клик был прав.",
+      "source_word_index": 302,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 143.34,
+      "start": 143.34,
+      "end": 805.108,
+      "frame_start": 287,
+      "frame_end": 1610,
+      "image_sha256": "73a30cb9acdfef5e14e40424629f5e2245d38d89d93b4cc690b1ccc3af058218"
+    },
+    {
+      "scene": 3,
+      "image": "ch28-s03.jpg",
+      "anchor": "Я понимаю, что дела плохи.",
+      "source_word_index": 1672,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 805.108,
+      "start": 805.108,
+      "end": 966.68,
+      "frame_start": 1610,
+      "frame_end": 1933,
+      "image_sha256": "230c3df058b5cac3748ceb2b367b41ac6a492029d246803b5aecfc98d79b0445"
+    },
+    {
+      "scene": 4,
+      "image": "ch28-s04.jpg",
+      "anchor": "Митч?",
+      "source_word_index": 2047,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 966.68,
+      "start": 966.68,
+      "timing_method": "exact_chunk_boundary",
+      "review": "Реплика Митч? chunk83, НЕ повторное упоминание chunk87",
+      "end": 1175.301224,
+      "frame_start": 1933,
+      "frame_end": 2351,
+      "image_sha256": "d3cbd76cacd1e87ec9c0058b0d8a0b5f460af093dee5d1fc2c3099120f5205fe"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "28",
+      "heard": "двадцать восьмая",
+      "span_seconds": 0.96
+    },
+    {
+      "source_range": [
+        253,
+        254
+      ],
+      "heard_range": [
+        254,
+        255
+      ],
+      "source": "алли",
+      "heard": "алле",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        291,
+        292
+      ],
+      "heard_range": [
+        292,
+        293
+      ],
+      "source": "лего",
+      "heard": "lego",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        308,
+        309
+      ],
+      "heard_range": [
+        309,
+        310
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        329,
+        330
+      ],
+      "heard_range": [
+        330,
+        331
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        465,
+        466
+      ],
+      "heard_range": [
+        466,
+        467
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        477,
+        478
+      ],
+      "heard_range": [
+        478,
+        479
+      ],
+      "source": "эка",
+      "heard": "эко",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        573,
+        574
+      ],
+      "heard_range": [
+        574,
+        575
+      ],
+      "source": "зеф",
+      "heard": "зевс",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        684,
+        685
+      ],
+      "heard_range": [
+        685,
+        686
+      ],
+      "source": "движение",
+      "heard": "движения",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        707,
+        708
+      ],
+      "heard_range": [
+        708,
+        709
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        809,
+        810
+      ],
+      "heard_range": [
+        810,
+        811
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        873,
+        874
+      ],
+      "heard_range": [
+        874,
+        875
+      ],
+      "source": "уравнения",
+      "heard": "уравнение",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        966,
+        967
+      ],
+      "heard_range": [
+        967,
+        968
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        980,
+        981
+      ],
+      "heard_range": [
+        981,
+        981
+      ],
+      "source": "и",
+      "heard": "",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        986,
+        987
+      ],
+      "heard_range": [
+        986,
+        987
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        1079,
+        1080
+      ],
+      "heard_range": [
+        1079,
+        1080
+      ],
+      "source": "вселенную",
+      "heard": "вселенной",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        1148,
+        1149
+      ],
+      "heard_range": [
+        1148,
+        1149
+      ],
+      "source": "земли",
+      "heard": "земле",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        1177,
+        1178
+      ],
+      "heard_range": [
+        1177,
+        1178
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        1298,
+        1299
+      ],
+      "heard_range": [
+        1298,
+        1299
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        1380,
+        1381
+      ],
+      "heard_range": [
+        1380,
+        1381
+      ],
+      "source": "доле",
+      "heard": "доли",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        1389,
+        1390
+      ],
+      "heard_range": [
+        1389,
+        1390
+      ],
+      "source": "калрус",
+      "heard": "каллус",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1453,
+        1454
+      ],
+      "heard_range": [
+        1453,
+        1454
+      ],
+      "source": "не",
+      "heard": "ни",
+      "span_seconds": 0.12
+    },
+    {
+      "source_range": [
+        1536,
+        1537
+      ],
+      "heard_range": [
+        1536,
+        1537
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        1552,
+        1553
+      ],
+      "heard_range": [
+        1552,
+        1553
+      ],
+      "source": "наблюдения",
+      "heard": "наблюдение",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        1605,
+        1606
+      ],
+      "heard_range": [
+        1605,
+        1606
+      ],
+      "source": "значение",
+      "heard": "значения",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        1671,
+        1672
+      ],
+      "heard_range": [
+        1671,
+        1672
+      ],
+      "source": "три",
+      "heard": "кри",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1691,
+        1692
+      ],
+      "heard_range": [
+        1691,
+        1693
+      ],
+      "source": "оттого",
+      "heard": "от того",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        2037,
+        2038
+      ],
+      "heard_range": [
+        2038,
+        2039
+      ],
+      "source": "чэна",
+      "heard": "чена",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        2049,
+        2050
+      ],
+      "heard_range": [
+        2050,
+        2051
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        2055,
+        2056
+      ],
+      "heard_range": [
+        2056,
+        2057
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        2073,
+        2074
+      ],
+      "heard_range": [
+        2074,
+        2075
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        2370,
+        2371
+      ],
+      "heard_range": [
+        2371,
+        2372
+      ],
+      "source": "эм",
+      "heard": "эээ",
+      "span_seconds": 0.12
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

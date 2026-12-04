@@ -1,0 +1,403 @@
+{
+  "chapter": 13,
+  "file": "13 - Двое погибших в «инциденте с телепортом».mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch13/13 - Двое погибших в «инциденте с телепортом».mp3",
+  "audio_sha256": "f1b8f59d8b5ecd9e60a4b8ef01da4753a0b09de048a625b585a46ca880551a14",
+  "audio_bytes": 18073616,
+  "duration": 753.031837,
+  "source_sha256": "321289ba472935f874af7d3102d7424c1d233ef684c8b638d7d0402181be8c6d",
+  "transcript_sha256": "3d8b441c7d10d0a739ae0ec84487efe2ebdc903906795ca83fb58db2548e3050",
+  "timeline_sha256": "a0954267d36b6905962e1c1c07fc87a3ce5612313320bcdf7e76d7b32d73c289",
+  "subtitle_sha256": "e7d4dc04510b3b3f91fd0c83b497e418907a4a6c36db32b1bbc6e539837d6b70",
+  "subtitle_cues": 186,
+  "source_word_count": 1555,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch13-s01.jpg",
+      "anchor": "Глава 13. Двое погибших в «инциденте с телепортом».",
+      "source_word_index": 0,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 0.22,
+      "start": 0.0,
+      "end": 170.28,
+      "frame_start": 0,
+      "frame_end": 341,
+      "image_sha256": "03b66795107d7d1498b1403bf0265298c9991d1d616bc92f1903450de2b84c44"
+    },
+    {
+      "scene": 2,
+      "image": "ch13-s02.jpg",
+      "anchor": "Томас Муока садится в кресло напротив Эшмора.",
+      "source_word_index": 333,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 170.28,
+      "start": 170.28,
+      "end": 753.031837,
+      "frame_start": 341,
+      "frame_end": 1506,
+      "image_sha256": "e932ff8a1b93e6e07f4514572643b088cdb0e626d3ce1ac3fd8dbfb2dd5906f4"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "13",
+      "heard": "тринадцатая",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        37,
+        40
+      ],
+      "heard_range": [
+        37,
+        38
+      ],
+      "source": "эм би и",
+      "heard": "mbe",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        41,
+        42
+      ],
+      "heard_range": [
+        39,
+        40
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        45,
+        46
+      ],
+      "heard_range": [
+        43,
+        44
+      ],
+      "source": "тэн",
+      "heard": "тен",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        86,
+        87
+      ],
+      "heard_range": [
+        84,
+        85
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        102,
+        105
+      ],
+      "heard_range": [
+        100,
+        101
+      ],
+      "source": "две тысячи пятого",
+      "heard": "2005",
+      "span_seconds": 0.84
+    },
+    {
+      "source_range": [
+        207,
+        210
+      ],
+      "heard_range": [
+        203,
+        204
+      ],
+      "source": "две тысячи седьмого",
+      "heard": "2007",
+      "span_seconds": 0.96
+    },
+    {
+      "source_range": [
+        219,
+        220
+      ],
+      "heard_range": [
+        213,
+        213
+      ],
+      "source": "с",
+      "heard": "",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        256,
+        257
+      ],
+      "heard_range": [
+        249,
+        250
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        297,
+        298
+      ],
+      "heard_range": [
+        290,
+        291
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        334,
+        335
+      ],
+      "heard_range": [
+        328,
+        329
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        373,
+        375
+      ],
+      "heard_range": [
+        367,
+        368
+      ],
+      "source": "эка рецепта",
+      "heard": "экорецепта",
+      "span_seconds": 0.72
+    },
+    {
+      "source_range": [
+        378,
+        379
+      ],
+      "heard_range": [
+        371,
+        372
+      ],
+      "source": "варианта",
+      "heard": "варианты",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        459,
+        460
+      ],
+      "heard_range": [
+        452,
+        453
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        497,
+        498
+      ],
+      "heard_range": [
+        490,
+        491
+      ],
+      "source": "тэн",
+      "heard": "тен",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        536,
+        537
+      ],
+      "heard_range": [
+        529,
+        530
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        641,
+        642
+      ],
+      "heard_range": [
+        634,
+        635
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        705,
+        706
+      ],
+      "heard_range": [
+        698,
+        699
+      ],
+      "source": "тэн",
+      "heard": "тен",
+      "span_seconds": 0.16
+    },
+    {
+      "source_range": [
+        754,
+        756
+      ],
+      "heard_range": [
+        747,
+        749
+      ],
+      "source": "ниссан примьера",
+      "heard": "nissan primera",
+      "span_seconds": 0.92
+    },
+    {
+      "source_range": [
+        869,
+        872
+      ],
+      "heard_range": [
+        862,
+        863
+      ],
+      "source": "джи пи эс",
+      "heard": "gps",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        889,
+        890
+      ],
+      "heard_range": [
+        880,
+        881
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        955,
+        956
+      ],
+      "heard_range": [
+        946,
+        947
+      ],
+      "source": "джейри",
+      "heard": "джерри",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1032,
+        1033
+      ],
+      "heard_range": [
+        1023,
+        1024
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1111,
+        1112
+      ],
+      "heard_range": [
+        1102,
+        1103
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        1285,
+        1286
+      ],
+      "heard_range": [
+        1276,
+        1277
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        1354,
+        1355
+      ],
+      "heard_range": [
+        1345,
+        1346
+      ],
+      "source": "останова",
+      "heard": "остановка",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        1517,
+        1518
+      ],
+      "heard_range": [
+        1508,
+        1509
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.46
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

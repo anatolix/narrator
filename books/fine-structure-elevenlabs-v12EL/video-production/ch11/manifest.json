@@ -1,0 +1,574 @@
+{
+  "chapter": 11,
+  "file": "11 - Экспоненты.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch11/11 - Экспоненты.mp3",
+  "audio_sha256": "1057151520165c038f8bd9a396a73c12d492f0288c68d495db00bbca194f5ff8",
+  "audio_bytes": 21044623,
+  "duration": 876.826122,
+  "source_sha256": "f6fe1fff87d82541d17686e1e9cf3ce2326ccc95d575ab5eb1f9c10b052d5728",
+  "transcript_sha256": "7f4430869195ce5aab977248006da67bba348a00a0a28cf5afe0ed4dafa7f12c",
+  "timeline_sha256": "6b1c9be0e6d32f8e412fc21ab69a92b96835f92495f796ec0f14c13443e7cd5f",
+  "subtitle_sha256": "0631281cb28562653ae655b99495dbdc97017decdc3308f90c0dd258945cc51d",
+  "subtitle_cues": 210,
+  "source_word_count": 1763,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch11-s01.jpg",
+      "anchor": "Заброшенная авиабаза, притаившаяся в самом сердце Северной Америки",
+      "source_word_index": 28,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 20.22,
+      "start": 0.0,
+      "end": 210.34,
+      "frame_start": 0,
+      "frame_end": 421,
+      "image_sha256": "cefe3666f3aa98c9d0f4e38381c0ffad833daa2cbb586c5543e15474e8fcda82"
+    },
+    {
+      "scene": 2,
+      "image": "ch11-s02.jpg",
+      "anchor": "Самолёты покидают общий строй и направляются к взлётно-посадочной полосе.",
+      "source_word_index": 415,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 210.34,
+      "start": 210.34,
+      "end": 482.78,
+      "frame_start": 421,
+      "frame_end": 966,
+      "image_sha256": "12519067ce3473c0bd206d14e65df794640fc33c82711fa382e9bfa10b969e12"
+    },
+    {
+      "scene": 3,
+      "image": "ch11-s03.jpg",
+      "anchor": "Увидев своего начальника в коридоре, огибающем блок C,",
+      "source_word_index": 960,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 482.78,
+      "start": 482.78,
+      "timing_method": "exact_chunk_boundary",
+      "review": "Латинское C озвучено Цэ; та же сцена",
+      "end": 553.26,
+      "frame_start": 966,
+      "frame_end": 1107,
+      "image_sha256": "7c219d06291830cd821be6a075816e6a8333440206670b9d1df66ecc3d39a1b5"
+    },
+    {
+      "scene": 4,
+      "image": "ch11-s04.jpg",
+      "anchor": "Они открывают двойные двери в комнату для совещаний,",
+      "source_word_index": 1099,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 553.26,
+      "start": 553.26,
+      "end": 876.826122,
+      "frame_start": 1107,
+      "frame_end": 1754,
+      "image_sha256": "03be6039fbf4f89b48350103455079b7f968f4ef6530fa6e613fe79f63097a9b"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "11",
+      "heard": "одиннадцатая",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        45,
+        46
+      ],
+      "heard_range": [
+        45,
+        46
+      ],
+      "source": "увешенной",
+      "heard": "увешанной",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        82,
+        83
+      ],
+      "heard_range": [
+        82,
+        83
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        96,
+        97
+      ],
+      "heard_range": [
+        96,
+        98
+      ],
+      "source": "51",
+      "heard": "пятьдесят один",
+      "span_seconds": 0.9
+    },
+    {
+      "source_range": [
+        103,
+        104
+      ],
+      "heard_range": [
+        104,
+        105
+      ],
+      "source": "чэна",
+      "heard": "чена",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        116,
+        117
+      ],
+      "heard_range": [
+        117,
+        118
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        179,
+        180
+      ],
+      "heard_range": [
+        180,
+        181
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        220,
+        221
+      ],
+      "heard_range": [
+        221,
+        222
+      ],
+      "source": "флюоресцентное",
+      "heard": "флуоресцентное",
+      "span_seconds": 0.84
+    },
+    {
+      "source_range": [
+        276,
+        277
+      ],
+      "heard_range": [
+        277,
+        278
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        288,
+        291
+      ],
+      "heard_range": [
+        289,
+        291
+      ],
+      "source": "эф двадцать два",
+      "heard": "f 22",
+      "span_seconds": 1.04
+    },
+    {
+      "source_range": [
+        293,
+        294
+      ],
+      "heard_range": [
+        293,
+        294
+      ],
+      "source": "проносятся",
+      "heard": "проносится",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        303,
+        304
+      ],
+      "heard_range": [
+        303,
+        304
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        448,
+        449
+      ],
+      "heard_range": [
+        448,
+        449
+      ],
+      "source": "чэна",
+      "heard": "чена",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        495,
+        496
+      ],
+      "heard_range": [
+        495,
+        496
+      ],
+      "source": "становится",
+      "heard": "становятся",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        514,
+        515
+      ],
+      "heard_range": [
+        514,
+        515
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        567,
+        568
+      ],
+      "heard_range": [
+        567,
+        567
+      ],
+      "source": "с",
+      "heard": "",
+      "span_seconds": 0.06
+    },
+    {
+      "source_range": [
+        581,
+        582
+      ],
+      "heard_range": [
+        580,
+        581
+      ],
+      "source": "чэну",
+      "heard": "чену",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        626,
+        627
+      ],
+      "heard_range": [
+        625,
+        626
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        639,
+        640
+      ],
+      "heard_range": [
+        638,
+        639
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        688,
+        689
+      ],
+      "heard_range": [
+        687,
+        688
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        745,
+        746
+      ],
+      "heard_range": [
+        744,
+        745
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        828,
+        829
+      ],
+      "heard_range": [
+        827,
+        828
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        876,
+        877
+      ],
+      "heard_range": [
+        875,
+        876
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        965,
+        966
+      ],
+      "heard_range": [
+        964,
+        965
+      ],
+      "source": "огибающем",
+      "heard": "огибающим",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        967,
+        969
+      ],
+      "heard_range": [
+        966,
+        968
+      ],
+      "source": "цэ чэн",
+      "heard": "ц чен",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        1136,
+        1137
+      ],
+      "heard_range": [
+        1135,
+        1136
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        1154,
+        1155
+      ],
+      "heard_range": [
+        1153,
+        1154
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        1162,
+        1163
+      ],
+      "heard_range": [
+        1161,
+        1162
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        1193,
+        1195
+      ],
+      "heard_range": [
+        1192,
+        1193
+      ],
+      "source": "джет лага",
+      "heard": "джетлага",
+      "span_seconds": 0.64
+    },
+    {
+      "source_range": [
+        1207,
+        1209
+      ],
+      "heard_range": [
+        1205,
+        1207
+      ],
+      "source": "чэну чэн",
+      "heard": "чену чен",
+      "span_seconds": 1.36
+    },
+    {
+      "source_range": [
+        1240,
+        1241
+      ],
+      "heard_range": [
+        1238,
+        1240
+      ],
+      "source": "безреакционные",
+      "heard": "без реакционные",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        1319,
+        1320
+      ],
+      "heard_range": [
+        1318,
+        1320
+      ],
+      "source": "металюдьми",
+      "heard": "мета людьми",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        1548,
+        1551
+      ],
+      "heard_range": [
+        1548,
+        1550
+      ],
+      "source": "цзы ле чэн",
+      "heard": "цзиле чен",
+      "span_seconds": 0.76
+    },
+    {
+      "source_range": [
+        1568,
+        1569
+      ],
+      "heard_range": [
+        1567,
+        1568
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        1588,
+        1590
+      ],
+      "heard_range": [
+        1587,
+        1588
+      ],
+      "source": "пяти семиминутный",
+      "heard": "пятисемиминутный",
+      "span_seconds": 1.04
+    },
+    {
+      "source_range": [
+        1612,
+        1613
+      ],
+      "heard_range": [
+        1610,
+        1611
+      ],
+      "source": "димасаланга",
+      "heard": "демосоланга",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        1727,
+        1728
+      ],
+      "heard_range": [
+        1725,
+        1726
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        1746,
+        1747
+      ],
+      "heard_range": [
+        1744,
+        1745
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.3
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

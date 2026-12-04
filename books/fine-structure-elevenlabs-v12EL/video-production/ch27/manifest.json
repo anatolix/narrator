@@ -1,0 +1,364 @@
+{
+  "chapter": 27,
+  "file": "27 - Сцена боя(часть 2).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch27/27 - Сцена боя(часть 2).mp3",
+  "audio_sha256": "d68157c802bfc0bc56c22b2a44a13a0faf898b7b56a9d97c44d4af0c54d1af43",
+  "audio_bytes": 38405196,
+  "duration": 1600.182857,
+  "source_sha256": "ef758ca3ce18958f0702959623ee4c3a7dba4a39c1eef67f650b34d97ec162f8",
+  "transcript_sha256": "f7f8af0566dd2d826a255eb4d56bcfa2d5acd7256d009ec70214874cb6307c75",
+  "timeline_sha256": "fb6c1cccca7b59a99dea9939b10e021867ace00f8308fc0c66f43d9ca3d6dd71",
+  "subtitle_sha256": "fce7cd857b846f9f2674152bceebc940bf6b164ddfd23c8f40edbc5a5bba6028",
+  "subtitle_cues": 368,
+  "source_word_count": 3381,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch27-s01.jpg",
+      "anchor": "Пару часов Арике Макклюр не снится ничего конкретного:",
+      "source_word_index": 7,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 7.5,
+      "start": 0.0,
+      "end": 268.3,
+      "frame_start": 0,
+      "frame_end": 537,
+      "image_sha256": "62d5f722d2093cb447579279fa5652e82393bf4fdb50599f67b532ef82909771"
+    },
+    {
+      "scene": 2,
+      "image": "ch27-s02.jpg",
+      "anchor": "Арика открывает глаза.",
+      "source_word_index": 521,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 268.3,
+      "start": 268.3,
+      "end": 455.072,
+      "frame_start": 537,
+      "frame_end": 910,
+      "image_sha256": "3bc0edc0aa87aca8479b7ac642713e95c0b10a5341d9d0be722102e3006d62e2"
+    },
+    {
+      "scene": 3,
+      "image": "ch27-s03.jpg",
+      "anchor": "Оперевшись на одну ступню, Арика подбрасывает себя вверх;",
+      "source_word_index": 914,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 455.072,
+      "start": 455.072,
+      "end": 839.824,
+      "frame_start": 910,
+      "frame_end": 1680,
+      "image_sha256": "98b8d1d23ffa2faee6033864cce0f1a7b5e14cb7166974772e76a78ca1e3ebaf"
+    },
+    {
+      "scene": 4,
+      "image": "ch27-s04.jpg",
+      "anchor": "Всё, что она чувствует — это удар.",
+      "source_word_index": 1770,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 839.824,
+      "start": 839.824,
+      "end": 1051.204,
+      "frame_start": 1680,
+      "frame_end": 2102,
+      "image_sha256": "02265267ab465a16d920034c1b9a041e38db42e9dfbf40245a03b7b7ff9de362"
+    },
+    {
+      "scene": 5,
+      "image": "ch27-s05.jpg",
+      "anchor": "Сьюзи Куан видела большую часть случившегося своими глазами.",
+      "source_word_index": 2212,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1051.204,
+      "start": 1051.204,
+      "end": 1507.488,
+      "frame_start": 2102,
+      "frame_end": 3015,
+      "image_sha256": "0d6b33f6ad524a89d21737999e5087a27c77b81c51618be6bb285fd2a6e8d375"
+    },
+    {
+      "scene": 6,
+      "image": "ch27-s06.jpg",
+      "anchor": "Когда Моксону удаётся прийти в себя и снова обнаружить Сьюзи Куан,",
+      "source_word_index": 3168,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1507.488,
+      "start": 1507.488,
+      "end": 1600.182857,
+      "frame_start": 3015,
+      "frame_end": 3200,
+      "image_sha256": "79154c31976d4ce9e1c8c726f953b810a886fcb673ec17408c03d57fe8729a62"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "27",
+      "heard": "двадцать седьмая",
+      "span_seconds": 1.02
+    },
+    {
+      "source_range": [
+        5,
+        6
+      ],
+      "heard_range": [
+        6,
+        7
+      ],
+      "source": "2",
+      "heard": "вторая",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        10,
+        11
+      ],
+      "heard_range": [
+        11,
+        12
+      ],
+      "source": "макклюр",
+      "heard": "маклер",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        21,
+        22
+      ],
+      "heard_range": [
+        22,
+        23
+      ],
+      "source": "выстланного",
+      "heard": "высланного",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        50,
+        51
+      ],
+      "heard_range": [
+        51,
+        52
+      ],
+      "source": "странное",
+      "heard": "странная",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        325,
+        326
+      ],
+      "heard_range": [
+        326,
+        328
+      ],
+      "source": "ааааааааррррррррррррррриииииикккккаааааааааа",
+      "heard": "ааа рррика",
+      "span_seconds": 2.02
+    },
+    {
+      "source_range": [
+        903,
+        905
+      ],
+      "heard_range": [
+        905,
+        907
+      ],
+      "source": "уууббеееййтттее ееееее",
+      "heard": "юбэйте ее",
+      "span_seconds": 2.46
+    },
+    {
+      "source_range": [
+        1431,
+        1432
+      ],
+      "heard_range": [
+        1433,
+        1434
+      ],
+      "source": "пах",
+      "heard": "бах",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        1522,
+        1523
+      ],
+      "heard_range": [
+        1524,
+        1525
+      ],
+      "source": "ввс",
+      "heard": "вс",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        1542,
+        1543
+      ],
+      "heard_range": [
+        1544,
+        1545
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        2130,
+        2132
+      ],
+      "heard_range": [
+        2132,
+        2134
+      ],
+      "source": "шшрввк шшшарррррк",
+      "heard": "шырк шарк",
+      "span_seconds": 2.44
+    },
+    {
+      "source_range": [
+        2146,
+        2151
+      ],
+      "heard_range": [
+        2148,
+        2153
+      ],
+      "source": "ооссттаанноввииссь ииллии яа ееео ууббьюу",
+      "heard": "остановись или я ее убью",
+      "span_seconds": 3.48
+    },
+    {
+      "source_range": [
+        2263,
+        2266
+      ],
+      "heard_range": [
+        2265,
+        2268
+      ],
+      "source": "арики линкольн континентал",
+      "heard": "арике lincoln continental",
+      "span_seconds": 1.6
+    },
+    {
+      "source_range": [
+        2475,
+        2476
+      ],
+      "heard_range": [
+        2477,
+        2478
+      ],
+      "source": "джипам",
+      "heard": "джипом",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        2485,
+        2486
+      ],
+      "heard_range": [
+        2487,
+        2488
+      ],
+      "source": "выходит",
+      "heard": "выходят",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        2531,
+        2534
+      ],
+      "heard_range": [
+        2533,
+        2535
+      ],
+      "source": "беретта эм девять",
+      "heard": "beretta m9",
+      "span_seconds": 1.28
+    },
+    {
+      "source_range": [
+        2650,
+        2651
+      ],
+      "heard_range": [
+        2651,
+        2652
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        2999,
+        3000
+      ],
+      "heard_range": [
+        3000,
+        3001
+      ],
+      "source": "доли",
+      "heard": "долю",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        3071,
+        3072
+      ],
+      "heard_range": [
+        3072,
+        3073
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        3285,
+        3286
+      ],
+      "heard_range": [
+        3286,
+        3287
+      ],
+      "source": "отправиться",
+      "heard": "оправиться",
+      "span_seconds": 0.5
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

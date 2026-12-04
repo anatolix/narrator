@@ -1,0 +1,377 @@
+{
+  "chapter": 19,
+  "file": "19 - Режим отказа.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch19/19 - Режим отказа.mp3",
+  "audio_sha256": "74bbe5177901d0225890f9584c85f9b1927b8427b890d7facc8f38f884bb6517",
+  "audio_bytes": 36064826,
+  "duration": 1502.667755,
+  "source_sha256": "344784cff3a8a03e367891cb8e5ca3967c84686e147b0faee5adac3ddff8d32b",
+  "transcript_sha256": "eb3f4b652ebe75e82cab0a8afc20be8090c7da30ad7a113cd54523fd0d70cb9c",
+  "timeline_sha256": "ccd9e8619eed94410b463a330bb6a751268110d7a3bbd0b78204468dd11b2c99",
+  "subtitle_sha256": "a8b0a9ca0cb699cc3901f57baeebce68a2c29a66c856bda0f7ac5ae38c974645",
+  "subtitle_cues": 377,
+  "source_word_count": 3051,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch19-s01.jpg",
+      "anchor": "Прилив адреналина Эдриан Эшмор успевает почувствовать",
+      "source_word_index": 183,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 89.56,
+      "start": 0.0,
+      "end": 329.46,
+      "frame_start": 0,
+      "frame_end": 659,
+      "image_sha256": "765886dac8af7754fc28ebacb4a18d2867dd60b942615b403b9b63e6894647e9"
+    },
+    {
+      "scene": 2,
+      "image": "ch19-s02.jpg",
+      "anchor": "Эшмор следует за рокочущими звуками.",
+      "source_word_index": 678,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 329.46,
+      "start": 329.46,
+      "end": 543.244,
+      "frame_start": 659,
+      "frame_end": 1086,
+      "image_sha256": "13a5381fb5372ce276edcf0ee6a95a1752a0df7ebfc93ea6db4a332d1650e98e"
+    },
+    {
+      "scene": 3,
+      "image": "ch19-s03.jpg",
+      "anchor": "Они — учёные и инженеры — собираются в конференц-зале",
+      "source_word_index": 1106,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 543.244,
+      "start": 543.244,
+      "end": 922.676,
+      "frame_start": 1086,
+      "frame_end": 1845,
+      "image_sha256": "b48f0ae657432f9b47e2dbfe0a39998868175e14a497f44a69f368fc38442f06"
+    },
+    {
+      "scene": 4,
+      "image": "ch19-s04.jpg",
+      "anchor": "День второй.",
+      "source_word_index": 1913,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 922.676,
+      "start": 922.676,
+      "end": 1089.74,
+      "frame_start": 1845,
+      "frame_end": 2179,
+      "image_sha256": "21f478df62ab27bcdbead2ceae4ef225d7d6b47adcc54b2072313d118c05ce1a"
+    },
+    {
+      "scene": 5,
+      "image": "ch19-s05.jpg",
+      "anchor": "День четвёртый.",
+      "source_word_index": 2241,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1089.74,
+      "start": 1089.74,
+      "end": 1320.48,
+      "frame_start": 2179,
+      "frame_end": 2641,
+      "image_sha256": "b15de7e2a046c15734147000bb2b43ec619b7cb93f27c4f376983e99d4f62f9c"
+    },
+    {
+      "scene": 6,
+      "image": "ch19-s06.jpg",
+      "anchor": "К началу шестого дня всё уже практически кончено.",
+      "source_word_index": 2712,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1320.48,
+      "start": 1320.48,
+      "end": 1502.667755,
+      "frame_start": 2641,
+      "frame_end": 3005,
+      "image_sha256": "043e7969ca2e4072f8daee285f71104e6e9727bd4450c329dad90dfe611f85cb"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "19",
+      "heard": "девятнадцатая",
+      "span_seconds": 0.94
+    },
+    {
+      "source_range": [
+        41,
+        42
+      ],
+      "heard_range": [
+        41,
+        43
+      ],
+      "source": "легкоиндустриального",
+      "heard": "легко индустриального",
+      "span_seconds": 1.0
+    },
+    {
+      "source_range": [
+        363,
+        364
+      ],
+      "heard_range": [
+        364,
+        365
+      ],
+      "source": "груп",
+      "heard": "групп",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        954,
+        955
+      ],
+      "heard_range": [
+        955,
+        956
+      ],
+      "source": "вычислениями",
+      "heard": "вычислениям",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        1145,
+        1147
+      ],
+      "heard_range": [
+        1146,
+        1147
+      ],
+      "source": "не достает",
+      "heard": "недостает",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        1168,
+        1169
+      ],
+      "heard_range": [
+        1168,
+        1169
+      ],
+      "source": "груп",
+      "heard": "групп",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        1511,
+        1512
+      ],
+      "heard_range": [
+        1511,
+        1512
+      ],
+      "source": "снэками",
+      "heard": "снеками",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        1600,
+        1601
+      ],
+      "heard_range": [
+        1600,
+        1601
+      ],
+      "source": "левенберг",
+      "heard": "левинберг",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        1670,
+        1671
+      ],
+      "heard_range": [
+        1670,
+        1671
+      ],
+      "source": "левенберг",
+      "heard": "левинберг",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        1799,
+        1800
+      ],
+      "heard_range": [
+        1799,
+        1801
+      ],
+      "source": "случаи",
+      "heard": "в случае",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        2041,
+        2042
+      ],
+      "heard_range": [
+        2042,
+        2044
+      ],
+      "source": "тшшш",
+      "heard": "тссс тссс",
+      "span_seconds": 1.18
+    },
+    {
+      "source_range": [
+        2143,
+        2144
+      ],
+      "heard_range": [
+        2145,
+        2146
+      ],
+      "source": "аааа",
+      "heard": "а",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        2333,
+        2336
+      ],
+      "heard_range": [
+        2335,
+        2336
+      ],
+      "source": "две тысячи четвертого",
+      "heard": "2004",
+      "span_seconds": 1.12
+    },
+    {
+      "source_range": [
+        2351,
+        2354
+      ],
+      "heard_range": [
+        2351,
+        2352
+      ],
+      "source": "две тысячи четвертого",
+      "heard": "2004",
+      "span_seconds": 1.02
+    },
+    {
+      "source_range": [
+        2392,
+        2393
+      ],
+      "heard_range": [
+        2390,
+        2392
+      ],
+      "source": "наощупь",
+      "heard": "на ощупь",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        2415,
+        2416
+      ],
+      "heard_range": [
+        2414,
+        2415
+      ],
+      "source": "грохотанию",
+      "heard": "грохоту",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        2480,
+        2483
+      ],
+      "heard_range": [
+        2479,
+        2480
+      ],
+      "source": "ти эф ти",
+      "heard": "tft",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        2508,
+        2509
+      ],
+      "heard_range": [
+        2505,
+        2506
+      ],
+      "source": "ература",
+      "heard": "температура",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        2897,
+        2898
+      ],
+      "heard_range": [
+        2894,
+        2894
+      ],
+      "source": "хе",
+      "heard": "",
+      "span_seconds": 2.2
+    },
+    {
+      "source_range": [
+        3045,
+        3046
+      ],
+      "heard_range": [
+        3041,
+        3042
+      ],
+      "source": "четвертое",
+      "heard": "4",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        3047,
+        3050
+      ],
+      "heard_range": [
+        3043,
+        3044
+      ],
+      "source": "две тысячи восьмого",
+      "heard": "2008",
+      "span_seconds": 0.94
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

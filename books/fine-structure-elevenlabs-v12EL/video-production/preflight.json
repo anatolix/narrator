@@ -1,0 +1,86 @@
+{
+  "approved": true,
+  "chapters": 42,
+  "scenes": 178,
+  "duration_seconds": 54681.443265,
+  "unresolved_anchors": [],
+  "reviewed_overrides": {
+    "9:1": {
+      "index": 5,
+      "prefix": "когда она выходит",
+      "review": "12:30 раскрыто словами; первая сцена покрывает заголовок"
+    },
+    "11:3": {
+      "index": 960,
+      "prefix": "увидев своего начальника",
+      "review": "Латинское C озвучено Цэ; та же сцена"
+    },
+    "12:1": {
+      "index": 6,
+      "prefix": "почему бы им",
+      "review": "В действующем исходнике есть его; не переписываем источник"
+    },
+    "14:1": {
+      "index": 6,
+      "prefix": "водолазное снаряжение",
+      "review": "Жозефина вместо старого Джозефина; сцена начинается с реплики"
+    },
+    "16:1": {
+      "index": 19,
+      "prefix": "изначально книжные руины",
+      "review": "Исправленная орфография параллелепипед"
+    },
+    "23:3": {
+      "index": 766,
+      "prefix": "пятого июля",
+      "review": "5 июля раскрыто словами; начинаем с Пятого, не с июля"
+    },
+    "28:4": {
+      "index": 2047,
+      "prefix": "митч спрашивает зеф",
+      "review": "Реплика Митч? chunk83, НЕ повторное упоминание chunk87"
+    },
+    "29:7": {
+      "index": 3883,
+      "prefix": "жозефина берд сидит",
+      "review": "Джозефина/Жозефина; начинаем с имени, не с фамилии"
+    },
+    "30:3": {
+      "index": 1299,
+      "prefix": "в две тысячи",
+      "review": "2022 раскрыто; начинаем с В в начале chunk31, не с Ану"
+    },
+    "35:1": {
+      "index": 3,
+      "prefix": "тарцальская лаборатория",
+      "review": "1973 раскрыто словами"
+    },
+    "35:2": {
+      "index": 609,
+      "prefix": "в один из",
+      "review": "1988 раскрыто словами"
+    },
+    "35:3": {
+      "index": 1000,
+      "prefix": "первого июля",
+      "review": "1 июля 1988 раскрыто словами; начинаем с Первого"
+    },
+    "40:1": {
+      "index": 14,
+      "prefix": "сейчас март",
+      "review": "2017 раскрыто словами"
+    },
+    "41:1": {
+      "index": 11,
+      "prefix": "январский день",
+      "review": "2016 раскрыто словами"
+    }
+  },
+  "cloud_identity": "fhmnqpoj3ncgner71pdv",
+  "cloud_status": "RUNNING",
+  "ip": "84.201.130.82",
+  "remote_free_before_bytes_approx": 2300000000,
+  "execution": "Sequential chapters on 2 CPUs, remote generated chapter scratch removed only after native Disk verification; existing files untouched",
+  "tests": "4 unittest methods PASS, including all42 manifests/source subtitle coverage and no-overwrite/uncertain-upload guards",
+  "public_upload": false
+}

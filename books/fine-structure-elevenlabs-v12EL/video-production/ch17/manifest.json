@@ -1,0 +1,364 @@
+{
+  "chapter": 17,
+  "file": "17 - Тысяча девятьсот семидесятый — (…часть 3).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch17/17 - Тысяча девятьсот семидесятый — (…часть 3).mp3",
+  "audio_sha256": "e24779776e319055dfeecc83d7143fb6709f8cf946b504b9391ada1781850b74",
+  "audio_bytes": 26582430,
+  "duration": 1107.565714,
+  "source_sha256": "075dfea3316ba87afca2e5b66753950d09a6eaef355d9eb0b5430903f3cd7c8f",
+  "transcript_sha256": "52d2eac0dfb1bb0febd9d93e2f451b0316cad5e1d2b2a9404ebfb020aba0f20c",
+  "timeline_sha256": "957fd9c6ba39508ba8a340fc667496adbe23b147a1bc58b4aea1046c1e77456c",
+  "subtitle_sha256": "1b5c256322237e46ac2122e7113ac89afb03c4ce6af148e80d567e4f609d2c3b",
+  "subtitle_cues": 263,
+  "source_word_count": 2182,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch17-s01.jpg",
+      "anchor": "Когда это происходит в первый раз, у неё есть секунд пять",
+      "source_word_index": 11,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 8.64,
+      "start": 0.0,
+      "end": 77.06,
+      "frame_start": 0,
+      "frame_end": 154,
+      "image_sha256": "c2fa22ab2659f28f1095688894df1e636a029d9c0143a70927bbfa561fbf8c41"
+    },
+    {
+      "scene": 2,
+      "image": "ch17-s02.jpg",
+      "anchor": "Попробуй отправиться в любой крупный город и начни копать.",
+      "source_word_index": 163,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 77.06,
+      "start": 77.06,
+      "end": 165.44,
+      "frame_start": 154,
+      "frame_end": 331,
+      "image_sha256": "27cd467ba1a66041e99180e858aa8a2dd2db5d14da77c1cb646e8ed29c92d1b0"
+    },
+    {
+      "scene": 3,
+      "image": "ch17-s03.jpg",
+      "anchor": "У вас был целый месяц,",
+      "source_word_index": 334,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 165.44,
+      "start": 165.44,
+      "end": 422.944,
+      "frame_start": 331,
+      "frame_end": 846,
+      "image_sha256": "e51466b47b6a6525f491006f15ecee36ea76d6d597e56655c81ca67269341a18"
+    },
+    {
+      "scene": 4,
+      "image": "ch17-s04.jpg",
+      "anchor": "Квонд. Вы заняты? Это насчёт Аони Куллы.",
+      "source_word_index": 835,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 422.944,
+      "start": 422.944,
+      "end": 1023.348,
+      "frame_start": 846,
+      "frame_end": 2047,
+      "image_sha256": "98b1188781ba90eca86db2544cb0bc84159dd99d050057df6a7db083873c0aad"
+    },
+    {
+      "scene": 5,
+      "image": "ch17-s05.jpg",
+      "anchor": "Как цивилизация может просто исчезнуть, не оставив ни единого намёка",
+      "source_word_index": 2003,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1023.348,
+      "start": 1023.348,
+      "end": 1107.565714,
+      "frame_start": 2047,
+      "frame_end": 2215,
+      "image_sha256": "1642119780948308500351dd0552a8fec2f72777efbe61975db21e38e12f3b28"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "17",
+      "heard": "семнадцатая",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        6,
+        7
+      ],
+      "heard_range": [
+        6,
+        7
+      ],
+      "source": "3",
+      "heard": "третья",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        835,
+        836
+      ],
+      "heard_range": [
+        835,
+        836
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        843,
+        844
+      ],
+      "heard_range": [
+        843,
+        844
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        885,
+        886
+      ],
+      "heard_range": [
+        885,
+        886
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        894,
+        895
+      ],
+      "heard_range": [
+        894,
+        895
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        926,
+        927
+      ],
+      "heard_range": [
+        926,
+        927
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        971,
+        972
+      ],
+      "heard_range": [
+        971,
+        972
+      ],
+      "source": "десятилетий",
+      "heard": "десятилетие",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        1078,
+        1079
+      ],
+      "heard_range": [
+        1078,
+        1079
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1134,
+        1135
+      ],
+      "heard_range": [
+        1134,
+        1135
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1156,
+        1157
+      ],
+      "heard_range": [
+        1156,
+        1157
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        1209,
+        1210
+      ],
+      "heard_range": [
+        1209,
+        1210
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1517,
+        1518
+      ],
+      "heard_range": [
+        1517,
+        1518
+      ],
+      "source": "итреко",
+      "heard": "итрека",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        1526,
+        1527
+      ],
+      "heard_range": [
+        1526,
+        1527
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        1611,
+        1612
+      ],
+      "heard_range": [
+        1611,
+        1612
+      ],
+      "source": "итреко",
+      "heard": "итрика",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1629,
+        1630
+      ],
+      "heard_range": [
+        1629,
+        1630
+      ],
+      "source": "итреко",
+      "heard": "итрика",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1748,
+        1749
+      ],
+      "heard_range": [
+        1748,
+        1749
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        1873,
+        1874
+      ],
+      "heard_range": [
+        1873,
+        1874
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        1899,
+        1900
+      ],
+      "heard_range": [
+        1899,
+        1900
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        1946,
+        1947
+      ],
+      "heard_range": [
+        1946,
+        1947
+      ],
+      "source": "квонд",
+      "heard": "квонт",
+      "span_seconds": 0.401
+    },
+    {
+      "source_range": [
+        1957,
+        1958
+      ],
+      "heard_range": [
+        1957,
+        1958
+      ],
+      "source": "квонду",
+      "heard": "квонту",
+      "span_seconds": 0.28
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

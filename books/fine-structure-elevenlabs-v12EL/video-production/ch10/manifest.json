@@ -1,0 +1,273 @@
+{
+  "chapter": 10,
+  "file": "10 - Бумажная Вселенная.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch10/10 - Бумажная Вселенная.mp3",
+  "audio_sha256": "db6028a1879c099bd0c28594801a275f388e1a65eab62a088afd51aef04e2161",
+  "audio_bytes": 20410803,
+  "duration": 850.416327,
+  "source_sha256": "d055b679501de45e35bfbf7e81faf8cedd20faf0ceb869702b3181244014cee1",
+  "transcript_sha256": "0a6da2a3869737717c835bd1df21c1a1b1b0ad29779f18ec2ac645db3172b2d2",
+  "timeline_sha256": "3e5690febd95ed73852ccc7cf8212f6cc5af340c5bd7b3c250d50f5733ed9db1",
+  "subtitle_sha256": "36304362e40b4707f5e58b4d819813bf4ef3cfd48cba374b357980d26d77001b",
+  "subtitle_cues": 206,
+  "source_word_count": 1728,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch10-s01.jpg",
+      "anchor": "Томас Муока — самый высокий парень из всех",
+      "source_word_index": 4,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 4.36,
+      "start": 0.0,
+      "end": 266.22,
+      "frame_start": 0,
+      "frame_end": 532,
+      "image_sha256": "829d45b029dcbcd5ea665d694a75089d9aecef54fcb670a47f72a2350998d3d9"
+    },
+    {
+      "scene": 2,
+      "image": "ch10-s02.jpg",
+      "anchor": "Должен сразу признать, что это настоящая сверхнаука.",
+      "source_word_index": 570,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 266.22,
+      "start": 266.22,
+      "end": 850.416327,
+      "frame_start": 532,
+      "frame_end": 1701,
+      "image_sha256": "098980c4c8df5b6449d61c08c64fa94a310ea467378fc48265ad9cf2532c6c0d"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "10",
+      "heard": "десятая",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        5,
+        6
+      ],
+      "heard_range": [
+        5,
+        6
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        163,
+        164
+      ],
+      "heard_range": [
+        163,
+        164
+      ],
+      "source": "муока",
+      "heard": "мока",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        193,
+        194
+      ],
+      "heard_range": [
+        193,
+        194
+      ],
+      "source": "раскрытие",
+      "heard": "раскрытии",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        356,
+        357
+      ],
+      "heard_range": [
+        356,
+        357
+      ],
+      "source": "медленно",
+      "heard": "медленном",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        930,
+        931
+      ],
+      "heard_range": [
+        930,
+        931
+      ],
+      "source": "влияния",
+      "heard": "влияние",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        1321,
+        1322
+      ],
+      "heard_range": [
+        1321,
+        1322
+      ],
+      "source": "эдриан",
+      "heard": "эдриаан",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        1352,
+        1353
+      ],
+      "heard_range": [
+        1352,
+        1353
+      ],
+      "source": "рассредотачиваются",
+      "heard": "рассредоточиваются",
+      "span_seconds": 1.06
+    },
+    {
+      "source_range": [
+        1396,
+        1398
+      ],
+      "heard_range": [
+        1396,
+        1397
+      ],
+      "source": "не важно",
+      "heard": "неважно",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1550,
+        1551
+      ],
+      "heard_range": [
+        1549,
+        1551
+      ],
+      "source": "необязательно",
+      "heard": "не обязательно",
+      "span_seconds": 0.8
+    },
+    {
+      "source_range": [
+        1555,
+        1556
+      ],
+      "heard_range": [
+        1555,
+        1556
+      ],
+      "source": "муока",
+      "heard": "моока",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        1589,
+        1590
+      ],
+      "heard_range": [
+        1589,
+        1590
+      ],
+      "source": "уверенность",
+      "heard": "уверенностью",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        1652,
+        1653
+      ],
+      "heard_range": [
+        1652,
+        1653
+      ],
+      "source": "муокой",
+      "heard": "моокой",
+      "span_seconds": 0.441
+    },
+    {
+      "source_range": [
+        1680,
+        1681
+      ],
+      "heard_range": [
+        1680,
+        1681
+      ],
+      "source": "муока",
+      "heard": "моока",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1706,
+        1707
+      ],
+      "heard_range": [
+        1706,
+        1707
+      ],
+      "source": "имеет",
+      "heard": "имеют",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1716,
+        1717
+      ],
+      "heard_range": [
+        1716,
+        1717
+      ],
+      "source": "муоку",
+      "heard": "мооку",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1721,
+        1722
+      ],
+      "heard_range": [
+        1721,
+        1722
+      ],
+      "source": "муока",
+      "heard": "моока",
+      "span_seconds": 0.5
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

@@ -1,0 +1,184 @@
+{
+  "chapter": 23,
+  "file": "23 - Яйцо Ула(часть 1).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch23/23 - Яйцо Ула(часть 1).mp3",
+  "audio_sha256": "ac1f8ab26d1abde76e9e4f52002ebcad80b214cc96a5a247db58c0f8ad1f5163",
+  "audio_bytes": 12710735,
+  "duration": 529.580408,
+  "source_sha256": "554d8b0bc7233f7cd732bea508813035bec81a35ba6b6b52c0c60bd58c90db45",
+  "transcript_sha256": "ce7120e07c8756f4d2b59275d15e6eae8fe4de23d8f919c328c54ce0ceee3a1b",
+  "timeline_sha256": "cb3292d80fa8d6df7e4554f42bcbcf56c3cdfc317fc05c4825466d2536ebe8c8",
+  "subtitle_sha256": "0cc61e7a5d9eddafa6bfd4ace68dbd4a2caace6d993fa715559511eded6ff6ac",
+  "subtitle_cues": 119,
+  "source_word_count": 985,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch23-s01.jpg",
+      "anchor": "Артефакт был совершенно непроницаем для любых форм материи",
+      "source_word_index": 6,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 5.16,
+      "start": 0.0,
+      "end": 355.16,
+      "frame_start": 0,
+      "frame_end": 710,
+      "image_sha256": "fe58c05a9fd5341e6a7401997a876845680c0e87b94d0d536545712ac8d6456c"
+    },
+    {
+      "scene": 2,
+      "image": "ch23-s02.jpg",
+      "anchor": "В качестве кандидатов было выбрано несколько заключённых, приговорённых к смертной казни.",
+      "source_word_index": 654,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 355.16,
+      "start": 355.16,
+      "end": 413.5,
+      "frame_start": 710,
+      "frame_end": 827,
+      "image_sha256": "335f6861ed83673a50bf67775ca9ada9b5793b837cfaa32882f2ae24e84b332c"
+    },
+    {
+      "scene": 3,
+      "image": "ch23-s03.jpg",
+      "anchor": "5 июля, около полудня, после того, как оперативный командующий Тарцальской лаборатории пропустил",
+      "source_word_index": 766,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 413.5,
+      "start": 413.5,
+      "timing_method": "exact_chunk_boundary",
+      "review": "5 июля раскрыто словами; начинаем с Пятого, не с июля",
+      "end": 529.580408,
+      "frame_start": 827,
+      "frame_end": 1059,
+      "image_sha256": "e6dd0ade39520bb7cb387fddb4800477785c13e022c8b43c1485f3cbf4dd441a"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "23",
+      "heard": "двадцать третья",
+      "span_seconds": 0.96
+    },
+    {
+      "source_range": [
+        3,
+        4
+      ],
+      "heard_range": [
+        4,
+        5
+      ],
+      "source": "ула",
+      "heard": "уло",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        5,
+        6
+      ],
+      "heard_range": [
+        6,
+        7
+      ],
+      "source": "1",
+      "heard": "первая",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        28,
+        31
+      ],
+      "heard_range": [
+        29,
+        30
+      ],
+      "source": "эй ти вай",
+      "heard": "atv",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        40,
+        41
+      ],
+      "heard_range": [
+        39,
+        40
+      ],
+      "source": "ула",
+      "heard": "уло",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        127,
+        128
+      ],
+      "heard_range": [
+        126,
+        127
+      ],
+      "source": "препятствие",
+      "heard": "препятствия",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        295,
+        296
+      ],
+      "heard_range": [
+        294,
+        296
+      ],
+      "source": "быстродвижущиеся",
+      "heard": "быстро движущиеся",
+      "span_seconds": 1.06
+    },
+    {
+      "source_range": [
+        776,
+        777
+      ],
+      "heard_range": [
+        776,
+        777
+      ],
+      "source": "лаборатории",
+      "heard": "лабораторией",
+      "span_seconds": 0.64
+    },
+    {
+      "source_range": [
+        809,
+        810
+      ],
+      "heard_range": [
+        809,
+        811
+      ],
+      "source": "результатешахты",
+      "heard": "результате шахты",
+      "span_seconds": 0.86
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

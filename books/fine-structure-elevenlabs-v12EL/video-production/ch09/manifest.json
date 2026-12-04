@@ -1,0 +1,249 @@
+{
+  "chapter": 9,
+  "file": "09 - Совсем как магия.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch09/09 - Совсем как магия.mp3",
+  "audio_sha256": "dfbdff71a3f9be9164d357c780ca7894fe2fdc5b09bcb5d595667e493db400bb",
+  "audio_bytes": 13875589,
+  "duration": 578.115918,
+  "source_sha256": "a37cbbee458666a9511c25dbf65bb6f982a2e9d139411608fc6e9133dd2b15b9",
+  "transcript_sha256": "36e068477b0447a3bff1c03828a1d66ec013f19e44a2eb95fd2edebff484584e",
+  "timeline_sha256": "81c27fd7814f7fe0e4a9fc68f2790d62f241ebddf7aae32c7c741f732f93a03a",
+  "subtitle_sha256": "d7a4c49b4deda90f2e9f2515f8261a450bd31d006c5d20f18d49c1f5ecf1b347",
+  "subtitle_cues": 145,
+  "source_word_count": 1145,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch09-s01.jpg",
+      "anchor": "Когда она выходит из своего кабинета — чуть позже 12:30",
+      "source_word_index": 5,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 4.1,
+      "start": 0.0,
+      "timing_method": "exact_chunk_boundary",
+      "review": "12:30 раскрыто словами; первая сцена покрывает заголовок",
+      "end": 170.96,
+      "frame_start": 0,
+      "frame_end": 342,
+      "image_sha256": "a10d818e15e223280075dd1f451ecd6a243fb99939cff9df29157cb2975440a6"
+    },
+    {
+      "scene": 2,
+      "image": "ch09-s02.jpg",
+      "anchor": "Кафетерий в самом сердце Центра Математических наук просторный",
+      "source_word_index": 328,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 170.96,
+      "start": 170.96,
+      "end": 578.115918,
+      "frame_start": 342,
+      "frame_end": 1156,
+      "image_sha256": "df6a3c8a2588e42eeb69c7b3a6cd409aab25f79f3a332fece2ea2438e3e90aba"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "9",
+      "heard": "девятая",
+      "span_seconds": 0.64
+    },
+    {
+      "source_range": [
+        109,
+        110
+      ],
+      "heard_range": [
+        109,
+        110
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        219,
+        220
+      ],
+      "heard_range": [
+        219,
+        220
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        237,
+        238
+      ],
+      "heard_range": [
+        237,
+        238
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        289,
+        290
+      ],
+      "heard_range": [
+        289,
+        290
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        325,
+        326
+      ],
+      "heard_range": [
+        325,
+        326
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        360,
+        361
+      ],
+      "heard_range": [
+        360,
+        361
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        402,
+        403
+      ],
+      "heard_range": [
+        402,
+        403
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        417,
+        418
+      ],
+      "heard_range": [
+        417,
+        418
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        495,
+        496
+      ],
+      "heard_range": [
+        495,
+        496
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        696,
+        697
+      ],
+      "heard_range": [
+        696,
+        697
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        724,
+        725
+      ],
+      "heard_range": [
+        724,
+        725
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        825,
+        826
+      ],
+      "heard_range": [
+        825,
+        826
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        850,
+        851
+      ],
+      "heard_range": [
+        850,
+        852
+      ],
+      "source": "неидеальны",
+      "heard": "не идеальны",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        1101,
+        1102
+      ],
+      "heard_range": [
+        1102,
+        1103
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

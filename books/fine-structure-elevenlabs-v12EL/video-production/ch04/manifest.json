@@ -1,0 +1,65 @@
+{
+  "chapter": 4,
+  "file": "04 - Объездчик каналов.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch04/04 - Объездчик каналов.mp3",
+  "audio_sha256": "d54164a04657dbbe2e63a212cef18ca5c28c3e05f503284b0bb87706fa7e964a",
+  "audio_bytes": 4011964,
+  "duration": 167.131429,
+  "source_sha256": "2b0f7537029d112e7f7034a4c127ab95aa6f92ee49d9f1e9ae10c19eb55a9127",
+  "transcript_sha256": "e632c5683e3b362daf7dc50ed3c8b51787262cd75a8e47502237876792103111",
+  "timeline_sha256": "0dcd58a2326310dd54bb6e144a192f4180dbcdfb26a213e6727e76f7ce556de1",
+  "subtitle_sha256": "bbad8484693c5c50475bac57251043db25dd0bb0151c57182e77f68cfc9c909e",
+  "subtitle_cues": 43,
+  "source_word_count": 295,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch04-s01.jpg",
+      "anchor": "Это вы.",
+      "source_word_index": 6,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 6.62,
+      "start": 0.0,
+      "end": 72.96,
+      "frame_start": 0,
+      "frame_end": 146,
+      "image_sha256": "ee6835c10587dfdc42050bb90e5be8138a50b0536c0e3964fd6b5e8cb4d1e6fd"
+    },
+    {
+      "scene": 2,
+      "image": "ch04-s02.jpg",
+      "anchor": "Ослепительный белый свет, подрагивая, вырывается откуда-то из-за границы",
+      "source_word_index": 127,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 72.96,
+      "start": 72.96,
+      "end": 167.131429,
+      "frame_start": 146,
+      "frame_end": 334,
+      "image_sha256": "23bc99f71fad985c9c1538b6cfa1fc3a9d279dd7577279c7f21dbf2bf864c0f4"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "4",
+      "heard": "четвертая",
+      "span_seconds": 0.74
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

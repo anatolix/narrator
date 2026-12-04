@@ -1,0 +1,338 @@
+{
+  "chapter": 3,
+  "file": "03 - Сила удвоения.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch03/03 - Сила удвоения.mp3",
+  "audio_sha256": "80f43511ee119f64d292876cf478f018a9ad65a3566f540d989524d27f659609",
+  "audio_bytes": 41031437,
+  "duration": 1709.609796,
+  "source_sha256": "673ccefbf6c871b1559683d1fbef1a9438eab5b7a94df4e8ffd7830114530771",
+  "transcript_sha256": "335d9fd39db1197862b121bc74fff3e81903e2603d06977f7dabe692063ab495",
+  "timeline_sha256": "c1573cfc1734dd764e935b3e3452d916f838a02135c4441088cba356a5b127f4",
+  "subtitle_sha256": "74b49177c8ab1840eb8e304e155951c8ddad7f07e8e37efbbb1a399c94543cc6",
+  "subtitle_cues": 376,
+  "source_word_count": 3586,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch03-s01.jpg",
+      "anchor": "Раз в год случайно выбранный житель Земли",
+      "source_word_index": 4,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 4.28,
+      "start": 0.0,
+      "end": 209.9,
+      "frame_start": 0,
+      "frame_end": 420,
+      "image_sha256": "30f4731f0dc2cb5f16d0ecb9e8df8ef45121d6dda5db5653954806b571ecbcd6"
+    },
+    {
+      "scene": 2,
+      "image": "ch03-s02.jpg",
+      "anchor": "Приближаясь к границе атмосферы, я пытаюсь",
+      "source_word_index": 411,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 209.9,
+      "start": 209.9,
+      "end": 669.02,
+      "frame_start": 420,
+      "frame_end": 1338,
+      "image_sha256": "995622d94fe1ad8803aeb558b783f8ded47c6cfb04fbf40bfd6d64d0f92a74c9"
+    },
+    {
+      "scene": 3,
+      "image": "ch03-s03.jpg",
+      "anchor": "Когда до города остаётся около двух секунд",
+      "source_word_index": 1378,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 669.02,
+      "start": 669.02,
+      "end": 904.188,
+      "frame_start": 1338,
+      "frame_end": 1808,
+      "image_sha256": "a6786397d0339467ae5d6ca34e0d94f5badf24b6b4ad7814f5e5c05d43ec2b22"
+    },
+    {
+      "scene": 4,
+      "image": "ch03-s04.jpg",
+      "anchor": "Когда он уже готов нанести ответный удар",
+      "source_word_index": 1878,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 904.188,
+      "start": 904.188,
+      "end": 1014.268,
+      "frame_start": 1808,
+      "frame_end": 2029,
+      "image_sha256": "d9c978b103fa69c1ab7cf82b1dd4f03dc77e22e0f1f6ac36b1d02ef9fb2854f1"
+    },
+    {
+      "scene": 5,
+      "image": "ch03-s05.jpg",
+      "anchor": "Воздух расступается, и мы продолжаем возноситься",
+      "source_word_index": 2119,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1014.268,
+      "start": 1014.268,
+      "end": 1312.492,
+      "frame_start": 2029,
+      "frame_end": 2625,
+      "image_sha256": "52800f579d12a7caaa4fb6b98cbba48df53febf9f23d3f67ebeeb774a4f1afa5"
+    },
+    {
+      "scene": 6,
+      "image": "ch03-s06.jpg",
+      "anchor": "К счастью, после нескольких секунд отдыха",
+      "source_word_index": 2753,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1312.492,
+      "start": 1312.492,
+      "end": 1709.609796,
+      "frame_start": 2625,
+      "frame_end": 3419,
+      "image_sha256": "4c874c1a6e21bcd0fb4f502b4c17861be95671b9daa72916acc1de88e2460062"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "3",
+      "heard": "третья",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        159,
+        160
+      ],
+      "heard_range": [
+        159,
+        160
+      ],
+      "source": "физически",
+      "heard": "физических",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        177,
+        178
+      ],
+      "heard_range": [
+        177,
+        179
+      ],
+      "source": "безреакционные",
+      "heard": "без реакционные",
+      "span_seconds": 0.88
+    },
+    {
+      "source_range": [
+        283,
+        284
+      ],
+      "heard_range": [
+        284,
+        286
+      ],
+      "source": "суперзрения",
+      "heard": "супер зрения",
+      "span_seconds": 0.84
+    },
+    {
+      "source_range": [
+        302,
+        303
+      ],
+      "heard_range": [
+        304,
+        306
+      ],
+      "source": "суперслуха",
+      "heard": "супер слуха",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        342,
+        343
+      ],
+      "heard_range": [
+        345,
+        346
+      ],
+      "source": "э",
+      "heard": "ээ",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        609,
+        610
+      ],
+      "heard_range": [
+        612,
+        614
+      ],
+      "source": "маловероятно",
+      "heard": "мало вероятно",
+      "span_seconds": 0.9
+    },
+    {
+      "source_range": [
+        634,
+        635
+      ],
+      "heard_range": [
+        638,
+        639
+      ],
+      "source": "военное",
+      "heard": "военные",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        768,
+        769
+      ],
+      "heard_range": [
+        772,
+        773
+      ],
+      "source": "которые",
+      "heard": "которое",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        850,
+        851
+      ],
+      "heard_range": [
+        854,
+        855
+      ],
+      "source": "гиперускорения",
+      "heard": "гипероускорения",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        1100,
+        1102
+      ],
+      "heard_range": [
+        1104,
+        1106
+      ],
+      "source": "пинк флойд",
+      "heard": "pink floyd",
+      "span_seconds": 0.64
+    },
+    {
+      "source_range": [
+        1985,
+        1986
+      ],
+      "heard_range": [
+        1989,
+        1990
+      ],
+      "source": "бизнесвуман",
+      "heard": "бизнесвумен",
+      "span_seconds": 0.72
+    },
+    {
+      "source_range": [
+        2413,
+        2414
+      ],
+      "heard_range": [
+        2417,
+        2418
+      ],
+      "source": "ека",
+      "heard": "ек",
+      "span_seconds": 0.16
+    },
+    {
+      "source_range": [
+        2462,
+        2463
+      ],
+      "heard_range": [
+        2466,
+        2467
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        2477,
+        2478
+      ],
+      "heard_range": [
+        2481,
+        2482
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        2653,
+        2654
+      ],
+      "heard_range": [
+        2657,
+        2658
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        2917,
+        2918
+      ],
+      "heard_range": [
+        2921,
+        2922
+      ],
+      "source": "герое",
+      "heard": "героя",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        3498,
+        3499
+      ],
+      "heard_range": [
+        3502,
+        3503
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.26
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

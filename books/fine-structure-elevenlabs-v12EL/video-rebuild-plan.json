@@ -1,7 +1,7 @@
 {
   "version": "v12EL",
   "authorized": "2026-12-02: recreate videos after whole-book narration",
-  "status": "PLANNED_NOT_RENDERING",
+  "status": "READY_FOR_CLOUD_RENDER",
   "chapters": [
     1,
     2,
@@ -74,5 +74,5 @@
   ],
   "delivery": "New V12EL folder; do not overwrite V11 or existing different hashes",
   "public_upload_authorized": false,
-  "pending_implementation": true
+  "pending_implementation": false
 }

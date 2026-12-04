@@ -1,0 +1,418 @@
+{
+  "chapter": 30,
+  "file": "30 - Здесь должна быть притча о силе воображения.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch30/30 - Здесь должна быть притча о силе воображения.mp3",
+  "audio_sha256": "c8bae4a63d4ea83e73f3e5312aef54e8b32b2fee211e80f54d21121ffd92171c",
+  "audio_bytes": 28911511,
+  "duration": 1204.610612,
+  "source_sha256": "9632a76832dd71ae1fc3bbeb5f731003436c33867592c5c46ca1a91f69f81eb4",
+  "transcript_sha256": "0cb2a0bdedc7b567e6bb483d4cc910fca491ce5a339c5493138db358324bc27c",
+  "timeline_sha256": "f2600eeb04cb1078aca35c88c53019573b3662134fa5e909eae9c8684b757b6c",
+  "subtitle_sha256": "58244e444669034d6289a4f9c2b601cd1ef113d31cf833d131ae0449bf16018d",
+  "subtitle_cues": 266,
+  "source_word_count": 2366,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch30-s01.jpg",
+      "anchor": "Взгляните на вашу дочь. Взгляните на язык её тела",
+      "source_word_index": 9,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 6.14,
+      "start": 0.0,
+      "end": 282.52,
+      "frame_start": 0,
+      "frame_end": 565,
+      "image_sha256": "ccad0e0aa1c9132d8d52482a94e9ae91153b9e458dd0dfc5e95b101f6c68af0f"
+    },
+    {
+      "scene": 2,
+      "image": "ch30-s02.jpg",
+      "anchor": "Вот как должны были развиваться события:",
+      "source_word_index": 576,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 282.52,
+      "start": 282.52,
+      "end": 665.48,
+      "frame_start": 565,
+      "frame_end": 1331,
+      "image_sha256": "87e7e1b5150e99f382e8a1f10a16938f7384203b68a0432e6c2269ba41540e2d"
+    },
+    {
+      "scene": 3,
+      "image": "ch30-s03.jpg",
+      "anchor": "В 2022 Ану Нкубе и Михаил Зыков совершают акт",
+      "source_word_index": 1299,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 665.48,
+      "start": 665.48,
+      "timing_method": "exact_chunk_boundary",
+      "review": "2022 раскрыто; начинаем с В в начале chunk31, не с Ану",
+      "end": 739.52,
+      "frame_start": 1331,
+      "frame_end": 1479,
+      "image_sha256": "651b4487a6f5685c2d28ce7b092953adcdd38787f41b465e533b7837154ce013"
+    },
+    {
+      "scene": 4,
+      "image": "ch30-s04.jpg",
+      "anchor": "Но затем, когда он входит в дверь, Ану Нкубе всего",
+      "source_word_index": 1441,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 739.52,
+      "start": 739.52,
+      "end": 1204.610612,
+      "frame_start": 1479,
+      "frame_end": 2409,
+      "image_sha256": "0fbb317d00153f117ef9b67786762e2678c647d0966a9c8f9aafa78a3f1a455a"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "30",
+      "heard": "тридцатая",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        134,
+        135
+      ],
+      "heard_range": [
+        134,
+        135
+      ],
+      "source": "взаимодействует",
+      "heard": "взаимодействуют",
+      "span_seconds": 0.84
+    },
+    {
+      "source_range": [
+        151,
+        153
+      ],
+      "heard_range": [
+        151,
+        152
+      ],
+      "source": "ану нкубе",
+      "heard": "анункубе",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        237,
+        238
+      ],
+      "heard_range": [
+        236,
+        237
+      ],
+      "source": "которая",
+      "heard": "которые",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        506,
+        508
+      ],
+      "heard_range": [
+        505,
+        506
+      ],
+      "source": "эм цэ",
+      "heard": "mc",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        582,
+        584
+      ],
+      "heard_range": [
+        580,
+        581
+      ],
+      "source": "ану нкубе",
+      "heard": "анункубе",
+      "span_seconds": 0.8
+    },
+    {
+      "source_range": [
+        688,
+        691
+      ],
+      "heard_range": [
+        685,
+        687
+      ],
+      "source": "эм эс пейнте",
+      "heard": "ms paint",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        823,
+        825
+      ],
+      "heard_range": [
+        819,
+        821
+      ],
+      "source": "ану нкубе",
+      "heard": "анун кубе",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        917,
+        920
+      ],
+      "heard_range": [
+        913,
+        914
+      ],
+      "source": "две тысячи восьмого",
+      "heard": "2008",
+      "span_seconds": 0.94
+    },
+    {
+      "source_range": [
+        953,
+        954
+      ],
+      "heard_range": [
+        947,
+        948
+      ],
+      "source": "одиннадцатого",
+      "heard": "11",
+      "span_seconds": 0.7
+    },
+    {
+      "source_range": [
+        1061,
+        1064
+      ],
+      "heard_range": [
+        1055,
+        1056
+      ],
+      "source": "две тысячи девятого",
+      "heard": "2009",
+      "span_seconds": 0.92
+    },
+    {
+      "source_range": [
+        1114,
+        1117
+      ],
+      "heard_range": [
+        1106,
+        1107
+      ],
+      "source": "две тысячи двенадцатом",
+      "heard": "2012",
+      "span_seconds": 1.04
+    },
+    {
+      "source_range": [
+        1130,
+        1133
+      ],
+      "heard_range": [
+        1120,
+        1121
+      ],
+      "source": "две тысячи тринадцатом",
+      "heard": "2013",
+      "span_seconds": 1.2
+    },
+    {
+      "source_range": [
+        1181,
+        1184
+      ],
+      "heard_range": [
+        1169,
+        1170
+      ],
+      "source": "две тысячи пятнадцатый",
+      "heard": "2015",
+      "span_seconds": 1.18
+    },
+    {
+      "source_range": [
+        1201,
+        1204
+      ],
+      "heard_range": [
+        1187,
+        1188
+      ],
+      "source": "две тысячи девятнадцатого",
+      "heard": "2019",
+      "span_seconds": 1.28
+    },
+    {
+      "source_range": [
+        1227,
+        1228
+      ],
+      "heard_range": [
+        1211,
+        1212
+      ],
+      "source": "дезоксрибозы",
+      "heard": "дезоксирибозы",
+      "span_seconds": 0.88
+    },
+    {
+      "source_range": [
+        1237,
+        1238
+      ],
+      "heard_range": [
+        1221,
+        1222
+      ],
+      "source": "бакиболлы",
+      "heard": "бакеболлы",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        1239,
+        1240
+      ],
+      "heard_range": [
+        1223,
+        1224
+      ],
+      "source": "компьютроний",
+      "heard": "компютроний",
+      "span_seconds": 0.76
+    },
+    {
+      "source_range": [
+        1298,
+        1299
+      ],
+      "heard_range": [
+        1282,
+        1283
+      ],
+      "source": "целом",
+      "heard": "целым",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1300,
+        1306
+      ],
+      "heard_range": [
+        1284,
+        1287
+      ],
+      "source": "две тысячи двадцать втором ану нкубе",
+      "heard": "2022 анун кубе",
+      "span_seconds": 2.18
+    },
+    {
+      "source_range": [
+        1402,
+        1406
+      ],
+      "heard_range": [
+        1383,
+        1384
+      ],
+      "source": "две тысячи двадцать пятому",
+      "heard": "2025",
+      "span_seconds": 1.32
+    },
+    {
+      "source_range": [
+        1448,
+        1450
+      ],
+      "heard_range": [
+        1426,
+        1428
+      ],
+      "source": "ану нкубе",
+      "heard": "анун кубе",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        1525,
+        1526
+      ],
+      "heard_range": [
+        1503,
+        1505
+      ],
+      "source": "неподходящую",
+      "heard": "не подходящую",
+      "span_seconds": 0.8
+    },
+    {
+      "source_range": [
+        1684,
+        1685
+      ],
+      "heard_range": [
+        1663,
+        1664
+      ],
+      "source": "вырванной",
+      "heard": "вырванный",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        1888,
+        1889
+      ],
+      "heard_range": [
+        1867,
+        1868
+      ],
+      "source": "появившемся",
+      "heard": "появившимся",
+      "span_seconds": 0.7
+    },
+    {
+      "source_range": [
+        2080,
+        2081
+      ],
+      "heard_range": [
+        2059,
+        2060
+      ],
+      "source": "сработала",
+      "heard": "сработало",
+      "span_seconds": 0.74
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

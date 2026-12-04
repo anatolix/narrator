@@ -1,0 +1,483 @@
+{
+  "chapter": 40,
+  "file": "40 - Мир на краю(часть 4).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch40/40 - Мир на краю(часть 4).mp3",
+  "audio_sha256": "1d67b623f80651bafb8d692f39d6702ddffad6cc8d8132e87945f47149f0b739",
+  "audio_bytes": 31222362,
+  "duration": 1300.897959,
+  "source_sha256": "38f0b6f7a1bacdc1c6c5ab15b384e4a68de1de634f5942d9e8ceeb62485520d9",
+  "transcript_sha256": "cf4aa541e887c65a2d5b9b1519e324061119fe822e6b7a3c8c291b27049f4117",
+  "timeline_sha256": "97bd5204a43c923dc3dd5eb16a2028919879eb13b0d9db41de2abb2347d87733",
+  "subtitle_sha256": "3748821df01267c313c6d48add1fc1f799ecae1906c6cc8cdd483630fe5e50df",
+  "subtitle_cues": 280,
+  "source_word_count": 2590,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch40-s01.jpg",
+      "anchor": "Сейчас март 2017, с момента ухода Митча",
+      "source_word_index": 14,
+      "anchor_method": "manually_reviewed_source_anchor",
+      "anchor_audio_seconds": 10.02,
+      "start": 0.0,
+      "timing_method": "exact_chunk_boundary",
+      "review": "2017 раскрыто словами",
+      "end": 234.4,
+      "frame_start": 0,
+      "frame_end": 469,
+      "image_sha256": "6ab7dbd5e41608fcd0885f43b164187759b450e4dc3d2327be9074b3f07c625e"
+    },
+    {
+      "scene": 2,
+      "image": "ch40-s02.jpg",
+      "anchor": "С момента восстания прошло тридцать шесть часов",
+      "source_word_index": 452,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 234.4,
+      "start": 234.4,
+      "end": 392.692,
+      "frame_start": 469,
+      "frame_end": 785,
+      "image_sha256": "9b651fe43b5be059a5c781db6072954d8c0909ad7489d3d6a6014a1de4c2dfb5"
+    },
+    {
+      "scene": 3,
+      "image": "ch40-s03.jpg",
+      "anchor": "Митч как можно быстрее набирает высоту",
+      "source_word_index": 784,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 392.692,
+      "start": 392.692,
+      "end": 546.092,
+      "frame_start": 785,
+      "frame_end": 1092,
+      "image_sha256": "e6e1b75d9740b7f14f17867c04015b22cdb4bc81e7ef891af168fe82e91ad462"
+    },
+    {
+      "scene": 4,
+      "image": "ch40-s04.jpg",
+      "anchor": "Пятнадцать минут — и километров тридцать —",
+      "source_word_index": 1112,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 546.092,
+      "start": 546.092,
+      "end": 900.9,
+      "frame_start": 1092,
+      "frame_end": 1802,
+      "image_sha256": "6d33ec91b51da62b6eb0f5c52c75979d452c3595ce66ea4a922236498b403f7a"
+    },
+    {
+      "scene": 5,
+      "image": "ch40-s05.jpg",
+      "anchor": "Спустя некоторое время Линисд приходит в себя.",
+      "source_word_index": 1806,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 900.9,
+      "start": 900.9,
+      "end": 1104.412,
+      "frame_start": 1802,
+      "frame_end": 2209,
+      "image_sha256": "be457002bb3724b676be2ad50f5f81846c55bbd0fe006e3cf27043873be5a9e5"
+    },
+    {
+      "scene": 6,
+      "image": "ch40-s06.jpg",
+      "anchor": "Джон Чжан знает, что не успеет спасти",
+      "source_word_index": 2182,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1104.412,
+      "start": 1104.412,
+      "end": 1300.897959,
+      "frame_start": 2209,
+      "frame_end": 2602,
+      "image_sha256": "a1728d88955800de69685b05224ea810ffc9560f9413cf3adddf9348bfd4a990"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "40",
+      "heard": "сороковая",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        6,
+        7
+      ],
+      "heard_range": [
+        6,
+        7
+      ],
+      "source": "4",
+      "heard": "четвертая",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        16,
+        19
+      ],
+      "heard_range": [
+        16,
+        17
+      ],
+      "source": "две тысячи семнадцатого",
+      "heard": "2017",
+      "span_seconds": 1.26
+    },
+    {
+      "source_range": [
+        39,
+        40
+      ],
+      "heard_range": [
+        37,
+        38
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        59,
+        60
+      ],
+      "heard_range": [
+        57,
+        58
+      ],
+      "source": "чжана",
+      "heard": "джана",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        173,
+        174
+      ],
+      "heard_range": [
+        171,
+        172
+      ],
+      "source": "улом",
+      "heard": "улам",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        270,
+        272
+      ],
+      "heard_range": [
+        268,
+        269
+      ],
+      "source": "эка саванта",
+      "heard": "экосаванта",
+      "span_seconds": 0.78
+    },
+    {
+      "source_range": [
+        275,
+        276
+      ],
+      "heard_range": [
+        272,
+        273
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        278,
+        279
+      ],
+      "heard_range": [
+        275,
+        276
+      ],
+      "source": "количества",
+      "heard": "количество",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        326,
+        327
+      ],
+      "heard_range": [
+        323,
+        324
+      ],
+      "source": "чжана",
+      "heard": "джана",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        348,
+        349
+      ],
+      "heard_range": [
+        345,
+        346
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        404,
+        405
+      ],
+      "heard_range": [
+        401,
+        402
+      ],
+      "source": "чжану",
+      "heard": "джану",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        447,
+        448
+      ],
+      "heard_range": [
+        444,
+        445
+      ],
+      "source": "кко",
+      "heard": "ко",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        562,
+        563
+      ],
+      "heard_range": [
+        559,
+        560
+      ],
+      "source": "раненной",
+      "heard": "раненой",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        1054,
+        1055
+      ],
+      "heard_range": [
+        1051,
+        1052
+      ],
+      "source": "внимания",
+      "heard": "внимание",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        1190,
+        1191
+      ],
+      "heard_range": [
+        1187,
+        1188
+      ],
+      "source": "жюлиа",
+      "heard": "жюлия",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        1282,
+        1283
+      ],
+      "heard_range": [
+        1279,
+        1280
+      ],
+      "source": "линисд",
+      "heard": "линист",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        1314,
+        1315
+      ],
+      "heard_range": [
+        1311,
+        1312
+      ],
+      "source": "линисд",
+      "heard": "линист",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1357,
+        1358
+      ],
+      "heard_range": [
+        1354,
+        1355
+      ],
+      "source": "сидениями",
+      "heard": "сиденьями",
+      "span_seconds": 0.64
+    },
+    {
+      "source_range": [
+        1495,
+        1496
+      ],
+      "heard_range": [
+        1492,
+        1493
+      ],
+      "source": "которые",
+      "heard": "который",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        1707,
+        1708
+      ],
+      "heard_range": [
+        1704,
+        1705
+      ],
+      "source": "линисд",
+      "heard": "линист",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        1773,
+        1774
+      ],
+      "heard_range": [
+        1770,
+        1771
+      ],
+      "source": "линисд",
+      "heard": "линист",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        1809,
+        1810
+      ],
+      "heard_range": [
+        1806,
+        1807
+      ],
+      "source": "линисд",
+      "heard": "линист",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        2018,
+        2019
+      ],
+      "heard_range": [
+        2015,
+        2017
+      ],
+      "source": "тоже",
+      "heard": "то же",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        2021,
+        2022
+      ],
+      "heard_range": [
+        2019,
+        2020
+      ],
+      "source": "калрус",
+      "heard": "кальрус",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        2134,
+        2135
+      ],
+      "heard_range": [
+        2132,
+        2133
+      ],
+      "source": "линисд",
+      "heard": "линист",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        2151,
+        2152
+      ],
+      "heard_range": [
+        2149,
+        2151
+      ],
+      "source": "оттого",
+      "heard": "от того",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        2333,
+        2334
+      ],
+      "heard_range": [
+        2332,
+        2333
+      ],
+      "source": "ула",
+      "heard": "уло",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        2339,
+        2340
+      ],
+      "heard_range": [
+        2338,
+        2339
+      ],
+      "source": "идущей",
+      "heard": "идущий",
+      "span_seconds": 0.42
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

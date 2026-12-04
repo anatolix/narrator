@@ -1,0 +1,247 @@
+{
+  "chapter": 5,
+  "file": "05 - Под гнётом земли.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch05/05 - Под гнётом земли.mp3",
+  "audio_sha256": "141911ff5f917427157ed5b0fcd72353a0bbc705294a0c86db2e01a83c20ea72",
+  "audio_bytes": 28095814,
+  "duration": 1170.625306,
+  "source_sha256": "34570be11de38991f6191032e31cc7a7a156c242b87d2c9320e6a665bebe160d",
+  "transcript_sha256": "3f9af7cdf3a6ab3432b8619c9759fc5fec2d0157e6a69f6b47b576fd97d518a0",
+  "timeline_sha256": "d3c65ddfce36ff461c86db1cd4690c0758c766b9a3e9232d1d61fa732a6ae2cd",
+  "subtitle_sha256": "981d713c01050c759125612c80dc0739a9d79e0d74d762bb1b877a3b52707c10",
+  "subtitle_cues": 289,
+  "source_word_count": 2232,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch05-s01.jpg",
+      "anchor": "Мы не станем рассказывать нудных историй о жизни",
+      "source_word_index": 5,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 4.16,
+      "start": 0.0,
+      "end": 513.14,
+      "frame_start": 0,
+      "frame_end": 1026,
+      "image_sha256": "43850ccf82aa2a7ebdc9fb10953c9198a9dea6102c816bd8904a42aa957a5d3e"
+    },
+    {
+      "scene": 2,
+      "image": "ch05-s02.jpg",
+      "anchor": "С помощью прочного промышленного скотча повстанцы связывают",
+      "source_word_index": 1006,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 513.14,
+      "start": 513.14,
+      "end": 624.14,
+      "frame_start": 1026,
+      "frame_end": 1248,
+      "image_sha256": "f521c5c33ca7196799b791179c4293c7d6aeb010f84f2204c3c7ac7a58235bf0"
+    },
+    {
+      "scene": 3,
+      "image": "ch05-s03.jpg",
+      "anchor": "Калрус показывает дорогу. На это уходит несколько часов.",
+      "source_word_index": 1227,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 624.14,
+      "start": 624.14,
+      "end": 736.592,
+      "frame_start": 1248,
+      "frame_end": 1473,
+      "image_sha256": "da81cceaa6c13748f11842af6d813267635501054153de479fa579d77d806526"
+    },
+    {
+      "scene": 4,
+      "image": "ch05-s04.jpg",
+      "anchor": "Тоннель почти в километр длиной. Слегка изгибаясь",
+      "source_word_index": 1437,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 736.592,
+      "start": 736.592,
+      "end": 885.872,
+      "frame_start": 1473,
+      "frame_end": 1772,
+      "image_sha256": "b1d9221195cd6b1de3ec638fd0b7606d2567512303975d1a0d5286612231ea46"
+    },
+    {
+      "scene": 5,
+      "image": "ch05-s05.jpg",
+      "anchor": "Поток воздуха устремляется в открывающуюся щель",
+      "source_word_index": 1686,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 885.872,
+      "start": 885.872,
+      "end": 1170.625306,
+      "frame_start": 1772,
+      "frame_end": 2341,
+      "image_sha256": "0a95299d445e6ce0754a3a8482a9ac6414210bf337cfb4b805b465d1061c4eeb"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "5",
+      "heard": "пятая",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        234,
+        235
+      ],
+      "heard_range": [
+        234,
+        235
+      ],
+      "source": "натренированны",
+      "heard": "натренированы",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        464,
+        465
+      ],
+      "heard_range": [
+        464,
+        465
+      ],
+      "source": "митчелл",
+      "heard": "митчел",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        590,
+        592
+      ],
+      "heard_range": [
+        590,
+        591
+      ],
+      "source": "не важно",
+      "heard": "неважно",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        734,
+        735
+      ],
+      "heard_range": [
+        733,
+        734
+      ],
+      "source": "знание",
+      "heard": "знания",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        754,
+        755
+      ],
+      "heard_range": [
+        753,
+        754
+      ],
+      "source": "аркологии",
+      "heard": "оркологии",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        767,
+        768
+      ],
+      "heard_range": [
+        766,
+        767
+      ],
+      "source": "жизней",
+      "heard": "жизни",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1050,
+        1051
+      ],
+      "heard_range": [
+        1049,
+        1050
+      ],
+      "source": "аркологии",
+      "heard": "оркологии",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        1241,
+        1242
+      ],
+      "heard_range": [
+        1240,
+        1241
+      ],
+      "source": "аркологии",
+      "heard": "оркологии",
+      "span_seconds": 0.7
+    },
+    {
+      "source_range": [
+        1262,
+        1263
+      ],
+      "heard_range": [
+        1261,
+        1262
+      ],
+      "source": "их",
+      "heard": "них",
+      "span_seconds": 0.18
+    },
+    {
+      "source_range": [
+        1291,
+        1292
+      ],
+      "heard_range": [
+        1290,
+        1291
+      ],
+      "source": "аркологии",
+      "heard": "оркологии",
+      "span_seconds": 0.64
+    },
+    {
+      "source_range": [
+        1378,
+        1380
+      ],
+      "heard_range": [
+        1377,
+        1378
+      ],
+      "source": "горно шахтных",
+      "heard": "горношахтных",
+      "span_seconds": 0.78
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

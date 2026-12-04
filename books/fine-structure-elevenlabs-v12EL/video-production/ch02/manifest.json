@@ -1,0 +1,936 @@
+{
+  "chapter": 2,
+  "file": "02 - О цифровых крайностях.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch02/02 - О цифровых крайностях.mp3",
+  "audio_sha256": "45c0f2ffa82f8f810105cdda0f9eabb70d6884a93bbdbea4cc646940caee39fe",
+  "audio_bytes": 47755370,
+  "duration": 1989.773061,
+  "source_sha256": "7056bfda62f105f20b6f6e8e35f3b46dad0e77d1c3905177bc25bc404c7023cc",
+  "transcript_sha256": "e4f267775e34a0db049e2596eaa3c47d44c943dd04106f990c014cc5f354eca2",
+  "timeline_sha256": "56d08782feee85d65a2e2654fc548147cc5e2feec8bef7cd5985679c57f5d887",
+  "subtitle_sha256": "cb31d41324d39037e575e3963534cf159dca345ca77cc4a17edfc70dcc597f37",
+  "subtitle_cues": 483,
+  "source_word_count": 4056,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch02-s01.jpg",
+      "anchor": "Вы на это смотрите? Майк?",
+      "source_word_index": 13,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 10.98,
+      "start": 0.0,
+      "end": 532.324,
+      "frame_start": 0,
+      "frame_end": 1065,
+      "image_sha256": "1a7ef1d6d6612a888d0138b2791415e1ddd2295d65a6fc1a77aecb3452e2c3f0"
+    },
+    {
+      "scene": 2,
+      "image": "ch02-s02.jpg",
+      "anchor": "Майк нахмурился, сделал несколько шагов по траве",
+      "source_word_index": 1059,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 532.324,
+      "start": 532.324,
+      "end": 842.256,
+      "frame_start": 1065,
+      "frame_end": 1685,
+      "image_sha256": "ccf7593978de4b06cf7aa6b4d5167cffdb91aab1a680f91f53e9aa765d5c16a0"
+    },
+    {
+      "scene": 3,
+      "image": "ch02-s03.jpg",
+      "anchor": "На следующий день Майк появился на работе последним.",
+      "source_word_index": 1661,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 842.256,
+      "start": 842.256,
+      "end": 1013.816,
+      "frame_start": 1685,
+      "frame_end": 2028,
+      "image_sha256": "0ca69a1493f8e877b8972ec039463d2720c64331a37396bca71c3f4440e5e1e7"
+    },
+    {
+      "scene": 4,
+      "image": "ch02-s04.jpg",
+      "anchor": "Примерно в середине пополудни Майк услышал",
+      "source_word_index": 2000,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1013.816,
+      "start": 1013.816,
+      "end": 1223.284,
+      "frame_start": 2028,
+      "frame_end": 2447,
+      "image_sha256": "0b10f7d211a8790624a79257c5e918502b3fb7b26ed63f6bef10f60de95622b6"
+    },
+    {
+      "scene": 5,
+      "image": "ch02-s05.jpg",
+      "anchor": "Кто-нибудь, найдите сайт ЛПФИНЗ.",
+      "source_word_index": 2415,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1223.284,
+      "start": 1223.284,
+      "end": 1506.86,
+      "frame_start": 2447,
+      "frame_end": 3014,
+      "image_sha256": "38280feb3b6d02ab7d303f5964485646efa30003c78aca1fd06cc7842a7a1288"
+    },
+    {
+      "scene": 6,
+      "image": "ch02-s06.jpg",
+      "anchor": "Майк! Это Чэн.",
+      "source_word_index": 2968,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1506.86,
+      "start": 1506.86,
+      "end": 1989.773061,
+      "frame_start": 3014,
+      "frame_end": 3980,
+      "image_sha256": "8c67ac9bac8e89d930cd79216e5a7dc40efc7795338b7ec2b866e22500133fe3"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        2
+      ],
+      "source": "2",
+      "heard": "вторая",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        36,
+        38
+      ],
+      "heard_range": [
+        36,
+        38
+      ],
+      "source": "средово преонного",
+      "heard": "средовы прионного",
+      "span_seconds": 0.92
+    },
+    {
+      "source_range": [
+        142,
+        143
+      ],
+      "heard_range": [
+        142,
+        143
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        156,
+        157
+      ],
+      "heard_range": [
+        156,
+        159
+      ],
+      "source": "лпфиск",
+      "heard": "лпф и ск",
+      "span_seconds": 1.3
+    },
+    {
+      "source_range": [
+        321,
+        322
+      ],
+      "heard_range": [
+        323,
+        324
+      ],
+      "source": "эм",
+      "heard": "м",
+      "span_seconds": 0.04
+    },
+    {
+      "source_range": [
+        323,
+        324
+      ],
+      "heard_range": [
+        325,
+        326
+      ],
+      "source": "бэ",
+      "heard": "б",
+      "span_seconds": 0.14
+    },
+    {
+      "source_range": [
+        333,
+        334
+      ],
+      "heard_range": [
+        335,
+        336
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        354,
+        355
+      ],
+      "heard_range": [
+        356,
+        357
+      ],
+      "source": "икс",
+      "heard": "х",
+      "span_seconds": 0.1
+    },
+    {
+      "source_range": [
+        365,
+        366
+      ],
+      "heard_range": [
+        367,
+        368
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        396,
+        397
+      ],
+      "heard_range": [
+        398,
+        401
+      ],
+      "source": "лпфиск",
+      "heard": "лпф и ск",
+      "span_seconds": 1.34
+    },
+    {
+      "source_range": [
+        486,
+        487
+      ],
+      "heard_range": [
+        490,
+        493
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.52
+    },
+    {
+      "source_range": [
+        514,
+        515
+      ],
+      "heard_range": [
+        520,
+        521
+      ],
+      "source": "гисборне",
+      "heard": "гирзборне",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        528,
+        529
+      ],
+      "heard_range": [
+        534,
+        535
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.26
+    },
+    {
+      "source_range": [
+        532,
+        533
+      ],
+      "heard_range": [
+        538,
+        540
+      ],
+      "source": "минирадиостанцией",
+      "heard": "мини радиостанцией",
+      "span_seconds": 1.14
+    },
+    {
+      "source_range": [
+        570,
+        571
+      ],
+      "heard_range": [
+        577,
+        578
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        601,
+        602
+      ],
+      "heard_range": [
+        608,
+        609
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        607,
+        608
+      ],
+      "heard_range": [
+        614,
+        617
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.3
+    },
+    {
+      "source_range": [
+        808,
+        809
+      ],
+      "heard_range": [
+        817,
+        818
+      ],
+      "source": "косогорин",
+      "heard": "касаворин",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        972,
+        973
+      ],
+      "heard_range": [
+        981,
+        982
+      ],
+      "source": "в",
+      "heard": "с",
+      "span_seconds": 0.019
+    },
+    {
+      "source_range": [
+        997,
+        998
+      ],
+      "heard_range": [
+        1006,
+        1007
+      ],
+      "source": "лпфиск",
+      "heard": "лпфск",
+      "span_seconds": 1.22
+    },
+    {
+      "source_range": [
+        1279,
+        1280
+      ],
+      "heard_range": [
+        1288,
+        1291
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.44
+    },
+    {
+      "source_range": [
+        1297,
+        1298
+      ],
+      "heard_range": [
+        1308,
+        1309
+      ],
+      "source": "эм",
+      "heard": "м",
+      "span_seconds": 0.06
+    },
+    {
+      "source_range": [
+        1299,
+        1300
+      ],
+      "heard_range": [
+        1310,
+        1311
+      ],
+      "source": "бэ",
+      "heard": "б",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        1412,
+        1413
+      ],
+      "heard_range": [
+        1423,
+        1424
+      ],
+      "source": "лпфиск",
+      "heard": "лпфск",
+      "span_seconds": 1.06
+    },
+    {
+      "source_range": [
+        1423,
+        1424
+      ],
+      "heard_range": [
+        1434,
+        1437
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.04
+    },
+    {
+      "source_range": [
+        1461,
+        1462
+      ],
+      "heard_range": [
+        1474,
+        1477
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.26
+    },
+    {
+      "source_range": [
+        1466,
+        1468
+      ],
+      "heard_range": [
+        1481,
+        1482
+      ],
+      "source": "средово преонный",
+      "heard": "средовоприонный",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        1506,
+        1507
+      ],
+      "heard_range": [
+        1520,
+        1521
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1521,
+        1522
+      ],
+      "heard_range": [
+        1535,
+        1536
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        1577,
+        1578
+      ],
+      "heard_range": [
+        1591,
+        1592
+      ],
+      "source": "ф",
+      "heard": "f",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        1653,
+        1654
+      ],
+      "heard_range": [
+        1667,
+        1668
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        1709,
+        1710
+      ],
+      "heard_range": [
+        1723,
+        1724
+      ],
+      "source": "лпфинз",
+      "heard": "лпфинс",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1763,
+        1764
+      ],
+      "heard_range": [
+        1777,
+        1778
+      ],
+      "source": "филип",
+      "heard": "филипп",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        1886,
+        1888
+      ],
+      "heard_range": [
+        1900,
+        1901
+      ],
+      "source": "с ходу",
+      "heard": "сходу",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1904,
+        1905
+      ],
+      "heard_range": [
+        1917,
+        1918
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        2014,
+        2015
+      ],
+      "heard_range": [
+        2027,
+        2028
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.24
+    },
+    {
+      "source_range": [
+        2033,
+        2034
+      ],
+      "heard_range": [
+        2046,
+        2047
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        2065,
+        2066
+      ],
+      "heard_range": [
+        2078,
+        2079
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        2141,
+        2142
+      ],
+      "heard_range": [
+        2154,
+        2155
+      ],
+      "source": "аски",
+      "heard": "ascii",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        2143,
+        2144
+      ],
+      "heard_range": [
+        2156,
+        2157
+      ],
+      "source": "юникод",
+      "heard": "unicode",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        2194,
+        2195
+      ],
+      "heard_range": [
+        2207,
+        2208
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        2333,
+        2334
+      ],
+      "heard_range": [
+        2346,
+        2347
+      ],
+      "source": "чэну",
+      "heard": "чену",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        2357,
+        2358
+      ],
+      "heard_range": [
+        2370,
+        2371
+      ],
+      "source": "чэна",
+      "heard": "чена",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        2419,
+        2420
+      ],
+      "heard_range": [
+        2432,
+        2435
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.14
+    },
+    {
+      "source_range": [
+        2725,
+        2726
+      ],
+      "heard_range": [
+        2740,
+        2741
+      ],
+      "source": "зеф",
+      "heard": "зев",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        2764,
+        2765
+      ],
+      "heard_range": [
+        2779,
+        2780
+      ],
+      "source": "не",
+      "heard": "на",
+      "span_seconds": 0.1
+    },
+    {
+      "source_range": [
+        2789,
+        2790
+      ],
+      "heard_range": [
+        2804,
+        2805
+      ],
+      "source": "лпфиск",
+      "heard": "лпф",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        2791,
+        2792
+      ],
+      "heard_range": [
+        2806,
+        2811
+      ],
+      "source": "лпфинз",
+      "heard": "ск и лпф и нз",
+      "span_seconds": 2.12
+    },
+    {
+      "source_range": [
+        2819,
+        2820
+      ],
+      "heard_range": [
+        2838,
+        2841
+      ],
+      "source": "лпфиск",
+      "heard": "лпф и ск",
+      "span_seconds": 1.18
+    },
+    {
+      "source_range": [
+        2845,
+        2846
+      ],
+      "heard_range": [
+        2866,
+        2869
+      ],
+      "source": "лпфинз",
+      "heard": "лпф и нз",
+      "span_seconds": 1.22
+    },
+    {
+      "source_range": [
+        2881,
+        2882
+      ],
+      "heard_range": [
+        2904,
+        2905
+      ],
+      "source": "косогорин",
+      "heard": "касаворин",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        2970,
+        2972
+      ],
+      "heard_range": [
+        2993,
+        2995
+      ],
+      "source": "чэн чэн",
+      "heard": "чен чен",
+      "span_seconds": 1.62
+    },
+    {
+      "source_range": [
+        2984,
+        2985
+      ],
+      "heard_range": [
+        3007,
+        3008
+      ],
+      "source": "ну",
+      "heard": "но",
+      "span_seconds": 0.12
+    },
+    {
+      "source_range": [
+        3002,
+        3005
+      ],
+      "heard_range": [
+        3025,
+        3026
+      ],
+      "source": "а а а",
+      "heard": "ха",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        3013,
+        3014
+      ],
+      "heard_range": [
+        3034,
+        3036
+      ],
+      "source": "суперкраткий",
+      "heard": "супер краткий",
+      "span_seconds": 0.661
+    },
+    {
+      "source_range": [
+        3199,
+        3200
+      ],
+      "heard_range": [
+        3221,
+        3223
+      ],
+      "source": "неполное",
+      "heard": "не полное",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        3302,
+        3303
+      ],
+      "heard_range": [
+        3325,
+        3326
+      ],
+      "source": "определения",
+      "heard": "определение",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        3325,
+        3327
+      ],
+      "heard_range": [
+        3348,
+        3349
+      ],
+      "source": "эм цэ",
+      "heard": "mc",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        3510,
+        3511
+      ],
+      "heard_range": [
+        3532,
+        3533
+      ],
+      "source": "преонная",
+      "heard": "прионная",
+      "span_seconds": 0.52
+    },
+    {
+      "source_range": [
+        3513,
+        3516
+      ],
+      "heard_range": [
+        3535,
+        3536
+      ],
+      "source": "зэт эйч кей",
+      "heard": "zhk",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        3569,
+        3570
+      ],
+      "heard_range": [
+        3589,
+        3590
+      ],
+      "source": "чэн",
+      "heard": "чен",
+      "span_seconds": 0.32
+    },
+    {
+      "source_range": [
+        3650,
+        3651
+      ],
+      "heard_range": [
+        3670,
+        3671
+      ],
+      "source": "и",
+      "heard": "я",
+      "span_seconds": 0.04
+    },
+    {
+      "source_range": [
+        3909,
+        3910
+      ],
+      "heard_range": [
+        3929,
+        3930
+      ],
+      "source": "ов",
+      "heard": "оф",
+      "span_seconds": 0.2
+    },
+    {
+      "source_range": [
+        3982,
+        3983
+      ],
+      "heard_range": [
+        4002,
+        4003
+      ],
+      "source": "чэн",
+      "heard": "тен",
+      "span_seconds": 0.28
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

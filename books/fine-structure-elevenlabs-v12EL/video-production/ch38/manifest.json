@@ -1,0 +1,481 @@
+{
+  "chapter": 38,
+  "file": "38 - Мир на краю(часть 2).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch38/38 - Мир на краю(часть 2).mp3",
+  "audio_sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+  "audio_bytes": 21498541,
+  "duration": 895.738776,
+  "source_sha256": "81f4849c58e8a07662f838b3efddfe1d31920cc60fe95f8b5f89011960c859b8",
+  "transcript_sha256": "b13c83aa03b44ccbcf22d320669469b4835accb3891b4a54265a0fd3725b5c0a",
+  "timeline_sha256": "e5b529b26c593f9dad4462466bd8d7cd0d997074dbbbed9e2492e6bd1e2ad1e8",
+  "subtitle_sha256": "9ec59e11d1aa5037627116aebb973ae68eb20f632c9dd8b9ae01dba9ccb5a5d7",
+  "subtitle_cues": 211,
+  "source_word_count": 1729,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch38-s01.jpg",
+      "anchor": "Джон Чжан приходит в сознание.",
+      "source_word_index": 10,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 7.94,
+      "start": 0.0,
+      "end": 798.104,
+      "frame_start": 0,
+      "frame_end": 1596,
+      "image_sha256": "366fdd5e498dcdf2acf42b13bb0a631f74603ab68bd319a3039c83bfaefbb06d"
+    },
+    {
+      "scene": 2,
+      "image": "ch38-s02.jpg",
+      "anchor": "Кроме Джона Чжана в комнате никого не осталось.",
+      "source_word_index": 1533,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 798.104,
+      "start": 798.104,
+      "end": 895.738776,
+      "frame_start": 1596,
+      "frame_end": 1791,
+      "image_sha256": "952e206dbc38f6db6663ed93b4e9570eb14ed7e55555d90342b12b186f0e4956"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "38",
+      "heard": "тридцать восьмая",
+      "span_seconds": 1.0
+    },
+    {
+      "source_range": [
+        6,
+        7
+      ],
+      "heard_range": [
+        7,
+        8
+      ],
+      "source": "2",
+      "heard": "вторая",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        27,
+        28
+      ],
+      "heard_range": [
+        28,
+        29
+      ],
+      "source": "митчелл",
+      "heard": "митчел",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        189,
+        190
+      ],
+      "heard_range": [
+        190,
+        191
+      ],
+      "source": "бразилиа",
+      "heard": "бразилии",
+      "span_seconds": 0.56
+    },
+    {
+      "source_range": [
+        211,
+        212
+      ],
+      "heard_range": [
+        212,
+        213
+      ],
+      "source": "хмм",
+      "heard": "хм",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        406,
+        408
+      ],
+      "heard_range": [
+        407,
+        408
+      ],
+      "source": "пост гипнотические",
+      "heard": "постгипнотические",
+      "span_seconds": 0.96
+    },
+    {
+      "source_range": [
+        442,
+        443
+      ],
+      "heard_range": [
+        442,
+        443
+      ],
+      "source": "джан",
+      "heard": "чжан",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        481,
+        483
+      ],
+      "heard_range": [
+        481,
+        482
+      ],
+      "source": "а четыре",
+      "heard": "а4",
+      "span_seconds": 0.58
+    },
+    {
+      "source_range": [
+        515,
+        518
+      ],
+      "heard_range": [
+        514,
+        515
+      ],
+      "source": "две тысячи пятнадцатого",
+      "heard": "2015",
+      "span_seconds": 1.26
+    },
+    {
+      "source_range": [
+        553,
+        559
+      ],
+      "heard_range": [
+        550,
+        554
+      ],
+      "source": "эл сит локал эс си первого",
+      "heard": "lsst local sc 1",
+      "span_seconds": 2.08
+    },
+    {
+      "source_range": [
+        560,
+        563
+      ],
+      "heard_range": [
+        555,
+        556
+      ],
+      "source": "две тысячи шестнадцатого",
+      "heard": "2016",
+      "span_seconds": 1.22
+    },
+    {
+      "source_range": [
+        576,
+        577
+      ],
+      "heard_range": [
+        569,
+        570
+      ],
+      "source": "траекторий",
+      "heard": "траектории",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        632,
+        633
+      ],
+      "heard_range": [
+        625,
+        626
+      ],
+      "source": "кью",
+      "heard": "q",
+      "span_seconds": 0.29
+    },
+    {
+      "source_range": [
+        696,
+        697
+      ],
+      "heard_range": [
+        689,
+        690
+      ],
+      "source": "показано",
+      "heard": "показаны",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        719,
+        724
+      ],
+      "heard_range": [
+        712,
+        715
+      ],
+      "source": "эл сит локал эс си",
+      "heard": "lsit local sc",
+      "span_seconds": 1.38
+    },
+    {
+      "source_range": [
+        736,
+        739
+      ],
+      "heard_range": [
+        727,
+        728
+      ],
+      "source": "две тысячи шестнадцатого",
+      "heard": "2016",
+      "span_seconds": 1.24
+    },
+    {
+      "source_range": [
+        744,
+        746
+      ],
+      "heard_range": [
+        733,
+        734
+      ],
+      "source": "а бэ",
+      "heard": "аб",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        859,
+        860
+      ],
+      "heard_range": [
+        847,
+        848
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        867,
+        868
+      ],
+      "heard_range": [
+        855,
+        856
+      ],
+      "source": "чжаном",
+      "heard": "джаном",
+      "span_seconds": 0.46
+    },
+    {
+      "source_range": [
+        952,
+        953
+      ],
+      "heard_range": [
+        940,
+        941
+      ],
+      "source": "наса",
+      "heard": "nasa",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        978,
+        982
+      ],
+      "heard_range": [
+        966,
+        967
+      ],
+      "source": "две тысячи двадцать пятого",
+      "heard": "2025",
+      "span_seconds": 1.24
+    },
+    {
+      "source_range": [
+        989,
+        994
+      ],
+      "heard_range": [
+        974,
+        975
+      ],
+      "source": "две тысячи сто двадцать пятого",
+      "heard": "2125",
+      "span_seconds": 1.74
+    },
+    {
+      "source_range": [
+        998,
+        999
+      ],
+      "heard_range": [
+        979,
+        980
+      ],
+      "source": "чжана",
+      "heard": "джана",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        1012,
+        1014
+      ],
+      "heard_range": [
+        993,
+        995
+      ],
+      "source": "об уле",
+      "heard": "о буле",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        1213,
+        1214
+      ],
+      "heard_range": [
+        1194,
+        1195
+      ],
+      "source": "клика",
+      "heard": "клико",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        1294,
+        1295
+      ],
+      "heard_range": [
+        1275,
+        1277
+      ],
+      "source": "необязательно",
+      "heard": "не обязательно",
+      "span_seconds": 0.72
+    },
+    {
+      "source_range": [
+        1380,
+        1381
+      ],
+      "heard_range": [
+        1362,
+        1363
+      ],
+      "source": "аккер",
+      "heard": "акер",
+      "span_seconds": 0.28
+    },
+    {
+      "source_range": [
+        1492,
+        1493
+      ],
+      "heard_range": [
+        1474,
+        1475
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        1512,
+        1513
+      ],
+      "heard_range": [
+        1494,
+        1495
+      ],
+      "source": "чжана",
+      "heard": "джана",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        1535,
+        1536
+      ],
+      "heard_range": [
+        1517,
+        1518
+      ],
+      "source": "чжана",
+      "heard": "джана",
+      "span_seconds": 0.6
+    },
+    {
+      "source_range": [
+        1628,
+        1629
+      ],
+      "heard_range": [
+        1610,
+        1611
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.34
+    },
+    {
+      "source_range": [
+        1656,
+        1657
+      ],
+      "heard_range": [
+        1638,
+        1639
+      ],
+      "source": "чжан",
+      "heard": "джан",
+      "span_seconds": 0.319
+    },
+    {
+      "source_range": [
+        1721,
+        1723
+      ],
+      "heard_range": [
+        1703,
+        1705
+      ],
+      "source": "зед чжан",
+      "heard": "з джан",
+      "span_seconds": 0.6
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

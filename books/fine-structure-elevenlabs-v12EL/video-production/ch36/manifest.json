@@ -1,0 +1,403 @@
+{
+  "chapter": 36,
+  "file": "36 - Это не конец, я всё ещё жив.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch36/36 - Это не конец, я всё ещё жив.mp3",
+  "audio_sha256": "533250172b84f5cf28c5fe550307deae5b601191eac7b9d88edecdaeebd5189a",
+  "audio_bytes": 40624575,
+  "duration": 1692.656327,
+  "source_sha256": "f704af27b0742facdf54db0d3ffc8bce899aba76ab65335212677b6f48c03fb7",
+  "transcript_sha256": "b2444a661570b6bc3829f1b1921de90b3918a1de07b251d89cedecaf5772fdb3",
+  "timeline_sha256": "664e4ee588c23def39dd1671a62bb20d8dda2a76aac6238e64d22d45aa2cd1e9",
+  "subtitle_sha256": "cf80aa0d075863f42b3b2674d5451d1704b150348dd1708e493edf76874a62a3",
+  "subtitle_cues": 376,
+  "source_word_count": 3481,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch36-s01.jpg",
+      "anchor": "Хью Дэвис как две капли воды похож на того парня",
+      "source_word_index": 42,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 29.58,
+      "start": 0.0,
+      "end": 156.08,
+      "frame_start": 0,
+      "frame_end": 312,
+      "image_sha256": "6a2bc93af56331424d8ccc852534f1bd07359c6f517eae00323525549b4b1e4b"
+    },
+    {
+      "scene": 2,
+      "image": "ch36-s02.jpg",
+      "anchor": "Он поворачивается, жмёт кнопку выхода и проходит через дверь.",
+      "source_word_index": 292,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 156.08,
+      "start": 156.08,
+      "end": 655.348,
+      "frame_start": 312,
+      "frame_end": 1311,
+      "image_sha256": "516b29077b95496c9c812edf4118ad83230d3b3f062660d6459739e59b7e4f92"
+    },
+    {
+      "scene": 3,
+      "image": "ch36-s03.jpg",
+      "anchor": "На Трафальгарской площади собралось с тысячу человек",
+      "source_word_index": 1309,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 655.348,
+      "start": 655.348,
+      "end": 1152.16,
+      "frame_start": 1311,
+      "frame_end": 2304,
+      "image_sha256": "525b3dfab5854fdfd2672df4d5b39249ef39c4430c1e34354010cb4731fa404e"
+    },
+    {
+      "scene": 4,
+      "image": "ch36-s04.jpg",
+      "anchor": "В городской кофейне, за столиком, огороженным соседними спинками диванов",
+      "source_word_index": 2360,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1152.16,
+      "start": 1152.16,
+      "end": 1388.72,
+      "frame_start": 2304,
+      "frame_end": 2777,
+      "image_sha256": "8e3fd21b9bd629960cb9b13c74abbdf6d540a8635a5a4420cafccfabab2e2642"
+    },
+    {
+      "scene": 5,
+      "image": "ch36-s05.jpg",
+      "anchor": "Прежде, чем спуститься на нижний этаж здания, Калрус связывается с Моксоном.",
+      "source_word_index": 2873,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1388.72,
+      "start": 1388.72,
+      "end": 1474.856,
+      "frame_start": 2777,
+      "frame_end": 2950,
+      "image_sha256": "9777b9adccea438857c5494a25cb1a8356683d78ed413addc02941b8642c7067"
+    },
+    {
+      "scene": 6,
+      "image": "ch36-s06.jpg",
+      "anchor": "Ещё не успев добраться до основания лестницы, Калрус слышит обращённый к нему громкий голос Зыкова.",
+      "source_word_index": 3060,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1474.856,
+      "start": 1474.856,
+      "end": 1692.656327,
+      "frame_start": 2950,
+      "frame_end": 3385,
+      "image_sha256": "2bfed75b74afee76c5c87a2160417c3d8f0a5161ba01657d925205a520935eed"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "36",
+      "heard": "тридцать шестая",
+      "span_seconds": 0.96
+    },
+    {
+      "source_range": [
+        60,
+        61
+      ],
+      "heard_range": [
+        61,
+        62
+      ],
+      "source": "лпфиск",
+      "heard": "лпфск",
+      "span_seconds": 0.94
+    },
+    {
+      "source_range": [
+        102,
+        105
+      ],
+      "heard_range": [
+        103,
+        105
+      ],
+      "source": "чэна ю куана",
+      "heard": "чена юкуана",
+      "span_seconds": 0.9
+    },
+    {
+      "source_range": [
+        107,
+        108
+      ],
+      "heard_range": [
+        107,
+        108
+      ],
+      "source": "аккером",
+      "heard": "акером",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        147,
+        148
+      ],
+      "heard_range": [
+        147,
+        148
+      ],
+      "source": "флюоресцентные",
+      "heard": "флуоресцентные",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        203,
+        204
+      ],
+      "heard_range": [
+        203,
+        204
+      ],
+      "source": "эка",
+      "heard": "экo",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        235,
+        236
+      ],
+      "heard_range": [
+        235,
+        236
+      ],
+      "source": "преонный",
+      "heard": "прионный",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        482,
+        484
+      ],
+      "heard_range": [
+        482,
+        484
+      ],
+      "source": "стало психопатическое",
+      "heard": "стала психопатическая",
+      "span_seconds": 1.24
+    },
+    {
+      "source_range": [
+        490,
+        491
+      ],
+      "heard_range": [
+        490,
+        491
+      ],
+      "source": "вмешавшееся",
+      "heard": "вмешавшиеся",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        510,
+        511
+      ],
+      "heard_range": [
+        510,
+        511
+      ],
+      "source": "чжана",
+      "heard": "джана",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        520,
+        521
+      ],
+      "heard_range": [
+        520,
+        521
+      ],
+      "source": "бразилиа",
+      "heard": "бразилия",
+      "span_seconds": 0.541
+    },
+    {
+      "source_range": [
+        605,
+        606
+      ],
+      "heard_range": [
+        605,
+        606
+      ],
+      "source": "провалишься",
+      "heard": "провалился",
+      "span_seconds": 0.62
+    },
+    {
+      "source_range": [
+        695,
+        697
+      ],
+      "heard_range": [
+        695,
+        697
+      ],
+      "source": "эка эка",
+      "heard": "экo экo",
+      "span_seconds": 1.2
+    },
+    {
+      "source_range": [
+        838,
+        839
+      ],
+      "heard_range": [
+        838,
+        839
+      ],
+      "source": "желания",
+      "heard": "желание",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        1075,
+        1076
+      ],
+      "heard_range": [
+        1075,
+        1076
+      ],
+      "source": "блага",
+      "heard": "благо",
+      "span_seconds": 0.3
+    },
+    {
+      "source_range": [
+        1409,
+        1412
+      ],
+      "heard_range": [
+        1409,
+        1412
+      ],
+      "source": "монополи паб крол",
+      "heard": "monopoly pub crawl",
+      "span_seconds": 1.08
+    },
+    {
+      "source_range": [
+        1529,
+        1530
+      ],
+      "heard_range": [
+        1529,
+        1530
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.36
+    },
+    {
+      "source_range": [
+        2114,
+        2115
+      ],
+      "heard_range": [
+        2114,
+        2115
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        2196,
+        2197
+      ],
+      "heard_range": [
+        2196,
+        2197
+      ],
+      "source": "кардановыми",
+      "heard": "карданными",
+      "span_seconds": 0.66
+    },
+    {
+      "source_range": [
+        2255,
+        2256
+      ],
+      "heard_range": [
+        2255,
+        2256
+      ],
+      "source": "макклюр",
+      "heard": "маклюр",
+      "span_seconds": 0.48
+    },
+    {
+      "source_range": [
+        2884,
+        2885
+      ],
+      "heard_range": [
+        2884,
+        2886
+      ],
+      "source": "неостывшее",
+      "heard": "не остывшее",
+      "span_seconds": 0.74
+    },
+    {
+      "source_range": [
+        2942,
+        2943
+      ],
+      "heard_range": [
+        2943,
+        2945
+      ],
+      "source": "приемопередатчика",
+      "heard": "приема передатчика",
+      "span_seconds": 1.06
+    },
+    {
+      "source_range": [
+        3134,
+        3135
+      ],
+      "heard_range": [
+        3136,
+        3137
+      ],
+      "source": "преонный",
+      "heard": "прионный",
+      "span_seconds": 0.48
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

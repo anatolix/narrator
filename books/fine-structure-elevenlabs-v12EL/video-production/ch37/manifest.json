@@ -1,0 +1,260 @@
+{
+  "chapter": 37,
+  "file": "37 - Мир на краю(часть 1).mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch37/37 - Мир на краю(часть 1).mp3",
+  "audio_sha256": "d8cd6bee6dc93ae6d5aabaf1d1c7c08811382f7ec76f68c517ec7eafed90ff7c",
+  "audio_bytes": 31632380,
+  "duration": 1317.982041,
+  "source_sha256": "3a9fc5e2fd7ecc71e7d0e4b882d4ff2b36de6a262af3cdc09878c513977e1362",
+  "transcript_sha256": "1364f2fedae71cff87894a7e6810a14a2ac9e2f302026e569dd2f27ce3df573e",
+  "timeline_sha256": "0685bb4b2a77d098db7e5009482ecc002364a1bb4451d747ba078c2d51677b42",
+  "subtitle_sha256": "41f45754654df0a458e8a2c87596a0ef7b894e1e9b88060f5f766dd1fc415e95",
+  "subtitle_cues": 298,
+  "source_word_count": 2588,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch37-s01.jpg",
+      "anchor": "Снаружи здание больницы выглядит просто фантастически",
+      "source_word_index": 16,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 12.04,
+      "start": 0.0,
+      "end": 144.82,
+      "frame_start": 0,
+      "frame_end": 290,
+      "image_sha256": "63c0cf6f4a25500e28be6e37540349435c6b0ca80db137d003e85d7df90db8f4"
+    },
+    {
+      "scene": 2,
+      "image": "ch37-s02.jpg",
+      "anchor": "Встреча с доктором назначена ровно на девять часов.",
+      "source_word_index": 274,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 144.82,
+      "start": 144.82,
+      "end": 688.424,
+      "frame_start": 290,
+      "frame_end": 1377,
+      "image_sha256": "e3deca8028a3cc1aad7711d375b2168ad814c77f87fd647ad413b8ef0396891c"
+    },
+    {
+      "scene": 3,
+      "image": "ch37-s03.jpg",
+      "anchor": "На следующее утро он резко просыпается от глухого раската выстрела.",
+      "source_word_index": 1312,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 688.424,
+      "start": 688.424,
+      "end": 1110.816,
+      "frame_start": 1377,
+      "frame_end": 2222,
+      "image_sha256": "0cd7fceffae57c6864ead84d4174ba54fae673db3f390fd99bfe18255969a081"
+    },
+    {
+      "scene": 4,
+      "image": "ch37-s04.jpg",
+      "anchor": "Анна вкладывает в его руку красную металлическую пластину.",
+      "source_word_index": 2145,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 1110.816,
+      "start": 1110.816,
+      "end": 1317.982041,
+      "frame_start": 2222,
+      "frame_end": 2636,
+      "image_sha256": "986b642d27779ff9ad568001d74e716939d4365d55d48b75336c758691d646e8"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        1,
+        2
+      ],
+      "heard_range": [
+        1,
+        3
+      ],
+      "source": "37",
+      "heard": "тридцать седьмая",
+      "span_seconds": 0.98
+    },
+    {
+      "source_range": [
+        6,
+        7
+      ],
+      "heard_range": [
+        7,
+        8
+      ],
+      "source": "1",
+      "heard": "первая",
+      "span_seconds": 0.44
+    },
+    {
+      "source_range": [
+        13,
+        14
+      ],
+      "heard_range": [
+        14,
+        16
+      ],
+      "source": "они",
+      "heard": "а не",
+      "span_seconds": 0.22
+    },
+    {
+      "source_range": [
+        197,
+        198
+      ],
+      "heard_range": [
+        199,
+        200
+      ],
+      "source": "подскользнуться",
+      "heard": "поскользнуться",
+      "span_seconds": 0.8
+    },
+    {
+      "source_range": [
+        595,
+        596
+      ],
+      "heard_range": [
+        597,
+        598
+      ],
+      "source": "рейд",
+      "heard": "raid",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        803,
+        804
+      ],
+      "heard_range": [
+        805,
+        806
+      ],
+      "source": "уничтожения",
+      "heard": "уничтожение",
+      "span_seconds": 0.78
+    },
+    {
+      "source_range": [
+        955,
+        956
+      ],
+      "heard_range": [
+        957,
+        958
+      ],
+      "source": "угодной",
+      "heard": "угодно",
+      "span_seconds": 0.54
+    },
+    {
+      "source_range": [
+        1222,
+        1223
+      ],
+      "heard_range": [
+        1224,
+        1225
+      ],
+      "source": "митч",
+      "heard": "мич",
+      "span_seconds": 0.98
+    },
+    {
+      "source_range": [
+        1412,
+        1413
+      ],
+      "heard_range": [
+        1414,
+        1415
+      ],
+      "source": "флюоресцентными",
+      "heard": "флуоресцентными",
+      "span_seconds": 0.88
+    },
+    {
+      "source_range": [
+        1909,
+        1911
+      ],
+      "heard_range": [
+        1911,
+        1912
+      ],
+      "source": "двадцать первого",
+      "heard": "xxi",
+      "span_seconds": 0.86
+    },
+    {
+      "source_range": [
+        2052,
+        2053
+      ],
+      "heard_range": [
+        2053,
+        2054
+      ],
+      "source": "первое",
+      "heard": "1",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        2054,
+        2057
+      ],
+      "heard_range": [
+        2055,
+        2056
+      ],
+      "source": "две тысячи шестнадцатого",
+      "heard": "2016",
+      "span_seconds": 1.1
+    },
+    {
+      "source_range": [
+        2109,
+        2110
+      ],
+      "heard_range": [
+        2108,
+        2109
+      ],
+      "source": "аналептического",
+      "heard": "аналитического",
+      "span_seconds": 0.82
+    },
+    {
+      "source_range": [
+        2113,
+        2118
+      ],
+      "heard_range": [
+        2112,
+        2113
+      ],
+      "source": "два два девять восемь пять",
+      "heard": "22985",
+      "span_seconds": 1.56
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}

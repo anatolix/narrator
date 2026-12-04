@@ -1,0 +1,156 @@
+{
+  "chapter": 1,
+  "file": "01 - Зрелище на грани фантастики.mp4",
+  "audio_source": "art/fine-structure-elevenlabs/v12EL/ch01/01 - Зрелище на грани фантастики - v12EL.mp3",
+  "audio_sha256": "151902103be724ad6aba3673dd0f309d3a2969bdebe9f81ae0b1c8cbbb95077f",
+  "audio_bytes": 13073128,
+  "duration": 544.679184,
+  "source_sha256": "244c20ed8d7441e008d3f7396c98db1e7a580c3188f901a175ec8127ed99d8f8",
+  "transcript_sha256": "872630a2f80f20365c62f965b7b8e15ea8f9524860839a448ad4a7edeac56262",
+  "timeline_sha256": "83781b7dd8d3f47705dbe5876edf74cafb09a71ab6f2f1d94b1f4002918b64a5",
+  "subtitle_sha256": "33c170b9cf22ff94f475b23fa575e2b4a3b5d1bf5abd08c12f5d12e4fdcf1fa4",
+  "subtitle_cues": 113,
+  "source_word_count": 1106,
+  "scenes": [
+    {
+      "scene": 1,
+      "image": "ch01-s01.jpg",
+      "anchor": "Всё происходящее реально. Это имитация.",
+      "source_word_index": 10,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 8.96,
+      "start": 0.0,
+      "end": 60.72,
+      "frame_start": 0,
+      "frame_end": 121,
+      "image_sha256": "2a2b657209b43b0f3490c18644c4838731138fc6de68f95f79468fbf0239449a"
+    },
+    {
+      "scene": 2,
+      "image": "ch01-s02.jpg",
+      "anchor": "А потом наступает конец, и небо под номером семьдесят семь",
+      "source_word_index": 113,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 60.72,
+      "start": 60.72,
+      "end": 346.82,
+      "frame_start": 121,
+      "frame_end": 694,
+      "image_sha256": "8d72a59f88cfa074f34a7738fc9ac6b51b6f4eefb70f219331fcb68a39273469"
+    },
+    {
+      "scene": 3,
+      "image": "ch01-s03.jpg",
+      "anchor": "Разорванная граница моей Вселенной отдаётся кричащим эхом.",
+      "source_word_index": 708,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 346.82,
+      "start": 346.82,
+      "end": 503.71,
+      "frame_start": 694,
+      "frame_end": 1007,
+      "image_sha256": "856b20da1768d5dca4944fe633d9569333f620d9328e75cd6be692c0ad93fe80"
+    },
+    {
+      "scene": 4,
+      "image": "ch01-s04.jpg",
+      "anchor": "Полная изоляция. Искалеченный. Раздавленный.",
+      "source_word_index": 1037,
+      "anchor_method": "exact_source",
+      "anchor_audio_seconds": 503.71,
+      "start": 503.71,
+      "end": 544.679184,
+      "frame_start": 1007,
+      "frame_end": 1089,
+      "image_sha256": "140f62529a1c7cfcfef515ca615bdc04960d6de210e8ae4eb406b13f19435f75"
+    }
+  ],
+  "alignment_uncertainties": [
+    {
+      "source_range": [
+        5,
+        6
+      ],
+      "heard_range": [
+        5,
+        6
+      ],
+      "source": "1",
+      "heard": "первая",
+      "span_seconds": 0.5
+    },
+    {
+      "source_range": [
+        125,
+        126
+      ],
+      "heard_range": [
+        125,
+        126
+      ],
+      "source": "доплера",
+      "heard": "допплера",
+      "span_seconds": 0.42
+    },
+    {
+      "source_range": [
+        307,
+        309
+      ],
+      "heard_range": [
+        307,
+        308
+      ],
+      "source": "икс джи",
+      "heard": "xg",
+      "span_seconds": 0.38
+    },
+    {
+      "source_range": [
+        511,
+        512
+      ],
+      "heard_range": [
+        510,
+        511
+      ],
+      "source": "ровняя",
+      "heard": "равняя",
+      "span_seconds": 0.4
+    },
+    {
+      "source_range": [
+        651,
+        652
+      ],
+      "heard_range": [
+        650,
+        652
+      ],
+      "source": "субквантовые",
+      "heard": "суб квантовые",
+      "span_seconds": 0.68
+    },
+    {
+      "source_range": [
+        656,
+        657
+      ],
+      "heard_range": [
+        656,
+        657
+      ],
+      "source": "подтверждения",
+      "heard": "подтверждение",
+      "span_seconds": 0.8
+    }
+  ],
+  "fps": 2,
+  "crf": 26,
+  "gop": 60,
+  "width": 1920,
+  "height": 1080,
+  "watermark": "github.com/anatolix/narrator",
+  "approved_for_render": true,
+  "subtitle_method": "Original source punctuation/text, stress stripped; aligned to final Scribe word times with interpolation only inside documented mismatches. No new ASR/TTS."
+}
