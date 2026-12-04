@@ -1,0 +1,33 @@
+{
+  "chapter": 42,
+  "neutral_chunks": [
+    52,
+    86,
+    101,
+    133,
+    262,
+    357,
+    391,
+    452
+  ],
+  "trim_chunks": [
+    "274",
+    "281",
+    "306",
+    "315",
+    "412",
+    "422",
+    "453",
+    "550",
+    "629",
+    "635",
+    "646",
+    "700"
+  ],
+  "unchanged_from_intermediate": 682,
+  "source_master_sha256": "e3affffbc094000029a3f4c8bba9a89d3f3d60abef5cda9fbd6ef40999bec0f7",
+  "new_master_sha256": "50dafd87fae8414c85ea0327bce40a7db5e3febfcbb89d57e4dd23827587f25d",
+  "commit": "12e6cfc31de841dd7db1e0dfe2af17dc4eacd2da",
+  "review": "REQUIRED",
+  "full_human_listening": false
+}
