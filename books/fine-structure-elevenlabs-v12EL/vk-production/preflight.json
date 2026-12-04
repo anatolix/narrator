@@ -1,0 +1,895 @@
+{
+  "group": 241955746,
+  "album": 1,
+  "old": [
+    {
+      "id": 456239060,
+      "owner_id": -241955746,
+      "title": "Глава 01. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 522,
+      "views": 6,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239061,
+      "owner_id": -241955746,
+      "title": "Глава 02. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1886,
+      "views": 12,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239062,
+      "owner_id": -241955746,
+      "title": "Глава 03. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1610,
+      "views": 2,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239063,
+      "owner_id": -241955746,
+      "title": "Глава 04. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 144,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239064,
+      "owner_id": -241955746,
+      "title": "Глава 05. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1090,
+      "views": 2,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239065,
+      "owner_id": -241955746,
+      "title": "Глава 06. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 879,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239066,
+      "owner_id": -241955746,
+      "title": "Глава 07. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 193,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239067,
+      "owner_id": -241955746,
+      "title": "Глава 08. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 721,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239068,
+      "owner_id": -241955746,
+      "title": "Глава 09. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 528,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239069,
+      "owner_id": -241955746,
+      "title": "Глава 10. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 818,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239070,
+      "owner_id": -241955746,
+      "title": "Глава 11. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 841,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239071,
+      "owner_id": -241955746,
+      "title": "Глава 12. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1132,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239072,
+      "owner_id": -241955746,
+      "title": "Глава 13. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 733,
+      "views": 4,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239073,
+      "owner_id": -241955746,
+      "title": "Глава 14. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 505,
+      "views": 7,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239074,
+      "owner_id": -241955746,
+      "title": "Глава 15. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 895,
+      "views": 2,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239075,
+      "owner_id": -241955746,
+      "title": "Глава 16. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 936,
+      "views": 11,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239076,
+      "owner_id": -241955746,
+      "title": "Глава 17. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1063,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239077,
+      "owner_id": -241955746,
+      "title": "Глава 18. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1386,
+      "views": 5,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239078,
+      "owner_id": -241955746,
+      "title": "Глава 19. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1416,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239079,
+      "owner_id": -241955746,
+      "title": "Глава 20. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 2303,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239080,
+      "owner_id": -241955746,
+      "title": "Глава 21. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1130,
+      "views": 5,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239081,
+      "owner_id": -241955746,
+      "title": "Глава 22. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 573,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239082,
+      "owner_id": -241955746,
+      "title": "Глава 23. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 506,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239083,
+      "owner_id": -241955746,
+      "title": "Глава 24. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1178,
+      "views": 2,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239084,
+      "owner_id": -241955746,
+      "title": "Глава 25. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1266,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239085,
+      "owner_id": -241955746,
+      "title": "Глава 26. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 859,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239086,
+      "owner_id": -241955746,
+      "title": "Глава 27. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1529,
+      "views": 4,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239087,
+      "owner_id": -241955746,
+      "title": "Глава 28. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1130,
+      "views": 15,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239088,
+      "owner_id": -241955746,
+      "title": "Глава 29. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1860,
+      "views": 3,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239089,
+      "owner_id": -241955746,
+      "title": "Глава 30. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1188,
+      "views": 17,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239090,
+      "owner_id": -241955746,
+      "title": "Глава 31. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 139,
+      "views": 2,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239091,
+      "owner_id": -241955746,
+      "title": "Глава 32. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 146,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239092,
+      "owner_id": -241955746,
+      "title": "Глава 33. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 189,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239093,
+      "owner_id": -241955746,
+      "title": "Глава 34. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1559,
+      "views": 6,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239094,
+      "owner_id": -241955746,
+      "title": "Глава 35. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 802,
+      "views": 4,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239095,
+      "owner_id": -241955746,
+      "title": "Глава 36. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1614,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239096,
+      "owner_id": -241955746,
+      "title": "Глава 37. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1218,
+      "views": 0,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239097,
+      "owner_id": -241955746,
+      "title": "Глава 38. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 845,
+      "views": 6,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239098,
+      "owner_id": -241955746,
+      "title": "Глава 39. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 749,
+      "views": 1,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239099,
+      "owner_id": -241955746,
+      "title": "Глава 40. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 1224,
+      "views": 2,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239100,
+      "owner_id": -241955746,
+      "title": "Глава 41. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 3289,
+      "views": 9,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    },
+    {
+      "id": 456239101,
+      "owner_id": -241955746,
+      "title": "Глава 42. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+      "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+      "duration": 9333,
+      "views": 3,
+      "comments": 0,
+      "likes": {
+        "count": 0,
+        "user_likes": 0
+      },
+      "can_edit": 1,
+      "can_delete": 1
+    }
+  ],
+  "sources": [
+    {
+      "chapter": 1,
+      "sha256": "5662e3ce33f42109cf6e765c07f2b77f0710623b0a41ca04985bbd6168451421",
+      "bytes": 19733628,
+      "duration": 544.64
+    },
+    {
+      "chapter": 2,
+      "sha256": "0a88a670153cb82a273aa279434fa9e3fa0ec29b8adc377263fb2419b998c682",
+      "bytes": 70152023,
+      "duration": 1990.0
+    },
+    {
+      "chapter": 3,
+      "sha256": "bfb1681c7a3c9cadccfaa4070b924b3802bbd16fdb0bda3c87f5421ddbe82aa4",
+      "bytes": 55339621,
+      "duration": 1709.56
+    },
+    {
+      "chapter": 4,
+      "sha256": "65f8b0956dbb1a9ba7ceee4535cafab4bb6b8e07ae5f55fcf2da4b7d62890392",
+      "bytes": 5139821,
+      "duration": 167.081
+    },
+    {
+      "chapter": 5,
+      "sha256": "34f26980e22d0496b3e00d565af7f40b593cf4f6af4c2c434d257dfe15de7860",
+      "bytes": 36784491,
+      "duration": 1170.58
+    },
+    {
+      "chapter": 6,
+      "sha256": "8fd3ae7bb65407df727b6966d7411fe47018f7d2ca9f216fdfff259655248b40",
+      "bytes": 31688751,
+      "duration": 954.0
+    },
+    {
+      "chapter": 7,
+      "sha256": "8116855cfa216f70dfd5c05e0e9812245128312a603e0bde0856ba811f5381ba",
+      "bytes": 6993273,
+      "duration": 213.161
+    },
+    {
+      "chapter": 8,
+      "sha256": "f80d22ef82a0d28745fe2a1f5c01f7c41fd00391362f42148f4675a288d3bcc4",
+      "bytes": 22829338,
+      "duration": 745.08
+    },
+    {
+      "chapter": 9,
+      "sha256": "dfd317de5dee480db248c2af62afb3b1d7a5508578e162ddb4e09bb223bf429c",
+      "bytes": 20285372,
+      "duration": 578.08
+    },
+    {
+      "chapter": 10,
+      "sha256": "a901684be95996b40454986da336dc569e0c9c2ec25f248a3798c2f5cccfa490",
+      "bytes": 27879159,
+      "duration": 850.5
+    },
+    {
+      "chapter": 11,
+      "sha256": "aee75803bb8b88ea05eebdf6f0d6f8960355f8db5c0d8d44d21bca929dbba33c",
+      "bytes": 30399591,
+      "duration": 877.0
+    },
+    {
+      "chapter": 12,
+      "sha256": "b530793b63c429640002f7ab4983b9faf4e27544f7bf7d2387515f53fb35426d",
+      "bytes": 39902623,
+      "duration": 1182.0
+    },
+    {
+      "chapter": 13,
+      "sha256": "f3bfda37a85b59087d728c2258ad0e72427a746f0f66bc2ef9ab77ea3fd96dcc",
+      "bytes": 23016392,
+      "duration": 753.0
+    },
+    {
+      "chapter": 14,
+      "sha256": "bae043826b6b301b9bf142c528f7e8db9838c0e77f508c228b2a6d55fa9a15f1",
+      "bytes": 16581368,
+      "duration": 521.5
+    },
+    {
+      "chapter": 15,
+      "sha256": "5c07f3e9e50d505a38d0b0a7e20157f6e3b03654f82437a719425bdd0c77d792",
+      "bytes": 32928847,
+      "duration": 943.0
+    },
+    {
+      "chapter": 16,
+      "sha256": "aa349a0f7f3b4408fba1ba55ee30140e95041d9f547251fce216ef92fd8e95a0",
+      "bytes": 33454266,
+      "duration": 994.0
+    },
+    {
+      "chapter": 17,
+      "sha256": "f99c7c77dd2e2d3bb2acaeb46d2ce5aac658a4823a703c49c6fd600b27702059",
+      "bytes": 35785765,
+      "duration": 1107.52
+    },
+    {
+      "chapter": 18,
+      "sha256": "b58c6d1d008002c1abff70776924b9dbd4e59ff07f1a9ae069a64ed899c4b458",
+      "bytes": 51029612,
+      "duration": 1489.0
+    },
+    {
+      "chapter": 19,
+      "sha256": "17b75dcf128f93b7c0260ea98206861e218ba36ef4c90b2918cba76530247ecd",
+      "bytes": 42792525,
+      "duration": 1502.64
+    },
+    {
+      "chapter": 20,
+      "sha256": "6fd8cce06816d1bf2438f5db021c077e86479d07c15d491e6fd3fcf9802bf797",
+      "bytes": 77447184,
+      "duration": 2350.12
+    },
+    {
+      "chapter": 21,
+      "sha256": "2da17f6a1d43e329060dddc208dfabec793521d6eaadacb70762df5e99ec00b9",
+      "bytes": 38579975,
+      "duration": 1215.56
+    },
+    {
+      "chapter": 22,
+      "sha256": "a8481b85cb8eb177c12bfbc57f040baf1f320d054725de32c37e7ab0bf8f0f74",
+      "bytes": 20252573,
+      "duration": 602.68
+    },
+    {
+      "chapter": 23,
+      "sha256": "dc153ba78ec4aeb61c77af7fa6422a5b8e050c637a7e81bb837992ea74ba89d3",
+      "bytes": 17596451,
+      "duration": 529.54
+    },
+    {
+      "chapter": 24,
+      "sha256": "5c37acd67d349a43dda6053d2f288758dd2112cf00f6a100b123bb7c7495b175",
+      "bytes": 41148439,
+      "duration": 1277.0
+    },
+    {
+      "chapter": 25,
+      "sha256": "708f13c16f42b52279c4b927cb2d5c4524a1558cb33c77db44aaea34e9e20ba6",
+      "bytes": 42975216,
+      "duration": 1304.6
+    },
+    {
+      "chapter": 26,
+      "sha256": "a587a21a5ec869526c67d781f3da34a453fb7affb926977fbdf3150be06e3d22",
+      "bytes": 27014155,
+      "duration": 902.56
+    },
+    {
+      "chapter": 27,
+      "sha256": "c4544885c3adf6abe409033563f276043d676d4447d8994794772a143b077736",
+      "bytes": 55407458,
+      "duration": 1600.14
+    },
+    {
+      "chapter": 28,
+      "sha256": "dcc83192e76787afe0c2e574fc84376d1557fd248f59a505f5457ff1dff97bd1",
+      "bytes": 36980625,
+      "duration": 1175.5
+    },
+    {
+      "chapter": 29,
+      "sha256": "2ef7cf22acce7e477b64c5f5e10e5a9c612c1b1d710adacc836971f4cf4211ef",
+      "bytes": 65223314,
+      "duration": 1956.5
+    },
+    {
+      "chapter": 30,
+      "sha256": "9f0da57a1822a07a100281e42010bbecd99e70a8a510312cedb02dd90568ca44",
+      "bytes": 37353103,
+      "duration": 1204.56
+    },
+    {
+      "chapter": 31,
+      "sha256": "ade6242b2dc2aa8ba46d60acb7e638e0367a0e0ae6ff8c10fad586b1a79e2ca8",
+      "bytes": 3949593,
+      "duration": 147.08
+    },
+    {
+      "chapter": 32,
+      "sha256": "2f0b61f43401f842e693b9d3b122a434b43161f9dca4e6fabe623cfb762bbfa7",
+      "bytes": 5161435,
+      "duration": 148.5
+    },
+    {
+      "chapter": 33,
+      "sha256": "def826fe51b52583c0a7043d0194028670e7a780c61d2d7949dc7c564e309bfe",
+      "bytes": 6915923,
+      "duration": 193.1
+    },
+    {
+      "chapter": 34,
+      "sha256": "e32e6c09ff5cd764c60370f3b1f9afc99916225c9e8178b442cc3de2cf30bb88",
+      "bytes": 52068753,
+      "duration": 1613.0
+    },
+    {
+      "chapter": 35,
+      "sha256": "883193bc66a664a2c5a9f8b015f498b7bb7c449f1c32ccabe8aa122bd3c1e025",
+      "bytes": 30066845,
+      "duration": 866.0
+    },
+    {
+      "chapter": 36,
+      "sha256": "c3b8be0a9e940388c8540d77f073cb1638b72621a7ff8be56054f6ba9132e98e",
+      "bytes": 56783053,
+      "duration": 1692.62
+    },
+    {
+      "chapter": 37,
+      "sha256": "02dcf49be53e70e2fe1e3691dfd035dea6beae3bcbd773e83797eef0bbd99644",
+      "bytes": 42652085,
+      "duration": 1318.0
+    },
+    {
+      "chapter": 38,
+      "sha256": "cbcd38ee2716b8a68209ca004314319ec7f49fd57ea0ba45598bf942385a839a",
+      "bytes": 26982331,
+      "duration": 895.69
+    },
+    {
+      "chapter": 39,
+      "sha256": "99b273414e6420beaaeeef7107416fc443fe44e7f5405554a165f9a2b1a6ed7a",
+      "bytes": 25605918,
+      "duration": 810.12
+    },
+    {
+      "chapter": 40,
+      "sha256": "338600d88c892a349e09a17a59f696e96fa64155e4a7ec0b0b2298294c34408c",
+      "bytes": 43576725,
+      "duration": 1301.0
+    },
+    {
+      "chapter": 41,
+      "sha256": "d50fa19b3fb207e18fcf355f6f56f04eca55bcddc0da7d8d78b43dfede07d5f8",
+      "bytes": 104464864,
+      "duration": 3460.12
+    },
+    {
+      "chapter": 42,
+      "sha256": "eff5454fb5e3d37fb0f0567c18edfeec4afe8203c6987ef80a60dcea89498e79",
+      "bytes": 322963268,
+      "duration": 9825.5
+    }
+  ],
+  "old_stats": {
+    "views": 139,
+    "likes": 0,
+    "comments": 0
+  }
+}
