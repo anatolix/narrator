@@ -1,6 +1,6 @@
 {
-  "approved": false,
-  "status": "rejected_missing_source_word",
+  "approved": true,
+  "status": "source_word_confirmed_by_user_listening",
   "audio_sha256": "be99b526607d4db94b5971a4d03100e84cd58094ee641b919c10d5dcc08a1e40",
   "expected_text": "во первых ты и понятия не имеешь о чем говоришь",
   "heard_text": "во первых ты понятия не имеешь о чем говоришь",
@@ -8,7 +8,12 @@
   "yandex_text": "Во 1 ты понятия не имеешь о чем говоришь",
   "independent_asr_agreement": false,
   "full_human_listening": false,
-  "candidate_human_listening": false,
-  "note": "REJECTED: both independent engines again omit source и after ты. Neutral retry failed; no replacement, no blind repeat. This conclusion is ASR evidence, not claimed human listening.",
-  "replacement_applied": false
+  "candidate_human_listening": true,
+  "note": "Earlier rejection based on two ASR omissions corrected by user listening: Anatoly explicitly hears source и after ты and accepts candidate. Raw ASR and heard_text retained unchanged as machine outputs; no two-ASR agreement or whole-chapter listening claimed.",
+  "replacement_applied": false,
+  "user_acceptance": {
+    "by": "Anatoly",
+    "text": "Ты и понятия не имеешь с и все ок",
+    "scope": "candidate52; user explicitly hears source и; not acceptance of an omission"
+  }
 }

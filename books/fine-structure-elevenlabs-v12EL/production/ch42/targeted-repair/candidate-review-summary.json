@@ -2,8 +2,8 @@
   "candidates": [
     {
       "chunk": 52,
-      "status": "rejected_missing_source_word",
-      "approved": false,
+      "status": "source_word_confirmed_by_user_listening",
+      "approved": true,
       "audio_sha256": "be99b526607d4db94b5971a4d03100e84cd58094ee641b919c10d5dcc08a1e40"
     },
     {
@@ -121,15 +121,13 @@
       "audio_sha256": "92ccc26bd845cd1ec82d1580696b1ddf7cd7ae0753dbb3781390f735ed06d249"
     }
   ],
-  "approved_candidates": 19,
-  "rejected": [
-    52
-  ],
+  "approved_candidates": 20,
+  "rejected": [],
   "awaiting_user_ear": [],
   "other_original_clips_user_question": [
     553,
     558
   ],
   "apply_permitted": false,
-  "reason": "452 explicitly accepted by user.52 still rejected;553/558 original-clip question unresolved. Chapter not approved."
+  "reason": "All20 candidates accepted by exact ASR, documented warnings, or user listening.52 source и explicitly heard by user;452 accepted. Existing apply guard requires explicit handling of honest ASR-normalization/user overrides before use; no blind apply. Original clips553/558 still await user decision before chapter approval."
 }
