@@ -1,0 +1,25 @@
+{
+  "checked": 1796384937.4354684,
+  "operation": {
+    "http": 200,
+    "data": {
+      "status": "failed"
+    }
+  },
+  "destination": {
+    "http": 404,
+    "data": {
+      "error": "DiskNotFoundError",
+      "description": "Resource not found.",
+      "message": "Не удалось найти запрошенный ресурс."
+    }
+  },
+  "capacity": {
+    "http": 200,
+    "data": {
+      "total_space": 3951897346048,
+      "used_space": 2798756405908,
+      "trash_size": 0
+    }
+  }
+}
