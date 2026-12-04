@@ -1,0 +1,13 @@
+{
+  "checked_at": 1796380755.2813368,
+  "http_status": 404,
+  "response": {
+    "error": "DiskNotFoundError",
+    "description": "Resource not found.",
+    "message": "Не удалось найти запрошенный ресурс."
+  },
+  "failure": "Original owner failed at elevenlabs_sequential.py:126 assert metadataGET.status_code==404. Unexpected status was not logged; do not claim a specific code. Failed BEFORE S3 upload and Disk import POST.",
+  "read_only_recheck": "HTTP404 resource absent",
+  "scope": "Delivery42 only; preserve all TTS/ASR/repair artifacts, no service restart. Wait original lock and MainPID0 naturally; then acquire same lock and finish reviewed42 once.",
+  "audio_sha256": "50dafd87fae8414c85ea0327bce40a7db5e3febfcbb89d57e4dd23827587f25d"
+}
