@@ -1,0 +1,8 @@
+{
+  "chapter": 42,
+  "user": "Anatoly",
+  "user_message": "Восстанавливай",
+  "time": "2026-12-04T11:39:33+03:00",
+  "scope": "Resume missing clips341–702 under existing queue lock/service. Bounded retries only readonly quotaGET. No paidPOST retries; preserve cached1–340. ASR review gate required.",
+  "approved": true
+}

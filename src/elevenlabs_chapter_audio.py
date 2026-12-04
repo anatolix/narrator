@@ -51,10 +51,26 @@ def chunk_pcm(c):
   return b''
  assert not json.loads(receipt.read_text()).get('local_silence'), 'Never discard lexical audio'
  return run(['ffmpeg','-v','error','-i',str(audio),'-f','s16le','-ac','1','-ar','44100','-'])
+def subscription_quota(session):
+ # Read-only GET only. Never wrap TTS/ASR POST in a retry adapter.
+ for attempt in range(5):
+  try:
+   response=session.get('https://api.elevenlabs.io/v1/user/subscription',timeout=40,allow_redirects=False)
+  except (requests.exceptions.Timeout,requests.exceptions.ConnectionError) as exc:
+   reason=type(exc).__name__
+  else:
+   if response.status_code==200:return response.json()
+   reason='HTTP '+str(response.status_code)
+   if not 500<=response.status_code<600:
+    raise RuntimeError('Quota GET failed: '+reason)
+  if attempt==4:raise RuntimeError('Quota GET exhausted 5 attempts: '+reason)
+  delay=2**(attempt+1)
+  print('Read-only quota GET retry',attempt+1,'in',delay,'seconds:',reason,flush=True)
+  time.sleep(delay)
 def synthesize(allow):
  assert allow,'--allow-synthesis required';guard();proof=json.loads((ROOT/'prepush-proof.json').read_text());assert proof['chapter']==EXPECTED_CHAPTER and proof['remote_verified'] is True;assert proof['plan_sha256']==sha(ROOT/'plan.json') and proof['runner_sha256']==sha(__file__), 'Committed inputs drifted';key=sys.stdin.read().strip();assert key
  ses=requests.Session();ses.headers['xi-api-key']=key
- r=ses.get('https://api.elevenlabs.io/v1/user/subscription',timeout=40);r.raise_for_status();q=r.json();remaining=q['character_limit']-q['character_count']
+ q=subscription_quota(ses);remaining=q['character_limit']-q['character_count']
  missing=[c for c in PLAN['chunks'] if not valid(c)];assert sum(len(c['text']) for c in missing)+1000<=remaining,'Insufficient credits'
  write(ROOT/'quota-before.json',{k:q[k] for k in ['tier','character_count','character_limit']})
  receipt={'chapter':EXPECTED_CHAPTER,'status':'running','new_requests':[],'reused_chunks':[c['id'] for c in PLAN['chunks'] if valid(c)],'started':time.time()};write(ROOT/'synthesis-receipt.json',receipt)
@@ -68,7 +84,7 @@ def synthesize(allow):
    render_silent_separator(c);receipt.setdefault('local_silent_separators',[]).append(c['id']);write(ROOT/'synthesis-receipt.json',receipt)
    print('Local silent separator',c['id'],'gap',c['gap_after'],flush=True);continue
   if idx%10==0:
-   qresp=ses.get('https://api.elevenlabs.io/v1/user/subscription',timeout=40);qresp.raise_for_status();q=qresp.json();remaining=q['character_limit']-q['character_count']
+   q=subscription_quota(ses);remaining=q['character_limit']-q['character_count']
    write(ROOT/'quota-live.json',{'character_count':q['character_count'],'character_limit':q['character_limit'],'remaining':remaining,'time':time.time(),'next_chunk':c['id']})
    assert remaining>=len(c['text'])+1000,'CREDIT_STOP: insufficient reserve for next chunk'
   p,a,m=entry(c);a.parent.mkdir(exist_ok=True)
@@ -85,7 +101,7 @@ def synthesize(allow):
   receipt['new_requests'].append(c['id']);write(ROOT/'synthesis-receipt.json',receipt);print('Synthesized',c['id'],c['segment_ids'][0],c['segment_ids'][-1],round(duration,2),flush=True)
  assert all(valid(c) for c in PLAN['chunks'])
  receipt.update(status='complete',finished=time.time(),all_chunks=len(PLAN['chunks']));write(ROOT/'synthesis-receipt.json',receipt)
- r=ses.get('https://api.elevenlabs.io/v1/user/subscription',timeout=40);r.raise_for_status();q=r.json();write(ROOT/'quota-after.json',{k:q[k] for k in ['tier','character_count','character_limit']})
+ q=subscription_quota(ses);write(ROOT/'quota-after.json',{k:q[k] for k in ['tier','character_count','character_limit']})
  print('SYNTHESIS COMPLETE',flush=True)
 def assemble():
  guard();assert all(valid(c) for c in PLAN['chunks']);rate=44100;timeline=[];frames=0

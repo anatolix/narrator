@@ -1,0 +1,20 @@
+..............Read-only quota GET retry 1 in 2 seconds: ReadTimeout
+Read-only quota GET retry 2 in 4 seconds: ReadTimeout
+Read-only quota GET retry 3 in 8 seconds: ReadTimeout
+Read-only quota GET retry 4 in 16 seconds: ReadTimeout
+.Read-only quota GET retry 1 in 2 seconds: ReadTimeout
+Read-only quota GET retry 2 in 4 seconds: ReadTimeout
+Read-only quota GET retry 3 in 8 seconds: ReadTimeout
+Read-only quota GET retry 4 in 16 seconds: ReadTimeout
+Read-only quota GET retry 1 in 2 seconds: HTTP 503
+Read-only quota GET retry 2 in 4 seconds: HTTP 503
+Read-only quota GET retry 3 in 8 seconds: HTTP 503
+Read-only quota GET retry 4 in 16 seconds: HTTP 503
+...Read-only quota GET retry 1 in 2 seconds: ReadTimeout
+Read-only quota GET retry 2 in 4 seconds: HTTP 503
+Read-only quota GET retry 3 in 8 seconds: ConnectionError
+................................................................................
+----------------------------------------------------------------------
+Ran 98 tests in 17.076s
+
+OK
