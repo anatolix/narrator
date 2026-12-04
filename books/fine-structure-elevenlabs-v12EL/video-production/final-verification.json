@@ -1,0 +1,599 @@
+{
+  "status": "COMPLETE",
+  "checked": 1796387180.94348,
+  "chapters": 42,
+  "verified_files": 84,
+  "video_bytes": 1783885752,
+  "verification": "Live Disk native SHA256 and size for all 84 files; full video/audio decode PASS for all 42",
+  "folder": "/Juno/fine structure V12EL",
+  "files": [
+    {
+      "path": "/Juno/fine structure V12EL/01 - Зрелище на грани фантастики.mp4",
+      "sha256": "5662e3ce33f42109cf6e765c07f2b77f0710623b0a41ca04985bbd6168451421",
+      "bytes": 19733628,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796382122.3719265
+    },
+    {
+      "path": "/Juno/fine structure V12EL/01 - Зрелище на грани фантастики.srt",
+      "sha256": "33c170b9cf22ff94f475b23fa575e2b4a3b5d1bf5abd08c12f5d12e4fdcf1fa4",
+      "bytes": 17749,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796382125.0609076
+    },
+    {
+      "path": "/Juno/fine structure V12EL/02 - О цифровых крайностях.mp4",
+      "sha256": "0a88a670153cb82a273aa279434fa9e3fa0ec29b8adc377263fb2419b998c682",
+      "bytes": 70152023,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796382940.546333
+    },
+    {
+      "path": "/Juno/fine structure V12EL/02 - О цифровых крайностях.srt",
+      "sha256": "cb31d41324d39037e575e3963534cf159dca345ca77cc4a17edfc70dcc597f37",
+      "bytes": 65778,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796382946.8408902
+    },
+    {
+      "path": "/Juno/fine structure V12EL/03 - Сила удвоения.mp4",
+      "sha256": "bfb1681c7a3c9cadccfaa4070b924b3802bbd16fdb0bda3c87f5421ddbe82aa4",
+      "bytes": 55339621,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383066.149514
+    },
+    {
+      "path": "/Juno/fine structure V12EL/03 - Сила удвоения.srt",
+      "sha256": "74b49177c8ab1840eb8e304e155951c8ddad7f07e8e37efbbb1a399c94543cc6",
+      "bytes": 55714,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383072.6088614
+    },
+    {
+      "path": "/Juno/fine structure V12EL/04 - Объездчик каналов.mp4",
+      "sha256": "65f8b0956dbb1a9ba7ceee4535cafab4bb6b8e07ae5f55fcf2da4b7d62890392",
+      "bytes": 5139821,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383098.3842614
+    },
+    {
+      "path": "/Juno/fine structure V12EL/04 - Объездчик каналов.srt",
+      "sha256": "bbad8484693c5c50475bac57251043db25dd0bb0151c57182e77f68cfc9c909e",
+      "bytes": 5029,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383104.4023921
+    },
+    {
+      "path": "/Juno/fine structure V12EL/05 - Под гнётом земли.mp4",
+      "sha256": "34f26980e22d0496b3e00d565af7f40b593cf4f6af4c2c434d257dfe15de7860",
+      "bytes": 36784491,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383193.566527
+    },
+    {
+      "path": "/Juno/fine structure V12EL/05 - Под гнётом земли.srt",
+      "sha256": "981d713c01050c759125612c80dc0739a9d79e0d74d762bb1b877a3b52707c10",
+      "bytes": 37226,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383231.540814
+    },
+    {
+      "path": "/Juno/fine structure V12EL/06 - Тафофобия.mp4",
+      "sha256": "8fd3ae7bb65407df727b6966d7411fe47018f7d2ca9f216fdfff259655248b40",
+      "bytes": 31688751,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383303.9822845
+    },
+    {
+      "path": "/Juno/fine structure V12EL/06 - Тафофобия.srt",
+      "sha256": "8c665aa4b34d92ccb9cf4837de855495b56431b4bfd43f40889edeb1e780feda",
+      "bytes": 30291,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383310.02784
+    },
+    {
+      "path": "/Juno/fine structure V12EL/07 - Лишения астронома.mp4",
+      "sha256": "8116855cfa216f70dfd5c05e0e9812245128312a603e0bde0856ba811f5381ba",
+      "bytes": 6993273,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383339.391159
+    },
+    {
+      "path": "/Juno/fine structure V12EL/07 - Лишения астронома.srt",
+      "sha256": "259f01046bf55d822812f3c66a92ca074d2fde93a0d5c8b6d2e236c5f3b8c733",
+      "bytes": 6772,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383345.5513506
+    },
+    {
+      "path": "/Juno/fine structure V12EL/08 - Янтарь.mp4",
+      "sha256": "f80d22ef82a0d28745fe2a1f5c01f7c41fd00391362f42148f4675a288d3bcc4",
+      "bytes": 22829338,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383404.730657
+    },
+    {
+      "path": "/Juno/fine structure V12EL/08 - Янтарь.srt",
+      "sha256": "1be90798219b57226b356ce966cde42f5906636500773daf268994739f36df06",
+      "bytes": 24110,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383411.0341058
+    },
+    {
+      "path": "/Juno/fine structure V12EL/09 - Совсем как магия.mp4",
+      "sha256": "dfd317de5dee480db248c2af62afb3b1d7a5508578e162ddb4e09bb223bf429c",
+      "bytes": 20285372,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383466.2939746
+    },
+    {
+      "path": "/Juno/fine structure V12EL/09 - Совсем как магия.srt",
+      "sha256": "d7a4c49b4deda90f2e9f2515f8261a450bd31d006c5d20f18d49c1f5ecf1b347",
+      "bytes": 17988,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383473.0107026
+    },
+    {
+      "path": "/Juno/fine structure V12EL/10 - Бумажная Вселенная.mp4",
+      "sha256": "a901684be95996b40454986da336dc569e0c9c2ec25f248a3798c2f5cccfa490",
+      "bytes": 27879159,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383540.8148634
+    },
+    {
+      "path": "/Juno/fine structure V12EL/10 - Бумажная Вселенная.srt",
+      "sha256": "36304362e40b4707f5e58b4d819813bf4ef3cfd48cba374b357980d26d77001b",
+      "bytes": 28112,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383546.841957
+    },
+    {
+      "path": "/Juno/fine structure V12EL/11 - Экспоненты.mp4",
+      "sha256": "aee75803bb8b88ea05eebdf6f0d6f8960355f8db5c0d8d44d21bca929dbba33c",
+      "bytes": 30399591,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383616.0173478
+    },
+    {
+      "path": "/Juno/fine structure V12EL/11 - Экспоненты.srt",
+      "sha256": "0631281cb28562653ae655b99495dbdc97017decdc3308f90c0dd258945cc51d",
+      "bytes": 29079,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383623.5351696
+    },
+    {
+      "path": "/Juno/fine structure V12EL/12 - Две тысячи сорок восьмой.mp4",
+      "sha256": "b530793b63c429640002f7ab4983b9faf4e27544f7bf7d2387515f53fb35426d",
+      "bytes": 39902623,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383722.312435
+    },
+    {
+      "path": "/Juno/fine structure V12EL/12 - Две тысячи сорок восьмой.srt",
+      "sha256": "82e2fe2cd5c7e5e678c562e8a1f6f478e37b6d4f0420fdc3a46eaeaebf8d809e",
+      "bytes": 39334,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383730.195218
+    },
+    {
+      "path": "/Juno/fine structure V12EL/13 - Двое погибших в «инциденте с телепортом».mp4",
+      "sha256": "f3bfda37a85b59087d728c2258ad0e72427a746f0f66bc2ef9ab77ea3fd96dcc",
+      "bytes": 23016392,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383791.9668965
+    },
+    {
+      "path": "/Juno/fine structure V12EL/13 - Двое погибших в «инциденте с телепортом».srt",
+      "sha256": "e7d4dc04510b3b3f91fd0c83b497e418907a4a6c36db32b1bbc6e539837d6b70",
+      "bytes": 25326,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383799.9750783
+    },
+    {
+      "path": "/Juno/fine structure V12EL/14 - Четырёхмерный человек.mp4",
+      "sha256": "bae043826b6b301b9bf142c528f7e8db9838c0e77f508c228b2a6d55fa9a15f1",
+      "bytes": 16581368,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383850.2722368
+    },
+    {
+      "path": "/Juno/fine structure V12EL/14 - Четырёхмерный человек.srt",
+      "sha256": "c1eb95ef5783329679835ea231228053b57bbbf7e541e4afd03e0892963c10bb",
+      "bytes": 16956,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383856.3889682
+    },
+    {
+      "path": "/Juno/fine structure V12EL/15 - Тысяча девятьсот семидесятый — (…часть 1).mp4",
+      "sha256": "5c07f3e9e50d505a38d0b0a7e20157f6e3b03654f82437a719425bdd0c77d792",
+      "bytes": 32928847,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383934.4973164
+    },
+    {
+      "path": "/Juno/fine structure V12EL/15 - Тысяча девятьсот семидесятый — (…часть 1).srt",
+      "sha256": "413e62b1e7e83466ec78d608702e4170bbfef90f46209e0bc00c65174fa20c24",
+      "bytes": 30490,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796383941.2095785
+    },
+    {
+      "path": "/Juno/fine structure V12EL/16 - Тысяча девятьсот семидесятый — (…часть 2).mp4",
+      "sha256": "aa349a0f7f3b4408fba1ba55ee30140e95041d9f547251fce216ef92fd8e95a0",
+      "bytes": 33454266,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384029.6160958
+    },
+    {
+      "path": "/Juno/fine structure V12EL/16 - Тысяча девятьсот семидесятый — (…часть 2).srt",
+      "sha256": "3b358e5f13bde9800be9b4ec5a25194b4e985f5c37e271ecca944ec9beba549b",
+      "bytes": 32267,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384036.1686313
+    },
+    {
+      "path": "/Juno/fine structure V12EL/17 - Тысяча девятьсот семидесятый — (…часть 3).mp4",
+      "sha256": "f99c7c77dd2e2d3bb2acaeb46d2ce5aac658a4823a703c49c6fd600b27702059",
+      "bytes": 35785765,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384117.9259074
+    },
+    {
+      "path": "/Juno/fine structure V12EL/17 - Тысяча девятьсот семидесятый — (…часть 3).srt",
+      "sha256": "1b5c256322237e46ac2122e7113ac89afb03c4ce6af148e80d567e4f609d2c3b",
+      "bytes": 35705,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384123.3370702
+    },
+    {
+      "path": "/Juno/fine structure V12EL/18 - Тысяча девятьсот семидесятый — (…часть 4).mp4",
+      "sha256": "b58c6d1d008002c1abff70776924b9dbd4e59ff07f1a9ae069a64ed899c4b458",
+      "bytes": 51029612,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384230.982722
+    },
+    {
+      "path": "/Juno/fine structure V12EL/18 - Тысяча девятьсот семидесятый — (…часть 4).srt",
+      "sha256": "4d613ea52ffbbd009d5ae0ea13995a33d1d1c213547faa707de0246ac6f2fb9d",
+      "bytes": 47859,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384236.97328
+    },
+    {
+      "path": "/Juno/fine structure V12EL/19 - Режим отказа.mp4",
+      "sha256": "17b75dcf128f93b7c0260ea98206861e218ba36ef4c90b2918cba76530247ecd",
+      "bytes": 42792525,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384336.4548633
+    },
+    {
+      "path": "/Juno/fine structure V12EL/19 - Режим отказа.srt",
+      "sha256": "a8b0a9ca0cb699cc3901f57baeebce68a2c29a66c856bda0f7ac5ae38c974645",
+      "bytes": 49187,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384342.815831
+    },
+    {
+      "path": "/Juno/fine structure V12EL/20 - Коротко о главном.mp4",
+      "sha256": "6fd8cce06816d1bf2438f5db021c077e86479d07c15d491e6fd3fcf9802bf797",
+      "bytes": 77447184,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384504.2927816
+    },
+    {
+      "path": "/Juno/fine structure V12EL/20 - Коротко о главном.srt",
+      "sha256": "4c948629a9e04cff392602abc5e88a129c18f2c06b52726e740d7e3448d38f32",
+      "bytes": 79108,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384510.602705
+    },
+    {
+      "path": "/Juno/fine structure V12EL/21 - Закат.mp4",
+      "sha256": "2da17f6a1d43e329060dddc208dfabec793521d6eaadacb70762df5e99ec00b9",
+      "bytes": 38579975,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384604.2854638
+    },
+    {
+      "path": "/Juno/fine structure V12EL/21 - Закат.srt",
+      "sha256": "1cf248f6e7623d6c89d57fa5bbc774415250675d1348f78ce82035b87361c8c0",
+      "bytes": 38377,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384610.057541
+    },
+    {
+      "path": "/Juno/fine structure V12EL/22 - Покидая реальный мир.mp4",
+      "sha256": "a8481b85cb8eb177c12bfbc57f040baf1f320d054725de32c37e7ab0bf8f0f74",
+      "bytes": 20252573,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384662.225342
+    },
+    {
+      "path": "/Juno/fine structure V12EL/22 - Покидая реальный мир.srt",
+      "sha256": "62fc750e913b83d6e8d478ad9001ae288b4aaaafbc39449f1a0810546deda49a",
+      "bytes": 19718,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384668.0515535
+    },
+    {
+      "path": "/Juno/fine structure V12EL/23 - Яйцо Ула(часть 1).mp4",
+      "sha256": "dc153ba78ec4aeb61c77af7fa6422a5b8e050c637a7e81bb837992ea74ba89d3",
+      "bytes": 17596451,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384714.9901314
+    },
+    {
+      "path": "/Juno/fine structure V12EL/23 - Яйцо Ула(часть 1).srt",
+      "sha256": "0cc61e7a5d9eddafa6bfd4ace68dbd4a2caace6d993fa715559511eded6ff6ac",
+      "bytes": 17222,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384720.9673629
+    },
+    {
+      "path": "/Juno/fine structure V12EL/24 - Яйцо Ула(часть 2).mp4",
+      "sha256": "5c37acd67d349a43dda6053d2f288758dd2112cf00f6a100b123bb7c7495b175",
+      "bytes": 41148439,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384809.676573
+    },
+    {
+      "path": "/Juno/fine structure V12EL/24 - Яйцо Ула(часть 2).srt",
+      "sha256": "66dd461dc322759442820504f944fc17af2288c83245ec4d80c1c00e826c31f7",
+      "bytes": 40888,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796384816.1217146
+    },
+    {
+      "path": "/Juno/fine structure V12EL/25 - Череп и кости.mp4",
+      "sha256": "708f13c16f42b52279c4b927cb2d5c4524a1558cb33c77db44aaea34e9e20ba6",
+      "bytes": 42975216,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385037.1059272
+    },
+    {
+      "path": "/Juno/fine structure V12EL/25 - Череп и кости.srt",
+      "sha256": "5d3f23eb4e00aa8208dee0a22a8bf141646b5536875776f656621bcbfe5b6ee6",
+      "bytes": 42550,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385042.2675667
+    },
+    {
+      "path": "/Juno/fine structure V12EL/26 - Сцена боя(часть 1).mp4",
+      "sha256": "a587a21a5ec869526c67d781f3da34a453fb7affb926977fbdf3150be06e3d22",
+      "bytes": 27014155,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385111.033644
+    },
+    {
+      "path": "/Juno/fine structure V12EL/26 - Сцена боя(часть 1).srt",
+      "sha256": "873f8a9b4a6de08ebe0874fa4561f542d6161989b52d2c0a3fa7e89eec80ff26",
+      "bytes": 29807,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385116.8814692
+    },
+    {
+      "path": "/Juno/fine structure V12EL/27 - Сцена боя(часть 2).mp4",
+      "sha256": "c4544885c3adf6abe409033563f276043d676d4447d8994794772a143b077736",
+      "bytes": 55407458,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385227.5278428
+    },
+    {
+      "path": "/Juno/fine structure V12EL/27 - Сцена боя(часть 2).srt",
+      "sha256": "fce7cd857b846f9f2674152bceebc940bf6b164ddfd23c8f40edbc5a5bba6028",
+      "bytes": 52663,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385233.5293114
+    },
+    {
+      "path": "/Juno/fine structure V12EL/28 - Младшие разряды.mp4",
+      "sha256": "dcc83192e76787afe0c2e574fc84376d1557fd248f59a505f5457ff1dff97bd1",
+      "bytes": 36980625,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385329.45011
+    },
+    {
+      "path": "/Juno/fine structure V12EL/28 - Младшие разряды.srt",
+      "sha256": "b246b8052955f72f9109048d6571cb493bf6e0b5bd227699318b969bd7a56004",
+      "bytes": 38447,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385335.223927
+    },
+    {
+      "path": "/Juno/fine structure V12EL/29 - Вселенский хор.mp4",
+      "sha256": "2ef7cf22acce7e477b64c5f5e10e5a9c612c1b1d710adacc836971f4cf4211ef",
+      "bytes": 65223314,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385462.958052
+    },
+    {
+      "path": "/Juno/fine structure V12EL/29 - Вселенский хор.srt",
+      "sha256": "12ec0dd9b3c1e5e2d5b38e88061f041106811b005cf029f214c1dba209ee175d",
+      "bytes": 64508,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385469.013606
+    },
+    {
+      "path": "/Juno/fine structure V12EL/30 - Здесь должна быть притча о силе воображения.mp4",
+      "sha256": "9f0da57a1822a07a100281e42010bbecd99e70a8a510312cedb02dd90568ca44",
+      "bytes": 37353103,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385557.6652339
+    },
+    {
+      "path": "/Juno/fine structure V12EL/30 - Здесь должна быть притча о силе воображения.srt",
+      "sha256": "58244e444669034d6289a4f9c2b601cd1ef113d31cf833d131ae0449bf16018d",
+      "bytes": 38886,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385562.967634
+    },
+    {
+      "path": "/Juno/fine structure V12EL/31 - Ради этого и жизни не жалко(часть 1).mp4",
+      "sha256": "ade6242b2dc2aa8ba46d60acb7e638e0367a0e0ae6ff8c10fad586b1a79e2ca8",
+      "bytes": 3949593,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385586.3394558
+    },
+    {
+      "path": "/Juno/fine structure V12EL/31 - Ради этого и жизни не жалко(часть 1).srt",
+      "sha256": "a6648cf30b0376c346cbf8ba2dda4c82ec46cc4cd74fc3c688408ab1cf94aa16",
+      "bytes": 4436,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385591.7502754
+    },
+    {
+      "path": "/Juno/fine structure V12EL/32 - Ради этого и жизни не жалко(часть 2).mp4",
+      "sha256": "2f0b61f43401f842e693b9d3b122a434b43161f9dca4e6fabe623cfb762bbfa7",
+      "bytes": 5161435,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385617.3497343
+    },
+    {
+      "path": "/Juno/fine structure V12EL/32 - Ради этого и жизни не жалко(часть 2).srt",
+      "sha256": "b080d88c3ef810781e58a4a0710ad69b7178233fd9b00f9c603d9a029a0c39c7",
+      "bytes": 4876,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385622.3495514
+    },
+    {
+      "path": "/Juno/fine structure V12EL/33 - Ради этого и жизни не жалко(часть 3).mp4",
+      "sha256": "def826fe51b52583c0a7043d0194028670e7a780c61d2d7949dc7c564e309bfe",
+      "bytes": 6915923,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385649.0828137
+    },
+    {
+      "path": "/Juno/fine structure V12EL/33 - Ради этого и жизни не жалко(часть 3).srt",
+      "sha256": "17908099478aefeda53964f27cb936893a750c6c811c29052f27984796450237",
+      "bytes": 6706,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385654.506006
+    },
+    {
+      "path": "/Juno/fine structure V12EL/34 - Утечки не было.mp4",
+      "sha256": "e32e6c09ff5cd764c60370f3b1f9afc99916225c9e8178b442cc3de2cf30bb88",
+      "bytes": 52068753,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385762.5431244
+    },
+    {
+      "path": "/Juno/fine structure V12EL/34 - Утечки не было.srt",
+      "sha256": "9cc1f5f89cb23652b3065908569f12a3580a7bdd0893c87a90d5f862ee909f02",
+      "bytes": 53420,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385768.2299895
+    },
+    {
+      "path": "/Juno/fine structure V12EL/35 - Хаотик.mp4",
+      "sha256": "883193bc66a664a2c5a9f8b015f498b7bb7c449f1c32ccabe8aa122bd3c1e025",
+      "bytes": 30066845,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385834.233166
+    },
+    {
+      "path": "/Juno/fine structure V12EL/35 - Хаотик.srt",
+      "sha256": "92e055c98979a702eb2417d5630c14dce8d6a1e314308660498ba7529b92edee",
+      "bytes": 27758,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385840.6541512
+    },
+    {
+      "path": "/Juno/fine structure V12EL/36 - Это не конец, я всё ещё жив.mp4",
+      "sha256": "c3b8be0a9e940388c8540d77f073cb1638b72621a7ff8be56054f6ba9132e98e",
+      "bytes": 56783053,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385954.5023806
+    },
+    {
+      "path": "/Juno/fine structure V12EL/36 - Это не конец, я всё ещё жив.srt",
+      "sha256": "cf80aa0d075863f42b3b2674d5451d1704b150348dd1708e493edf76874a62a3",
+      "bytes": 55884,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796385960.189994
+    },
+    {
+      "path": "/Juno/fine structure V12EL/37 - Мир на краю(часть 1).mp4",
+      "sha256": "02dcf49be53e70e2fe1e3691dfd035dea6beae3bcbd773e83797eef0bbd99644",
+      "bytes": 42652085,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386049.3061974
+    },
+    {
+      "path": "/Juno/fine structure V12EL/37 - Мир на краю(часть 1).srt",
+      "sha256": "41f45754654df0a458e8a2c87596a0ef7b894e1e9b88060f5f766dd1fc415e95",
+      "bytes": 42592,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386054.7440894
+    },
+    {
+      "path": "/Juno/fine structure V12EL/38 - Мир на краю(часть 2).mp4",
+      "sha256": "cbcd38ee2716b8a68209ca004314319ec7f49fd57ea0ba45598bf942385a839a",
+      "bytes": 26982331,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386123.0445168
+    },
+    {
+      "path": "/Juno/fine structure V12EL/38 - Мир на краю(часть 2).srt",
+      "sha256": "9ec59e11d1aa5037627116aebb973ae68eb20f632c9dd8b9ae01dba9ccb5a5d7",
+      "bytes": 28611,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386128.1078482
+    },
+    {
+      "path": "/Juno/fine structure V12EL/39 - Мир на краю(часть 3).mp4",
+      "sha256": "99b273414e6420beaaeeef7107416fc443fe44e7f5405554a165f9a2b1a6ed7a",
+      "bytes": 25605918,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386190.2833025
+    },
+    {
+      "path": "/Juno/fine structure V12EL/39 - Мир на краю(часть 3).srt",
+      "sha256": "14edfd1d7439c852b2d2b0a7f2968b353d329310995f3fc0adea95a9aeb07db1",
+      "bytes": 26092,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386195.5554574
+    },
+    {
+      "path": "/Juno/fine structure V12EL/40 - Мир на краю(часть 4).mp4",
+      "sha256": "338600d88c892a349e09a17a59f696e96fa64155e4a7ec0b0b2298294c34408c",
+      "bytes": 43576725,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386288.0560992
+    },
+    {
+      "path": "/Juno/fine structure V12EL/40 - Мир на краю(часть 4).srt",
+      "sha256": "3748821df01267c313c6d48add1fc1f799ecae1906c6cc8cdd483630fe5e50df",
+      "bytes": 42493,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386293.7423155
+    },
+    {
+      "path": "/Juno/fine structure V12EL/41 - Мир на краю(часть 5).mp4",
+      "sha256": "d50fa19b3fb207e18fcf355f6f56f04eca55bcddc0da7d8d78b43dfede07d5f8",
+      "bytes": 104464864,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386502.794794
+    },
+    {
+      "path": "/Juno/fine structure V12EL/41 - Мир на краю(часть 5).srt",
+      "sha256": "69f04e647542789b58cba45b4d20d06bb9a209edf3fb83d5a8dd819ca8e7cbf9",
+      "bytes": 115251,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796386508.4962924
+    },
+    {
+      "path": "/Juno/fine structure V12EL/42 - Научно-фантастическое будущее.mp4",
+      "sha256": "eff5454fb5e3d37fb0f0567c18edfeec4afe8203c6987ef80a60dcea89498e79",
+      "bytes": 322963268,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796387138.1068587
+    },
+    {
+      "path": "/Juno/fine structure V12EL/42 - Научно-фантастическое будущее.srt",
+      "sha256": "4f3da001be8136366998b3f3ad7c6eff4a5ffb54195760eb4e5f998b8cb2032d",
+      "bytes": 323287,
+      "verification": "Disk native SHA256 and size match",
+      "completed": 1796387144.2997506
+    }
+  ]
+}

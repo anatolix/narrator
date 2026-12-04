@@ -1,0 +1,12 @@
+{
+  "checked": 1796384976.4625332,
+  "operation_status": {
+    "status": "failed"
+  },
+  "destination_http": 404,
+  "old_mainpid": 0,
+  "pending_sha256": "c5c544ee9926b6638a2a946d9edc98de1878fbdb1a9946bbb4efcc3f92c6d45e",
+  "video_sha256": "708f13c16f42b52279c4b927cb2d5c4524a1558cb33c77db44aaea34e9e20ba6",
+  "bytes": 42975216,
+  "action": "archive terminal failed marker; permit normal non-overwriting delivery retry; preserve render cache"
+}

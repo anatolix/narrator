@@ -1,0 +1,17 @@
+{
+  "chapter": 9,
+  "sha256": "dfd317de5dee480db248c2af62afb3b1d7a5508578e162ddb4e09bb223bf429c",
+  "bytes": 20285372,
+  "manifest_sha256": "276465f20056123f90c12758a5f2e405abe9861457d884e53f621a83cc269c0d",
+  "renderer_sha256": "b282b52c39dbfdfa8f982f08651e78cac41f1b6adab4e5e7220e3b4bf9e5dfd0",
+  "audio_input_sha256": "dfbdff71a3f9be9164d357c780ca7894fe2fdc5b09bcb5d595667e493db400bb",
+  "subtitle_sha256": "d7a4c49b4deda90f2e9f2515f8261a450bd31d006c5d20f18d49c1f5ecf1b347",
+  "duration": 578.08,
+  "audio_duration": 578.08,
+  "video_duration": 578.0,
+  "full_decode": "PASS",
+  "subtitle_roundtrip": "PASS",
+  "scenes": 2,
+  "frames": 1156,
+  "completed": 1796383453.0949023
+}
