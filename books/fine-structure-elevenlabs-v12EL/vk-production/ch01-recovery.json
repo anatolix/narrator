@@ -1,0 +1,9 @@
+{
+  "checked": 1796420956.6769128,
+  "old_id": 456239060,
+  "new_id": 456239102,
+  "finding": "VK video.get returns explicit deleted tombstone rather than empty items: content_restricted1,duration0,restriction.can_play0,delete_outline,Видео удалено",
+  "live_album": "42items new1 then unchanged2..42; owner list excludesold1; new1 duration544 1080p processed",
+  "fix": "Accept exact deletion tombstone with matching owner/id; generic restriction is NOT deletion",
+  "resume": "reuse existing new1; no new upload or second delete"
+}

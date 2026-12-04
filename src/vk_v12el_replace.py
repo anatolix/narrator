@@ -10,8 +10,13 @@ def sha(p):
 def atomic(p,x):
  t=p.with_suffix('.tmp');t.write_text(json.dumps(x,ensure_ascii=False,indent=2));t.chmod(0o600);os.replace(t,p)
 def expected(old,records,current=None):return [records[str(n)]['id'] if records.get(str(n),{}).get('done') or n==current else v for n,v in enumerate(old,1)]
+def deleted(items,id):
+ if not items:return True
+ if len(items)!=1:return False
+ v=items[0];r=v.get('restriction',{})
+ return v.get('id')==id and v.get('owner_id')==-G and v.get('content_restricted')==1 and v.get('duration')==0 and r.get('can_play')==0 and r.get('icon_name')=='delete_outline' and r.get('title')=='Видео удалено'
 def ready(v,src,title):
- return v.get('owner_id')==-G and v.get('title')==title and not v.get('processing') and not v.get('converting') and not v.get('is_private') and not v.get('is_restricted') and v.get('can_play',1)!=0 and abs(v.get('duration',0)-src['duration'])<=3 and 'Версия: v12EL' in v.get('description','')
+ return v.get('owner_id')==-G and v.get('title')==title and not v.get('processing') and not v.get('converting') and not v.get('is_private') and not v.get('is_restricted') and not v.get('content_restricted') and v.get('can_play',1)!=0 and abs(v.get('duration',0)-src['duration'])<=3 and 'Версия: v12EL' in v.get('description','')
 class Runner:
  def __init__(self):
   self.pre=read(ROOT/'preflight.json');self.old=[v['id'] for v in self.pre['old']];assert len(set(self.old))==42
@@ -101,7 +106,7 @@ class Runner:
     self.phase('DELETE_OLD',ch);self.intent(rec,'delete_intent');assert self.api('video.delete',owner_id=-G,video_id=oldid)==1
    self.wait_order(after,inserted)
    for _ in range(20):
-    if not self.video(oldid):break
+    if deleted(self.video(oldid),oldid):break
     time.sleep(3)
    else:raise Halt('Old video still returned; inspect before next chapter')
    rec['done']=True;rec['completed']=time.time();rec.pop('upload_url',None);self.save();self.phase('REPLACED',ch);time.sleep(20)
@@ -112,7 +117,11 @@ if __name__=='__main__':
   assert expected(old,rs)==[101]+old[1:];assert expected(old,rs,2)==[101,102]+old[2:]
   v={'owner_id':-G,'title':'test','duration':10,'description':'Версия: v12EL'};assert ready(v,{'duration':10},'test')
   for bad in ({'processing':1},{'duration':0},{'owner_id':123},{'title':'wrong'},{'can_play':0},{'is_private':1}):assert not ready({**v,**bad},{'duration':10},'test')
-  print('Readiness and chapter guards PASS');sys.exit(0)
+  tomb={'id':1,'owner_id':-G,'content_restricted':1,'duration':0,'restriction':{'can_play':0,'icon_name':'delete_outline','title':'Видео удалено'}}
+  assert deleted([tomb],1) and deleted([],1)
+  assert not deleted([tomb],2) and not deleted([v],1)
+  assert not deleted([{**tomb,'restriction':{'can_play':0,'title':'Доступ запрещён'}}],1)
+  print('Readiness, chapter and deletion-tombstone guards PASS');sys.exit(0)
  ROOT.mkdir(exist_ok=True);lock=(ROOT/'queue.lock').open('a');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB);r=Runner()
  try:r.run()
  except Exception as e:
