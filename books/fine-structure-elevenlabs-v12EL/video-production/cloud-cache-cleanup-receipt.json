@@ -1,0 +1,1611 @@
+{
+  "deleted": [
+    {
+      "path": "/home/ubuntu/vid/seg11/ch01-s01.mp4",
+      "bytes": 1544036,
+      "sha256": "12b6cdbe1e0a6ffadca92feb8f22096d32873c8e702edcdc27be60114fef5def",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch01-s02.mp4",
+      "bytes": 6917709,
+      "sha256": "b7ac51ae126c8724d2ef3cfcfb959918f320ecb559e69f87abe0d3ece4d85d75",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch01-s03.mp4",
+      "bytes": 2758958,
+      "sha256": "3e1f19011ffbb6ff58a267dcd9ee2eee455ff58debe450464ea1b313b4916498",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch01-s04.mp4",
+      "bytes": 722045,
+      "sha256": "8c689bb879c66cbe4999275267fbeb325f58d9e3be4f2ac890a10385565d087b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch02-s01.mp4",
+      "bytes": 10849813,
+      "sha256": "e945f40f880866f0f0aa5428ca10862a36e5a9719135dfcfb68b660c5b735847",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch02-s02.mp4",
+      "bytes": 7459710,
+      "sha256": "81584277e183783eca2544abe15978aae071c2ebf1339d98d332f69228174681",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch02-s03.mp4",
+      "bytes": 3783555,
+      "sha256": "38ee8fbf4b3e51358e0f1e432691c072331881bcbe3d56eb109dc9b053e104df",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch02-s04.mp4",
+      "bytes": 3998400,
+      "sha256": "a8b632ec3b78562ef9e19d903727bc83ae0b24238d5b964b13b48d4cf5855e78",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch02-s05.mp4",
+      "bytes": 5433552,
+      "sha256": "7b9030529389cd17bd547de28cc25c1a48284c98705d6d3471df4b22239a9d26",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch02-s06.mp4",
+      "bytes": 10455249,
+      "sha256": "7ded95cab95f2ff418adddde19d1aa9254d49c029473e46b2c19211404a6729a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch03-s01.mp4",
+      "bytes": 4112389,
+      "sha256": "d31bed2d0f31c05ac29ed81d0131fe03c9b52a92b7bc863f23ed76d8ed3f156b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch03-s02.mp4",
+      "bytes": 7711822,
+      "sha256": "1c08bffee2832e9ccbf6c6f54fd920e285b2bf09df29b14c467b275dc9516c48",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch03-s03.mp4",
+      "bytes": 4816299,
+      "sha256": "8ebf4fdc1a6a816c5572cd336d771a7dab9c1a2e449e8d782f38eed19c180012",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch03-s04.mp4",
+      "bytes": 2569252,
+      "sha256": "bab6946a0ffb3a4037c5674b4569b30d9a6e4907ee49851b28152786d86080e1",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch03-s05.mp4",
+      "bytes": 4159300,
+      "sha256": "8bb9793a846ac016ef5ecc5448b3b5eff3287ad9e8ec01349d610a7f6be82369",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch03-s06.mp4",
+      "bytes": 7713551,
+      "sha256": "2891b38f9326437f9fd2cec12e04592732264fc43b5d86b5dd5713cdef5af651",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch04-s01.mp4",
+      "bytes": 1021821,
+      "sha256": "b42b0fe78bcf3e5b5ffa1fdad65ab4452853d9e4bed403aab0167cf9f4e69801",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch04-s02.mp4",
+      "bytes": 1308894,
+      "sha256": "174140af0d91f53d6c7f795c2c2e79e06024ec6b736aec0ef00649c5a15beeec",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch05-s01.mp4",
+      "bytes": 8429366,
+      "sha256": "8cbc616a55c0d58cbfeefda906a96a0f247886524b4819d96b4960c1d59ada47",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch05-s02.mp4",
+      "bytes": 2558230,
+      "sha256": "0ce08584556786385750627c47258a736b04f2e458991b8ca58e6ac45a76f177",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch05-s03.mp4",
+      "bytes": 2152766,
+      "sha256": "6f553b26c2021c0af5f3d0910c273e207bb357061d3f342e705d81c4874df363",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch05-s04.mp4",
+      "bytes": 2705164,
+      "sha256": "671fa831a1d3f4ffca86e461c961425a5f054c9ca9f30de016d6f67d377c3ef5",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch05-s05.mp4",
+      "bytes": 4375704,
+      "sha256": "b4ffaf91da4b4c9dfd9c2e0088c19f33e1394e5a0bdf53bfa9c727d4ca13c313",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch06-s01.mp4",
+      "bytes": 7563438,
+      "sha256": "bb3a0e4e6721e167def1aca15756bfe010dc5d4b5eb10b56074be37019970c57",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch06-s02.mp4",
+      "bytes": 3342384,
+      "sha256": "8e59762d732c715007b3029cb0bc7048ef19ce1154769362b768e707f3774b69",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch06-s03.mp4",
+      "bytes": 6365094,
+      "sha256": "ff21780f494ab82ab9cb2b4450fc552e2984a638067d14453c054f3bc3b398fe",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch07-s01.mp4",
+      "bytes": 3078654,
+      "sha256": "efe3b09b1a79913008e411add9ed448f45478a8eb74f9e5a284d25f1d4f078d0",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch07-s02.mp4",
+      "bytes": 361434,
+      "sha256": "f12ffbae0e50c99fa27cebf65724598ba5a3b604dea04dfe170981e60e5e1a1b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch08-s01.mp4",
+      "bytes": 5003594,
+      "sha256": "c3472439bcd7741c096565091a099c8a25ae8f06aa365e0d36b4216d2ece11db",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch08-s02.mp4",
+      "bytes": 1996260,
+      "sha256": "7e58ecbdf9cf39da248eeee4f715114b7e19c33e07a5503435b9de90bd991e21",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch08-s03.mp4",
+      "bytes": 5559769,
+      "sha256": "b36088f2a664eb5313320e90bb36a976a6cd5a66b3253433199a07011facb0b5",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch09-s01.mp4",
+      "bytes": 3411396,
+      "sha256": "1d1d198e5527ff56265f4e8bc5181b9c3da878d813ba68bd8c7906417d0eb175",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch09-s02.mp4",
+      "bytes": 8478079,
+      "sha256": "03abb68348fcbe75a3a83137795417e3f20831347353235ec25ae1d9407a1c8e",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch10-s01.mp4",
+      "bytes": 4551085,
+      "sha256": "6491059be984eeaf0e4fa249f80e7990772e95efce0ddbb5b788bb9b6ca73e5e",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch10-s02.mp4",
+      "bytes": 11519240,
+      "sha256": "a03ee83cf525f1bb4863f5c94cbe4f9cddeefb184f8f439d1069adab193db38b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch11-s01.mp4",
+      "bytes": 4346521,
+      "sha256": "8ddc424effb33e4b2cf8a712e850b4759aa55d68e8b0ef657c24dcdbdcaa6102",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch11-s02.mp4",
+      "bytes": 5440464,
+      "sha256": "b8cf6a08ef7650adcd14657dc85f2ed0adab969d744b6386da35a0ad7baf262f",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch11-s03.mp4",
+      "bytes": 1313489,
+      "sha256": "542b684460f6fac6f0e24f9dfb2dbf7796ca6dddcaee21ebb9d29bd9bb40bfe4",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch11-s04.mp4",
+      "bytes": 6967454,
+      "sha256": "de8edc21f4120a087038cce39255aa1fc4a61958c79b541b8c2af8fbdd56aba1",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch12-s01.mp4",
+      "bytes": 4904657,
+      "sha256": "b22f6a22687e8f79b3dca549826de84fb5550a9c5789353117d979b0e2df317e",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch12-s02.mp4",
+      "bytes": 4905866,
+      "sha256": "e740f37854831ac863abe9be1024929dbbc04d8d07389f7911756492406061a7",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch12-s03.mp4",
+      "bytes": 6706071,
+      "sha256": "d1487d37de7712e1da6e9a425118ee6567b42d7175fa3843f0f32c073676e782",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch12-s04.mp4",
+      "bytes": 2035379,
+      "sha256": "9dc721106f599960f4a40683b38f0c402d142bd181898c4b93d584c3c2dee5cc",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch12-s05.mp4",
+      "bytes": 4514535,
+      "sha256": "8570cf595837539122910b1c5966dd0b792e80c64d85f85bb138d33ee94a01e3",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch13-s01.mp4",
+      "bytes": 2541128,
+      "sha256": "ca53ef49d50e03f6af65e9b0db00d0cbbeba72f485665c1e5b492af70ce1bfe0",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch13-s02.mp4",
+      "bytes": 9546819,
+      "sha256": "c25713c98930df5f911e2d9b827778c2378a55dbcdc30e4272e1a5154616a323",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch14-s01.mp4",
+      "bytes": 9406254,
+      "sha256": "01ab6ef37068d5edc2015410bcbf6146360fce95591cd684aa477d4baf5ac2cc",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch15-s01.mp4",
+      "bytes": 4334757,
+      "sha256": "9a5cc1eb2f2ac5b02e938ef2f3eb5bb0bde9420002fec45dcda4d342f69c895c",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch15-s02.mp4",
+      "bytes": 6637385,
+      "sha256": "e86cfe407b5c0056962635b4ad4949acf7b75c75acc01d93433c43aa92ff9a5d",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch15-s03.mp4",
+      "bytes": 6583599,
+      "sha256": "efc0fe8492e00d858645768b834551c2bf73fde9db0704e3e94203062a01d931",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch15-s04.mp4",
+      "bytes": 2101268,
+      "sha256": "4a0789e4deef3d195d526c510c998e6fa26291c0c630bc8c5f8433822cfdbde3",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch16-s01.mp4",
+      "bytes": 5500200,
+      "sha256": "a40a1f3ca52192bf1a1eb99ccad38f2113caaa09a3eebb7a2548088087d8f751",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch16-s02.mp4",
+      "bytes": 3799919,
+      "sha256": "c704f1427b1505a5969005039b2562484169e029003f6ebe8920aa88fe49d49d",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch16-s03.mp4",
+      "bytes": 6860702,
+      "sha256": "d75bc1032aa173eb1f8dcf7a53aee7105ca31702c9e303dc6b8efb68af16e71a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch16-s04.mp4",
+      "bytes": 3135417,
+      "sha256": "ebb68255e4057244717844a6abbfee0839a8ee11f97f7dd0ffd5cbb9a1040649",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch17-s01.mp4",
+      "bytes": 1360207,
+      "sha256": "18f0c3d0e375f9f7d32889f1db216dd2902932c3404c7882b486d0989397ade4",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch17-s02.mp4",
+      "bytes": 1818235,
+      "sha256": "ef8dbf87c3e9ec88d73b7021ee5c054b1c0c9f3f4c949b773461cc1310f0f04d",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch17-s03.mp4",
+      "bytes": 5202234,
+      "sha256": "a413bfb3768c14620287190ac87a23f0abcf4b5db8fba3451d6cade263ceb5cc",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch17-s04.mp4",
+      "bytes": 9960455,
+      "sha256": "501fe3ac6bddadf5f380c3e970cbf49f0168e46548a25a942651eb379a9d5941",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch17-s05.mp4",
+      "bytes": 1939495,
+      "sha256": "70498c9872edcbd2e611f45e462345b87f305f7af0f6faf574ae9d2bc059a6ef",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch18-s01.mp4",
+      "bytes": 1729640,
+      "sha256": "cdce8bcff1fecfd795ed5bfba2f0d6f761d76c11a4e316cf072d1e36bf432f00",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch18-s02.mp4",
+      "bytes": 4978446,
+      "sha256": "273abefac908e10a5e28f157bec71780e38fe169ff5781cd5f1b2943bebc7534",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch18-s03.mp4",
+      "bytes": 8342221,
+      "sha256": "b13eda5b47f64bc208afeee1010328143815fc4ce741f7cee49444865984a366",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch18-s04.mp4",
+      "bytes": 2477677,
+      "sha256": "4d6eb8e0fb54192ac57939b1323db62eb3818dcb8f956d748a8e350a8438fa13",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch18-s05.mp4",
+      "bytes": 12264908,
+      "sha256": "1b85138ea47498370a7bef5f7ec840d7384035421c96341d47406b4204228d04",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch19-s01.mp4",
+      "bytes": 4508419,
+      "sha256": "9c5e17ef116acbad4167ec532eb63799e6175727a5ec438352ec6c6ee0cb1c06",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch19-s02.mp4",
+      "bytes": 3013627,
+      "sha256": "a8ca8975843629fd45b13f7d5b187d8f6d4e10a68be006e6ae4d02a13e41aa0c",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch19-s03.mp4",
+      "bytes": 4415868,
+      "sha256": "c99027b5acb7072c8d5b81e362c4357aba48ef342b23957b6be25bbb9049addf",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch19-s04.mp4",
+      "bytes": 2851877,
+      "sha256": "c5d8d6d468e5f198b3af9f7f63bbf56e6c1e2b0ed316abe9c4597cf81654c0e4",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch19-s05.mp4",
+      "bytes": 3253065,
+      "sha256": "001437f8001fe0c9af416da2e474a5fcbf6e9607f8c7960d098d313af059f93c",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch19-s06.mp4",
+      "bytes": 1626410,
+      "sha256": "baa93bf7eb180432ef1ee8c44b2c3a68c7eb5fbd7f33932ca301c3fcca78e207",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch20-s01.mp4",
+      "bytes": 6291005,
+      "sha256": "fa3b9f90fdbbc76ba9a711418ab3695ce19da998372fd9e017fd19f4243ddeb1",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch20-s02.mp4",
+      "bytes": 7253069,
+      "sha256": "4ab5cc21b69d976673671255d08d6737c3094dafccf36b1e486748a51544cb3d",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch20-s03.mp4",
+      "bytes": 6764982,
+      "sha256": "f3403640089756da6ed4e64ac7d14137f52880bc6e7193a42e0e86a78442ca08",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch20-s04.mp4",
+      "bytes": 3806988,
+      "sha256": "d30ff09786629c626a5d53c3152301a5279c9831069215b3e94b17c3e62452f7",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch20-s05.mp4",
+      "bytes": 14628777,
+      "sha256": "ab8166094d70e878269aa5957697581bd9133c607112189fcc3e1cc0f998ed38",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch20-s06.mp4",
+      "bytes": 7042780,
+      "sha256": "a023709488921466726a9073377a25a5978522be718780cf85e08d002fc7d029",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch21-s01.mp4",
+      "bytes": 6560365,
+      "sha256": "4141bc065bd074855fd35514de16b434c79192498ffb75140c25b64e3e51d828",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch21-s02.mp4",
+      "bytes": 7553603,
+      "sha256": "a80b8cb50c5022b8a061065f9f0ee3cb7b396722d974c93801b03920f29a1a02",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch21-s03.mp4",
+      "bytes": 6856142,
+      "sha256": "57ae5a63129cb87acc872c25fd70223b1c87c1dccfed923547cc468cd9995d49",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch22-s01.mp4",
+      "bytes": 1628567,
+      "sha256": "f3e05544d504992241ee0dded8768a126df6be1d93b7d4965029f348de61812b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch22-s02.mp4",
+      "bytes": 7633637,
+      "sha256": "23c4898d8d452e1006f3704270f8e7bcffe4547f7ae2a214d417b8583a6e3f67",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch22-s03.mp4",
+      "bytes": 1111680,
+      "sha256": "59cc9238787f785c72a586c84afbc8097f876c71b3ad0609590f8d55d8dac0a6",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch22-s04.mp4",
+      "bytes": 1555670,
+      "sha256": "953b3f05677032d3a009c69bb420de2f6a418cd6cb2bef63b72bf407096b03fb",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch23-s01.mp4",
+      "bytes": 6855673,
+      "sha256": "73f6af7f6c3c64b23bca7a1a01695f8e6bb72e63eef2c4436dc89afa4f19184b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch23-s02.mp4",
+      "bytes": 1428211,
+      "sha256": "b85415cbdb5be4dd07dd4e786fcd9ea82c75a6112ad8fcad1e8ad226f0b2b551",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch23-s03.mp4",
+      "bytes": 2306199,
+      "sha256": "59f63c7991e140b28279bc2df540b22a8a9f603614447b5f95e6059754a990dd",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch24-s01.mp4",
+      "bytes": 3055338,
+      "sha256": "56f01d436fdd27f148cfb38c5bfbfc422a0a719d541942357325d2e76e001a29",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch24-s02.mp4",
+      "bytes": 2218441,
+      "sha256": "15ee3a2cebf7dfded051a571783a268ad122535a713e1a98a6d32884f4e22795",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch24-s03.mp4",
+      "bytes": 5706194,
+      "sha256": "18c6426d62aaa18af6782b511dc19a9af7c39cb8e6b239937d67cdfd19a12a6a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch24-s04.mp4",
+      "bytes": 4269193,
+      "sha256": "2e193f612d48a32ebbd09379817736c3995088f373ba7778e65d698d4db39492",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch24-s05.mp4",
+      "bytes": 5761733,
+      "sha256": "7f0c39267fc2549d1d874c42299a19a9d901d3cacc5c144edc12f74008f66829",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch24-s06.mp4",
+      "bytes": 1191648,
+      "sha256": "d07d929075651c3da116182312c90534742c79b776c8d29d3d969e10b26f71c1",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch25-s01.mp4",
+      "bytes": 3320809,
+      "sha256": "97f6fdeb69fc46cab529a266dc8d8045f752075f2a36f99d1f8e07b4b8e00954",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch25-s02.mp4",
+      "bytes": 9474162,
+      "sha256": "fd0fa2de9303b7e2ddb77f651b5330a9a5cb86db65f0e69a52a664318c0ae0ab",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch25-s03.mp4",
+      "bytes": 6834175,
+      "sha256": "72ddc24996d36d106f604fca951f4cb2cb017a9c87de14ae7794250e809a6757",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch25-s04.mp4",
+      "bytes": 3606263,
+      "sha256": "e7222a7d86f83f38bb6758669e3bfae45910961030f3f808e3623e66e685142b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch25-s05.mp4",
+      "bytes": 2247184,
+      "sha256": "e1c4da39d532d8e9e7eec8768a3cc7953642a831c9bcd664c835293921504022",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch26-s01.mp4",
+      "bytes": 2447382,
+      "sha256": "0f0df8cc6c1702c7265901594a9b6cf79eb578cba0f0611e48de2f69e2a1238a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch26-s02.mp4",
+      "bytes": 1409206,
+      "sha256": "506fc57b5d9afd7a91e362fadeabed9b5c47b86017e6cedd736a34694f5786c2",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch26-s03.mp4",
+      "bytes": 2271338,
+      "sha256": "2d6c31d8212f02e9f032b2c58b3b0468e459b79c6d2e5ddb7a0070f4caccca4a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch26-s04.mp4",
+      "bytes": 7673124,
+      "sha256": "4c3f420806c6bb9f43ea5879b8dbeddd5340d79da4a16a188fa64a87debe4326",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch27-s01.mp4",
+      "bytes": 4915779,
+      "sha256": "289343ff46972a95c48ef2ff93ec1fadbf3598997d557528af6fc2468124c717",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch27-s02.mp4",
+      "bytes": 3741798,
+      "sha256": "e5ac436c948f67eef3b057376eb389aebf8ea3d39db5087cc0eff8ba9ce07e99",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch27-s03.mp4",
+      "bytes": 8758547,
+      "sha256": "0f123e368981e58ea26310c31755e11b7d3c166d8e5ee2e796ea805ddba64c20",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch27-s04.mp4",
+      "bytes": 4617327,
+      "sha256": "a5b9fd101c21d46b8645f4ff68e26ce10729e3cca692fd6de845099f9fc044b0",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch27-s05.mp4",
+      "bytes": 8208818,
+      "sha256": "bd0a23302321e908e11f543e3ae6e41968c191391ff214be8a5806445bf1d045",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch27-s06.mp4",
+      "bytes": 1780005,
+      "sha256": "27bf9e0509e1a8b99bf40fcf8e4d9fea7db1f8cdf0000cb845f46617d672b1c0",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch28-s01.mp4",
+      "bytes": 2437930,
+      "sha256": "28caab6ec1758b74f71d8210162dd07dea822fc381fc1517ed5fb5808d96890e",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch28-s02.mp4",
+      "bytes": 12923647,
+      "sha256": "2f480b55b565a6cf4cc109ead2221c495648900e64248c62300b9271e8a6d930",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch28-s03.mp4",
+      "bytes": 2596883,
+      "sha256": "3ecea7da6b2767492624e0a7c8494abcdb5d275d60d253d444e88a892b1f1c58",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch28-s04.mp4",
+      "bytes": 3166836,
+      "sha256": "45a16061182225310e4130b4799b848524807502e563eec41c3d4bceb17b32b2",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s01.mp4",
+      "bytes": 2334477,
+      "sha256": "bb2cb58b2635fa7b7404df4ed155a2f3f698f7b540bd0fed8217eed41dd3377a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s02.mp4",
+      "bytes": 2547876,
+      "sha256": "73ffe0631bff551a595f17f3e0bf6b134682357cea03d06ee88a5b748c48eafa",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s03.mp4",
+      "bytes": 5297353,
+      "sha256": "5b153a07cab4b807e6aa9e862e8383bccc7363dbd9680853a6bc881b16b8af81",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s04.mp4",
+      "bytes": 6863176,
+      "sha256": "6bf2020565e78973c9ad57c1c1c7c20713daba176f7a1a005ad0ec35d088e9b4",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s05.mp4",
+      "bytes": 14997023,
+      "sha256": "d979880191a27299d68b93233ffa777e876181b5f035f3462dd50ca8f66abb02",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s06.mp4",
+      "bytes": 5041299,
+      "sha256": "5d7848ca6f85c655c3a97a4a64a393d0a545efb453e5a64a9efb92f8f0aedef6",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch29-s07.mp4",
+      "bytes": 271302,
+      "sha256": "19d5eb9979116993f352e343cacc41533ecc1432c5826e4b0918b7a801965404",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch30-s01.mp4",
+      "bytes": 5682439,
+      "sha256": "214740998e445a55c853aac0501d7e6d80f1ee8c5f191e13e0e82ad3f306d6fe",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch30-s02.mp4",
+      "bytes": 7170655,
+      "sha256": "1af1a289d8bdc4d5b74b3617c74e9bdc552d43381c1d30ec071c9282d68389f4",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch30-s03.mp4",
+      "bytes": 1570652,
+      "sha256": "238706a26e0fc4d804e2c0a62111d80cbc3fee2cae8b7d72240791986959d5c3",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch30-s04.mp4",
+      "bytes": 5797507,
+      "sha256": "4fb5014846979d7218f34ccda70bb61d517c384cf875633dc19f36c5d5b03f81",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch31-s01.mp4",
+      "bytes": 1741816,
+      "sha256": "fc5f5e908ded7290a20a5ee65e69f91ac382c89ae1c99467d85e93834037ebc2",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch32-s01.mp4",
+      "bytes": 1551982,
+      "sha256": "cc7b0b7a17538cc1db64add9012f734d471927184a43ba82f5c5a4c5145bc007",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch32-s02.mp4",
+      "bytes": 863577,
+      "sha256": "188d00db2a63c666627b45afe0a4666e83dcd14ae41ea2fe2cfe36fc3cfa8ed7",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch32-s03.mp4",
+      "bytes": 685037,
+      "sha256": "efd4f03ca6589e303f31ec3798c2bda7b56ba4a9c2f0d70191861bb3d7f4b749",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch33-s01.mp4",
+      "bytes": 1202063,
+      "sha256": "a08993afb45746f3698e30e777c8497f91e9ca4ad3a98a480fd52a74efea0d15",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch33-s02.mp4",
+      "bytes": 1196468,
+      "sha256": "e48026bf82fb702e3733236df30d1f2e03b608a625643b9068b2a274f36c41e9",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch33-s03.mp4",
+      "bytes": 1191717,
+      "sha256": "642c1cc80201402a698c4363f3a812a6b165d628913c1ea53b548d82d891161b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s01.mp4",
+      "bytes": 4103087,
+      "sha256": "784d0ca7aab30871fa4288aa71b4155aa2a4c8ee575ada7ea54b716ad40c538b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s02.mp4",
+      "bytes": 3936879,
+      "sha256": "40b967effe6fe71f1fb69db372217a59573322339dc2ff178d5aca2d2d7b4f7f",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s03.mp4",
+      "bytes": 4074661,
+      "sha256": "5e08fbdd92e7f81a88369018cd348227d4c93b6f33e660d454f066f6037c92cb",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s04.mp4",
+      "bytes": 4351954,
+      "sha256": "ce7bc3dd3def1415f0962824ac005268532dfff3f553862f527dff80857dd637",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s05.mp4",
+      "bytes": 4043777,
+      "sha256": "b5d22d30e81063e943d8c6b80b20251764baffac4039aad637371455412605dc",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s06.mp4",
+      "bytes": 3713456,
+      "sha256": "080fb4cf5d6905febae06685c42fe32843eebbcc673dfeba752effd208ddc439",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch34-s07.mp4",
+      "bytes": 4451084,
+      "sha256": "08e22d2c8c2ac873b0d4dc3cc1039b7a9568bf34ba080bda927315f4214ae0fa",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch35-s01.mp4",
+      "bytes": 6739198,
+      "sha256": "2bbf0e7f6ffa5d93f8bd7b9c95dbab62a2198b0a324535e33b959594ad3d96e9",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch35-s02.mp4",
+      "bytes": 3569909,
+      "sha256": "ba19d80f71ceef7b370b22bc6cf73e3105af7e115de602cedd3fb2873a9a6527",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch35-s03.mp4",
+      "bytes": 2650488,
+      "sha256": "778ac7235c258af2421a9d0b19748f92f74fefc4108a5dbd8c6ec34f1a767326",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch35-s04.mp4",
+      "bytes": 4032173,
+      "sha256": "8be5756ba851339e9d7b0ca9ed869abb7b5feb34e2c7c54f28e8fd3124603d01",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch36-s01.mp4",
+      "bytes": 3445199,
+      "sha256": "da79cbd16f8cce6b7ae2ca394e1a3559b5394f5ac49108711dd66c4baa19a36d",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch36-s02.mp4",
+      "bytes": 10188903,
+      "sha256": "b7bee6a8ea97e077a5a751b3fa0aba86d07e3d4b8dbe9abcda0dd6f756ca3a78",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch36-s03.mp4",
+      "bytes": 9444768,
+      "sha256": "cb58dba543de95a9c3ebce20a190fd34a5d6fc532cb0b80dfdf38919ead333a9",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch36-s04.mp4",
+      "bytes": 3210695,
+      "sha256": "2ce0cbd688c23f2bd5ee16b00e7ddb27ec9df771e11a540bb604524f098ab440",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch36-s05.mp4",
+      "bytes": 1281546,
+      "sha256": "4a631e531a4c73771dcd34c170bde37304f005049e47c338c58941511c76b47a",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch36-s06.mp4",
+      "bytes": 4640013,
+      "sha256": "c558dc54e146b6e6daf5284216028913c7406cc0160e0204c58feff91a2a1aeb",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch37-s01.mp4",
+      "bytes": 2515076,
+      "sha256": "1448081309e37d9b3b0086802e9a6881ef45dfdc4f26abd42bdeaf09f67f36a3",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch37-s02.mp4",
+      "bytes": 7320360,
+      "sha256": "36f12bbcb60a4242dde663ca496743ede7f0ef77f84f00ac236c56ea5eec548f",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch37-s03.mp4",
+      "bytes": 8223713,
+      "sha256": "a1eab15a543bf9a790f23ca9c5eb601f6aaf454b2dfa87727d20719627c56138",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch37-s04.mp4",
+      "bytes": 4696568,
+      "sha256": "999986da9f53e7b8da8c3c154c66685d1ecf3ca731c88a950ffc8a012eb6eca8",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch38-s01.mp4",
+      "bytes": 12087368,
+      "sha256": "088591130b82893c86917926c34d8647b8e7e0c378af3e285fbc6e49634801cb",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch38-s02.mp4",
+      "bytes": 1639664,
+      "sha256": "7650ef438560b2133fff2029c97bc6f56dda4daf6b355e0e9622f6b65e882955",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch39-s01.mp4",
+      "bytes": 2142384,
+      "sha256": "c1b5f3a21332786a472a7bab06fb3b48f481b1f77c2c08e08b666f58527d2988",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch39-s02.mp4",
+      "bytes": 4674210,
+      "sha256": "3a1b7194d93ad5a747eac2bfc8ad6576c0a2d8573f466869f284de3a61d831f0",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch39-s03.mp4",
+      "bytes": 7431716,
+      "sha256": "a06f99178be347ab44c42dba1652b4584a640de47b437dc57189d726d2c4cb89",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch40-s01.mp4",
+      "bytes": 3773593,
+      "sha256": "f88f9b95738d8833092adaadb3c939234f277e509aa45b58787a3842c2793b06",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch40-s02.mp4",
+      "bytes": 3005376,
+      "sha256": "b573fbc5a46a93db82a7e7ab003400a8788ce46f86c7d5e818196e1dee28fccf",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch40-s03.mp4",
+      "bytes": 3873303,
+      "sha256": "608b32fa71a54cb0e89af958538bcf37497a924e03a2d401938e69290675cc79",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch40-s04.mp4",
+      "bytes": 6984949,
+      "sha256": "cf416256767a96ab903ae3d65c709624db2a40d454257870e4b0405774c376be",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch40-s05.mp4",
+      "bytes": 3793920,
+      "sha256": "d1f5526aeb143e94f05580dcacfbee28e07127a4da7e7cdd3410ff6472d211b7",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch40-s06.mp4",
+      "bytes": 3308356,
+      "sha256": "127944bab169e0fdb9eb809cc3b2bbddfae4bfa5af1606afb4bb5c2da3d5346b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch41-s01.mp4",
+      "bytes": 10630884,
+      "sha256": "7dfc712e70e8ca614eee8c35d50b8decde9fc0114312d8b58ec875268ba0b30d",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch41-s02.mp4",
+      "bytes": 47854405,
+      "sha256": "00073d4ab1ce6f3f7bc32b3959a4d8df5c47307e710f3e5a0c17b122e2a3c7aa",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s01.mp4",
+      "bytes": 1064106,
+      "sha256": "4fb9c4789fb412ff5ab7f3dd315597c987379134a66d8808e8ba9e8e86404010",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s02.mp4",
+      "bytes": 411922,
+      "sha256": "3a4a744ab6d34942976a858662e14497d7d06966e9547cd4cacd4aa67f1121f3",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s03.mp4",
+      "bytes": 13740952,
+      "sha256": "fda2ad55162f0e50ea1ce75ccd89f28f69dc5a4ce18af03801ccc0e68309566c",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s04.mp4",
+      "bytes": 2040025,
+      "sha256": "3decb31f404fd4d8296e1126415734aab9bf990ece133f835c3312f442098fef",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s05.mp4",
+      "bytes": 6164360,
+      "sha256": "8d22eec9f59dd4dc07ff52a092d397585ebcf0330281a8c7fc263e9a3e815080",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s06.mp4",
+      "bytes": 4196398,
+      "sha256": "d515be3b04269276b8c61e5fc97917dd5e6652a835de3da10dee134dc1acde4b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s07.mp4",
+      "bytes": 7125343,
+      "sha256": "52b61a14abb64691da03753792b139b93bd16f0892b4d78476ab7885e39f3eef",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s08.mp4",
+      "bytes": 3383333,
+      "sha256": "c7ac3c83f8acecf9a0257fb1875804ef2fda147234a3055fe5ed8a844b26d558",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s09.mp4",
+      "bytes": 2672739,
+      "sha256": "2fbc42b78a8e97623e9d3662d4ca5f3c5dee5d3c5517bb0359291fdf9ff0ce93",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s10.mp4",
+      "bytes": 65123101,
+      "sha256": "f947df4944923d961946051b09b9961134a02ed04cda0b6fb84bbd444d05471b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s11.mp4",
+      "bytes": 13195560,
+      "sha256": "5b535ddc1859700c3f229274934a3f3cc882d145c900f1dd5f40072c2d49e017",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s12.mp4",
+      "bytes": 24907603,
+      "sha256": "bd6cb039fa502bed86ec4dbccc81d09d9ea1527ce092283fb7963c5e368e4566",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s13.mp4",
+      "bytes": 16546795,
+      "sha256": "375ba258926c9aebca8c259efd7d404fbb4adbca29657069450daa414663372b",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    },
+    {
+      "path": "/home/ubuntu/vid/seg11/ch42-s14.mp4",
+      "bytes": 25518725,
+      "sha256": "0ac344828660f285e6526e165053928ff73bf423c54c1b6cc9591cfcb9e71b2e",
+      "streams": [
+        "video"
+      ],
+      "removable": true
+    }
+  ],
+  "bytes": 1007954804,
+  "free_before": 2293096448,
+  "free_after": 3301609472,
+  "completed": 1796382795.6080182,
+  "retained": "seg101 (contains audio), all original audio, images, JSON/SRT, final videos and current v12EL work; VM not stopped or resized"
+}
