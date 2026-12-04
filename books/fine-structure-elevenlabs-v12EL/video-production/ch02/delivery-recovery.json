@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "path": "/Juno/fine structure V12EL/02 - О цифровых крайностях.mp4",
+  "sha256": "0a88a670153cb82a273aa279434fa9e3fa0ec29b8adc377263fb2419b998c682",
+  "bytes": 70152023,
+  "old_pending_sha256": "b34788355698061b1d161dda0dde59141c2b3befd635aa6c958469c0c0a90910",
+  "metadata_http_status": 404,
+  "old_worker_mainpid": 0,
+  "reason": "Direct PUT ended with network exception; no file appeared during polling nor fresh reconciliation after worker exit. Resume using content-addressed S3 import, overwrite=false; any late identical file reconciled by native SHA/size, differing file refused."
+}

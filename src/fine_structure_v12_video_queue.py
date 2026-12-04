@@ -30,21 +30,42 @@ def deliver(s,path,dest,receipt):
   d=r.json();assert (d.get('sha256'),d.get('size'))==(h,size),'Refusing different existing destination'
  else:
   pending=receipt.with_suffix('.pending.json')
-  if pending.exists():raise RuntimeError('Unresolved prior upload; inspect before retry')
-  r=get(s,API+'/upload',params={'path':dest,'overwrite':'false'});assert r.status_code==200,f'upload link HTTP{r.status_code}'
-  href=r.json()['href'];save(pending,{'path':dest,'sha256':h,'bytes':size,'started':time.time()})
-  # Direct upload; on uncertain result preserve marker, reconcile with native metadata only.
-  try:
-   with open(path,'rb') as f:r=requests.put(href,data=f,timeout=(30,600))
-   code=r.status_code
-  except requests.RequestException:code=None
-  for i in range(20):
-   r=metadata()
-   if r.status_code==200:break
-   time.sleep(3)
-  assert r.status_code==200,f'Upload unresolved HTTP{code}; pending marker preserved'
+  if pending.exists() and load(pending).get('method')!='s3_import':
+   recovery=receipt.with_suffix('.recovery.json')
+   if not recovery.exists():raise RuntimeError('Unresolved prior upload; inspect before retry')
+   a=load(recovery);assert a['approved'] and a['sha256']==h and a['bytes']==size and a['path']==dest and a['old_pending_sha256']==sha(pending)
+   assert a['metadata_http_status']==404 and a['old_worker_mainpid']==0
+   old=receipt.with_suffix('.direct-put-failed.json');assert not old.exists();pending.replace(old)
+  import boto3
+  from boto3.s3.transfer import TransferConfig
+  raw=(W/'.secrets/yandex_s3_static').read_text().split();bucket='juno-ruaccent-2027131566';key='ydisk/fs-video-v12EL-'+h+path.suffix
+  s3=boto3.client('s3',endpoint_url='https://storage.yandexcloud.net',region_name='ru-central1',aws_access_key_id=raw[0],aws_secret_access_key=raw[-1])
+  if pending.exists():
+   op=load(pending);assert op['sha256']==h and op['path']==dest and op.get('href'),'Unresolved import; inspect before retry'
+   href=op['href']
+  else:
+   s3.upload_file(str(path),bucket,key,ExtraArgs={'Metadata':{'sha256':h}},Config=TransferConfig(max_concurrency=2))
+   head=s3.head_object(Bucket=bucket,Key=key);assert head['ContentLength']==size and head['Metadata']['sha256']==h
+   url=s3.generate_presigned_url('get_object',Params={'Bucket':bucket,'Key':key},ExpiresIn=3600)
+   op={'path':dest,'sha256':h,'bytes':size,'started':time.time(),'method':'s3_import','s3_key':key}
+   save(pending,op)
+   r=s.post(API+'/upload',params={'path':dest,'url':url,'overwrite':'false'},timeout=90)
+   if r.status_code==409:
+    r=metadata();assert r.status_code==200 and (r.json().get('sha256'),r.json().get('size'))==(h,size)
+    href=None
+   else:
+    assert r.status_code==202,f'Import unresolved HTTP{r.status_code}; marker preserved'
+    href=r.json()['href'];op['href']=href;save(pending,op)
+  if href:
+   for _ in range(200):
+    r=get(s,href);assert r.status_code==200;status=r.json()['status']
+    if status=='success':break
+    assert status!='failed','Import failed; preserve marker for inspection'
+    time.sleep(3)
+   else:raise RuntimeError('Import timed out; preserve operation href')
+  r=metadata();assert r.status_code==200
   d=r.json();assert (d.get('sha256'),d.get('size'))==(h,size)
-  pending.unlink()
+  s3.delete_object(Bucket=bucket,Key=key);pending.unlink()
  save(receipt,{'path':dest,'sha256':h,'bytes':size,'verification':'Disk native SHA256 and size match','completed':time.time()})
 def main():
  ROOT.mkdir(parents=True,exist_ok=True);lock=(ROOT/'queue.lock').open('w');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
