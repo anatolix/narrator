@@ -155,9 +155,14 @@ class Runner:
     if rec.get('insert_pending'):raise Halt('Uncertain playlist insertion; inspect before retry')
     self.intent(rec,'insert_pending')
     self.api('playlistItems',{'part':'snippet'},body={'snippet':{'playlistId':self.pl,'position':ch-1,'resourceId':{'kind':'youtube#video','videoId':rec['id']}}},method='POST')
-   actual=self.ids()
-   if actual==before:actual=self.wait_ids(inserted,[before])
-   assert actual in (inserted,after)
+   for _ in range(20):
+    actual=self.ids()
+    self.st['last_playlist_read']=actual;self.save()
+    if actual in (inserted,after):break
+    # YouTube may expose the inserted item before its requested position converges.
+    assert actual==before or (actual.count(rec['id'])==1 and [x for x in actual if x!=rec['id']]==before), 'Unexpected membership/order after insertion'
+    time.sleep(3)
+   else:raise Halt('Inserted item position not converged; old entry preserved')
    if actual==inserted:
     items=self.playlist();olditems=[x for x in items if x['contentDetails']['videoId']==oldid];assert len(olditems)==1
     assert olditems[0]['id']==self.pre['playlist']['items'][ch-1]['id']
@@ -192,4 +197,6 @@ if __name__=='__main__':
  except Limit as e:r.phase('LIMIT_REACHED');log(str(e));sys.exit(2)
  except Exception as e:
   r.st['halt_reason']=(type(e).__name__+': '+str(e)) if isinstance(e,(Halt,AssertionError)) else type(e).__name__
-  r.phase('HALTED_ERROR');log(r.st['halt_reason']);sys.exit(1)
+  import traceback
+  r.st['halt_location']=[{'file':pathlib.Path(x.filename).name,'line':x.lineno,'function':x.name} for x in traceback.extract_tb(e.__traceback__)]
+  r.phase('HALTED_ERROR');log(r.st['halt_reason'],r.st['halt_location']);sys.exit(1)

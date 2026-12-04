@@ -1,0 +1,17 @@
+{
+  "checked": 1796396090.1802437,
+  "completed_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "new_video": "2qD24wKpFEQ",
+  "old_video": "vdUMA9IgqzM",
+  "live": "43 playlist items, new7 at index6, old7 at index7, rest correct; both videos present; new public processed captions serving",
+  "failure": "Assertion during playlist stage after insertion; exact transient response not logged, not established",
+  "resume": "reuse new7, no duplicate upload/insert; verify full playlist before removing old entry/video",
+  "fix": "Bounded read-only insertion-position convergence with exact final order; save read and exception location"
+}
