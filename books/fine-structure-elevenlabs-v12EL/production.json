@@ -729,8 +729,18 @@
     "human_listening_approved": false
   },
   "chapter_42": {
-    "status": "PREPARED_FOR_PARALLEL_SYNTHESIS",
+    "status": "DELIVERED",
     "plan": "production/ch42/plan.json",
-    "human_md": "chapters/ch42/human.md"
+    "human_md": "chapters/ch42/human.md",
+    "pre_synthesis_commit": "28313c522f22d8b7d1919e17dd9c821e042f47c7",
+    "delivery": {
+      "chapter": 42,
+      "path": "/Juno/fine structure A12EL/42 - Научно-фантастическое будущее.mp3",
+      "size": 235813822,
+      "sha256": "50dafd87fae8414c85ea0327bce40a7db5e3febfcbb89d57e4dd23827587f25d",
+      "duration": 9825.541224,
+      "verification": "Disk native SHA256 and size match"
+    },
+    "human_listening_approved": false
   }
 }

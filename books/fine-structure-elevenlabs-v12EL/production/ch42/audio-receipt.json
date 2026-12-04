@@ -1,0 +1,17 @@
+{
+  "chapter": 42,
+  "status": "technical_qc_pass",
+  "file": "42 - Научно-фантастическое будущее.mp3",
+  "sha256": "50dafd87fae8414c85ea0327bce40a7db5e3febfcbb89d57e4dd23827587f25d",
+  "bytes": 235813822,
+  "duration": 9825.541224,
+  "pcm_duration": 9825.5,
+  "chunks": 702,
+  "phrases": 1678,
+  "source_script_sha256": "c2e7f60c6576ca4d2af92a64f2a6a677188df6421761e4caa2a596e7ac8c65f6",
+  "source_stress_count": 14814,
+  "decode": "PASS",
+  "coverage": "all source phrases in source order, no additions/omissions",
+  "speech_content_qc": "pending",
+  "full_human_listening": false
+}
