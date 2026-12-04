@@ -45,7 +45,13 @@ def deliver(s,path,dest,receipt):
    href=op['href']
   else:
    s3.upload_file(str(path),bucket,key,ExtraArgs={'Metadata':{'sha256':h}},Config=TransferConfig(max_concurrency=2))
-   head=s3.head_object(Bucket=bucket,Key=key);assert head['ContentLength']==size and head['Metadata']['sha256']==h
+   head=s3.head_object(Bucket=bucket,Key=key);assert head['ContentLength']==size
+   # Yandex may omit custom metadata on multipart uploads. Verify actual stored bytes, not metadata.
+   body=s3.get_object(Bucket=bucket,Key=key)['Body'];stored=hashlib.sha256()
+   try:
+    for block in iter(lambda:body.read(1024*1024),b''):stored.update(block)
+   finally:body.close()
+   assert stored.hexdigest()==h,'S3 stored bytes differ'
    url=s3.generate_presigned_url('get_object',Params={'Bucket':bucket,'Key':key},ExpiresIn=3600)
    op={'path':dest,'sha256':h,'bytes':size,'started':time.time(),'method':'s3_import','s3_key':key}
    save(pending,op)
