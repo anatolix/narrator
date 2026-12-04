@@ -1,0 +1,11 @@
+{
+  "checked": 1796395545.466169,
+  "old_id": "AwsEegJvxOI",
+  "new_id": "HTlgPm6_V5I",
+  "new_status": "public/processed",
+  "captions": "serving",
+  "playlist": "42 items, new chapter1 first; chapters2..42 unchanged",
+  "old_video": "still present; no delete intent",
+  "fix": "Bounded read-only playlist convergence; preserve old embeddable/publicStatsViewable/license settings",
+  "resume": "same unit/lock/state, reuse new video and captions; no new upload"
+}

@@ -63,6 +63,16 @@ class Runner:
   p=self.api('playlistItems',{'part':'snippet,contentDetails','playlistId':self.pl,'maxResults':50})
   assert not p.get('nextPageToken');return p['items']
  def ids(self):return [x['contentDetails']['videoId'] for x in self.playlist()]
+ def wait_ids(self,target,allowed):
+  for _ in range(20):
+   actual=self.ids()
+   if actual==target:return actual
+   assert actual in allowed, 'Unexpected playlist during convergence'
+   time.sleep(3)
+  raise Halt('Playlist read convergence timeout; no further mutation')
+ def status_body(self,ch,privacy):
+  old=self.oldvideos[self.old[ch-1]]['status']
+  return {**{k:old[k] for k in ('license','embeddable','publicStatsViewable') if k in old},'privacyStatus':privacy,'selfDeclaredMadeForKids':old.get('selfDeclaredMadeForKids',False)}
  def video(self,id):return self.api('videos',{'part':'snippet,status,processingDetails,contentDetails','id':id})['items']
  def intent(self,rec,key):rec[key]=time.time();self.save()
  def upload(self,ch,rec,mp4,meta):
@@ -126,7 +136,7 @@ class Runner:
     assert self.ids()==expected(self.old,self.st['records'])
     sn={k:v for k,v in self.oldvideos[oldid]['snippet'].items() if k in ('title','description','tags','categoryId','defaultLanguage','defaultAudioLanguage')}
     sn['description']=re.sub(r'\n*Версия: [^\n]+','',sn.get('description','')).rstrip()+'\n\nВерсия: v12EL\nОзвучка: ElevenLabs.'
-    self.phase('UPLOADING',ch);self.upload(ch,rec,mp4,{'snippet':sn,'status':{'privacyStatus':'private','selfDeclaredMadeForKids':False}})
+    self.phase('UPLOADING',ch);self.upload(ch,rec,mp4,{'snippet':sn,'status':self.status_body(ch,'private')})
    assert rec['id'] not in self.old
    self.phase('PROCESSING',ch)
    for _ in range(180):
@@ -137,27 +147,33 @@ class Runner:
     time.sleep(10)
    else:raise Halt('Processing timeout; old preserved')
    self.phase('CAPTIONS',ch);self.captions(rec,srt)
-   if v[0]['status']['privacyStatus']!='public':
-    self.intent(rec,'publish_intent');self.api('videos',{'part':'status'},body={'id':rec['id'],'status':{'privacyStatus':'public','selfDeclaredMadeForKids':False}},method='PUT')
+   if any(v[0]['status'].get(k)!=val for k,val in self.status_body(ch,'public').items()):
+    self.intent(rec,'publish_intent');self.api('videos',{'part':'status'},body={'id':rec['id'],'status':self.status_body(ch,'public')},method='PUT')
    self.ready(rec,ch);self.phase('PLAYLIST',ch)
    before,inserted,after=gate(self.ids(),self.old,self.st['records'],ch,rec['id'])
    if self.ids()==before:
     if rec.get('insert_pending'):raise Halt('Uncertain playlist insertion; inspect before retry')
     self.intent(rec,'insert_pending')
     self.api('playlistItems',{'part':'snippet'},body={'snippet':{'playlistId':self.pl,'position':ch-1,'resourceId':{'kind':'youtube#video','videoId':rec['id']}}},method='POST')
-   actual=self.ids();assert actual in (inserted,after)
+   actual=self.ids()
+   if actual==before:actual=self.wait_ids(inserted,[before])
+   assert actual in (inserted,after)
    if actual==inserted:
     items=self.playlist();olditems=[x for x in items if x['contentDetails']['videoId']==oldid];assert len(olditems)==1
     assert olditems[0]['id']==self.pre['playlist']['items'][ch-1]['id']
     self.intent(rec,'remove_playlist_intent');self.api('playlistItems',{'id':olditems[0]['id']},method='DELETE')
-   assert self.ids()==after
+   self.wait_ids(after,[before,inserted])
    self.phase('DELETE_OLD',ch);self.ready(rec,ch)
    assert rec.get('caption_id') and self.ids()==after
    old=self.video(oldid)
    if old:
     assert old[0]['snippet']['channelId']==CHANNEL and old[0]['snippet']['title']==self.oldvideos[oldid]['snippet']['title']
     self.intent(rec,'delete_old_intent');self.api('videos',{'id':oldid},method='DELETE')
-   assert not self.video(oldid);assert self.ids()==after
+   for _ in range(20):
+    if not self.video(oldid):break
+    time.sleep(3)
+   else:raise Halt('Old video deletion not yet visible; no further chapter')
+   assert self.ids()==after
    rec['done']=True;rec['completed']=time.time();self.save();log('REPLACED',ch,oldid,'=>',rec['id'])
   self.phase('COMPLETE')
 if __name__=='__main__':
@@ -175,5 +191,5 @@ if __name__=='__main__':
  try:r.run()
  except Limit as e:r.phase('LIMIT_REACHED');log(str(e));sys.exit(2)
  except Exception as e:
-  r.st['halt_reason']=str(e) if isinstance(e,(Halt,AssertionError)) else type(e).__name__
+  r.st['halt_reason']=(type(e).__name__+': '+str(e)) if isinstance(e,(Halt,AssertionError)) else type(e).__name__
   r.phase('HALTED_ERROR');log(r.st['halt_reason']);sys.exit(1)
