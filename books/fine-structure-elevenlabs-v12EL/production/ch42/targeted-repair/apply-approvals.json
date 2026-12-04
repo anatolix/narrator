@@ -1,0 +1,247 @@
+{
+  "chapter": 42,
+  "source_master_sha256": "e3affffbc094000029a3f4c8bba9a89d3f3d60abef5cda9fbd6ef40999bec0f7",
+  "source_script_sha256": "c2e7f60c6576ca4d2af92a64f2a6a677188df6421761e4caa2a596e7ac8c65f6",
+  "candidates": {
+    "52": {
+      "audio_sha256": "be99b526607d4db94b5971a4d03100e84cd58094ee641b919c10d5dcc08a1e40",
+      "expected_text": "во первых ты и понятия не имеешь о чем говоришь",
+      "status": "source_word_confirmed_by_user_listening",
+      "review_sha256": "1c4d52e3bbe0001952ba13e8eefef81b6f2948b0ebfba4546b8f69c94aabda0e",
+      "evidence_sha256": {
+        "receipt": "a6dd27811585bf9a96cecd65b25433ea5cb806ddd67162918bfac65a5ef47f87",
+        "verification-scribe": "ec3a7b4594fae6882acaee2f75574f80ed49d7a2fb4936843d8fe95a92acca37",
+        "verification-yandex": "3027ffb75edd7571f9cd2fea2ba08b9d9fc13519f740b37001a5e340f9b616fc"
+      },
+      "user_text": "Ты и понятия не имеешь с и все ок"
+    },
+    "86": {
+      "audio_sha256": "60ab0932c6493959669b39aaa40a63d6b32c876b0af43d870a3d9bedcf0b5690",
+      "expected_text": "кричит в ответ митч",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "a9433ada895622a4a3337780ab8224629bbdfedc303edc4a1b7e22fa9d3f7569",
+      "evidence_sha256": {
+        "receipt": "3d98bc504eb116cb8b7014324e4c9fd41e5f2dc9e99915c8072468a36a6027e0",
+        "verification-scribe": "6603344e01aac2b3f8c6eb239c1d7c7a9d6e84e055741f53cebe8168b1901e8f",
+        "verification-yandex": "386d0650cad61dbb37e185c7a71b241f9657017385d68daa45875419691d398c"
+      }
+    },
+    "101": {
+      "audio_sha256": "10c212d22bdd2ff42daa693a7bcc43218c852dd03c6ffbe217c1bddb6ce4c5be",
+      "expected_text": "ул выглядит как гуманоид и это единственная мысль которую успевает обдумать чэн прежде чем впитать в себя мощь семи вступительных энергетических атак ула каждая из которых равносильна колоссальному сконцентрированному в одной точке взрыву атомной бомбы чэн моментально переходит к импровизации и пытаясь защититься создает щиты из силовых полей он и не подозревал о существовании такой технологии пока не прокачал свой интеллект в ответ он пытается нанести незрелый удар силовым полем усиленным с флангов собственными многомерными энергетическими атаками и острой как скальпель ментальной директивой которая при прочих равных должна начисто лишить мозг ула каких бы то ни было разумных мыслей превратив его в послушного раба это не срабатывает полностью проигнорировав его выпад ул начинает штамповать вспомогательные атакующие единицы чэн инстинктивно делает то же самое и вскоре уже не может уследить за ходом войны видя что все последующие атаки направлены на него и совершенно не понимая что делает чэн наделяет своих пешек частицей автономии и недюжинным интеллектом а заодно вливает в них монументальный запас огневой мощи после чего диаметр боя моментально расцветает в сотню раз затем ул наконец сталкивается с ним физически с такой силой что материальное воплощение чэна на мгновение теряет связь с его центром восприятия он несется обратно к земле на такой скорости что едва поспевает за собственным телом",
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "review_sha256": "4c2f85017f82a71fa7a1d8d58b2938a20ef1d0e4b8c8d920e69d7213e0f2737e",
+      "evidence_sha256": {
+        "receipt": "4daa0be6c4f8a5e113aebbfc3750cd32835dc5b595ce670abc3f7f8ffc8c5c67",
+        "verification-scribe": "33525dfcbd6073bff39fc97aa3a5c68c1d114b925230825246197bc9dfbef2b4",
+        "verification-yandex": "ec38dae6f79e8771151dd98d9ac7300f6ee8561e58bfed3f8140b0baf0cd3c49"
+      }
+    },
+    "133": {
+      "audio_sha256": "5ca8a7ea550aebd5e0aa617e497e0530e4dda8c2d57670deac236e53eec6f207",
+      "expected_text": "некоторые читатели предположили что в сюжет могли бы вписаться истории эда это не так и вот почему у эда есть начало середина и конец это завершенная история работа над ним многому меня научила но больше я им не занимаюсь иногда меня возникает желание написать что то новое в рамках уже существующей вселенной но его назвать особенно сильным да и приходит оно не так уже часто",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "adf4dafe555c3a30945ed8c2d2c71a92a4cbeb8199e98404b16c6ddbac3782a6",
+      "evidence_sha256": {
+        "receipt": "652acb1df54972cc983e68022e4eabc306b0b885a5586029fdaa37926b7ca0ae",
+        "verification-scribe": "dacbf52ef73f55fc431ffc2e2b1472f0e7e82fc6d678cf9f7384a60a2c66e0a2",
+        "verification-yandex": "05cb2d75cfa867449a57126519714bf43b7533b1f861ce3f4117b364244a5ce7"
+      }
+    },
+    "262": {
+      "audio_sha256": "7c931bd416f9c25ba5195fe58a7024a0dc4995791e66abf2f64c2380758387a1",
+      "expected_text": "все верно именно в этом с самого начала и заключался их план почему что ж к моменту событий тысяча девятьсот семидесятый части с первой по четвертую анна прожила уже десять тысяч лет и все это время ей удавалось выживать заодно не давая погибнуть всему человечеству главным образом за счет массового убийства других людей и не только в катаклизмах но также и войнах эпидемиях и так далее двадцать тысяч лет проведенных за решением проблемы митча служат смыслом ее жизни а человеческая раса по сути существует для того чтобы они оба не лишились рассудка но все это вызывает в ней чувство вины им пришлось пойти на крайние меры чтобы человечество продолжало жить и размножаться в своей берлоге и анна сожалеет что приложила к этому руку она готова понести наказание за свои грехи но горькая правда такова что она во первых бессмертна и во вторых является неоспоримым лидером человечества и хранителем его истории никто не может призвать ее к ответу о чем говорит и сам калрус в главе избыток информации именно поэтому калрус дал анне обещание забросить ее в умбру как только все проблемы останутся позади",
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "review_sha256": "e513dc0df53e3985f47d4bbdf5d69404813b99f179cf07371c88ccaa97526fdc",
+      "evidence_sha256": {
+        "receipt": "e4df10e8d1226b16fb5329ac701953a9764726809520ac73284e0e29b47ccf78",
+        "verification-scribe": "33ed355f8f1b31ab0aa04d86ab64b6f5d0cb89310f5a9ead8119a1fd9e2cbc80",
+        "verification-yandex": "bdc46a460b7efa12c2e7e948c11e7adeb84821353f7dfef4d3e0d8f6e049193e"
+      }
+    },
+    "274": {
+      "audio_sha256": "595b7f4c104db2b6265b92a11bb01abc8437454218f0b4922ce4d681b3dbcbf1",
+      "expected_text": "да стерев муоку из истории он одновременно уничтожил и собственные воспоминания обо всем что с ним связано",
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "review_sha256": "5ca5302c3066288f8cbd7007769139e5411eafe55352fef31b5c4b98cf21662d",
+      "evidence_sha256": {
+        "receipt": "3873a840982a3c4271502b5048e7f7e454c3007d738a4332dd0024faca2120eb",
+        "verification-scribe": "bcad72a083e5fd44694edd190e7fa3f63130cc1f7a4a0cb6dbd2c5d81e7e2084",
+        "verification-yandex": "51042b59151dc954b3ec9a916eec61f0666e579c2282b212e2df66c0a080c7c8"
+      }
+    },
+    "281": {
+      "audio_sha256": "da709fcc65ec5e0562586668f7dad057fc74a1626effe5fb1272164d75d8facf",
+      "expected_text": "нет",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "a65aee624d13d28329c50b4cee718f648bdc56c0a2d8bb3e9e3661edcd527591",
+      "evidence_sha256": {
+        "receipt": "6e1e5391c017506606020eed12f8fe8100758a1ff46461d7c7e6a28a77a98128",
+        "verification-scribe": "ac3b0537ef73bafef3118177693e7e0ccaae504a8ea6d4344eae9c82e1e85bd7",
+        "verification-yandex": "ea9da7d86bac3ae0c4c7861d885855cb95074d926564fd8eb5df31035443372d"
+      }
+    },
+    "306": {
+      "audio_sha256": "2c65ccab2db02ca2575c2451fc7dd24e80d6a987fe78d4bdea185d3af8257301",
+      "expected_text": "да",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "984fc4222590cb99463c78e41837c70d3cc823ad23ae3310625191625dd95952",
+      "evidence_sha256": {
+        "receipt": "1e24b5ca9488733739d8bee869c554e3000fe765013afc55b8aba126e894e7d9",
+        "verification-scribe": "a127dc4ce6c8d188021f859fcc74d04c0cb6d825f84ae9d1ff9d234486f8cc5a",
+        "verification-yandex": "e6a1e26f8ebda973410cda71f0b7c454462339c7a4b2942ea042eda1960d57cd"
+      }
+    },
+    "315": {
+      "audio_sha256": "2c65ccab2db02ca2575c2451fc7dd24e80d6a987fe78d4bdea185d3af8257301",
+      "expected_text": "да",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "984fc4222590cb99463c78e41837c70d3cc823ad23ae3310625191625dd95952",
+      "evidence_sha256": {
+        "receipt": "1e24b5ca9488733739d8bee869c554e3000fe765013afc55b8aba126e894e7d9",
+        "verification-scribe": "87ecf7e847e8a471f24f0ff0e0121da83cbe5792a3c389a7e0c0953a884ca4a2",
+        "verification-yandex": "e6a1e26f8ebda973410cda71f0b7c454462339c7a4b2942ea042eda1960d57cd"
+      }
+    },
+    "357": {
+      "audio_sha256": "9a0d78c3bb2f696fdc07b7419356c7d729417d5232200930bfbfb23f6a51c1b8",
+      "expected_text": "кричит вымокшая покрытая синяками и коченеющая анна когда они вылетают из подводного туннеля и начинают уходить из зоны досягаемости великана",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "5af0d768c6ae3d3343e5e46e1d53262624efec6bd6906c7caf7843df792173be",
+      "evidence_sha256": {
+        "receipt": "1e070f4911163b4a730d669ef759b0b819a585b2ee72aa55063d4f399d398ef4",
+        "verification-scribe": "01b57a1f8ac683a17e0d942aa878b8de4b3b4d09a7387ad631cf2a808c3b402c",
+        "verification-yandex": "89629a333408ab5dc71b5836901cc90688d25a633175b7f5c27389fb252050ab"
+      }
+    },
+    "391": {
+      "audio_sha256": "e2f398ca6e57ac3e4e9ab1c892cae3447af3fccdb90a6c1a28e9c43a740d6ce7",
+      "expected_text": "произносит девушка инь у него плохая память на имена гэри отвечает ей широкой улыбкой и осушает свою бутылку",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "a07b40d501f61f32e246b0537b3d29695faf5db8f0208ce15570881510a0c539",
+      "evidence_sha256": {
+        "receipt": "fb293e9615c40a613e10a0be9a1d7ce2b36920a6f8ebc08ae3786f0b78d93a32",
+        "verification-scribe": "a7ba95fbf5b6a18f5d9beb15fcac9cc4b52cf3f63dd7ee5785fd0116fbee2c19",
+        "verification-yandex": "6b8191be93d8cd834578995d3fbbb6f366eee6934c8f1e3781388b0d93e0c16b"
+      }
+    },
+    "412": {
+      "audio_sha256": "0ee2c639ddfac5e73b423ef27ae83afdf431f951729af2a027800063509936ef",
+      "expected_text": "хм",
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "review_sha256": "91844a2c781e839f4036f1007b4b5d7efb2c2ec54f12c283030adbe09e53693f",
+      "evidence_sha256": {
+        "receipt": "9c0c8e542f2b9928aee6b098cbe0f7824a03a23f168ae6cca887997ebd09cc74",
+        "verification-scribe": "cdbd6c64b884be5b5d32ad5dfa1c1cef3ccd52fcc5efead14d127afef1c1446a",
+        "verification-yandex": "7ad64414a3ba959046cb52fa090316bee878aea4ea00014f079b9f20cab7a40b"
+      }
+    },
+    "422": {
+      "audio_sha256": "0ee2c639ddfac5e73b423ef27ae83afdf431f951729af2a027800063509936ef",
+      "expected_text": "хм",
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "review_sha256": "a43df83a9339c1c8dda4ace68c3b5063952d2af3b98bb8851ce0879308006368",
+      "evidence_sha256": {
+        "receipt": "9c0c8e542f2b9928aee6b098cbe0f7824a03a23f168ae6cca887997ebd09cc74",
+        "verification-scribe": "1cc5f9cb953e8b086a42ba65db40c59de7631f97c5f5cd073c3ee27a43527697",
+        "verification-yandex": "7ad64414a3ba959046cb52fa090316bee878aea4ea00014f079b9f20cab7a40b"
+      }
+    },
+    "452": {
+      "audio_sha256": "a9b67e8892615685a4d37b0e41e2c0807a3ad98125704db9deb16f9881d88a30",
+      "expected_text": "та что справа",
+      "status": "accepted_by_user_listening",
+      "review_sha256": "b2ab795700edf050568c12997c99e2e5cdb955d2c7da4e419bb8a315ea0a8254",
+      "evidence_sha256": {
+        "receipt": "67899ac5cc29d5e7905ba27fe238c0a38b48ff206a6f4c6d768592b65f2dafca",
+        "verification-scribe": "ec84b3b3bdf06bf556875240c88e4e2a2e3d647c5fcabd7fd10916f016779fe7",
+        "verification-yandex": "9312c8e5aa740c658dbc97a450c0305b0472bc9e04617e47b31fb9ca8813e882"
+      },
+      "user_text": "Тамчто справа ок"
+    },
+    "453": {
+      "audio_sha256": "3c81cba3fd28865cc7d4650bdd8fd6220a98a1feaf2cea79645a7eb7cd880319",
+      "expected_text": "что",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "e915979a0719abb08247e94bff93e9b2ba0f5f69eb0442859824fdd2675add96",
+      "evidence_sha256": {
+        "receipt": "99935e14d9b66969dedc328153e08e2d424cad4c1d33da9b04b1aca80d95cd0b",
+        "verification-scribe": "2520c9134dadef94c9a357b9354758a9c9b7f795718f1231e7ba3b9e5875dbc8",
+        "verification-yandex": "2fd98733f8c062600020c5b5a4a41d147a440410db45b30b449962b0eff8d5df"
+      }
+    },
+    "550": {
+      "audio_sha256": "de3f55a9ede7ec758e0b3cb21f00acd1b070f42a99b74f194cca1183010976b3",
+      "expected_text": "щелк",
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "review_sha256": "feef0b46c32e1ffb009a120885e8da4a855ae77b6219ec1a044d5fb7d5c0a17a",
+      "evidence_sha256": {
+        "receipt": "b49f30ba83a899a91877a748f7fc606528e688449070bb3bbcb882b56cc511b4",
+        "verification-scribe": "1bd50c1dbfad0c1d45ca9c4e39d7254c7eb2acb9d81459f52067733dcede751f",
+        "verification-yandex": "3b20c58d611b310219ef6a4ba942517c4b682aa6c5cd1e816efda20b90dad684"
+      }
+    },
+    "629": {
+      "audio_sha256": "84e0d3c476cff59d41e859f5be57477fd2c0ae993aa92f921f714287e6122977",
+      "expected_text": "да вот она",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "db929699b7edb1bcd5387ed78a15cf03c8cbaa47b7dce121e93dfb6509b8a0ff",
+      "evidence_sha256": {
+        "receipt": "55fed644d985bfb045ff82c9b13fb91226b64772409420ffeeef50cbb9534db4",
+        "verification-scribe": "6ad183a101a1a50a9afac00190f3c7957c43b94da3159369210ec256ebd66fe9",
+        "verification-yandex": "64584a0a408726da448d4780391367666ac668a298798a388ce35957e0fa1c31"
+      }
+    },
+    "635": {
+      "audio_sha256": "5e7258e66a75098486a326a984e8b9c62d22abd93527517735d1dd57ea58c336",
+      "expected_text": "нет это вынос мозга",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "9f6acf5cb32d6aaa2a1057978ed3e61170734e50196c307198a2b4cc919562a6",
+      "evidence_sha256": {
+        "receipt": "012296188a42e54550ccee92fcb062ba7a96ea5833fa7596576caedbd81c85ce",
+        "verification-scribe": "b11fc98085825a8df05e9423801e713806ca122f611a3d562dd2a1774bc35830",
+        "verification-yandex": "6c34916c974791958b7949e77450875718c18262be21a2fc880884e0208c0733"
+      }
+    },
+    "646": {
+      "audio_sha256": "124aa8f92df6406aea329f633fd6305885df667568c7f527568f09b3fa4337f8",
+      "expected_text": "итак",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "d332e8ad643f998f2d1b35573d49ecfde23bd1fb6a295e236eac0fb7621d9846",
+      "evidence_sha256": {
+        "receipt": "ed630656e1ce83664a208142ef13160456aec45b7ff25af6bc44b501c724a991",
+        "verification-scribe": "1d9c44a42d3673c0bdb36cc5a0c24bc7309495106f0429a4b68e2823cae1a530",
+        "verification-yandex": "e9176ba9de214e388150cd4b38345cac32436bed96d3fffd1d20082911b5b7bb"
+      }
+    },
+    "700": {
+      "audio_sha256": "92ccc26bd845cd1ec82d1580696b1ddf7cd7ae0753dbb3781390f735ed06d249",
+      "expected_text": "вот вот",
+      "status": "verified_exact_two_asr",
+      "review_sha256": "bea0c7e28306780116c02c2c45b8a1367aa44b7cca72f7bbf4dac4310354e56d",
+      "evidence_sha256": {
+        "receipt": "611b3a1cacb1aff49dcbbfc1fc0a134ca0cdb57ba682528ee62224f47b2d593f",
+        "verification-scribe": "a080c665ab348fc737d82ef94e5ed2e50649cdc1cfa7c251a78fa3e40c9f5f4e",
+        "verification-yandex": "8ab9677241e05fe4b7bda312d8f626bf9f664e93d93dd8709fe9d4ce18ca8b8a"
+      }
+    }
+  },
+  "accepted_original_clips": {
+    "553": {
+      "audio_sha256": "3ff67ba25a0e39962b3d2715b36a09f3c380e0b181c31281486b9d5953f3f211",
+      "by": "Anatoly",
+      "text": "Остальные 2 тоже норм",
+      "decision": "keep original pronunciation as heard; no re-synthesis",
+      "source_text": "Где́ я? Три́ плю́ш оди́н? Почему́ я до ших по́р… Почему́…"
+    },
+    "558": {
+      "audio_sha256": "a6e34cbbb972489eb4a69d1421541ba709b61b3fb4f7a72be0ccb49d361092d1",
+      "by": "Anatoly",
+      "text": "Остальные 2 тоже норм",
+      "decision": "keep original pronunciation as heard; no re-synthesis",
+      "source_text": "ААУО! Отку́да я зна́ю э́то и́мя…"
+    }
+  },
+  "full_human_listening": false,
+  "chapter_approved": false
+}

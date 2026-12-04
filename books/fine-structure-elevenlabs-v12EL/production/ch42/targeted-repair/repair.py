@@ -51,14 +51,49 @@ def synthesize():
   save(out/f'{n}-receipt.json',{'sha256':sha(f),'bytes':f.stat().st_size,'request_id':None,'new_tts_calls':0,'trim_start_seconds':cut,'source_chunk_sha256':spec['source_chunk_sha256'][sid],'commit':head})
  print('CANDIDATES READY; independent verification required',flush=True)
 
+def validate_candidate(n, spec, review, receipt, actual_sha, approval):
+ # Bind the independently reviewed decision to immutable evidence, not invented ASR text.
+ assert review['approved'] is True
+ assert actual_sha == receipt['sha256'] == review['audio_sha256'] == approval['audio_sha256']
+ assert approval['expected_text'] == review['expected_text'] == spec['expected_normalized_text'][str(n)]
+ assert review['heard_text'] == ' '.join(seq.words(review['scribe_text']))
+ assert review['status'] == approval['status']
+ assert review['note'] and review['full_human_listening'] is False
+ if n in [52,452]:
+  assert review['candidate_human_listening'] and review['user_acceptance']['by'] == 'Anatoly'
+  assert review['user_acceptance']['text'] == approval['user_text']
+ elif n == 101:
+  assert review['heard_text'].replace('чена','чэна').replace('чен','чэн') == review['expected_text']
+ elif n == 262:
+  assert review['heard_text'].replace('1970','тысяча девятьсот семидесятый') == review['expected_text']
+ elif n == 274:
+  assert review['heard_text'].replace('мооку','муоку') == review['expected_text']
+  assert receipt['new_tts_calls'] == 0
+ else:
+  assert review['heard_text'] == review['expected_text']
+ return True
+
 def apply():
  spec,head,q=setup();assert not (out/'apply-started.json').exists(),'No blind rerun'
  assert load(job/'audio-receipt.json')['sha256']==spec['source_master_sha256']
+ manifest_path=folder/'apply-approvals.json'; manifest=load(manifest_path)
+ blob=subprocess.check_output(['git','-C',str(repo),'show',head+':'+str(manifest_path.relative_to(repo))]); assert hashlib.sha256(blob).hexdigest()==sha(manifest_path)
+ assert manifest['source_master_sha256']==spec['source_master_sha256']
+ assert sha(job/load(job/'audio-receipt.json')['file'])==spec['source_master_sha256']
+ assert sha(job/'source-script.json')==manifest['source_script_sha256']
+ assert all(a.valid(c) for c in a.PLAN['chunks'])
+ assert set(manifest['candidates'])==set(map(str,spec['chunks']))
+ for sid,kept in manifest['accepted_original_clips'].items():
+  _,f,_=a.entry(a.PLAN['chunks'][int(sid)-1]); assert sha(f)==kept['audio_sha256']
  for n in spec['chunks']:
   for suffix in ['receipt','review','verification-scribe','verification-yandex']:
    published=folder/f'{n}-{suffix}.json';assert published.exists() and sha(published)==sha(out/f'{n}-{suffix}.json')
    blob=subprocess.check_output(['git','-C',str(repo),'show',head+':'+str(published.relative_to(repo))]);assert hashlib.sha256(blob).hexdigest()==sha(published)
-  f=out/f'{n}.mp3';r=load(out/f'{n}-receipt.json');v=load(out/f'{n}-review.json');assert v['approved'] and sha(f)==r['sha256']==v['audio_sha256'];assert v['heard_text']==spec['expected_normalized_text'][str(n)]
+  f=out/f'{n}.mp3';r=load(out/f'{n}-receipt.json');v=load(out/f'{n}-review.json');approval=manifest['candidates'][str(n)]
+  assert sha(out/f'{n}-review.json')==approval['review_sha256']
+  for suffix in ['receipt','verification-scribe','verification-yandex']:
+   assert sha(out/f'{n}-{suffix}.json')==approval['evidence_sha256'][suffix]
+  validate_candidate(n,spec,v,r,sha(f),approval)
   _,original,_=a.entry(a.PLAN['chunks'][n-1]);assert sha(original)==spec['source_chunk_sha256'][str(n)]
  for n,m in [(306,315),(412,422)]:assert sha(out/f'{n}.mp3')==sha(out/f'{m}.mp3'),'Shared cache aliases differ'
  backup=out/'before';backup.mkdir(exist_ok=False);(backup/'cache').mkdir()

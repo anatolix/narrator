@@ -124,10 +124,11 @@
   "approved_candidates": 20,
   "rejected": [],
   "awaiting_user_ear": [],
-  "other_original_clips_user_question": [
+  "other_original_clips_user_question": [],
+  "apply_permitted": true,
+  "reason": "All20 candidates reviewed and frozen in apply-approvals.json.52 source и confirmed by user,452 accepted;553/558 original audio explicitly accepted. Apply only once under existing review gate; final whole-master ASR/diff review remains mandatory.",
+  "accepted_original_clips": [
     553,
     558
-  ],
-  "apply_permitted": false,
-  "reason": "All20 candidates accepted by exact ASR, documented warnings, or user listening.52 source и explicitly heard by user;452 accepted. Existing apply guard requires explicit handling of honest ASR-normalization/user overrides before use; no blind apply. Original clips553/558 still await user decision before chapter approval."
+  ]
 }

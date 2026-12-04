@@ -41,3 +41,8 @@ Only performance tags removed for neutral candidates. Other source words/stress/
 646: Ита́к,
 
 700: Вот-во́т.
+
+
+## Reviewed apply authorization
+
+All20 candidates accepted. Decisions and exact evidence hashes in apply-approvals.json. Raw ASR heard_text is NOT rewritten to match the source. User explicitly heard conjunction и in52 and accepted452. Original553/558 accepted as heard and remain byte-unchanged. No additional TTS; assemble on YC, full ASR, then review every final difference. No chapter approval before final review.
