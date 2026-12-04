@@ -1,0 +1,4937 @@
+{
+  "playlist_id": "PLFv_3wzTNhJY",
+  "playlist": {
+    "kind": "youtube#playlistItemListResponse",
+    "etag": "BtS43z84TzQplXYGupi4-MDloEk",
+    "items": [
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "nLFDjRDOEl23aqWbb1zW6beDmpU",
+        "id": "UExGdl8zd3pUTmhKWS44QzVGQUU2QjE2NDgxM0M4",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:44Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 01. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 0,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "AwsEegJvxOI"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "AwsEegJvxOI",
+          "videoPublishedAt": "2026-10-08T06:30:00Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "AOi1Nf20X2NXlZXEvjDI734h1yg",
+        "id": "UExGdl8zd3pUTmhKWS4xMzgwMzBERjQ4NjEzNUE5",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:46Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 02. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 1,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "2B1s-M2eRUA"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "2B1s-M2eRUA",
+          "videoPublishedAt": "2026-10-08T06:31:18Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "uyquTIo7J_GAomhru-0RmkospBc",
+        "id": "UExGdl8zd3pUTmhKWS4zMEQ1MEIyRTFGNzhDQzFB",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:47Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 03. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 2,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "xYOCdzdHl14"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "xYOCdzdHl14",
+          "videoPublishedAt": "2026-10-08T06:31:26Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "GhCVp6lF83Z83wn4EXzrm19AXv8",
+        "id": "UExGdl8zd3pUTmhKWS42Qzk5MkEzQjVFQjYwRDA4",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:49Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 04. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 3,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "u-e3hYLsHXs"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "u-e3hYLsHXs",
+          "videoPublishedAt": "2026-10-08T06:30:41Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "b4CwwBCZj0w3xLVw-qg_PZYJT7w",
+        "id": "UExGdl8zd3pUTmhKWS41NTZEOThBNThFOUVGQkVB",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:51Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 05. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 4,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "RIgj0-yKmpA"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "RIgj0-yKmpA",
+          "videoPublishedAt": "2026-10-08T06:31:24Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "5RWsFEDWmBqGOyE7Zf3MmQLyViE",
+        "id": "UExGdl8zd3pUTmhKWS43NERCMDIzQzFBMERCMEE3",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:52Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 06. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 5,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "-MBaDK5htF4"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "-MBaDK5htF4",
+          "videoPublishedAt": "2026-10-08T06:31:37Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Tcro8wFFCRWQvN6TQgOobCoEtmI",
+        "id": "UExGdl8zd3pUTmhKWS5GNjAwN0Y0QTFGOTVDMEMy",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:54Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 07. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 6,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "vdUMA9IgqzM"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "vdUMA9IgqzM",
+          "videoPublishedAt": "2026-10-08T06:30:32Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "EKiQjGbz6ddZgC0PTCz7prOUrqU",
+        "id": "UExGdl8zd3pUTmhKWS5CQkEwRDA0MDkwNUM2MDY1",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:56Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 08. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 7,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "S3Uy4TjLM-o"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "S3Uy4TjLM-o",
+          "videoPublishedAt": "2026-10-08T06:31:08Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "N8YQsZzhY57F6xQnm8xmjtepzK8",
+        "id": "UExGdl8zd3pUTmhKWS4wNEU1MTI4NkZEMzVBN0JF",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:58Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 09. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 8,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "6TSwmxT7QKQ"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "6TSwmxT7QKQ",
+          "videoPublishedAt": "2026-10-08T06:31:18Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "HsnqYZ8g7emmmKHtn6O3xPVGd-0",
+        "id": "UExGdl8zd3pUTmhKWS4wMTYxQzVBRDI1NEVDQUZE",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:32:00Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 10. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 9,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "oPHtOcYp4uo"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "oPHtOcYp4uo",
+          "videoPublishedAt": "2026-10-08T06:31:12Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "aNA0nj-0RVRVnlIaGzs2Wz_E0HM",
+        "id": "UExGdl8zd3pUTmhKWS4zMUEyMkQwOTk0NTg4MDgw",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:54:52Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 11. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 10,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "8npZxriW5as"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "8npZxriW5as",
+          "videoPublishedAt": "2026-10-09T10:48:46Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "C2eULec4r1Pdsua_GNPdHHBaOuo",
+        "id": "UExGdl8zd3pUTmhKWS42QzdBMzlBQzQzRjQ0QkQy",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:54:55Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 12. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 11,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "L3ovh6Z7nvc"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "L3ovh6Z7nvc",
+          "videoPublishedAt": "2026-10-09T10:49:27Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "2I2tak6fNY3lceyEoDnpWghTQmI",
+        "id": "UExGdl8zd3pUTmhKWS41OURENDc2NEM1MDI5Mjky",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:54:57Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 13. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 12,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "npmecbeAuVg"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "npmecbeAuVg",
+          "videoPublishedAt": "2026-10-09T10:49:55Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "2HfShyr5Jb8EL4J9gTX0roGc2L0",
+        "id": "UExGdl8zd3pUTmhKWS4wRjhFM0MxMTU1MEUzQ0VB",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:54:59Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 14. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 13,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "pbR0ndXLCVg"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "pbR0ndXLCVg",
+          "videoPublishedAt": "2026-10-09T10:48:40Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "qXAuHVcKgnHicboSL0bBMjIi3T4",
+        "id": "UExGdl8zd3pUTmhKWS5CNTZFOTNGQzZEODg1RUQx",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:55:01Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 15. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 14,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "6bHgNLvoN78"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "6bHgNLvoN78",
+          "videoPublishedAt": "2026-10-09T10:50:57Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "GvoTtc12P7ErxsCWgYSca3q_fd0",
+        "id": "UExGdl8zd3pUTmhKWS5CNTcxMDQ0NThBNzMxODYz",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:55:03Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 16. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 15,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "4LUQlYZPdz8"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "4LUQlYZPdz8",
+          "videoPublishedAt": "2026-10-09T10:49:33Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "VADFzCe4TFWYhaSdeHDm_vRrR3g",
+        "id": "UExGdl8zd3pUTmhKWS5ERkUyQTM0MzEwQjZCMTY5",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:55:05Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 17. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 16,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "ZPuIr5qA0_0"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "ZPuIr5qA0_0",
+          "videoPublishedAt": "2026-10-09T10:49:45Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "RZBO8_y1QlHlLbcXOfpnscjuWIo",
+        "id": "UExGdl8zd3pUTmhKWS4xM0YyM0RDNDE4REQ1NDA0",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:55:07Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 18. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 17,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "KAxKaPFQGF0"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "KAxKaPFQGF0",
+          "videoPublishedAt": "2026-10-09T10:50:03Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "8YjwlAyN7yXPu13bcPLHYSpmfI0",
+        "id": "UExGdl8zd3pUTmhKWS42MjYzMTMyQjA0QURCN0JF",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:55:09Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 19. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 18,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "ZE4rPACKAR0"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "ZE4rPACKAR0",
+          "videoPublishedAt": "2026-10-09T10:50:27Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "hOOwML4h46vHq7sroQE1hEj7qi4",
+        "id": "UExGdl8zd3pUTmhKWS40MDNEMzA0QTBFRThFMzBE",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:55:12Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 20. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 19,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "I-vfjpbM9Ms"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "I-vfjpbM9Ms",
+          "videoPublishedAt": "2026-10-09T10:54:45Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "tsygQjRQ_dhw5Bz6iiHG3dz8ctU",
+        "id": "UExGdl8zd3pUTmhKWS5DMkU4NTY1QUFGQTYwMDE3",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:00:25Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 21. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 20,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "6VWGlvyLgxM"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "6VWGlvyLgxM",
+          "videoPublishedAt": "2026-10-04T13:01:31Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "IydjBNzhBZSv7LTS7Aq5eRlBHPQ",
+        "id": "UExGdl8zd3pUTmhKWS44Mjc5REFBRUE2MTdFRDU0",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:00:33Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 22. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 21,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "bhdg0w7ipyM"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "bhdg0w7ipyM",
+          "videoPublishedAt": "2026-10-04T13:01:16Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "HVuYmreZimxiCA3zhUwPd4fGDRM",
+        "id": "UExGdl8zd3pUTmhKWS43NDhFRTgwOTRERTU4Rjg3",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:00:41Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 23. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 22,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "N1ke5SUOfAE"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "N1ke5SUOfAE",
+          "videoPublishedAt": "2026-10-04T13:01:16Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "yT5zklzAbloVfl7TRR7SpxlQox4",
+        "id": "UExGdl8zd3pUTmhKWS41QUZGQTY5OTE4QTREQUU4",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:00:49Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 24. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 23,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "MLavazU6sG0"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "MLavazU6sG0",
+          "videoPublishedAt": "2026-10-04T13:01:52Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "dt_7jCdhVfnGOHzRfJhIS3ImPtk",
+        "id": "UExGdl8zd3pUTmhKWS4zRDBDOEZDOUM0MDY5NEEz",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:00:59Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 25. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 24,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "_ZPUSs5HbNE"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "_ZPUSs5HbNE",
+          "videoPublishedAt": "2026-10-04T13:08:26Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "piGZ3d8sIzeQkJhXHWrGvklbmTc",
+        "id": "UExGdl8zd3pUTmhKWS5CMEQ2Mjk5NTc3NDZFRUNB",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:08Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 26. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 25,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "bavyKUklN4w"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "bavyKUklN4w",
+          "videoPublishedAt": "2026-10-04T13:02:10Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "nVy0QB9ruRib2hG9Gw03t13mQvs",
+        "id": "UExGdl8zd3pUTmhKWS42MTI4Njc2QjM1RjU1MjlG",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:18Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 27. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 26,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "bK8JnWxDTL0"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "bK8JnWxDTL0",
+          "videoPublishedAt": "2026-10-04T13:02:56Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "aXigQH34j8dCB36V28lUBxKXIS8",
+        "id": "UExGdl8zd3pUTmhKWS45RjNFMDhGQ0Q2RkFCQTc1",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:28Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 28. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 27,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "4gv1M65ADNs"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "4gv1M65ADNs",
+          "videoPublishedAt": "2026-10-04T13:02:56Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "T5ZFTaj6qRnjVLmv4P5O9eBbMkE",
+        "id": "UExGdl8zd3pUTmhKWS40QTA3NTU2RkM1QzlCMzYx",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:39Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 29. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 28,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "P4YqJKOHJ94"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "P4YqJKOHJ94",
+          "videoPublishedAt": "2026-10-04T13:04:02Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "qtK8OjvgwOtr0qTNXu3l_dSMZ94",
+        "id": "UExGdl8zd3pUTmhKWS5BRjJDODk5REM0NjkzMUIy",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:48Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 30. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 29,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "31uMKPmPC7U"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "31uMKPmPC7U",
+          "videoPublishedAt": "2026-10-04T13:02:52Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "3EV8CFCx4gzUP02ViqjNn3xPNsk",
+        "id": "UExGdl8zd3pUTmhKWS4xOTEzQzhBQzU3MDNDNjcz",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:06Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 31. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 30,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "CWm49r2c8ww"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "CWm49r2c8ww",
+          "videoPublishedAt": "2026-10-05T13:00:45Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "HuERYfOR60bkplOS5vBaZOoIeo8",
+        "id": "UExGdl8zd3pUTmhKWS5GNDg1Njc1QzZERjlFRjE5",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:13Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 32. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 31,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "zVJoXoNIwLs"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "zVJoXoNIwLs",
+          "videoPublishedAt": "2026-10-05T17:00:36Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "dEe6zvNJrQ2VhQzamPlvEC70X1s",
+        "id": "UExGdl8zd3pUTmhKWS4zQzFBN0RGNzNFREFCMjBE",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:20Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 33. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 32,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "KgqFxL7KbQk"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "KgqFxL7KbQk",
+          "videoPublishedAt": "2026-10-05T17:01:04Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "3ECCUCLMcBEeqKLxga_3_-OZ9oo",
+        "id": "UExGdl8zd3pUTmhKWS45NkVENTkxRDdCQUFBMDY4",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:30Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 34. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 33,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "jIKxgDYj4lY"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "jIKxgDYj4lY",
+          "videoPublishedAt": "2026-10-05T17:02:13Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "zvQj3-vR9Gb3bbKwVMS95dm-XXA",
+        "id": "UExGdl8zd3pUTmhKWS5DNkMwRUI2MkI4QkI4NDFG",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:39Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 35. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 34,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "gGwfJwmSzSw"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "gGwfJwmSzSw",
+          "videoPublishedAt": "2026-10-05T17:01:49Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Qo7aN4eT9CS_xcV4tDBdtPjmUMU",
+        "id": "UExGdl8zd3pUTmhKWS5DRUQwODMxQzUyRTlGRkY3",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:48Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 36. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 35,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "EZhv4HSHOpc"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "EZhv4HSHOpc",
+          "videoPublishedAt": "2026-10-05T17:03:03Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "beye0F5IBklj3m9OurmsGB5Xemo",
+        "id": "UExGdl8zd3pUTmhKWS41MzY4MzcwOUFFRUU3QzEx",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:57Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 37. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 36,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "pfTDJPpWiXE"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "pfTDJPpWiXE",
+          "videoPublishedAt": "2026-10-05T17:02:09Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "f29hCSWsHPZz7ysm0WUuR_phQSs",
+        "id": "UExGdl8zd3pUTmhKWS4yQjZFRkExQjFGODk3RUFD",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:01:07Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 38. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 37,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "REybl_HLe1E"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "REybl_HLe1E",
+          "videoPublishedAt": "2026-10-05T17:02:03Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Nmt02_bUbi6Tf41FMbqJoNpmHXE",
+        "id": "UExGdl8zd3pUTmhKWS4yQUJFNUVCMzVDNjcxRTlF",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:01:15Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 39. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 38,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "CCkO_k7ai_g"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "CCkO_k7ai_g",
+          "videoPublishedAt": "2026-10-05T17:02:06Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "gyG6DCo48E1m7Rohjsbhd0DS_Gw",
+        "id": "UExGdl8zd3pUTmhKWS40QzRDOEU0QUYwNUIxN0M1",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:01:24Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 40. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 39,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "sj0EKwItUrA"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "sj0EKwItUrA",
+          "videoPublishedAt": "2026-10-05T17:03:43Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "ra81z581PqO7PXelIBoHprmhmJQ",
+        "id": "UExGdl8zd3pUTmhKWS41RTNBREYwMkI5QzU3RkY2",
+        "snippet": {
+          "publishedAt": "2026-10-06T13:00:28Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 41. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 40,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "91psWvpfSJU"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "91psWvpfSJU",
+          "videoPublishedAt": "2026-10-06T13:03:51Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "UNADYD1Kjz7dGDBCw4dkrrhRjrU",
+        "id": "UExGdl8zd3pUTmhKWS5ENjI1QUI0MDI5NEQzODFE",
+        "snippet": {
+          "publishedAt": "2026-10-06T13:00:53Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 42. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "playlistId": "PLFv_3wzTNhJY",
+          "position": 41,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "5ItXBNJdFpQ"
+          },
+          "videoOwnerChannelTitle": "Anatoliy Orlov",
+          "videoOwnerChannelId": "UCQW45gBcnFjtfa0PXXfhz-w"
+        },
+        "contentDetails": {
+          "videoId": "5ItXBNJdFpQ",
+          "videoPublishedAt": "2026-10-06T13:10:54Z"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 42,
+      "resultsPerPage": 50
+    }
+  },
+  "videos": {
+    "kind": "youtube#videoListResponse",
+    "etag": "3AqLpmSiRy_mBRHMAS_r0DHs0tk",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "4VgjMjCTP1wc0YUqSHwZMx4Y3Lc",
+        "id": "AwsEegJvxOI",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:30:00Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 01. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/AwsEegJvxOI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 01. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT8M43S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "s7wj6SEPve111dkBAPxR54kVJCQ",
+        "id": "2B1s-M2eRUA",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:18Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 02. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/2B1s-M2eRUA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 02. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT31M27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "oeYwtXKaeihpb5DTSyXgcMrEO9Q",
+        "id": "xYOCdzdHl14",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:26Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 03. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xYOCdzdHl14/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 03. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT26M51S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Ax0MgsnuZYbAS0eOM46rcJ8dQsQ",
+        "id": "u-e3hYLsHXs",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:30:41Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 04. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/u-e3hYLsHXs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 04. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2M25S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "PUrOSAtVKfybilhsAePO4nx9yfQ",
+        "id": "RIgj0-yKmpA",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:24Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 05. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/RIgj0-yKmpA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 05. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT18M11S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ligys8EfN_mSbrJNiUwCB-nrY9M",
+        "id": "-MBaDK5htF4",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:37Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 06. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/-MBaDK5htF4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 06. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT14M39S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "D5L-0qGfn0RbnFaVtvclSQj-gPk",
+        "id": "vdUMA9IgqzM",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:30:32Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 07. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/vdUMA9IgqzM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 07. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT3M14S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "rH4J4Dlqd7wy07rcwuIB3a2bEeY",
+        "id": "S3Uy4TjLM-o",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:08Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 08. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/S3Uy4TjLM-o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 08. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT12M1S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "0SzSFQvKRFTVqNcbvbCOI1WoaTg",
+        "id": "6TSwmxT7QKQ",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:18Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 09. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6TSwmxT7QKQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 09. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT8M49S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "JWP-GKfCdJ5Vy34Mso3qbBgjVzg",
+        "id": "oPHtOcYp4uo",
+        "snippet": {
+          "publishedAt": "2026-10-08T06:31:12Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 10. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/oPHtOcYp4uo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 10. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT13M39S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "dbtZEtjaMS7rMsYvrOIvnHFl4kg",
+        "id": "8npZxriW5as",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:48:46Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 11. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/8npZxriW5as/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 11. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT14M1S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "QPIz-XG4CmwVNtQI24xPcqzzm74",
+        "id": "L3ovh6Z7nvc",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:49:27Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 12. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/L3ovh6Z7nvc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 12. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT18M52S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "AHX6DqoGGl_arGOnMbZ71CZcfRs",
+        "id": "npmecbeAuVg",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:49:55Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 13. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/npmecbeAuVg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 13. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT12M13S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "5RAq_d5zAgKmq74iHni6JbTygqY",
+        "id": "pbR0ndXLCVg",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:48:40Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 14. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pbR0ndXLCVg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 14. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT8M26S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "WAlEfVVDEV-K0zflM1nNisOsX1Q",
+        "id": "6bHgNLvoN78",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:50:57Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 15. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6bHgNLvoN78/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 15. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT14M55S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "1bAUQFFMf2oM6kHS-8z4fyGw57Q",
+        "id": "4LUQlYZPdz8",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:49:33Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 16. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/4LUQlYZPdz8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 16. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT15M37S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "UC_RA_0owNJVl0CXF3GS0oc8Qec",
+        "id": "ZPuIr5qA0_0",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:49:45Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 17. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ZPuIr5qA0_0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 17. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT17M44S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "fYxKBOHhVb2dO2KyXWeyOB3X5Zs",
+        "id": "KAxKaPFQGF0",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:50:03Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 18. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/KAxKaPFQGF0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 18. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT23M6S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "V3D9-55he4K5jdYpjVVBeZD0g1g",
+        "id": "ZE4rPACKAR0",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:50:27Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 19. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ZE4rPACKAR0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 19. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT23M36S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "iek7gtVghdKLpgNaNL12neALjnI",
+        "id": "I-vfjpbM9Ms",
+        "snippet": {
+          "publishedAt": "2026-10-09T10:54:45Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 20. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/I-vfjpbM9Ms/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 20. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.\n\nВерсия: v11"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT38M23S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "kwgEcO_98ESA1ZBaG7kqNChc45Q",
+        "id": "6VWGlvyLgxM",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:31Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 21. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6VWGlvyLgxM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 21. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT18M51S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "XFbWrw5_hwQoapcwxqB9oexZPUc",
+        "id": "bhdg0w7ipyM",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:16Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 22. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bhdg0w7ipyM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 22. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT9M34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "IoMtGckGwvK74C7Ny5e9MP15BoQ",
+        "id": "N1ke5SUOfAE",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:16Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 23. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/N1ke5SUOfAE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 23. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT8M27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "JIkJvkzJ0_rL0VfSAKC0869yljs",
+        "id": "MLavazU6sG0",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:01:52Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 24. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/MLavazU6sG0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 24. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT19M39S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "1RYbUDEvPHF5Rj8kWrmyTnFeM30",
+        "id": "_ZPUSs5HbNE",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:08:26Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 25. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/_ZPUSs5HbNE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 25. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT21M6S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "-0n6pY7YM1jf8kDLudsblWWWCNw",
+        "id": "bavyKUklN4w",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:02:10Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 26. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bavyKUklN4w/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 26. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT14M20S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "VL1bT-RGloWXnM0jpLY56rIsfdY",
+        "id": "bK8JnWxDTL0",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:02:56Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 27. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bK8JnWxDTL0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 27. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT25M29S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "KNweGUVtH7VzoXtfrHACyXhATZE",
+        "id": "4gv1M65ADNs",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:02:56Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 28. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/4gv1M65ADNs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 28. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT18M51S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "K8CN-APHa1_j608I_hg_jkMdFlE",
+        "id": "P4YqJKOHJ94",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:04:02Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 29. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/P4YqJKOHJ94/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 29. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT31M1S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "kkyPt7s5GzMhq6wlYcWNDmctqAk",
+        "id": "31uMKPmPC7U",
+        "snippet": {
+          "publishedAt": "2026-10-04T13:02:52Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 30. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/31uMKPmPC7U/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 30. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT19M48S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "murBM5gnqIbIpFXvUNT4jo2kfIo",
+        "id": "CWm49r2c8ww",
+        "snippet": {
+          "publishedAt": "2026-10-05T13:00:45Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 31. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/CWm49r2c8ww/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 31. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2M19S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "sOx2KHYD1b3sDrahpDIc-OmSEwU",
+        "id": "zVJoXoNIwLs",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:00:36Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 32. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/zVJoXoNIwLs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 32. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2M26S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "3jzMCbL5JFmQw_YlRUZ90gNCcm8",
+        "id": "KgqFxL7KbQk",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:01:04Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 33. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/KgqFxL7KbQk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 33. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT3M10S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "lV-I0eiE0VfsQiCIvEtHi_cEH1w",
+        "id": "jIKxgDYj4lY",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:02:13Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 34. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/jIKxgDYj4lY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 34. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT26M",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "yFwIBFDfJB7cHbDzSVuMktrU0fM",
+        "id": "gGwfJwmSzSw",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:01:49Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 35. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/gGwfJwmSzSw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 35. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT13M22S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "p_ylyYZrDzjSV_SNklJDSDf5hLc",
+        "id": "EZhv4HSHOpc",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:03:03Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 36. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/EZhv4HSHOpc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 36. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT26M54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "GpIEddSXrlKdg8BYXT0kIDz1xns",
+        "id": "pfTDJPpWiXE",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:02:09Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 37. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pfTDJPpWiXE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 37. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT20M19S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "RVrzzDS1-7AlRvpXkRXDvZ55xvk",
+        "id": "REybl_HLe1E",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:02:03Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 38. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/REybl_HLe1E/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 38. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT14M6S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "81X54zItJpNQ49ZllYIATIUN8gE",
+        "id": "CCkO_k7ai_g",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:02:06Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 39. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/CCkO_k7ai_g/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 39. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT12M30S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "09bSFioCHdrajohXOnds6gpiqpM",
+        "id": "sj0EKwItUrA",
+        "snippet": {
+          "publishedAt": "2026-10-05T17:03:43Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 40. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/sj0EKwItUrA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 40. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT20M25S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "TckTauonIwimYimf4Ht33_aULKU",
+        "id": "91psWvpfSJU",
+        "snippet": {
+          "publishedAt": "2026-10-06T13:03:51Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 41. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/91psWvpfSJU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 41. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT54M50S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "fmrVedJswdrGfmdF33B7f0T4ZPI",
+        "id": "5ItXBNJdFpQ",
+        "snippet": {
+          "publishedAt": "2026-10-06T13:10:54Z",
+          "channelId": "UCQW45gBcnFjtfa0PXXfhz-w",
+          "title": "Глава 42. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+          "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/5ItXBNJdFpQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Anatoliy Orlov",
+          "categoryId": "27",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Глава 42. Тонкая Структура (Fine Structure). Аудиокнига. Сэм Хьюз (Sam Hughes, qntm).",
+            "description": "https://github.com/anatolix/narrator\n\nАудиокнига «Тонкая структура» (Fine Structure) Сэма Хьюза (Sam Hughes, qntm).\nОзвучено нейросетью."
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2H35M34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "true",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular",
+          "hasCustomThumbnail": false
+        },
+        "status": {
+          "uploadStatus": "processed",
+          "privacyStatus": "public",
+          "license": "youtube",
+          "embeddable": true,
+          "publicStatsViewable": true,
+          "madeForKids": false,
+          "selfDeclaredMadeForKids": false
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 42,
+      "resultsPerPage": 42
+    }
+  }
+}

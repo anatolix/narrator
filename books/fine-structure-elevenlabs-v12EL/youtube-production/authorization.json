@@ -1,0 +1,12 @@
+{
+  "authorized_by": "Anatoly Orlov",
+  "date": "2026-12-04",
+  "scope": "Replace Fine Structure chapters 1..42 on own YouTube channel sequentially until upload limit",
+  "channel_id": "UCQW45gBcnFjtfa0PXXfhz-w",
+  "playlist_id": "PLFv_3wzTNhJY",
+  "sequence": ["verify local video and subtitles against QC", "upload one privately", "wait processed and Russian captions serving", "publish and verify", "insert new in same playlist position", "remove old playlist entry and verify all42 order", "delete only that old video and verify", "next chapter"],
+  "stop_on": ["uploadLimitExceeded", "quotaExceeded", "dailyLimitExceeded", "uncertain API mutation", "unexpected playlist", "failed processing"],
+  "automatic_restart": false,
+  "state": "scratch/yt-v12el/state.json (private; includes resumable upload URLs)",
+  "old_videos_snapshot": "preflight.json"
+}
