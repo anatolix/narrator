@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_exact_two_asr",
+  "audio_sha256": "2c65ccab2db02ca2575c2451fc7dd24e80d6a987fe78d4bdea185d3af8257301",
+  "expected_text": "да",
+  "heard_text": "да",
+  "scribe_text": "Да",
+  "yandex_text": "Да",
+  "independent_asr_agreement": true,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "All source words exact in isolated Scribe and independent Yandex; no normalization beyond punctuation/stress/ё.",
+  "replacement_applied": false
+}

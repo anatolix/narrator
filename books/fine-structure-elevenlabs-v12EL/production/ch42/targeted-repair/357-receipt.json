@@ -1,0 +1,18 @@
+{
+  "sha256": "9a0d78c3bb2f696fdc07b7419356c7d729417d5232200930bfbfb23f6a51c1b8",
+  "bytes": 163465,
+  "payload": {
+    "text": "кричи́т вы́мокшая, покры́тая синяка́ми и кочене́ющая А́нна, когда́ они́ вылета́ют и́з подво́дного тунне́ля и начина́ют уходи́ть из зо́ны досяга́емости велика́на.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "JAIZkOJHsU0nwQqvsB5g",
+  "character_cost": "64",
+  "commit": "29df9740be580b7a2aaf116a9291735153273aa9"
+}

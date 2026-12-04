@@ -1,0 +1,16 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Итак",
+  "words": [
+    {
+      "text": "Итак",
+      "start": 0.34,
+      "end": 0.78,
+      "type": "word",
+      "logprob": -0.0002002515539061278
+    }
+  ],
+  "transcription_id": "BzGc7A9eb5anU1Kezuug",
+  "audio_duration_secs": 1.12
+}

@@ -1,0 +1,44 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Та, что справа",
+  "words": [
+    {
+      "text": "Та,",
+      "start": 0.06,
+      "end": 0.26,
+      "type": "word",
+      "logprob": -0.797419548034668
+    },
+    {
+      "text": " ",
+      "start": 0.26,
+      "end": 0.68,
+      "type": "spacing",
+      "logprob": -0.0025749404449015856
+    },
+    {
+      "text": "что",
+      "start": 0.68,
+      "end": 0.88,
+      "type": "word",
+      "logprob": -0.0025749404449015856
+    },
+    {
+      "text": " ",
+      "start": 0.88,
+      "end": 0.94,
+      "type": "spacing",
+      "logprob": -0.003912652377039194
+    },
+    {
+      "text": "справа",
+      "start": 0.94,
+      "end": 1.38,
+      "type": "word",
+      "logprob": -0.003912652377039194
+    }
+  ],
+  "transcription_id": "1dQdeVkhxxRITTIvRmJR",
+  "audio_duration_secs": 1.76
+}

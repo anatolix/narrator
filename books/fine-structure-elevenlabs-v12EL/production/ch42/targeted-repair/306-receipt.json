@@ -1,0 +1,9 @@
+{
+  "sha256": "2c65ccab2db02ca2575c2451fc7dd24e80d6a987fe78d4bdea185d3af8257301",
+  "bytes": 16344,
+  "request_id": null,
+  "new_tts_calls": 0,
+  "trim_start_seconds": 0.8,
+  "source_chunk_sha256": "3cd1a625dcc27911fc16261c339756e053a3abefdb730a89d1ceb459b7f083f0",
+  "commit": "29df9740be580b7a2aaf116a9291735153273aa9"
+}

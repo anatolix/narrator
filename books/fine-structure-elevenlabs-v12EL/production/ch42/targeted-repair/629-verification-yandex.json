@@ -1,0 +1,9 @@
+{
+  "result": "Да вот она",
+  "parts": [
+    {
+      "result": "Да вот она"
+    }
+  ],
+  "note": "split <=25s; boundaries can split words, inspect with full Scribe"
+}

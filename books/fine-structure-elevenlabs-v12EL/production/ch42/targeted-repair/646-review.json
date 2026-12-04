@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_exact_two_asr",
+  "audio_sha256": "124aa8f92df6406aea329f633fd6305885df667568c7f527568f09b3fa4337f8",
+  "expected_text": "итак",
+  "heard_text": "итак",
+  "scribe_text": "Итак",
+  "yandex_text": "Итак",
+  "independent_asr_agreement": true,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "All source words exact in isolated Scribe and independent Yandex; no normalization beyond punctuation/stress/ё.",
+  "replacement_applied": false
+}

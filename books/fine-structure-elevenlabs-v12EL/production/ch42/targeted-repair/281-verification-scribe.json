@@ -1,0 +1,16 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Нет",
+  "words": [
+    {
+      "text": "Нет",
+      "start": 0.3,
+      "end": 0.6,
+      "type": "word",
+      "logprob": -7.950943836476654e-05
+    }
+  ],
+  "transcription_id": "y9jHOawYK60eNlpJFkyH",
+  "audio_duration_secs": 0.86
+}

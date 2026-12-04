@@ -1,0 +1,240 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Да. Стерев Мооку из истории, он одновременно уничтожил и собственные воспоминания обо всем, что с ним связано",
+  "words": [
+    {
+      "text": "Да.",
+      "start": 0.28,
+      "end": 0.52,
+      "type": "word",
+      "logprob": -0.01835820321563612
+    },
+    {
+      "text": " ",
+      "start": 0.52,
+      "end": 0.52,
+      "type": "spacing",
+      "logprob": -0.0033833899069577456
+    },
+    {
+      "text": "Стерев",
+      "start": 1.24,
+      "end": 1.62,
+      "type": "word",
+      "logprob": -0.0009805439034759427
+    },
+    {
+      "text": " ",
+      "start": 1.62,
+      "end": 1.68,
+      "type": "spacing",
+      "logprob": -0.00154292699880898
+    },
+    {
+      "text": "Мооку",
+      "start": 1.68,
+      "end": 2.02,
+      "type": "word",
+      "logprob": -0.15688489498570563
+    },
+    {
+      "text": " ",
+      "start": 2.02,
+      "end": 2.06,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "из",
+      "start": 2.06,
+      "end": 2.14,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 2.14,
+      "end": 2.2,
+      "type": "spacing",
+      "logprob": -5.519237674889155e-05
+    },
+    {
+      "text": "истории,",
+      "start": 2.2,
+      "end": 2.74,
+      "type": "word",
+      "logprob": -9.042671217684983e-05
+    },
+    {
+      "text": " ",
+      "start": 2.74,
+      "end": 3.02,
+      "type": "spacing",
+      "logprob": -1.1920922133867862e-06
+    },
+    {
+      "text": "он",
+      "start": 3.02,
+      "end": 3.12,
+      "type": "word",
+      "logprob": -1.1920922133867862e-06
+    },
+    {
+      "text": " ",
+      "start": 3.12,
+      "end": 3.16,
+      "type": "spacing",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": "одновременно",
+      "start": 3.16,
+      "end": 3.84,
+      "type": "word",
+      "logprob": -3.576278118089249e-07
+    },
+    {
+      "text": " ",
+      "start": 3.84,
+      "end": 3.9,
+      "type": "spacing",
+      "logprob": -2.098061486321967e-05
+    },
+    {
+      "text": "уничтожил",
+      "start": 3.9,
+      "end": 4.58,
+      "type": "word",
+      "logprob": -5.133722758425089e-05
+    },
+    {
+      "text": " ",
+      "start": 4.58,
+      "end": 4.64,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "и",
+      "start": 4.64,
+      "end": 4.74,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 4.74,
+      "end": 4.82,
+      "type": "spacing",
+      "logprob": -0.00016592556494288146
+    },
+    {
+      "text": "собственные",
+      "start": 4.82,
+      "end": 5.4,
+      "type": "word",
+      "logprob": -0.00016592556494288146
+    },
+    {
+      "text": " ",
+      "start": 5.4,
+      "end": 5.42,
+      "type": "spacing",
+      "logprob": -8.4638240878121e-06
+    },
+    {
+      "text": "воспоминания",
+      "start": 5.44,
+      "end": 6.2,
+      "type": "word",
+      "logprob": -6.407472703529038e-06
+    },
+    {
+      "text": " ",
+      "start": 6.2,
+      "end": 6.26,
+      "type": "spacing",
+      "logprob": -3.2186455882765586e-06
+    },
+    {
+      "text": "обо",
+      "start": 6.26,
+      "end": 6.44,
+      "type": "word",
+      "logprob": -3.2186455882765586e-06
+    },
+    {
+      "text": " ",
+      "start": 6.44,
+      "end": 6.5,
+      "type": "spacing",
+      "logprob": -0.014178375713527203
+    },
+    {
+      "text": "всем,",
+      "start": 6.5,
+      "end": 6.84,
+      "type": "word",
+      "logprob": -0.011343368141751853
+    },
+    {
+      "text": " ",
+      "start": 6.84,
+      "end": 7.0,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "что",
+      "start": 7.0,
+      "end": 7.14,
+      "type": "word",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": " ",
+      "start": 7.14,
+      "end": 7.2,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "с",
+      "start": 7.2,
+      "end": 7.22,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 7.22,
+      "end": 7.26,
+      "type": "spacing",
+      "logprob": -1.6689286894688848e-06
+    },
+    {
+      "text": "ним",
+      "start": 7.26,
+      "end": 7.42,
+      "type": "word",
+      "logprob": -1.6689286894688848e-06
+    },
+    {
+      "text": " ",
+      "start": 7.42,
+      "end": 7.48,
+      "type": "spacing",
+      "logprob": -0.0003620922507252544
+    },
+    {
+      "text": "связано",
+      "start": 7.48,
+      "end": 8.0,
+      "type": "word",
+      "logprob": -0.0003620922507252544
+    }
+  ],
+  "transcription_id": "EK7dIBcib0lfO0ju8NEu",
+  "audio_duration_secs": 8.21
+}

@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+  "audio_sha256": "0ee2c639ddfac5e73b423ef27ae83afdf431f951729af2a027800063509936ef",
+  "expected_text": "хм",
+  "heard_text": "хм",
+  "scribe_text": "Хм",
+  "yandex_text": "",
+  "independent_asr_agreement": false,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "Trim-only: original two Хм confirmed in earlier raw ASR; cut1.00s in silence before second1.32s. Candidate Scribe one Хм; Yandex empty on nonlexical sound. Empty ASR is NOT physical absence. No claim independent exact agreement or human listening.",
+  "replacement_applied": false
+}

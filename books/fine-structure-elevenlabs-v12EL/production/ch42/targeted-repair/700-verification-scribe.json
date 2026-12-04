@@ -1,0 +1,16 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Вот-вот",
+  "words": [
+    {
+      "text": "Вот-вот",
+      "start": 0.26,
+      "end": 0.76,
+      "type": "word",
+      "logprob": -4.0427220613180127e-05
+    }
+  ],
+  "transcription_id": "IgUNAvIcNIsp3iTarwp4",
+  "audio_duration_secs": 1.16
+}

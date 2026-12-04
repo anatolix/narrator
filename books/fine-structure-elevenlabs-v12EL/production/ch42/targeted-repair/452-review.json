@@ -1,0 +1,14 @@
+{
+  "approved": false,
+  "status": "awaiting_user_ear",
+  "audio_sha256": "a9b67e8892615685a4d37b0e41e2c0807a3ad98125704db9deb16f9881d88a30",
+  "expected_text": "та что справа",
+  "heard_text": "та что справа",
+  "scribe_text": "Та, что справа",
+  "yandex_text": "Да что справа",
+  "independent_asr_agreement": false,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "HOLD: neutral candidate Scribe Та, что справа, but Yandex Да что справа. Initial consonant cannot be declared fixed from conflicting engines. User ear needed before replacement.",
+  "replacement_applied": false
+}

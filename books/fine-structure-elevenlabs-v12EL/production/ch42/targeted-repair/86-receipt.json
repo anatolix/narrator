@@ -1,0 +1,18 @@
+{
+  "sha256": "60ab0932c6493959669b39aaa40a63d6b32c876b0af43d870a3d9bedcf0b5690",
+  "bytes": 28046,
+  "payload": {
+    "text": "кричи́т в отве́т Митч.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "scOGUWaF23zRDVXAwHtI",
+  "character_cost": "9",
+  "commit": "29df9740be580b7a2aaf116a9291735153273aa9"
+}

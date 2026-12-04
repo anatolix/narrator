@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+  "audio_sha256": "0ee2c639ddfac5e73b423ef27ae83afdf431f951729af2a027800063509936ef",
+  "expected_text": "хм",
+  "heard_text": "хм",
+  "scribe_text": "Хм",
+  "yandex_text": "",
+  "independent_asr_agreement": false,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "Same bytes and payload as412; same trim provenance, one Хм in Scribe, empty Yandex. Empty ASR does not establish missing sound.",
+  "replacement_applied": false
+}

@@ -1,0 +1,9 @@
+{
+  "result": "Во 1 ты понятия не имеешь о чем говоришь",
+  "parts": [
+    {
+      "result": "Во 1 ты понятия не имеешь о чем говоришь"
+    }
+  ],
+  "note": "split <=25s; boundaries can split words, inspect with full Scribe"
+}

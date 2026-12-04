@@ -1,0 +1,18 @@
+{
+  "sha256": "a9b67e8892615685a4d37b0e41e2c0807a3ad98125704db9deb16f9881d88a30",
+  "bytes": 29300,
+  "payload": {
+    "text": "Та́, что спра́ва.",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "667Xsr0KbgPSIjdOZEa0",
+  "character_cost": "7",
+  "commit": "29df9740be580b7a2aaf116a9291735153273aa9"
+}

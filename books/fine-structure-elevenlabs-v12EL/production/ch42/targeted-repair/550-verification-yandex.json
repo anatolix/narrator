@@ -1,0 +1,9 @@
+{
+  "result": "Стек",
+  "parts": [
+    {
+      "result": "Стек"
+    }
+  ],
+  "note": "split <=25s; boundaries can split words, inspect with full Scribe"
+}

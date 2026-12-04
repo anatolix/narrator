@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+  "audio_sha256": "595b7f4c104db2b6265b92a11bb01abc8437454218f0b4922ce4d681b3dbcbf1",
+  "expected_text": "да стерев муоку из истории он одновременно уничтожил и собственные воспоминания обо всем что с ним связано",
+  "heard_text": "да стерев мооку из истории он одновременно уничтожил и собственные воспоминания обо всем что с ним связано",
+  "scribe_text": "Да. Стерев Мооку из истории, он одновременно уничтожил и собственные воспоминания обо всем, что с ним связано",
+  "yandex_text": "Да стерев моку из истории он одновременно уничтожил и собственные воспоминания обо всем что с ним связано",
+  "independent_asr_agreement": false,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "Trim removes first Да only. Candidate has one Да in both engines; existing Муока/Моока/Мока name pronunciation uncertainty retained. No re-synthesis and no lexical repair of the name claimed.",
+  "replacement_applied": false
+}

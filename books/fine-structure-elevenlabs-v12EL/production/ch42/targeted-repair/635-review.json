@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_exact_two_asr",
+  "audio_sha256": "5e7258e66a75098486a326a984e8b9c62d22abd93527517735d1dd57ea58c336",
+  "expected_text": "нет это вынос мозга",
+  "heard_text": "нет это вынос мозга",
+  "scribe_text": "Нет, это вынос мозга",
+  "yandex_text": "Нет это вынос мозга",
+  "independent_asr_agreement": true,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "All source words exact in isolated Scribe and independent Yandex; no normalization beyond punctuation/stress/ё.",
+  "replacement_applied": false
+}

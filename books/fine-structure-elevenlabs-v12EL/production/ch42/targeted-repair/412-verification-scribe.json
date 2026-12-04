@@ -1,0 +1,16 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Хм",
+  "words": [
+    {
+      "text": "Хм",
+      "start": 0.32,
+      "end": 0.56,
+      "type": "word",
+      "logprob": -0.0033869153121486306
+    }
+  ],
+  "transcription_id": "nnx7LfRpvE5pvgFtXUph",
+  "audio_duration_secs": 1.08
+}

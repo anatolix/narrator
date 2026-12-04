@@ -1,0 +1,16 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Да",
+  "words": [
+    {
+      "text": "Да",
+      "start": 0.34,
+      "end": 0.6,
+      "type": "word",
+      "logprob": -7.772143726469949e-05
+    }
+  ],
+  "transcription_id": "i7nrh5rXutguI9StOzBM",
+  "audio_duration_secs": 0.96
+}

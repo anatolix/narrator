@@ -1,0 +1,58 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Нет, это вынос мозга",
+  "words": [
+    {
+      "text": "Нет,",
+      "start": 0.3,
+      "end": 0.62,
+      "type": "word",
+      "logprob": -0.003690423556577116
+    },
+    {
+      "text": " ",
+      "start": 0.62,
+      "end": 1.02,
+      "type": "spacing",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": "это",
+      "start": 1.02,
+      "end": 1.24,
+      "type": "word",
+      "logprob": -8.344646857949556e-07
+    },
+    {
+      "text": " ",
+      "start": 1.24,
+      "end": 1.3,
+      "type": "spacing",
+      "logprob": -5.018585216021165e-05
+    },
+    {
+      "text": "вынос",
+      "start": 1.3,
+      "end": 1.74,
+      "type": "word",
+      "logprob": -3.0874605363351294e-05
+    },
+    {
+      "text": " ",
+      "start": 1.74,
+      "end": 1.8,
+      "type": "spacing",
+      "logprob": -4.303362584323622e-05
+    },
+    {
+      "text": "мозга",
+      "start": 1.8,
+      "end": 2.2,
+      "type": "word",
+      "logprob": -4.303362584323622e-05
+    }
+  ],
+  "transcription_id": "OVsZHB1tpt87AE6qO0ry",
+  "audio_duration_secs": 2.56
+}

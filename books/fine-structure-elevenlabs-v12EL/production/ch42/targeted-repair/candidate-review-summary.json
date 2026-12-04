@@ -1,0 +1,137 @@
+{
+  "candidates": [
+    {
+      "chunk": 52,
+      "status": "rejected_missing_source_word",
+      "approved": false,
+      "audio_sha256": "be99b526607d4db94b5971a4d03100e84cd58094ee641b919c10d5dcc08a1e40"
+    },
+    {
+      "chunk": 86,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "60ab0932c6493959669b39aaa40a63d6b32c876b0af43d870a3d9bedcf0b5690"
+    },
+    {
+      "chunk": 101,
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "approved": true,
+      "audio_sha256": "10c212d22bdd2ff42daa693a7bcc43218c852dd03c6ffbe217c1bddb6ce4c5be"
+    },
+    {
+      "chunk": 133,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "5ca8a7ea550aebd5e0aa617e497e0530e4dda8c2d57670deac236e53eec6f207"
+    },
+    {
+      "chunk": 262,
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "approved": true,
+      "audio_sha256": "7c931bd416f9c25ba5195fe58a7024a0dc4995791e66abf2f64c2380758387a1"
+    },
+    {
+      "chunk": 274,
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "approved": true,
+      "audio_sha256": "595b7f4c104db2b6265b92a11bb01abc8437454218f0b4922ce4d681b3dbcbf1"
+    },
+    {
+      "chunk": 281,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "da709fcc65ec5e0562586668f7dad057fc74a1626effe5fb1272164d75d8facf"
+    },
+    {
+      "chunk": 306,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "2c65ccab2db02ca2575c2451fc7dd24e80d6a987fe78d4bdea185d3af8257301"
+    },
+    {
+      "chunk": 315,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "2c65ccab2db02ca2575c2451fc7dd24e80d6a987fe78d4bdea185d3af8257301"
+    },
+    {
+      "chunk": 357,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "9a0d78c3bb2f696fdc07b7419356c7d729417d5232200930bfbfb23f6a51c1b8"
+    },
+    {
+      "chunk": 391,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "e2f398ca6e57ac3e4e9ab1c892cae3447af3fccdb90a6c1a28e9c43a740d6ce7"
+    },
+    {
+      "chunk": 412,
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "approved": true,
+      "audio_sha256": "0ee2c639ddfac5e73b423ef27ae83afdf431f951729af2a027800063509936ef"
+    },
+    {
+      "chunk": 422,
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "approved": true,
+      "audio_sha256": "0ee2c639ddfac5e73b423ef27ae83afdf431f951729af2a027800063509936ef"
+    },
+    {
+      "chunk": 452,
+      "status": "awaiting_user_ear",
+      "approved": false,
+      "audio_sha256": "a9b67e8892615685a4d37b0e41e2c0807a3ad98125704db9deb16f9881d88a30"
+    },
+    {
+      "chunk": 453,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "3c81cba3fd28865cc7d4650bdd8fd6220a98a1feaf2cea79645a7eb7cd880319"
+    },
+    {
+      "chunk": 550,
+      "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+      "approved": true,
+      "audio_sha256": "de3f55a9ede7ec758e0b3cb21f00acd1b070f42a99b74f194cca1183010976b3"
+    },
+    {
+      "chunk": 629,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "84e0d3c476cff59d41e859f5be57477fd2c0ae993aa92f921f714287e6122977"
+    },
+    {
+      "chunk": 635,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "5e7258e66a75098486a326a984e8b9c62d22abd93527517735d1dd57ea58c336"
+    },
+    {
+      "chunk": 646,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "124aa8f92df6406aea329f633fd6305885df667568c7f527568f09b3fa4337f8"
+    },
+    {
+      "chunk": 700,
+      "status": "verified_exact_two_asr",
+      "approved": true,
+      "audio_sha256": "92ccc26bd845cd1ec82d1580696b1ddf7cd7ae0753dbb3781390f735ed06d249"
+    }
+  ],
+  "approved_candidates": 18,
+  "rejected": [
+    52
+  ],
+  "awaiting_user_ear": [
+    452
+  ],
+  "other_original_clips_user_question": [
+    553,
+    558
+  ],
+  "apply_permitted": false,
+  "reason": "All20 apply guard must remain closed;52 rejected and452 unresolved. heard_text retains actual normalized Scribe, not fabricated source equality."
+}

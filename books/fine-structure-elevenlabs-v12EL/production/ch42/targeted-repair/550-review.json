@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_with_explicit_asr_or_pronunciation_warnings",
+  "audio_sha256": "de3f55a9ede7ec758e0b3cb21f00acd1b070f42a99b74f194cca1183010976b3",
+  "expected_text": "щелк",
+  "heard_text": "щелк",
+  "scribe_text": "Щёлк",
+  "yandex_text": "Стек",
+  "independent_asr_agreement": false,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "Trim-only: first duplicate removed in silence; Scribe Щёлк once, Yandex Стек. Existing sound/orthography ambiguity not waived as exact agreement. Earlier full and independent original ASR had two Щёлк; candidate does not re-synthesize pronunciation.",
+  "replacement_applied": false
+}

@@ -1,0 +1,58 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Кричит в ответ Митч",
+  "words": [
+    {
+      "text": "Кричит",
+      "start": 0.06,
+      "end": 0.56,
+      "type": "word",
+      "logprob": -0.014480831905984815
+    },
+    {
+      "text": " ",
+      "start": 0.56,
+      "end": 0.68,
+      "type": "spacing",
+      "logprob": -7.152531907195225e-06
+    },
+    {
+      "text": "в",
+      "start": 0.68,
+      "end": 0.72,
+      "type": "word",
+      "logprob": -7.152531907195225e-06
+    },
+    {
+      "text": " ",
+      "start": 0.72,
+      "end": 0.76,
+      "type": "spacing",
+      "logprob": -3.3378546504536644e-06
+    },
+    {
+      "text": "ответ",
+      "start": 0.76,
+      "end": 1.1,
+      "type": "word",
+      "logprob": -3.3378546504536644e-06
+    },
+    {
+      "text": " ",
+      "start": 1.1,
+      "end": 1.14,
+      "type": "spacing",
+      "logprob": -0.027013834565877914
+    },
+    {
+      "text": "Митч",
+      "start": 1.16,
+      "end": 1.44,
+      "type": "word",
+      "logprob": -0.025287607917562127
+    }
+  ],
+  "transcription_id": "WlyODxM8QXGyIne1yA2o",
+  "audio_duration_secs": 1.68
+}

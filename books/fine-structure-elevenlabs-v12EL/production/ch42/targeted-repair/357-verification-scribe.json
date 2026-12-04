@@ -1,0 +1,282 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Кричит вымокшая, покрытая синяками и коченеющая Анна, когда они вылетают из подводного туннеля и начинают уходить из зоны досягаемости великана",
+  "words": [
+    {
+      "text": "Кричит",
+      "start": 0.06,
+      "end": 0.48,
+      "type": "word",
+      "logprob": -0.015754512948963868
+    },
+    {
+      "text": " ",
+      "start": 0.48,
+      "end": 0.58,
+      "type": "spacing",
+      "logprob": -0.0008027906878851354
+    },
+    {
+      "text": "вымокшая,",
+      "start": 0.62,
+      "end": 1.24,
+      "type": "word",
+      "logprob": -0.0009209177979856678
+    },
+    {
+      "text": " ",
+      "start": 1.24,
+      "end": 1.46,
+      "type": "spacing",
+      "logprob": -0.0001646144810365513
+    },
+    {
+      "text": "покрытая",
+      "start": 1.46,
+      "end": 1.94,
+      "type": "word",
+      "logprob": -0.0001175465067717596
+    },
+    {
+      "text": " ",
+      "start": 1.94,
+      "end": 2.0,
+      "type": "spacing",
+      "logprob": -1.0132738680113107e-05
+    },
+    {
+      "text": "синяками",
+      "start": 2.0,
+      "end": 2.6,
+      "type": "word",
+      "logprob": -0.00010863894704016275
+    },
+    {
+      "text": " ",
+      "start": 2.6,
+      "end": 2.7,
+      "type": "spacing",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": "и",
+      "start": 2.7,
+      "end": 2.76,
+      "type": "word",
+      "logprob": -4.768370445162873e-07
+    },
+    {
+      "text": " ",
+      "start": 2.76,
+      "end": 2.8,
+      "type": "spacing",
+      "logprob": -0.00043132537393830717
+    },
+    {
+      "text": "коченеющая",
+      "start": 2.8,
+      "end": 3.58,
+      "type": "word",
+      "logprob": -0.00025007601361721755
+    },
+    {
+      "text": " ",
+      "start": 3.58,
+      "end": 3.84,
+      "type": "spacing",
+      "logprob": -0.00016139635408762842
+    },
+    {
+      "text": "Анна,",
+      "start": 3.84,
+      "end": 4.18,
+      "type": "word",
+      "logprob": -0.00014513817004626616
+    },
+    {
+      "text": " ",
+      "start": 4.18,
+      "end": 4.48,
+      "type": "spacing",
+      "logprob": -7.986990567587782e-06
+    },
+    {
+      "text": "когда",
+      "start": 4.48,
+      "end": 4.74,
+      "type": "word",
+      "logprob": -7.986990567587782e-06
+    },
+    {
+      "text": " ",
+      "start": 4.74,
+      "end": 4.78,
+      "type": "spacing",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": "они",
+      "start": 4.78,
+      "end": 4.94,
+      "type": "word",
+      "logprob": -7.152555099310121e-07
+    },
+    {
+      "text": " ",
+      "start": 4.94,
+      "end": 4.96,
+      "type": "spacing",
+      "logprob": -1.7881377516459906e-06
+    },
+    {
+      "text": "вылетают",
+      "start": 4.96,
+      "end": 5.44,
+      "type": "word",
+      "logprob": -3.4927146288055155e-05
+    },
+    {
+      "text": " ",
+      "start": 5.44,
+      "end": 5.48,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "из",
+      "start": 5.5,
+      "end": 5.6,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 5.6,
+      "end": 5.64,
+      "type": "spacing",
+      "logprob": -0.00015424491721205413
+    },
+    {
+      "text": "подводного",
+      "start": 5.64,
+      "end": 6.16,
+      "type": "word",
+      "logprob": -9.259463404021062e-05
+    },
+    {
+      "text": " ",
+      "start": 6.16,
+      "end": 6.24,
+      "type": "spacing",
+      "logprob": -0.0008850948070175946
+    },
+    {
+      "text": "туннеля",
+      "start": 6.24,
+      "end": 6.72,
+      "type": "word",
+      "logprob": -0.00027187212861333265
+    },
+    {
+      "text": " ",
+      "start": 6.72,
+      "end": 7.0,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "и",
+      "start": 7.0,
+      "end": 7.04,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 7.04,
+      "end": 7.08,
+      "type": "spacing",
+      "logprob": -0.0003084660565946251
+    },
+    {
+      "text": "начинают",
+      "start": 7.08,
+      "end": 7.56,
+      "type": "word",
+      "logprob": -0.0003084660565946251
+    },
+    {
+      "text": " ",
+      "start": 7.56,
+      "end": 7.62,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "уходить",
+      "start": 7.64,
+      "end": 8.06,
+      "type": "word",
+      "logprob": -0.00013326563306545073
+    },
+    {
+      "text": " ",
+      "start": 8.06,
+      "end": 8.119,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "из",
+      "start": 8.119,
+      "end": 8.26,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 8.26,
+      "end": 8.32,
+      "type": "spacing",
+      "logprob": -1.07287787614041e-05
+    },
+    {
+      "text": "зоны",
+      "start": 8.34,
+      "end": 8.56,
+      "type": "word",
+      "logprob": -1.07287787614041e-05
+    },
+    {
+      "text": " ",
+      "start": 8.56,
+      "end": 8.62,
+      "type": "spacing",
+      "logprob": -0.004998805467039347
+    },
+    {
+      "text": "досягаемости",
+      "start": 8.62,
+      "end": 9.36,
+      "type": "word",
+      "logprob": -0.0017892182756137724
+    },
+    {
+      "text": " ",
+      "start": 9.36,
+      "end": 9.4,
+      "type": "spacing",
+      "logprob": -0.01664137654006481
+    },
+    {
+      "text": "великана",
+      "start": 9.4,
+      "end": 9.98,
+      "type": "word",
+      "logprob": -0.008348761270099203
+    }
+  ],
+  "transcription_id": "bLucsiJ720mUe1mbjqbE",
+  "audio_duration_secs": 10.16
+}

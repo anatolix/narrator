@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_exact_two_asr",
+  "audio_sha256": "9a0d78c3bb2f696fdc07b7419356c7d729417d5232200930bfbfb23f6a51c1b8",
+  "expected_text": "кричит вымокшая покрытая синяками и коченеющая анна когда они вылетают из подводного туннеля и начинают уходить из зоны досягаемости великана",
+  "heard_text": "кричит вымокшая покрытая синяками и коченеющая анна когда они вылетают из подводного туннеля и начинают уходить из зоны досягаемости великана",
+  "scribe_text": "Кричит вымокшая, покрытая синяками и коченеющая Анна, когда они вылетают из подводного туннеля и начинают уходить из зоны досягаемости великана",
+  "yandex_text": "Кричит вымокшая покрытая синяками и коченеющая анна когда они вылетают из подводного туннеля и начинают уходить из зоны досягаемости великана",
+  "independent_asr_agreement": true,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "All source words exact in isolated Scribe and independent Yandex; no normalization beyond punctuation/stress/ё.",
+  "replacement_applied": false
+}

@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "status": "verified_exact_two_asr",
+  "audio_sha256": "e2f398ca6e57ac3e4e9ab1c892cae3447af3fccdb90a6c1a28e9c43a740d6ce7",
+  "expected_text": "произносит девушка инь у него плохая память на имена гэри отвечает ей широкой улыбкой и осушает свою бутылку",
+  "heard_text": "произносит девушка инь у него плохая память на имена гэри отвечает ей широкой улыбкой и осушает свою бутылку",
+  "scribe_text": "Произносит девушка. Инь? У него плохая память на имена. Гэри отвечает ей широкой улыбкой и осушает свою бутылку",
+  "yandex_text": "Произносит девушка инь у него плохая память на имена гэри отвечает ей широкой улыбкой и осушает свою бутылку",
+  "independent_asr_agreement": true,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "All source words exact in isolated Scribe and independent Yandex; no normalization beyond punctuation/stress/ё.",
+  "replacement_applied": false
+}

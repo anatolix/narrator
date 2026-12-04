@@ -1,0 +1,14 @@
+{
+  "approved": false,
+  "status": "rejected_missing_source_word",
+  "audio_sha256": "be99b526607d4db94b5971a4d03100e84cd58094ee641b919c10d5dcc08a1e40",
+  "expected_text": "во первых ты и понятия не имеешь о чем говоришь",
+  "heard_text": "во первых ты понятия не имеешь о чем говоришь",
+  "scribe_text": "Во-первых, ты понятия не имеешь, о чем говоришь",
+  "yandex_text": "Во 1 ты понятия не имеешь о чем говоришь",
+  "independent_asr_agreement": false,
+  "full_human_listening": false,
+  "candidate_human_listening": false,
+  "note": "REJECTED: both independent engines again omit source и after ты. Neutral retry failed; no replacement, no blind repeat. This conclusion is ASR evidence, not claimed human listening.",
+  "replacement_applied": false
+}

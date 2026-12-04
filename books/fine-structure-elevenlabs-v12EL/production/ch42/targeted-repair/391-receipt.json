@@ -1,0 +1,18 @@
+{
+  "sha256": "e2f398ca6e57ac3e4e9ab1c892cae3447af3fccdb90a6c1a28e9c43a740d6ce7",
+  "bytes": 153434,
+  "payload": {
+    "text": "произно́сит де́вушка… Инь? У него́ плоха́я па́мять на имена́. Гэ́ри отвеча́ет ей широ́кой улы́бкой. И осуша́ет свою́ буты́лку.",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "output_format": "mp3_44100_128"
+  },
+  "request_id": "rsO7KMfw7hywGtiw1IXS",
+  "character_cost": "50",
+  "commit": "29df9740be580b7a2aaf116a9291735153273aa9"
+}

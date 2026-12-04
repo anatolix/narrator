@@ -1,0 +1,114 @@
+{
+  "language_code": "rus",
+  "language_probability": 1.0,
+  "text": "Во-первых, ты понятия не имеешь, о чем говоришь",
+  "words": [
+    {
+      "text": "Во-первых,",
+      "start": 0.12,
+      "end": 0.72,
+      "type": "word",
+      "logprob": -0.00023666702040827658
+    },
+    {
+      "text": " ",
+      "start": 0.72,
+      "end": 1.0,
+      "type": "spacing",
+      "logprob": -2.264974000354414e-06
+    },
+    {
+      "text": "ты",
+      "start": 1.0,
+      "end": 1.16,
+      "type": "word",
+      "logprob": -2.264974000354414e-06
+    },
+    {
+      "text": " ",
+      "start": 1.16,
+      "end": 1.26,
+      "type": "spacing",
+      "logprob": -0.0018603176577016711
+    },
+    {
+      "text": "понятия",
+      "start": 1.26,
+      "end": 1.82,
+      "type": "word",
+      "logprob": -0.0018603176577016711
+    },
+    {
+      "text": " ",
+      "start": 1.82,
+      "end": 1.9,
+      "type": "spacing",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": "не",
+      "start": 1.9,
+      "end": 2.0,
+      "type": "word",
+      "logprob": -2.3841855067985307e-07
+    },
+    {
+      "text": " ",
+      "start": 2.0,
+      "end": 2.04,
+      "type": "spacing",
+      "logprob": -1.4543427823809907e-05
+    },
+    {
+      "text": "имеешь,",
+      "start": 2.04,
+      "end": 2.42,
+      "type": "word",
+      "logprob": -3.856970423450028e-05
+    },
+    {
+      "text": " ",
+      "start": 2.42,
+      "end": 2.52,
+      "type": "spacing",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": "о",
+      "start": 2.52,
+      "end": 2.54,
+      "type": "word",
+      "logprob": -1.1920928244535389e-07
+    },
+    {
+      "text": " ",
+      "start": 2.54,
+      "end": 2.66,
+      "type": "spacing",
+      "logprob": -0.007607299834489822
+    },
+    {
+      "text": "чем",
+      "start": 2.66,
+      "end": 2.84,
+      "type": "word",
+      "logprob": -0.007607299834489822
+    },
+    {
+      "text": " ",
+      "start": 2.84,
+      "end": 2.9,
+      "type": "spacing",
+      "logprob": -0.00010287232726113871
+    },
+    {
+      "text": "говоришь",
+      "start": 2.9,
+      "end": 3.4,
+      "type": "word",
+      "logprob": -7.742246620523474e-05
+    }
+  ],
+  "transcription_id": "aAD5m4Q8vHLYZzQEkeH5",
+  "audio_duration_secs": 3.6
+}
