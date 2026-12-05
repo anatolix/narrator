@@ -23,10 +23,10 @@
 | ДЖОРДЖО | m | 44 | Chris | iP95p4xoKVk53GoZ742B | filipp 1.0 | научный руководитель и коллега Ялды |
 | ЛЮЦИЯ | f | 42 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.0 | сестра Ялды, живёт на ферме |
 | ДАРИО | m | 37 | Daniel | onwK4e9ZLuTAKqWW03F9 | ermil 1.05 | больной дедушка Ялды |
-| ПАЛЛАДИЯ | f | 36 | Sarah | EXAVITQu4vr4xnSDxMaL | omazh 1.0 | инженер-строитель |
-| БАБИЛА | f | 31 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.15 | инженер-навигатор из Красных Башен |
-| ВАЛЕРИЯ | f | 26 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.1 | приёмная дочь и ученица Ялды |
-| МАРЦИЯ | f | 25 | Sarah | EXAVITQu4vr4xnSDxMaL | omazh 1.15 | инженер-химик, проводит эксперименты с огнём |
+| ПАЛЛАДИЯ | f | 36 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.0 | инженер-строитель |
+| БАБИЛА | f | 31 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.15 | инженер-навигатор из Красных Башен |
+| ВАЛЕРИЯ | f | 26 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.1 | приёмная дочь и ученица Ялды |
+| МАРЦИЯ | f | 25 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.15 | инженер-химик, проводит эксперименты с огнём |
 | АНТОНИЯ | f | 23 | Bella | hpp4J3VqNfWAUOO0d1Us | alena 1.15 | подруга Ялды, торговка лампами |
 | ВИТТОРИО | m | 22 | Callum | N2lVS1w4EtoT3dr4eOWO | filipp 1.0 | фермер, оппонент проекта ракеты |
 | ДЕЛЬФИНА | f | 21 | Alice | Xb7hH8MSUJpSbSDYk0k2 | alena 1.0 | член экипажа, механик |
@@ -35,20 +35,20 @@
 | АВСИЛИЯ | f | 17 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.0 | ученица |
 | СЕРЖАНТ | m | 16 | Charlie | IKne3meq5aSn9XLyUdCD | ermil 1.05 | полицейский чиновник, разбирающий дело Ялды |
 | СЕФОРА | f | 16 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.15 | глава аптеки, отвечает за запасы холина |
-| ПРОСПЕРА | f | 15 | Sarah | EXAVITQu4vr4xnSDxMaL | omazh 1.1 | ученица, позже сотрудница пожарной охраны |
+| ПРОСПЕРА | f | 15 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.1 | ученица, позже сотрудница пожарной охраны |
 | САБИНО | m | 14 | Roger | CwhRBWXzGAHq8TQ4Fs17 | zahar 1.0 | молодой исследователь-экспериментатор |
 | АДА | f | 11 | Lily | pFZP5JQG7iQjIQuC4Bku | alena 1.05 | дочь Аврелио, двоюродная племянница Ялды |
 | ГРЕГ_ИГАН | m | 10 | Harry | SOYHLrjzK2X1ezoPC6cr | ermil 1.05 | писатель-фантаст, автор трилогии «Ортогональная вселенная» |
-| СИЛЬВАНА | f | 9 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.0 | водитель грузовика скупщиков |
+| СИЛЬВАНА | f | 9 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.0 | водитель грузовика скупщиков |
 | АВРЕЛИЯ | f | 8 | Laura | FGY2WhTYpPnrIDTdsKH5 | alena 1.15 | двоюродная сестра Ялды |
 | ДЖУЛИО | m | 8 | Liam | TX3LPaxmHKxFdv7VOQHJ | filipp 1.0 | журналист из Красных Башен |
-| ИСИДОРА | f | 8 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.15 | сотрудница оптической мастерской, глава службы пожаробезопасности |
+| ИСИДОРА | f | 8 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.15 | сотрудница оптической мастерской, глава службы пожаробезопасности |
 | РЕНАТО | m | 8 | Adam | pNInz6obpgDQGcFmaJgB | madirus 1.1 | исследователь-астроном |
 | ЛЕОНИЯ | f | 7 | Bella | hpp4J3VqNfWAUOO0d1Us | alena 1.0 | скептически настроенная новобранка |
 | МОЛОДОЙ_ЧЕЛОВЕК | m | 7 | Brian | nPczCjzI2devNBz1zQrb | zahar 1.15 | незнакомец на площади, насмехавшийся над Ялдой |
 | ОФИЦЕР | m | 6 | Daniel | onwK4e9ZLuTAKqWW03F9 | ermil 1.15 | полицейский, задержавший Ялду |
 | ДЖОКОНДО | m | 5 | Eric | cjVigY5qzO86Huf0OWal | madirus 1.0 | молодой ученик Ялды |
-| ЛИВИЯ | f | 5 | Sarah | EXAVITQu4vr4xnSDxMaL | omazh 1.1 | деревенский врач |
+| ЛИВИЯ | f | 5 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.1 | деревенский врач |
 | ЭПИЗОДНИК1Ж | f | 5 | Alice | Xb7hH8MSUJpSbSDYk0k2 | alena 1.05 |  |
 | ЭРМИНИЯ | f | 5 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.0 | фермер, работающая на поле |
 | АВРЕЛИО | m | 4 | Chris | iP95p4xoKVk53GoZ742B | filipp 1.1 | двоюродный брат Ялды, отец Ады |
@@ -69,9 +69,9 @@
 | РУФИНО | m | 2 | Charlie | IKne3meq5aSn9XLyUdCD | ermil 1.05 | студент, сопровождающий Нерео |
 | СИЛЬВИО | m | 2 | Chris | iP95p4xoKVk53GoZ742B | filipp 1.1 | работник, сообщает о лагере фермеров |
 | ФОСКО | m | 2 | Eric | cjVigY5qzO86Huf0OWal | madirus 1.1 | водитель грузовика |
-| ЭПИЗОДНИК2Ж | f | 2 | Sarah | EXAVITQu4vr4xnSDxMaL | omazh 1.1 |  |
+| ЭПИЗОДНИК2Ж | f | 2 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.1 |  |
 | ЭПИЗОДНИК3 | m | 2 | Callum | N2lVS1w4EtoT3dr4eOWO | filipp 1.0 |  |
-| ЭПИЗОДНИК3Ж | f | 2 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.0 |  |
+| ЭПИЗОДНИК3Ж | f | 2 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.0 |  |
 | ЭПИЗОДНИК5 | m | 2 | Will | bIHbv24MWmeRgasZH58o | zahar 1.15 |  |
 | ЭПИЗОДНИК6 | m | 2 | Bill | pqHfZKP75CvOlQylNhV4 | madirus 1.0 |  |
 | ЭРНЕСТА | f | 2 | Alice | Xb7hH8MSUJpSbSDYk0k2 | alena 1.05 | новобранка, спрашивает о рисках запуска |
@@ -83,8 +83,8 @@
 | ЗОСИМО | m | 1 | Adam | pNInz6obpgDQGcFmaJgB | madirus 1.0 | однокурсник Ялды, произносит прощальную речь |
 | КАЛОГЕРА | f | 1 | Laura | FGY2WhTYpPnrIDTdsKH5 | alena 1.05 | садовница, требующая казни предателя |
 | КЛАВДИО | m | 1 | Will | bIHbv24MWmeRgasZH58o | zahar 1.0 | двоюродный брат Ялды |
-| КЛАВДИЯ | f | 1 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.15 | двоюродная сестра Ялды |
-| СЕРАФИНА | f | 1 | Sarah | EXAVITQu4vr4xnSDxMaL | omazh 1.1 | новобранка |
+| КЛАВДИЯ | f | 1 | Matilda | XrExE9yKIg1WjnnlVkGX | omazh 1.15 | двоюродная сестра Ялды |
+| СЕРАФИНА | f | 1 | Jessica | cgSgspJ2msm6clMCkdW9 | omazh 1.1 | новобранка |
 | ЭПИЗОДНИК2 | m | 1 | Eric | cjVigY5qzO86Huf0OWal | madirus 1.1 |  |
 | ЭПИЗОДНИК8 | m | 1 | Chris | iP95p4xoKVk53GoZ742B | filipp 1.1 |  |
 | ЭПИЗОДНИК9 | m | 1 | Daniel | onwK4e9ZLuTAKqWW03F9 | ermil 1.05 |  |

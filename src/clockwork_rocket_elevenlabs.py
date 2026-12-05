@@ -51,8 +51,7 @@ VOICE_FAMILIES = {
               ('Laura', 'FGY2WhTYpPnrIDTdsKH5'),
               ('Bella', 'hpp4J3VqNfWAUOO0d1Us')],
     'omazh': [('Matilda', 'XrExE9yKIg1WjnnlVkGX'),
-              ('Jessica', 'cgSgspJ2msm6clMCkdW9'),
-              ('Sarah', 'EXAVITQu4vr4xnSDxMaL')],
+              ('Jessica', 'cgSgspJ2msm6clMCkdW9')],
     'zahar': [('Brian', 'nPczCjzI2devNBz1zQrb'),
               ('Will', 'bIHbv24MWmeRgasZH58o'),
               ('Roger', 'CwhRBWXzGAHq8TQ4Fs17')],
@@ -443,10 +442,11 @@ def annotate_segment(ch: dict, seg: dict, ctx) -> tuple[list[str], str]:
     if '…' in text or '...' in text:
         add(tags, ['hesitant'] if not is_narrator else ['reflective'])
 
-    for pattern, values in EMOTION_CUES:
-        if pattern.search(text):
-            add(tags, list(values))
-            break
+    if not is_narrator:
+        for pattern, values in EMOTION_CUES:
+            if pattern.search(text):
+                add(tags, list(values))
+                break
 
     if is_narrator:
         if not tags:
@@ -454,6 +454,8 @@ def annotate_segment(ch: dict, seg: dict, ctx) -> tuple[list[str], str]:
                 add(tags, ['precise', 'explaining'])
             elif DANGER.search(text):
                 add(tags, ['tense', 'grave'])
+            elif re.search(r'(гнев|ярост|раздраж|страх|ужас|паник|тревог|отчаян|печал|горе)', low):
+                add(tags, ['grave', 'tense'])
             elif AWE.search(text) and len(text) > 80:
                 add(tags, ['awed', 'reflective'])
             elif len(text) > 220:
