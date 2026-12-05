@@ -4,7 +4,7 @@
   "chapter": 5,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_05",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -5943,5 +5943,14 @@
       ],
       "direction": "Сухо, с едва заметной усмешкой; последнюю фразу не подчёркивать."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch05.mp3",
+    "duration_seconds": 2709.65551,
+    "bytes": 65032490,
+    "sha256": "d4a8ad5169aed3be89cdaa17d4c96aa432a4f21c6a0a6967da93c5e6835f09ff",
+    "chunks": 121,
+    "srt_cues": 312,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch05.mp3"
+  }
 }

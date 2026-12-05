@@ -4,7 +4,7 @@
   "chapter": 12,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_12",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -13999,5 +13999,14 @@
       ],
       "direction": "Тихо, но твёрдо; «разыскать те знания» — с нажимом."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch12.mp3",
+    "duration_seconds": 4451.526531,
+    "bytes": 106837395,
+    "sha256": "511639ce63cdfde5f1ecc9a9e6534a67c52b209c9c395f507a52090d38dd7d21",
+    "chunks": 511,
+    "srt_cues": 745,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch12.mp3"
+  }
 }

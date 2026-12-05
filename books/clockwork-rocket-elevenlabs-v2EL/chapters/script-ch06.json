@@ -4,7 +4,7 @@
   "chapter": 6,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_06",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -3614,5 +3614,14 @@
       ],
       "direction": "Коротко и сухо, с паузой после; глава обрывается на вопросе."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch06.mp3",
+    "duration_seconds": 1178.592653,
+    "bytes": 28286981,
+    "sha256": "aa96321880962b20bf12c6d927ba89c285bfec43b222e37838164c811d7621ac",
+    "chunks": 125,
+    "srt_cues": 191,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch06.mp3"
+  }
 }

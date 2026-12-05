@@ -4,7 +4,7 @@
   "chapter": 11,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_11",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -15186,5 +15186,14 @@
       ],
       "direction": "С твёрдой надеждой: теперь, похоже, удастся запустить гору в космос."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch11.mp3",
+    "duration_seconds": 4634.566531,
+    "bytes": 111230355,
+    "sha256": "4ac5ba0b77563ff9cca7cd6edc8780965d4511e57e38942cbd51a70588a12cc4",
+    "chunks": 583,
+    "srt_cues": 805,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch11.mp3"
+  }
 }

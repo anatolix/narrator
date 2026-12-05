@@ -4,7 +4,7 @@
   "chapter": 7,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_07",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -3880,5 +3880,14 @@
       ],
       "direction": "Сдавленно, на пределе; на «боли» — оборвать, не тянуть."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch07.mp3",
+    "duration_seconds": 1284.519184,
+    "bytes": 30829218,
+    "sha256": "a3a010b461f0936080e08170a30cc9a6524435b0a31a3a6c8ecd06fe2485e5d2",
+    "chunks": 136,
+    "srt_cues": 205,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch07.mp3"
+  }
 }

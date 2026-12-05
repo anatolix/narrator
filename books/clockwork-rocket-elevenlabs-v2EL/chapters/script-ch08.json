@@ -4,7 +4,7 @@
   "chapter": 8,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_08",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -9425,5 +9425,14 @@
       ],
       "direction": "Мягко и просто; как точка, с лёгкой улыбкой."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch08.mp3",
+    "duration_seconds": 3273.613061,
+    "bytes": 78567471,
+    "sha256": "92fddcdf0b20de0faa49e7de9d1409515268c29411f50c09ae8cce4769e265b0",
+    "chunks": 319,
+    "srt_cues": 497,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch08.mp3"
+  }
 }

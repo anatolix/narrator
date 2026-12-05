@@ -4,7 +4,7 @@
   "chapter": 13,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_13",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -8554,5 +8554,14 @@
       ],
       "direction": "С хитринкой и теплом; «вдво́е бо́льше меня́» — с нажимом, к «отпра́вимся вниз» — спокойнее, как завершение."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch13.mp3",
+    "duration_seconds": 2678.047347,
+    "bytes": 64273895,
+    "sha256": "d6e8d0a32006bfe731f5ddb4ab066734e4331d07d6c3b379e39e525c7a63b88d",
+    "chunks": 316,
+    "srt_cues": 453,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch13.mp3"
+  }
 }

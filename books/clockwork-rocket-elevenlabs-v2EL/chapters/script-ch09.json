@@ -4,7 +4,7 @@
   "chapter": 9,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_09",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -12182,5 +12182,14 @@
       ],
       "direction": "Сухо и беспощадно; на «воспитывать её детей» — последняя точка."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch09.mp3",
+    "duration_seconds": 3171.813878,
+    "bytes": 76124291,
+    "sha256": "484732cb95fc8c48751cd5492545a094ee0aa19cecfc92a5102acb710d94e088",
+    "chunks": 469,
+    "srt_cues": 644,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch09.mp3"
+  }
 }
