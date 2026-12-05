@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline Clockwork Rocket v1EL compiler. No networking, TTS, credentials or ffmpeg.
 
-build: snapshot 24 role scripts, convert SpeechKit stress to U+0301, split into
+build: read 24 role scripts, convert existing +vowel stress to U+0301, split into
        sentence-level phrases, generate a first-pass ElevenLabs intonation, write
        human.md + script JSON per chapter, cast and manifest.
 validate: re-parse sources and check hashes, letters, roles, phrase coverage,
@@ -44,28 +44,57 @@ CANONICAL_TAGS = [
 ]
 TAG_SET = set(CANONICAL_TAGS)
 
-VOICE_FAMILIES = {
-    'jane': [('Sarah', 'EXAVITQu4vr4xnSDxMaL')],
-    'alena': [('Alice', 'Xb7hH8MSUJpSbSDYk0k2'),
-              ('Lily', 'pFZP5JQG7iQjIQuC4Bku'),
-              ('Laura', 'FGY2WhTYpPnrIDTdsKH5'),
-              ('Bella', 'hpp4J3VqNfWAUOO0d1Us')],
-    'omazh': [('Matilda', 'XrExE9yKIg1WjnnlVkGX'),
-              ('Jessica', 'cgSgspJ2msm6clMCkdW9')],
-    'zahar': [('Brian', 'nPczCjzI2devNBz1zQrb'),
-              ('Will', 'bIHbv24MWmeRgasZH58o'),
-              ('Roger', 'CwhRBWXzGAHq8TQ4Fs17')],
-    'ermil': [('Daniel', 'onwK4e9ZLuTAKqWW03F9'),
-              ('Charlie', 'IKne3meq5aSn9XLyUdCD'),
-              ('Harry', 'SOYHLrjzK2X1ezoPC6cr')],
-    'madirus': [('Adam', 'pNInz6obpgDQGcFmaJgB'),
-                ('Eric', 'cjVigY5qzO86Huf0OWal'),
-                ('Bill', 'pqHfZKP75CvOlQylNhV4')],
-    'filipp': [('Chris', 'iP95p4xoKVk53GoZ742B'),
-               ('Callum', 'N2lVS1w4EtoT3dr4eOWO'),
-               ('Liam', 'TX3LPaxmHKxFdv7VOQHJ')],
-}
+FEMALE_VOICES = [
+    ('Alice', 'Xb7hH8MSUJpSbSDYk0k2'),
+    ('Lily', 'pFZP5JQG7iQjIQuC4Bku'),
+    ('Laura', 'FGY2WhTYpPnrIDTdsKH5'),
+    ('Bella', 'hpp4J3VqNfWAUOO0d1Us'),
+    ('Matilda', 'XrExE9yKIg1WjnnlVkGX'),
+    ('Jessica', 'cgSgspJ2msm6clMCkdW9'),
+]
+MALE_VOICES = [
+    ('Brian', 'nPczCjzI2devNBz1zQrb'),
+    ('Will', 'bIHbv24MWmeRgasZH58o'),
+    ('Roger', 'CwhRBWXzGAHq8TQ4Fs17'),
+    ('Daniel', 'onwK4e9ZLuTAKqWW03F9'),
+    ('Charlie', 'IKne3meq5aSn9XLyUdCD'),
+    ('Harry', 'SOYHLrjzK2X1ezoPC6cr'),
+    ('Adam', 'pNInz6obpgDQGcFmaJgB'),
+    ('Eric', 'cjVigY5qzO86Huf0OWal'),
+    ('Bill', 'pqHfZKP75CvOlQylNhV4'),
+    ('Chris', 'iP95p4xoKVk53GoZ742B'),
+    ('Callum', 'N2lVS1w4EtoT3dr4eOWO'),
+    ('Liam', 'TX3LPaxmHKxFdv7VOQHJ'),
+]
 NARRATOR_VOICE = ('Sarah', 'EXAVITQu4vr4xnSDxMaL')
+
+# Explicit ElevenLabs casting for the leading roles. Secondary roles rotate
+# through the gender pools below; no source voice settings are involved.
+CAST_OVERRIDES = {
+    'ДИКТОР': NARRATOR_VOICE,
+    'ЯЛДА': ('Alice', 'Xb7hH8MSUJpSbSDYk0k2'),
+    'ТУЛЛИЯ': ('Matilda', 'XrExE9yKIg1WjnnlVkGX'),
+    'БЕНЕДЕТТА': ('Jessica', 'cgSgspJ2msm6clMCkdW9'),
+    'ФАТИМА': ('Lily', 'pFZP5JQG7iQjIQuC4Bku'),
+    'ДАРИЯ': ('Laura', 'FGY2WhTYpPnrIDTdsKH5'),
+    'ЛИДИЯ': ('Bella', 'hpp4J3VqNfWAUOO0d1Us'),
+    'ЛЮЦИЯ': ('Jessica', 'cgSgspJ2msm6clMCkdW9'),
+    'ПАЛЛАДИЯ': ('Matilda', 'XrExE9yKIg1WjnnlVkGX'),
+    'ЕВСЕБИО': ('Brian', 'nPczCjzI2devNBz1zQrb'),
+    'НИНО': ('Daniel', 'onwK4e9ZLuTAKqWW03F9'),
+    'ВИТО': ('Will', 'bIHbv24MWmeRgasZH58o'),
+    'ФРИДО': ('Adam', 'pNInz6obpgDQGcFmaJgB'),
+    'ДЖОРДЖО': ('Chris', 'iP95p4xoKVk53GoZ742B'),
+    'ДЖУСТО': ('Eric', 'cjVigY5qzO86Huf0OWal'),
+    'КОРНЕЛИО': ('Roger', 'CwhRBWXzGAHq8TQ4Fs17'),
+    'ФУЛЬВИО': ('Charlie', 'IKne3meq5aSn9XLyUdCD'),
+    'НЕРЕО': ('Harry', 'SOYHLrjzK2X1ezoPC6cr'),
+    'ЛАВИНИО': ('Callum', 'N2lVS1w4EtoT3dr4eOWO'),
+    'ДАРИО': ('Daniel', 'onwK4e9ZLuTAKqWW03F9'),
+    'СЕРЖАНТ': ('Charlie', 'IKne3meq5aSn9XLyUdCD'),
+    'ПАОЛО': ('Will', 'bIHbv24MWmeRgasZH58o'),
+    'ЛЮДОВИКО': ('Bill', 'pqHfZKP75CvOlQylNhV4'),
+}
 
 SPEECH_VERBS = re.compile(
     r'(сказ|спрос|ответ|замет|пробормот|прошепт|крикн|воскликн|добав|'
@@ -270,12 +299,11 @@ def parse_cast_md(path: Path):
         cells = [c.strip() for c in line.strip('|').split('|')]
         if not cells or cells[0] == 'Роль' or len(cells) < 6:
             continue
-        role, gender, replies, chapters, legacy, description = cells[:6]
+        role, gender, replies, chapters, _source_voice, description = cells[:6]
         rows[role] = {
             'gender': 'f' if gender in ('ж', 'f') else 'm',
             'replies': int(replies) if replies.isdigit() else 0,
             'chapters': int(chapters) if chapters.isdigit() else 0,
-            'legacy': legacy,
             'description': description,
         }
     return rows
@@ -286,14 +314,10 @@ def assign_voices(cast: dict):
     result = {}
     ordered = sorted(cast, key=lambda r: (-cast[r]['replies'], r))
     for role in ordered:
-        legacy = cast[role]['legacy'].split()[0] if cast[role]['legacy'] else ''
-        if role == 'ДИКТОР':
-            name, vid = NARRATOR_VOICE
+        if role in CAST_OVERRIDES:
+            name, vid = CAST_OVERRIDES[role]
         else:
-            pool = VOICE_FAMILIES.get(legacy)
-            if not pool:
-                pool = (VOICE_FAMILIES['alena'] if cast[role]['gender'] == 'f'
-                        else VOICE_FAMILIES['zahar'])
+            pool = FEMALE_VOICES if cast[role]['gender'] == 'f' else MALE_VOICES
             name, vid = min(pool, key=lambda item: (usage[item[0]], pool.index(item)))
         usage[name] += 1
         result[role] = {
@@ -301,7 +325,6 @@ def assign_voices(cast: dict):
             'voice': name,
             'voice_id': vid,
             'gender': cast[role]['gender'],
-            'legacy': cast[role]['legacy'],
             'replies': cast[role]['replies'],
             'chapters': cast[role]['chapters'],
             'description': cast[role]['description'],
@@ -314,7 +337,6 @@ def parse_chapter(path: Path):
     lines = raw.decode('utf-8').splitlines()
     part_title = lines[0].lstrip('# ').strip() if lines else ''
     gap = DEFAULT_GAP
-    legacy_cast = {}
     segments = []
     blocks = []
     for ln, line in enumerate(lines, 1):
@@ -325,8 +347,6 @@ def parse_chapter(path: Path):
             gap = float(s.split(':', 1)[1].strip())
             continue
         if s.startswith('@'):
-            role, settings = s[1:].split(':', 1)
-            legacy_cast[role.strip()] = settings.strip()
             continue
         m = re.match(r'^([^:]+):\s*(.+)$', s)
         if not m:
@@ -358,7 +378,6 @@ def parse_chapter(path: Path):
         'source_sha256': hashlib.sha256(raw).hexdigest(),
         'part_title': part_title,
         'default_gap': gap,
-        'legacy_cast': legacy_cast,
         'blocks': blocks,
         'segments': segments,
     }
@@ -536,8 +555,7 @@ def build_chapter(ch: dict, cast: dict, out: Path):
             'path': f'../clockwork-rocket-roles_full/{ch["path"].name}',
             'sha256': ch['source_sha256'],
         },
-        'roles': {r: r for r in ch['legacy_cast']},
-        'legacy_cast': ch['legacy_cast'],
+        'roles': {r: r for r in sorted({s['role'] for s in segments})},
         'default_gap': ch['default_gap'],
         'segments': segments,
     }
@@ -559,16 +577,16 @@ def write_cast_md(cast: dict, out: Path):
     lines = [
         '# Заводная ракета — каст ElevenLabs v1EL',
         '',
-        'Черновое назначение голосов для переозвучки. Голоса распределены внутри '
-        'исходных семейств SpeechKit (jane/alena/omazh/zahar/ermil/madirus/filipp), '
-        'чтобы сохранить пол и возрастную окраску; второстепенные роли делят голоса.',
+        'Каст назначен отдельно для ElevenLabs: ведущие роли получают отдельные '
+        'голоса, второстепенные могут делить голос. Это черновой каст; перед '
+        'синтезом его нужно утвердить.',
         '',
-        '| Роль | Пол | Реплик | Голос | voice_id | Исходный голос | Кто |',
-        '|---|---|---:|---|---|---|---|',
+        '| Роль | Пол | Реплик | Голос | voice_id | Кто |',
+        '|---|---|---:|---|---|---|',
     ]
     for r in rows:
         lines.append(f'| {r["speaker"]} | {r["gender"]} | {r["replies"]} | {r["voice"]} | '
-                     f'{r["voice_id"]} | {r["legacy"]} | {r["description"]} |')
+                     f'{r["voice_id"]} | {r["description"]} |')
     (out / 'CAST.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
@@ -577,7 +595,7 @@ def write_readme(chapters, total_segments, total_chars, cast, out: Path):
 
 **Черновая генерация сценариев озвучки. Синтез не запускался.**
 
-Это отдельная редакция: старые SpeechKit-файлы, аудио v1 и видео не заменены.
+Это отдельная редакция на ElevenLabs: существующие аудио и видео не заменены.
 24 главы разобраны на {total_segments} фраз ({total_chars} символов); для каждой
 главы есть человекочитаемый chapters/chNN/human.md, машинный
 chapters/script-chNN.json и отдельная интонационная разметка
@@ -585,16 +603,16 @@ intonation/chNN.json.
 
 ## Что сделано
 
-- Все 24 файла books/clockwork-rocket-roles_full/roles_full-chNN.md сняты
-  побайтово в source/, SHA-256 зафиксированы в манифесте.
+- Все 24 исходных файла books/clockwork-rocket-roles_full/roles_full-chNN.md
+  использованы как источник текста; их SHA-256 зафиксированы в манифесте.
 - Существующие ударения +гласная переведены в гласная + U+0301; новые
   ударения не придумывались, буквы не менялись. Буква ё сохранена.
 - Каждая реплика разрезана на фразы по границам предложений; пауза 0,5 с
   сохраняется на границе исходной реплики, внутри реплики новой паузы нет.
 - Для каждой фразы сгенерированы 1–2 тега подачи из канонического словаря
   (66 тегов) и русская режиссёрская ремарка.
-- Каст ElevenLabs назначен детерминированно; второстепенные роли могут делить
-  голос. Таблица — в CAST.md.
+- Каст ElevenLabs назначен отдельно для этой книги: ведущие роли — отдельные
+  голоса, второстепенные могут делить голос. Таблица — в CAST.md.
 
 ## Важное ограничение
 
@@ -637,14 +655,17 @@ def build():
     cast = assign_voices(cast_md)
 
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    (OUTPUT / 'source').mkdir(exist_ok=True)
+    stale_source = OUTPUT / 'source'
+    if stale_source.is_dir():
+        for item in stale_source.iterdir():
+            item.unlink()
+        stale_source.rmdir()
     chapter_rows = []
     total_segments = 0
     total_chars = 0
     stress_marks = 0
     for ch in chapters:
         ch_num = int(re.search(r'ch(\d+)', ch['path'].name)[1])
-        (OUTPUT / 'source' / ch['path'].name).write_bytes(ch['raw'])
         _, segments = build_chapter(ch, cast, OUTPUT)
         total_segments += len(segments)
         total_chars += sum(len(s['spoken_text']) for s in segments)

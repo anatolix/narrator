@@ -13,14 +13,9 @@
     "sha256": "51c2a11dbaf84c89ab002f7ab889edb4e5bc6fd5dac8458532574b33f457577e"
   },
   "roles": {
-    "ДИКТОР": "ДИКТОР",
     "ДЖОРДЖО": "ДЖОРДЖО",
+    "ДИКТОР": "ДИКТОР",
     "ЯЛДА": "ЯЛДА"
-  },
-  "legacy_cast": {
-    "ДИКТОР": "jane neutral 1.05",
-    "ДЖОРДЖО": "filipp neutral 1.0",
-    "ЯЛДА": "alena neutral 1.05"
   },
   "default_gap": 0.5,
   "segments": [

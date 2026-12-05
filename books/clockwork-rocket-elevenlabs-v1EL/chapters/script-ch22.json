@@ -15,9 +15,6 @@
   "roles": {
     "ДИКТОР": "ДИКТОР"
   },
-  "legacy_cast": {
-    "ДИКТОР": "jane neutral 1.05"
-  },
   "default_gap": 0.5,
   "segments": [
     {
