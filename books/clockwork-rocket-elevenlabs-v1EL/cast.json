@@ -1,0 +1,852 @@
+{
+  "ДИКТОР": {
+    "speaker": "ДИКТОР",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "jane 1.05",
+    "replies": 3219,
+    "chapters": 24,
+    "description": "повествование"
+  },
+  "ЯЛДА": {
+    "speaker": "ЯЛДА",
+    "voice": "Alice",
+    "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+    "gender": "f",
+    "legacy": "alena 1.05",
+    "replies": 1381,
+    "chapters": 20,
+    "description": "главная героиня, физик, астронавигатор и лидер экспедиции «Бесподобная»"
+  },
+  "ЕВСЕБИО": {
+    "speaker": "ЕВСЕБИО",
+    "voice": "Brian",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 239,
+    "chapters": 6,
+    "description": "ученик Ялды, впоследствии советник и руководитель проекта ракеты"
+  },
+  "ТУЛЛИЯ": {
+    "speaker": "ТУЛЛИЯ",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 152,
+    "chapters": 4,
+    "description": "подруга Ялды, учёная, соратница по наблюдениям"
+  },
+  "НИНО": {
+    "speaker": "НИНО",
+    "voice": "Daniel",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 107,
+    "chapters": 5,
+    "description": "механик-фермер, диверсант, впоследствии заключённый и отец детей Ялды"
+  },
+  "ВИТО": {
+    "speaker": "ВИТО",
+    "voice": "Will",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 90,
+    "chapters": 2,
+    "description": "отец Ялды"
+  },
+  "БЕНЕДЕТТА": {
+    "speaker": "БЕНЕДЕТТА",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 82,
+    "chapters": 2,
+    "description": "доброволец-пассажир, позже учёная-испытатель ракеты"
+  },
+  "ФАТИМА": {
+    "speaker": "ФАТИМА",
+    "voice": "Lily",
+    "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+    "gender": "f",
+    "legacy": "alena 1.15",
+    "replies": 75,
+    "chapters": 9,
+    "description": "ученица и близкая подруга Ялды"
+  },
+  "ДАРИЯ": {
+    "speaker": "ДАРИЯ",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 71,
+    "chapters": 7,
+    "description": "подруга Ялды, учёный-анатом/биолог"
+  },
+  "КОРНЕЛИО": {
+    "speaker": "КОРНЕЛИО",
+    "voice": "Roger",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 57,
+    "chapters": 1,
+    "description": "учёный-химик, изобретатель светозаписи"
+  },
+  "ФУЛЬВИО": {
+    "speaker": "ФУЛЬВИО",
+    "voice": "Charlie",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 53,
+    "chapters": 1,
+    "description": "одноклассник и друг Ялды"
+  },
+  "ЛАВИНИО": {
+    "speaker": "ЛАВИНИО",
+    "voice": "Brian",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 51,
+    "chapters": 3,
+    "description": "главный агроном"
+  },
+  "ФРИДО": {
+    "speaker": "ФРИДО",
+    "voice": "Adam",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 50,
+    "chapters": 7,
+    "description": "навигатор/механик, позже лидер оппозиции и преемник Ялды"
+  },
+  "ЛИДИЯ": {
+    "speaker": "ЛИДИЯ",
+    "voice": "Laura",
+    "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+    "gender": "f",
+    "legacy": "alena 1.0",
+    "replies": 48,
+    "chapters": 5,
+    "description": "подруга Ялды, работница фабрики"
+  },
+  "НЕРЕО": {
+    "speaker": "НЕРЕО",
+    "voice": "Harry",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 48,
+    "chapters": 2,
+    "description": "учёный-оптик и физик-теоретик"
+  },
+  "ДЖУСТО": {
+    "speaker": "ДЖУСТО",
+    "voice": "Eric",
+    "voice_id": "cjVigY5qzO86Huf0OWal",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 47,
+    "chapters": 3,
+    "description": "дядя Ялды, фермер, придерживается традиций"
+  },
+  "ДЖОРДЖО": {
+    "speaker": "ДЖОРДЖО",
+    "voice": "Chris",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "gender": "m",
+    "legacy": "filipp 1.0",
+    "replies": 44,
+    "chapters": 4,
+    "description": "научный руководитель и коллега Ялды"
+  },
+  "ЛЮЦИЯ": {
+    "speaker": "ЛЮЦИЯ",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 42,
+    "chapters": 3,
+    "description": "сестра Ялды, живёт на ферме"
+  },
+  "ДАРИО": {
+    "speaker": "ДАРИО",
+    "voice": "Daniel",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 37,
+    "chapters": 1,
+    "description": "больной дедушка Ялды"
+  },
+  "ПАЛЛАДИЯ": {
+    "speaker": "ПАЛЛАДИЯ",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 36,
+    "chapters": 2,
+    "description": "инженер-строитель"
+  },
+  "БАБИЛА": {
+    "speaker": "БАБИЛА",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 31,
+    "chapters": 3,
+    "description": "инженер-навигатор из Красных Башен"
+  },
+  "ВАЛЕРИЯ": {
+    "speaker": "ВАЛЕРИЯ",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.1",
+    "replies": 26,
+    "chapters": 2,
+    "description": "приёмная дочь и ученица Ялды"
+  },
+  "МАРЦИЯ": {
+    "speaker": "МАРЦИЯ",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 25,
+    "chapters": 1,
+    "description": "инженер-химик, проводит эксперименты с огнём"
+  },
+  "АНТОНИЯ": {
+    "speaker": "АНТОНИЯ",
+    "voice": "Bella",
+    "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+    "gender": "f",
+    "legacy": "alena 1.15",
+    "replies": 23,
+    "chapters": 3,
+    "description": "подруга Ялды, торговка лампами"
+  },
+  "ВИТТОРИО": {
+    "speaker": "ВИТТОРИО",
+    "voice": "Callum",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "gender": "m",
+    "legacy": "filipp 1.0",
+    "replies": 22,
+    "chapters": 1,
+    "description": "фермер, оппонент проекта ракеты"
+  },
+  "ДЕЛЬФИНА": {
+    "speaker": "ДЕЛЬФИНА",
+    "voice": "Alice",
+    "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+    "gender": "f",
+    "legacy": "alena 1.0",
+    "replies": 21,
+    "chapters": 3,
+    "description": "член экипажа, механик"
+  },
+  "ЛЮДОВИКО": {
+    "speaker": "ЛЮДОВИКО",
+    "voice": "Bill",
+    "voice_id": "pqHfZKP75CvOlQylNhV4",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 18,
+    "chapters": 3,
+    "description": "заведующий финансами факультета, позже профессор-соперник"
+  },
+  "ПАОЛО": {
+    "speaker": "ПАОЛО",
+    "voice": "Will",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "gender": "m",
+    "legacy": "zahar 1.15",
+    "replies": 18,
+    "chapters": 1,
+    "description": "богатый покровитель Нерео"
+  },
+  "АВСИЛИЯ": {
+    "speaker": "АВСИЛИЯ",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 17,
+    "chapters": 2,
+    "description": "ученица"
+  },
+  "СЕРЖАНТ": {
+    "speaker": "СЕРЖАНТ",
+    "voice": "Charlie",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 16,
+    "chapters": 1,
+    "description": "полицейский чиновник, разбирающий дело Ялды"
+  },
+  "СЕФОРА": {
+    "speaker": "СЕФОРА",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 16,
+    "chapters": 1,
+    "description": "глава аптеки, отвечает за запасы холина"
+  },
+  "ПРОСПЕРА": {
+    "speaker": "ПРОСПЕРА",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "omazh 1.1",
+    "replies": 15,
+    "chapters": 3,
+    "description": "ученица, позже сотрудница пожарной охраны"
+  },
+  "САБИНО": {
+    "speaker": "САБИНО",
+    "voice": "Roger",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 14,
+    "chapters": 1,
+    "description": "молодой исследователь-экспериментатор"
+  },
+  "АДА": {
+    "speaker": "АДА",
+    "voice": "Lily",
+    "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+    "gender": "f",
+    "legacy": "alena 1.05",
+    "replies": 11,
+    "chapters": 1,
+    "description": "дочь Аврелио, двоюродная племянница Ялды"
+  },
+  "ГРЕГ_ИГАН": {
+    "speaker": "ГРЕГ_ИГАН",
+    "voice": "Harry",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 10,
+    "chapters": 1,
+    "description": "писатель-фантаст, автор трилогии «Ортогональная вселенная»"
+  },
+  "СИЛЬВАНА": {
+    "speaker": "СИЛЬВАНА",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 9,
+    "chapters": 1,
+    "description": "водитель грузовика скупщиков"
+  },
+  "АВРЕЛИЯ": {
+    "speaker": "АВРЕЛИЯ",
+    "voice": "Laura",
+    "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+    "gender": "f",
+    "legacy": "alena 1.15",
+    "replies": 8,
+    "chapters": 2,
+    "description": "двоюродная сестра Ялды"
+  },
+  "ДЖУЛИО": {
+    "speaker": "ДЖУЛИО",
+    "voice": "Liam",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "gender": "m",
+    "legacy": "filipp 1.0",
+    "replies": 8,
+    "chapters": 1,
+    "description": "журналист из Красных Башен"
+  },
+  "ИСИДОРА": {
+    "speaker": "ИСИДОРА",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 8,
+    "chapters": 2,
+    "description": "сотрудница оптической мастерской, глава службы пожаробезопасности"
+  },
+  "РЕНАТО": {
+    "speaker": "РЕНАТО",
+    "voice": "Adam",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 8,
+    "chapters": 1,
+    "description": "исследователь-астроном"
+  },
+  "ЛЕОНИЯ": {
+    "speaker": "ЛЕОНИЯ",
+    "voice": "Bella",
+    "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+    "gender": "f",
+    "legacy": "alena 1.0",
+    "replies": 7,
+    "chapters": 1,
+    "description": "скептически настроенная новобранка"
+  },
+  "МОЛОДОЙ_ЧЕЛОВЕК": {
+    "speaker": "МОЛОДОЙ_ЧЕЛОВЕК",
+    "voice": "Brian",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "gender": "m",
+    "legacy": "zahar 1.15",
+    "replies": 7,
+    "chapters": 2,
+    "description": "незнакомец на площади, насмехавшийся над Ялдой"
+  },
+  "ОФИЦЕР": {
+    "speaker": "ОФИЦЕР",
+    "voice": "Daniel",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "gender": "m",
+    "legacy": "ermil 1.15",
+    "replies": 6,
+    "chapters": 1,
+    "description": "полицейский, задержавший Ялду"
+  },
+  "ДЖОКОНДО": {
+    "speaker": "ДЖОКОНДО",
+    "voice": "Eric",
+    "voice_id": "cjVigY5qzO86Huf0OWal",
+    "gender": "m",
+    "legacy": "madirus 1.0",
+    "replies": 5,
+    "chapters": 1,
+    "description": "молодой ученик Ялды"
+  },
+  "ЛИВИЯ": {
+    "speaker": "ЛИВИЯ",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "omazh 1.1",
+    "replies": 5,
+    "chapters": 1,
+    "description": "деревенский врач"
+  },
+  "ЭПИЗОДНИК1Ж": {
+    "speaker": "ЭПИЗОДНИК1Ж",
+    "voice": "Alice",
+    "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+    "gender": "f",
+    "legacy": "alena 1.05",
+    "replies": 5,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭРМИНИЯ": {
+    "speaker": "ЭРМИНИЯ",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 5,
+    "chapters": 1,
+    "description": "фермер, работающая на поле"
+  },
+  "АВРЕЛИО": {
+    "speaker": "АВРЕЛИО",
+    "voice": "Chris",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "gender": "m",
+    "legacy": "filipp 1.1",
+    "replies": 4,
+    "chapters": 1,
+    "description": "двоюродный брат Ялды, отец Ады"
+  },
+  "ДОРОТЕО": {
+    "speaker": "ДОРОТЕО",
+    "voice": "Will",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 4,
+    "chapters": 1,
+    "description": "новобранец, интересуется физикой"
+  },
+  "СЕВЕРА": {
+    "speaker": "СЕВЕРА",
+    "voice": "Lily",
+    "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+    "gender": "f",
+    "legacy": "alena 1.15",
+    "replies": 4,
+    "chapters": 1,
+    "description": "учитель, ведёт занятия по физике"
+  },
+  "ТАМАРА": {
+    "speaker": "ТАМАРА",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 4,
+    "chapters": 1,
+    "description": "ученица Ялды"
+  },
+  "АНЖЕЛО": {
+    "speaker": "АНЖЕЛО",
+    "voice": "Bill",
+    "voice_id": "pqHfZKP75CvOlQylNhV4",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 3,
+    "chapters": 1,
+    "description": "школьный учитель Ялды"
+  },
+  "ЛЮЦИО": {
+    "speaker": "ЛЮЦИО",
+    "voice": "Charlie",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 3,
+    "chapters": 2,
+    "description": "брат (двоюродный брат) Ялды"
+  },
+  "МАКАРИО": {
+    "speaker": "МАКАРИО",
+    "voice": "Adam",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "gender": "m",
+    "legacy": "madirus 1.0",
+    "replies": 3,
+    "chapters": 1,
+    "description": "пожилой путешественник, опоздавший на сбор"
+  },
+  "ЭПИЗОДНИК1": {
+    "speaker": "ЭПИЗОДНИК1",
+    "voice": "Callum",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "gender": "m",
+    "legacy": "filipp 1.0",
+    "replies": 3,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК4": {
+    "speaker": "ЭПИЗОДНИК4",
+    "voice": "Roger",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "gender": "m",
+    "legacy": "zahar 1.15",
+    "replies": 3,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК7": {
+    "speaker": "ЭПИЗОДНИК7",
+    "voice": "Harry",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "gender": "m",
+    "legacy": "ermil 1.15",
+    "replies": 3,
+    "chapters": 1,
+    "description": ""
+  },
+  "АЗЕЛИО": {
+    "speaker": "АЗЕЛИО",
+    "voice": "Liam",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "gender": "m",
+    "legacy": "filipp 1.1",
+    "replies": 2,
+    "chapters": 1,
+    "description": "персонаж легенды, отец Аматы и Амато"
+  },
+  "АМАТА": {
+    "speaker": "АМАТА",
+    "voice": "Laura",
+    "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+    "gender": "f",
+    "legacy": "alena 1.0",
+    "replies": 2,
+    "chapters": 1,
+    "description": "персонаж легенды, рассказанной Дарио"
+  },
+  "ВАЛЕРИО": {
+    "speaker": "ВАЛЕРИО",
+    "voice": "Daniel",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "gender": "m",
+    "legacy": "ermil 1.15",
+    "replies": 2,
+    "chapters": 2,
+    "description": "приёмный сын, племянник Ялды"
+  },
+  "ДЖОКОНДА": {
+    "speaker": "ДЖОКОНДА",
+    "voice": "Bella",
+    "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+    "gender": "f",
+    "legacy": "alena 1.15",
+    "replies": 2,
+    "chapters": 1,
+    "description": "руководительница садовой бригады"
+  },
+  "РОБЕРТО": {
+    "speaker": "РОБЕРТО",
+    "voice": "Brian",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 2,
+    "chapters": 1,
+    "description": "одноклассник Ялды"
+  },
+  "РУФИНО": {
+    "speaker": "РУФИНО",
+    "voice": "Charlie",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 2,
+    "chapters": 1,
+    "description": "студент, сопровождающий Нерео"
+  },
+  "СИЛЬВИО": {
+    "speaker": "СИЛЬВИО",
+    "voice": "Chris",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "gender": "m",
+    "legacy": "filipp 1.1",
+    "replies": 2,
+    "chapters": 1,
+    "description": "работник, сообщает о лагере фермеров"
+  },
+  "ФОСКО": {
+    "speaker": "ФОСКО",
+    "voice": "Eric",
+    "voice_id": "cjVigY5qzO86Huf0OWal",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 2,
+    "chapters": 1,
+    "description": "водитель грузовика"
+  },
+  "ЭПИЗОДНИК2Ж": {
+    "speaker": "ЭПИЗОДНИК2Ж",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "omazh 1.1",
+    "replies": 2,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК3": {
+    "speaker": "ЭПИЗОДНИК3",
+    "voice": "Callum",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "gender": "m",
+    "legacy": "filipp 1.0",
+    "replies": 2,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК3Ж": {
+    "speaker": "ЭПИЗОДНИК3Ж",
+    "voice": "Matilda",
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "gender": "f",
+    "legacy": "omazh 1.0",
+    "replies": 2,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК5": {
+    "speaker": "ЭПИЗОДНИК5",
+    "voice": "Will",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "gender": "m",
+    "legacy": "zahar 1.15",
+    "replies": 2,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК6": {
+    "speaker": "ЭПИЗОДНИК6",
+    "voice": "Bill",
+    "voice_id": "pqHfZKP75CvOlQylNhV4",
+    "gender": "m",
+    "legacy": "madirus 1.0",
+    "replies": 2,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭРНЕСТА": {
+    "speaker": "ЭРНЕСТА",
+    "voice": "Alice",
+    "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+    "gender": "f",
+    "legacy": "alena 1.05",
+    "replies": 2,
+    "chapters": 1,
+    "description": "новобранка, спрашивает о рисках запуска"
+  },
+  "АВСИЛИО": {
+    "speaker": "АВСИЛИО",
+    "voice": "Roger",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 1,
+    "chapters": 1,
+    "description": "ученик Северы"
+  },
+  "АМАНДО": {
+    "speaker": "АМАНДО",
+    "voice": "Brian",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "gender": "m",
+    "legacy": "zahar 1.15",
+    "replies": 1,
+    "chapters": 1,
+    "description": "ассистент на стартовой площадке ракеты"
+  },
+  "АМАТО": {
+    "speaker": "АМАТО",
+    "voice": "Harry",
+    "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 1,
+    "chapters": 1,
+    "description": "персонаж легенды, ко Аматы"
+  },
+  "АМЕЛИО": {
+    "speaker": "АМЕЛИО",
+    "voice": "Liam",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "gender": "m",
+    "legacy": "filipp 1.0",
+    "replies": 1,
+    "chapters": 1,
+    "description": "приёмный сын Ялды"
+  },
+  "АМЕЛИЯ": {
+    "speaker": "АМЕЛИЯ",
+    "voice": "Lily",
+    "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+    "gender": "f",
+    "legacy": "alena 1.0",
+    "replies": 1,
+    "chapters": 1,
+    "description": "приёмная дочь Ялды"
+  },
+  "ЗОСИМО": {
+    "speaker": "ЗОСИМО",
+    "voice": "Adam",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "gender": "m",
+    "legacy": "madirus 1.0",
+    "replies": 1,
+    "chapters": 1,
+    "description": "однокурсник Ялды, произносит прощальную речь"
+  },
+  "КАЛОГЕРА": {
+    "speaker": "КАЛОГЕРА",
+    "voice": "Laura",
+    "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+    "gender": "f",
+    "legacy": "alena 1.05",
+    "replies": 1,
+    "chapters": 1,
+    "description": "садовница, требующая казни предателя"
+  },
+  "КЛАВДИО": {
+    "speaker": "КЛАВДИО",
+    "voice": "Will",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "gender": "m",
+    "legacy": "zahar 1.0",
+    "replies": 1,
+    "chapters": 1,
+    "description": "двоюродный брат Ялды"
+  },
+  "КЛАВДИЯ": {
+    "speaker": "КЛАВДИЯ",
+    "voice": "Jessica",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "gender": "f",
+    "legacy": "omazh 1.15",
+    "replies": 1,
+    "chapters": 1,
+    "description": "двоюродная сестра Ялды"
+  },
+  "СЕРАФИНА": {
+    "speaker": "СЕРАФИНА",
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "gender": "f",
+    "legacy": "omazh 1.1",
+    "replies": 1,
+    "chapters": 1,
+    "description": "новобранка"
+  },
+  "ЭПИЗОДНИК2": {
+    "speaker": "ЭПИЗОДНИК2",
+    "voice": "Eric",
+    "voice_id": "cjVigY5qzO86Huf0OWal",
+    "gender": "m",
+    "legacy": "madirus 1.1",
+    "replies": 1,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК8": {
+    "speaker": "ЭПИЗОДНИК8",
+    "voice": "Chris",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "gender": "m",
+    "legacy": "filipp 1.1",
+    "replies": 1,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭПИЗОДНИК9": {
+    "speaker": "ЭПИЗОДНИК9",
+    "voice": "Daniel",
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "gender": "m",
+    "legacy": "ermil 1.05",
+    "replies": 1,
+    "chapters": 1,
+    "description": ""
+  },
+  "ЭРНЕСТО": {
+    "speaker": "ЭРНЕСТО",
+    "voice": "Charlie",
+    "voice_id": "IKne3meq5aSn9XLyUdCD",
+    "gender": "m",
+    "legacy": "ermil 1.15",
+    "replies": 1,
+    "chapters": 1,
+    "description": "новобранец, спрашивает про древесников"
+  }
+}

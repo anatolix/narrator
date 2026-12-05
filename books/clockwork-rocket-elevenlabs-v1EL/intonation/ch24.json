@@ -1,0 +1,598 @@
+{
+  "chapter": 24,
+  "source_sha256": "7bc47fb7c413459aa83b920e163f18877995e6187fe2153605b3ca995f372de6",
+  "review_method": "generated_rule_based_first_pass",
+  "generated": true,
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Торжественно и церемонно."
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Торжественно и церемонно."
+    },
+    {
+      "id": 3,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Торжественно и церемонно."
+    },
+    {
+      "id": 4,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 5,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 6,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 7,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 8,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "Напряжённо, сдерживая темп; паузы перед поворотами. С тяжестью в голосе."
+    },
+    {
+      "id": 9,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 10,
+      "tags": [
+        "emphatic",
+        "measured"
+      ],
+      "direction": "С нажимом на ключевых словах."
+    },
+    {
+      "id": 11,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "Напряжённо, сдерживая темп; паузы перед поворотами. С тяжестью в голосе."
+    },
+    {
+      "id": 12,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 13,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 14,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 15,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 16,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 17,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 18,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 19,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 20,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 21,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 22,
+      "tags": [
+        "shocked",
+        "incredulous"
+      ],
+      "direction": "Ошеломлённо, с короткой паузой."
+    },
+    {
+      "id": 23,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 24,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 25,
+      "tags": [
+        "calm",
+        "restrained"
+      ],
+      "direction": "Спокойно, ровно."
+    },
+    {
+      "id": 26,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 27,
+      "tags": [
+        "tense",
+        "grave"
+      ],
+      "direction": "Напряжённо, сдерживая темп; паузы перед поворотами. С тяжестью в голосе."
+    },
+    {
+      "id": 28,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 29,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 30,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 31,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 32,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 33,
+      "tags": [
+        "calm",
+        "restrained"
+      ],
+      "direction": "Спокойно, ровно."
+    },
+    {
+      "id": 34,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 35,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 36,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 37,
+      "tags": [
+        "shocked",
+        "incredulous"
+      ],
+      "direction": "Ошеломлённо, с короткой паузой."
+    },
+    {
+      "id": 38,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 39,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 40,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 41,
+      "tags": [
+        "questioning",
+        "uncertain"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 42,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 43,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 44,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 45,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 46,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 47,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 48,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 49,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 50,
+      "tags": [
+        "questioning",
+        "uncertain"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 51,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 52,
+      "tags": [
+        "resolute",
+        "commanding"
+      ],
+      "direction": "Твёрдо, без колебаний."
+    },
+    {
+      "id": 53,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 54,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 55,
+      "tags": [
+        "questioning",
+        "uncertain"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 56,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 57,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 58,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 59,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 60,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 61,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 62,
+      "tags": [
+        "measured",
+        "reflective"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Не торопить образ."
+    },
+    {
+      "id": 63,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 64,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 65,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 66,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 67,
+      "tags": [
+        "questioning",
+        "uncertain"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 68,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 69,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 70,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 71,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 72,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 73,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 74,
+      "tags": [
+        "questioning",
+        "curious"
+      ],
+      "direction": "Вопросительно, с подъёмом к концу."
+    },
+    {
+      "id": 75,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 76,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Разговорно, естественно."
+    },
+    {
+      "id": 77,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    },
+    {
+      "id": 78,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно и ясно, без нажима; держать спокойный повествовательный темп. Излагать по существу."
+    }
+  ]
+}
