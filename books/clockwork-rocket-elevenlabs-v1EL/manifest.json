@@ -507,5 +507,21 @@
       "reason": "male Dario mislabeled as female Daria in source",
       "chapter": 1
     }
+  ],
+  "text_corrections": [
+    {
+      "line": 35,
+      "from": "ИГ+АН",
+      "to": "+Иган",
+      "reason": "all-caps spelling caused letter-by-letter reading",
+      "chapter": 1
+    },
+    {
+      "line": 35,
+      "from": "РАК+ЕТА",
+      "to": "Рак+ета",
+      "reason": "all-caps spelling caused letter-by-letter reading",
+      "chapter": 1
+    }
   ]
 }

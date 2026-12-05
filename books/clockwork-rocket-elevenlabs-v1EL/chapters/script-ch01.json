@@ -60,21 +60,35 @@
       "reason": "male Dario mislabeled as female Daria in source"
     }
   ],
+  "text_corrections": [
+    {
+      "line": 35,
+      "from": "ИГ+АН",
+      "to": "+Иган",
+      "reason": "all-caps spelling caused letter-by-letter reading"
+    },
+    {
+      "line": 35,
+      "from": "РАК+ЕТА",
+      "to": "Рак+ета",
+      "reason": "all-caps spelling caused letter-by-letter reading"
+    }
+  ],
   "default_gap": 0.5,
   "segments": [
     {
       "id": 1,
       "role": "ДИКТОР",
-      "spoken_text": "Грег ИГА́Н Заводна́я РАКЕ́ТА (Ортогона́льная Вселе́нная-1).",
+      "spoken_text": "Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "source_block": 1,
       "source_line": 35,
       "source_span": [
         0,
         59
       ],
-      "source_fragment": "Грег ИГА́Н Заводна́я РАКЕ́ТА (Ортогона́льная Вселе́нная-1).",
+      "source_fragment": "Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "gap_after": 0.5,
-      "text": "[formal] [anticipatory] Грег ИГА́Н Заводна́я РАКЕ́ТА (Ортогона́льная Вселе́нная-1).",
+      "text": "[formal] [anticipatory] Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "tags": [
         "formal",
         "anticipatory"

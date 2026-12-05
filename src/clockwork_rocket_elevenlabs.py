@@ -38,6 +38,12 @@ ROLE_FIXES = {
     ('roles_full-ch01.md', 671): 'ДАРИО',
 }
 
+# All-caps title words make ElevenLabs spell the name as letters ("И-Г-А-Н").
+# Restore normal capitalisation; the letters and stress stay the same.
+TEXT_FIXES = {
+    ('roles_full-ch01.md', 35): [('ИГ+АН', '+Иган'), ('РАК+ЕТА', 'Рак+ета')],
+}
+
 CANONICAL_TAGS = [
     'accusing', 'alarmed', 'amused', 'angry', 'anticipatory', 'anxious',
     'apologetic', 'awed', 'bitter', 'breathless', 'calm', 'clinical',
@@ -350,6 +356,7 @@ def parse_chapter(path: Path):
     segments = []
     blocks = []
     role_corrections = []
+    text_corrections = []
     for ln, line in enumerate(lines, 1):
         s = line.strip()
         if not s or s.startswith('#'):
@@ -363,6 +370,11 @@ def parse_chapter(path: Path):
         if not m:
             raise ValueError(f'{path.name}:{ln}: unparsed line: {s[:100]}')
         role, original = m.group(1).strip(), m.group(2).strip()
+        for old, new in TEXT_FIXES.get((path.name, ln), []):
+            if old in original:
+                original = original.replace(old, new)
+                text_corrections.append({'line': ln, 'from': old, 'to': new,
+                                         'reason': 'all-caps spelling caused letter-by-letter reading'})
         fixed = ROLE_FIXES.get((path.name, ln))
         if fixed and fixed != role:
             role_corrections.append({'line': ln, 'from': role, 'to': fixed,
@@ -393,6 +405,7 @@ def parse_chapter(path: Path):
         'raw': raw,
         'source_sha256': hashlib.sha256(raw).hexdigest(),
         'role_corrections': role_corrections,
+        'text_corrections': text_corrections,
         'part_title': part_title,
         'default_gap': gap,
         'blocks': blocks,
@@ -622,6 +635,7 @@ def build_chapter(ch: dict, cast: dict, out: Path, reviewed=None):
         },
         'roles': {r: r for r in sorted({s['role'] for s in segments})},
         'role_corrections': ch.get('role_corrections', []),
+        'text_corrections': ch.get('text_corrections', []),
         'default_gap': ch['default_gap'],
         'segments': segments,
     }
@@ -779,6 +793,8 @@ def build():
         'intonation_review': 'GENERATED_RULE_BASED_FIRST_PASS_NEEDS_HUMAN_REVIEW',
         'role_corrections': [dict(item, chapter=row['chapter']) for row in chapter_rows
                              for item in row.get('role_corrections', [])],
+        'text_corrections': [dict(item, chapter=row['chapter']) for row in chapter_rows
+                             for item in row.get('text_corrections', [])],
         'chapter_list': chapter_rows,
     })
     write_cast_md(cast, OUTPUT)
@@ -876,6 +892,12 @@ def apply_reviews(review_dir: Path):
         for item in ch.get('role_corrections', []):
             corrections.append(dict(item, chapter=ch_num))
     manifest['role_corrections'] = corrections
+    text_corrections = []
+    for ch in chapters:
+        ch_num = int(re.search(r'ch(\d+)', ch['path'].name)[1])
+        for item in ch.get('text_corrections', []):
+            text_corrections.append(dict(item, chapter=ch_num))
+    manifest['text_corrections'] = text_corrections
     write_json(OUTPUT / 'manifest.json', manifest)
     write_readme(chapters, total_segments, total_chars, cast, OUTPUT, reviewed=True)
     validate()
