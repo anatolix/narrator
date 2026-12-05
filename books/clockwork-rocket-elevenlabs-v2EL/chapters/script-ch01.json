@@ -88,12 +88,12 @@
       ],
       "source_fragment": "Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "gap_after": 0.5,
-      "text": "[formal] [anticipatory] Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "text": "[formal] [measured] Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "tags": [
         "formal",
-        "anticipatory"
+        "measured"
       ],
-      "direction": "Торжественно и чуть медленнее; после названия книги — пауза, как перед занавесом."
+      "direction": "Сдержанно-торжественно, ровно, без нажима; после названия книги — пауза."
     },
     {
       "id": 2,
@@ -107,12 +107,12 @@
       ],
       "source_fragment": "Greg Egan. ",
       "gap_after": 0.0,
-      "text": "[formal] [anticipatory] Greg Egan.",
+      "text": "[formal] [measured] Greg Egan.",
       "tags": [
         "formal",
-        "anticipatory"
+        "measured"
       ],
-      "direction": "Торжественно и чуть медленнее; после названия книги — пауза, как перед занавесом."
+      "direction": "Сдержанно-торжественно, ровно, без нажима; после названия книги — пауза."
     },
     {
       "id": 3,
@@ -126,12 +126,12 @@
       ],
       "source_fragment": "The Clockwork Rocket. ",
       "gap_after": 0.0,
-      "text": "[formal] [anticipatory] The Clockwork Rocket.",
+      "text": "[formal] [measured] The Clockwork Rocket.",
       "tags": [
         "formal",
-        "anticipatory"
+        "measured"
       ],
-      "direction": "Торжественно и чуть медленнее; после названия книги — пауза, как перед занавесом."
+      "direction": "Сдержанно-торжественно, ровно, без нажима; после названия книги — пауза."
     },
     {
       "id": 4,
@@ -145,12 +145,12 @@
       ],
       "source_fragment": "2011. (The Orthogonal -1)",
       "gap_after": 0.5,
-      "text": "[formal] [anticipatory] 2011. (The Orthogonal -1)",
+      "text": "[formal] [measured] 2011. (The Orthogonal -1)",
       "tags": [
         "formal",
-        "anticipatory"
+        "measured"
       ],
-      "direction": "Торжественно и чуть медленнее; после названия книги — пауза, как перед занавесом."
+      "direction": "Сдержанно-торжественно, ровно, без нажима; после названия книги — пауза."
     },
     {
       "id": 5,
@@ -14240,9 +14240,9 @@
   ],
   "audio_receipt": {
     "file": "clockwork-rocket-v2EL-ch01.mp3",
-    "duration_seconds": 4391.706122,
-    "bytes": 105401704,
-    "sha256": "e51ed901d13f08d0da1bfd34253d87b43533d85cfa65740e0fbba35b185b92bd",
+    "duration_seconds": 4391.88898,
+    "bytes": 105406093,
+    "sha256": "adb3f79339a11073771ea645428ea2cb55df49e5dfe0edcf53afd5c6faf26951",
     "chunks": 484,
     "srt_cues": 753,
     "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch01.mp3"

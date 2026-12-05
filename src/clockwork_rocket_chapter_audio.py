@@ -355,7 +355,7 @@ def upload(chapter: int):
     for path in (mp3, srt):
         if not path.is_file():
             raise SystemExit(f'missing {path}')
-    subprocess.run([YADISK, 'mkdir', DISK_FOLDER], check=True)
+    subprocess.run([YADISK, 'mkdir', DISK_FOLDER], check=False)
     for path in (mp3, srt):
         subprocess.run([YADISK, 'put', str(path), f'{DISK_FOLDER}/{path.name}'], check=True)
     print(f'uploaded to {DISK_FOLDER}')
