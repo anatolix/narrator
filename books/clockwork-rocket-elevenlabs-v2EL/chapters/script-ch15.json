@@ -4,7 +4,7 @@
   "chapter": 15,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_15",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -8539,5 +8539,14 @@
       ],
       "direction": "С тихим нажимом, светло и твёрдо; на «не жалея сил» — замедлиться."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch15.mp3",
+    "duration_seconds": 2775.327347,
+    "bytes": 66608615,
+    "sha256": "73f3eb3c86f67e3804ba67f9076d59b1bb0281145ab1c748712c7dce56dd58a6",
+    "chunks": 329,
+    "srt_cues": 451,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch15.mp3"
+  }
 }

@@ -4,7 +4,7 @@
   "chapter": 17,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_17",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -4826,5 +4826,14 @@
       ],
       "direction": "Тепло и с гордостью; «мой друг» — мягче и медленнее."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch17.mp3",
+    "duration_seconds": 2029.792653,
+    "bytes": 48715782,
+    "sha256": "8f08b5a4365f21e586df762d2469bca72d6c614b0363d8bfa31bb4ed28aa7e4d",
+    "chunks": 100,
+    "srt_cues": 253,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch17.mp3"
+  }
 }

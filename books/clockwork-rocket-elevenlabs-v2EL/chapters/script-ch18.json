@@ -4,7 +4,7 @@
   "chapter": 18,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_18",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -9500,5 +9500,14 @@
       ],
       "direction": "С тёплой улыбкой и надеждой; на «поделиться хорошими новостями» — мягкий подъём."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch18.mp3",
+    "duration_seconds": 3307.389388,
+    "bytes": 79378104,
+    "sha256": "1b445824e7a93151ba30558412796d260382f2d840e1bace9e931283d7a3529b",
+    "chunks": 328,
+    "srt_cues": 500,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch18.mp3"
+  }
 }

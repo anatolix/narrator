@@ -4,7 +4,7 @@
   "chapter": 16,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_16",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -11374,5 +11374,14 @@
       ],
       "direction": "Ровно, с многозначительной паузой; на «решил поднять руку» — тише, как удар."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch16.mp3",
+    "duration_seconds": 3641.051429,
+    "bytes": 87385993,
+    "sha256": "880089e935c73af97030e1525b0510cf7526584fc910f922e0ea97c4244a0579",
+    "chunks": 390,
+    "srt_cues": 601,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch16.mp3"
+  }
 }

@@ -4,7 +4,7 @@
   "chapter": 14,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_14",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -10991,5 +10991,14 @@
       ],
       "direction": "С тёплой усмешкой; на «научим его читать и писать» — мягко и светло, не торжественно."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch14.mp3",
+    "duration_seconds": 3729.293061,
+    "bytes": 89503792,
+    "sha256": "0b83007e8ae6ad5125cf7d4dc49f44e273f31583bb42a36e52a29747332b3f0b",
+    "chunks": 367,
+    "srt_cues": 580,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch14.mp3"
+  }
 }
