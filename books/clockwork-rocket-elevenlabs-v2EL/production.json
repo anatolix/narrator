@@ -17,5 +17,20 @@
     "synthesized": "2026-12-05",
     "asr_samples": "start/middle/end coherent; no spoken tags detected"
   },
-  "other_chapters": "scripts and intonation only; not synthesized"
+  "other_chapters": "chapters not listed above are scripts and intonation only",
+  "chapter_02": {
+    "status": "SYNTHESIZED_AND_DELIVERED",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "output_format": "mp3_44100_128",
+    "chunks": 316,
+    "characters": 44423,
+    "duration_seconds": 2512.274286,
+    "bytes": 60295340,
+    "sha256": "ab2546e6f7c85e236b22adb8f946d915e5854f9084d1205d54ed00b9bddb4258",
+    "srt_cues": 440,
+    "disk_folder": "disk:/Juno/clockwork rocket v2EL",
+    "disk_mp3": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch02.mp3",
+    "disk_srt": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch02.srt"
+  }
 }

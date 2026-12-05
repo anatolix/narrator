@@ -348,6 +348,43 @@ def assemble(chapter: int):
                       'bytes': int(meta['size']), 'chunks': len(chunks)}, ensure_ascii=False))
 
 
+def record(chapter: int):
+    job = ART / f'ch{chapter:02}'
+    receipt = read_json(job / 'audio-receipt.json')
+    base = PROJECT
+    prod_path = base / 'production.json'
+    prod = read_json(prod_path)
+    prod[f'chapter_{chapter:02}'] = {
+        'status': 'SYNTHESIZED_AND_DELIVERED',
+        'model_id': MODEL,
+        'language_code': LANG,
+        'output_format': OUTPUT_FORMAT,
+        'chunks': receipt['chunks'],
+        'characters': receipt['phrases'] and sum(len(s['text']) + 1 for s in read_json(
+            base / 'chapters' / f'script-ch{chapter:02}.json')['segments']),
+        'duration_seconds': receipt['duration'],
+        'bytes': receipt['bytes'],
+        'sha256': receipt['sha256'],
+        'srt_cues': receipt['phrases'],
+        'disk_folder': DISK_FOLDER,
+        'disk_mp3': f'{DISK_FOLDER}/{receipt["file"]}',
+        'disk_srt': f'{DISK_FOLDER}/{receipt["srt"]}',
+    }
+    prod['other_chapters'] = 'chapters not listed above are scripts and intonation only'
+    write_json(prod_path, prod)
+    script_path = base / 'chapters' / f'script-ch{chapter:02}.json'
+    script = read_json(script_path)
+    script['synthesis_status'] = f'SYNTHESIZED_CHAPTER_{chapter:02}'
+    script['audio_receipt'] = {
+        'file': receipt['file'], 'duration_seconds': receipt['duration'],
+        'bytes': receipt['bytes'], 'sha256': receipt['sha256'],
+        'chunks': receipt['chunks'], 'srt_cues': receipt['phrases'],
+        'disk_path': f'{DISK_FOLDER}/{receipt["file"]}',
+    }
+    write_json(script_path, script)
+    print(f'recorded chapter {chapter:02}')
+
+
 def upload(chapter: int):
     job = ART / f'ch{chapter:02}'
     mp3 = job / f'clockwork-rocket-v2EL-ch{chapter:02}.mp3'
@@ -363,7 +400,7 @@ def upload(chapter: int):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('stage', choices=['check', 'synthesize', 'assemble', 'upload'])
+    parser.add_argument('stage', choices=['check', 'synthesize', 'assemble', 'upload', 'record'])
     parser.add_argument('--chapter', type=int, required=True)
     parser.add_argument('--allow-synthesis', action='store_true')
     args = parser.parse_args()
@@ -373,5 +410,7 @@ if __name__ == '__main__':
         synthesize(args.chapter, args.allow_synthesis)
     elif args.stage == 'assemble':
         assemble(args.chapter)
+    elif args.stage == 'record':
+        record(args.chapter)
     else:
         upload(args.chapter)
