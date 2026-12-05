@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline Clockwork Rocket v1EL compiler. No networking, TTS, credentials or ffmpeg.
+"""Offline Clockwork Rocket v2EL compiler. No networking, TTS, credentials or ffmpeg.
 
 build: read 24 role scripts, convert existing +vowel stress to U+0301, split into
        sentence-level phrases, generate a first-pass ElevenLabs intonation, write
@@ -21,10 +21,10 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 SOURCE = REPO / 'books/clockwork-rocket-roles_full'
-OUTPUT = REPO / 'books/clockwork-rocket-elevenlabs-v1EL'
+OUTPUT = REPO / 'books/clockwork-rocket-elevenlabs-v2EL'
 ACUTE = '\u0301'
 VOWELS = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
-VERSION = 'v1EL'
+VERSION = 'v2EL'
 CHAPTERS = 24
 DEFAULT_GAP = 0.5
 
@@ -659,7 +659,7 @@ def build_chapter(ch: dict, cast: dict, out: Path, reviewed=None):
 def write_cast_md(cast: dict, out: Path):
     rows = sorted(cast.values(), key=lambda r: (-r['replies'], r['speaker']))
     lines = [
-        '# Заводная ракета — каст ElevenLabs v1EL',
+        '# Заводная ракета — каст ElevenLabs v2EL',
         '',
         'Каст назначен отдельно для ElevenLabs: ведущие роли получают отдельные '
         'голоса, второстепенные могут делить голос. Это черновой каст; перед '
@@ -774,7 +774,7 @@ def build():
 
     write_json(OUTPUT / 'cast.json', cast)
     write_json(OUTPUT / 'tag-vocabulary.json', {
-        'description': 'Canonical ElevenLabs delivery tags used by the generated v1EL pass.',
+        'description': 'Canonical ElevenLabs delivery tags used by the generated v2EL pass.',
         'tags': CANONICAL_TAGS,
     })
     write_json(OUTPUT / 'manifest.json', {

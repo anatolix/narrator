@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import clockwork_rocket_elevenlabs as cr
 
 REPO = Path(__file__).resolve().parents[1]
-SCRIPTS = REPO / 'books/clockwork-rocket-elevenlabs-v1EL/chapters'
+SCRIPTS = REPO / 'books/clockwork-rocket-elevenlabs-v2EL/chapters'
 
 
 def main():

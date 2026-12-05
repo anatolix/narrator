@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clockwork Rocket v1EL chapter audio: cache-first ElevenLabs synthesis and assembly.
+"""Clockwork Rocket v2EL chapter audio: cache-first ElevenLabs synthesis and assembly.
 
 check      - show chunks, characters, quota and cache state (no paid calls)
 synthesize - fill cache misses; requires --allow-synthesis
@@ -20,10 +20,10 @@ from pathlib import Path
 import requests
 
 REPO = Path('/home/deepseek/deepseek/work/narrator')
-PROJECT = REPO / 'books/clockwork-rocket-elevenlabs-v1EL'
-ART = Path('/home/deepseek/deepseek/work/art/clockwork-rocket-elevenlabs/v1EL')
+PROJECT = REPO / 'books/clockwork-rocket-elevenlabs-v2EL'
+ART = Path('/home/deepseek/deepseek/work/art/clockwork-rocket-elevenlabs/v2EL')
 KEY_FILE = Path('/home/deepseek/deepseek/.secrets/elevenlabs_api_key')
-DISK_FOLDER = 'disk:/Juno/clockwork rocket v1EL'
+DISK_FOLDER = 'disk:/Juno/clockwork rocket v2EL'
 YADISK = '/home/deepseek/deepseek/bin/yadisk'
 
 MODEL = 'eleven_v4'
@@ -323,13 +323,13 @@ def assemble(chapter: int):
         cursor += duration + gap
     joined = job / 'joined.pcm'
     joined.write_bytes(b''.join(pcm_parts))
-    output = job / f'clockwork-rocket-v1EL-ch{chapter:02}.mp3'
+    output = job / f'clockwork-rocket-v2EL-ch{chapter:02}.mp3'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', '44100', '-ac', '1',
                     '-i', str(joined), '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11',
                     '-ar', '44100', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '192k',
                     '-metadata', f'title=Заводная ракета — часть {chapter}',
                     '-metadata', 'artist=Грег Иган', str(output)], check=True)
-    srt = job / f'clockwork-rocket-v1EL-ch{chapter:02}.srt'
+    srt = job / f'clockwork-rocket-v2EL-ch{chapter:02}.srt'
     lines = []
     for n, (start, end, text) in enumerate(cues, 1):
         clean = re.sub(r'\[[^\]]+\]\s*', '', text)
@@ -350,8 +350,8 @@ def assemble(chapter: int):
 
 def upload(chapter: int):
     job = ART / f'ch{chapter:02}'
-    mp3 = job / f'clockwork-rocket-v1EL-ch{chapter:02}.mp3'
-    srt = job / f'clockwork-rocket-v1EL-ch{chapter:02}.srt'
+    mp3 = job / f'clockwork-rocket-v2EL-ch{chapter:02}.mp3'
+    srt = job / f'clockwork-rocket-v2EL-ch{chapter:02}.srt'
     for path in (mp3, srt):
         if not path.is_file():
             raise SystemExit(f'missing {path}')
