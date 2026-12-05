@@ -79,16 +79,16 @@
     {
       "id": 1,
       "role": "ДИКТОР",
-      "spoken_text": "Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "spoken_text": "Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная оди́н).",
       "source_block": 1,
       "source_line": 35,
       "source_span": [
         0,
-        61
+        65
       ],
-      "source_fragment": "Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "source_fragment": "Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная оди́н).",
       "gap_after": 0.5,
-      "text": "[formal] [measured] Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "text": "[formal] [measured] Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная оди́н).",
       "tags": [
         "formal",
         "measured"
@@ -136,16 +136,16 @@
     {
       "id": 4,
       "role": "ДИКТОР",
-      "spoken_text": "2011. (The Orthogonal -1)",
+      "spoken_text": "2011. (The Orthogonal one)",
       "source_block": 2,
       "source_line": 37,
       "source_span": [
         33,
-        58
+        59
       ],
-      "source_fragment": "2011. (The Orthogonal -1)",
+      "source_fragment": "2011. (The Orthogonal one)",
       "gap_after": 0.5,
-      "text": "[formal] [measured] 2011. (The Orthogonal -1)",
+      "text": "[formal] [measured] 2011. (The Orthogonal one)",
       "tags": [
         "formal",
         "measured"
@@ -14240,9 +14240,9 @@
   ],
   "audio_receipt": {
     "file": "clockwork-rocket-v2EL-ch01.mp3",
-    "duration_seconds": 4392.045714,
-    "bytes": 105409855,
-    "sha256": "be864981e37455cc312db3ff7224db1d98623cde7eb7075145b42c08f592549f",
+    "duration_seconds": 4391.706122,
+    "bytes": 105401704,
+    "sha256": "066ad04211dc5eda3cade74a0512235829cbe0cab57cbdd66bd38813dade58a4",
     "chunks": 484,
     "srt_cues": 753,
     "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch01.mp3"

@@ -41,7 +41,8 @@ ROLE_FIXES = {
 # All-caps title words make ElevenLabs spell the name as letters ("И-Г-А-Н").
 # Restore normal capitalisation; the letters and stress stay the same.
 TEXT_FIXES = {
-    ('roles_full-ch01.md', 35): [('ИГ+АН Заводн+ая', '+Иган — Заводн+ая'), ('РАК+ЕТА', 'Рак+ета')],
+    ('roles_full-ch01.md', 35): [('ИГ+АН Заводн+ая', '+Иган — Заводн+ая'), ('РАК+ЕТА', 'Рак+ета'), ('Всел+енная-1', 'Всел+енная од+ин')],
+    ('roles_full-ch01.md', 37): [('(The Orthogonal -1)', '(The Orthogonal one)')],
 }
 
 CANONICAL_TAGS = [
