@@ -4,7 +4,7 @@
   "chapter": 4,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_04",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -6047,5 +6047,14 @@
       ],
       "direction": "Задумчиво, с горечью; на «всего́ за одну́ ночь» — замедлиться, закрыть главу."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch04.mp3",
+    "duration_seconds": 1741.766531,
+    "bytes": 41803154,
+    "sha256": "5d136ada69f6ffc3b5fee013d50eb7d4be71623ef8749f9249587229110cf4a9",
+    "chunks": 214,
+    "srt_cues": 319,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch04.mp3"
+  }
 }

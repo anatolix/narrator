@@ -47,5 +47,20 @@
     "disk_folder": "disk:/Juno/clockwork rocket v2EL",
     "disk_mp3": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch03.mp3",
     "disk_srt": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch03.srt"
+  },
+  "chapter_04": {
+    "status": "SYNTHESIZED_AND_DELIVERED",
+    "model_id": "eleven_v4",
+    "language_code": "ru",
+    "output_format": "mp3_44100_128",
+    "chunks": 214,
+    "characters": 31459,
+    "duration_seconds": 1741.766531,
+    "bytes": 41803154,
+    "sha256": "5d136ada69f6ffc3b5fee013d50eb7d4be71623ef8749f9249587229110cf4a9",
+    "srt_cues": 319,
+    "disk_folder": "disk:/Juno/clockwork rocket v2EL",
+    "disk_mp3": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch04.mp3",
+    "disk_srt": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch04.srt"
   }
 }
