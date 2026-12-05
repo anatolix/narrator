@@ -79,16 +79,16 @@
     {
       "id": 1,
       "role": "ДИКТОР",
-      "spoken_text": "Грег И́ган. Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "spoken_text": "Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "source_block": 1,
       "source_line": 35,
       "source_span": [
         0,
-        59
+        61
       ],
-      "source_fragment": "Грег И́ган Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "source_fragment": "Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "gap_after": 0.5,
-      "text": "[formal] [measured] Грег И́ган. Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
+      "text": "[formal] [measured] Грег И́ган — Заводна́я Раке́та (Ортогона́льная Вселе́нная-1).",
       "tags": [
         "formal",
         "measured"
@@ -14240,9 +14240,9 @@
   ],
   "audio_receipt": {
     "file": "clockwork-rocket-v2EL-ch01.mp3",
-    "duration_seconds": 4392.359184,
-    "bytes": 105417378,
-    "sha256": "f337558caa42b6771fdd3059bcb8a5681f9032d4161a30eeb6f7143e3f675cb6",
+    "duration_seconds": 4392.045714,
+    "bytes": 105409855,
+    "sha256": "be864981e37455cc312db3ff7224db1d98623cde7eb7075145b42c08f592549f",
     "chunks": 484,
     "srt_cues": 753,
     "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch01.mp3"
