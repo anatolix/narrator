@@ -4,7 +4,7 @@
   "chapter": 1,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_01_2026_12_05",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -14237,5 +14237,14 @@
       ],
       "direction": "Тёпло, но непреклонно; «ни одна из моих дочерей не умрёт» — с нажимом."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch01.mp3",
+    "duration_seconds": 4391.706122,
+    "bytes": 105401704,
+    "sha256": "e51ed901d13f08d0da1bfd34253d87b43533d85cfa65740e0fbba35b185b92bd",
+    "chunks": 484,
+    "srt_cues": 753,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch01.mp3"
+  }
 }
