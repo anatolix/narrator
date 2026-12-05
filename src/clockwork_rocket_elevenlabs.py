@@ -28,6 +28,16 @@ VERSION = 'v1EL'
 CHAPTERS = 24
 DEFAULT_GAP = 0.5
 
+# Source role typos that would put male Dario's lines on the female Daria voice.
+# Explicit, line-addressed corrections; the spoken text is untouched.
+ROLE_FIXES = {
+    ('roles_full-ch01.md', 433): 'ДАРИО',
+    ('roles_full-ch01.md', 437): 'ДАРИО',
+    ('roles_full-ch01.md', 655): 'ДАРИО',
+    ('roles_full-ch01.md', 659): 'ДАРИО',
+    ('roles_full-ch01.md', 671): 'ДАРИО',
+}
+
 CANONICAL_TAGS = [
     'accusing', 'alarmed', 'amused', 'angry', 'anticipatory', 'anxious',
     'apologetic', 'awed', 'bitter', 'breathless', 'calm', 'clinical',
@@ -339,6 +349,7 @@ def parse_chapter(path: Path):
     gap = DEFAULT_GAP
     segments = []
     blocks = []
+    role_corrections = []
     for ln, line in enumerate(lines, 1):
         s = line.strip()
         if not s or s.startswith('#'):
@@ -352,6 +363,11 @@ def parse_chapter(path: Path):
         if not m:
             raise ValueError(f'{path.name}:{ln}: unparsed line: {s[:100]}')
         role, original = m.group(1).strip(), m.group(2).strip()
+        fixed = ROLE_FIXES.get((path.name, ln))
+        if fixed and fixed != role:
+            role_corrections.append({'line': ln, 'from': role, 'to': fixed,
+                                     'reason': 'male Dario mislabeled as female Daria in source'})
+            role = fixed
         spoken = convert_stress(original)
         block_id = len(blocks) + 1
         spans = sentence_spans(spoken)
@@ -376,6 +392,7 @@ def parse_chapter(path: Path):
         'path': path,
         'raw': raw,
         'source_sha256': hashlib.sha256(raw).hexdigest(),
+        'role_corrections': role_corrections,
         'part_title': part_title,
         'default_gap': gap,
         'blocks': blocks,
@@ -503,12 +520,15 @@ def annotate_segment(ch: dict, seg: dict, ctx) -> tuple[list[str], str]:
     return tags, direction
 
 
-def write_human(ch: dict, ch_num: int, segments: list, out: Path):
+def write_human(ch: dict, ch_num: int, segments: list, out: Path, reviewed=False):
+    state = ('**Снимок сценария ElevenLabs. Интонация прошла полную вычитку по тексту; '
+             'синтез не запускался.**' if reviewed else
+             '**Черновой снимок сценария ElevenLabs. Интонация сгенерирована контекстными '
+             'правилами и требует вычитки; синтез не запускался.**')
     lines = [
         f'# Заводная ракета / Clockwork Rocket — {VERSION} — часть {ch_num:02}',
         '',
-        '**Черновой снимок сценария ElevenLabs. Интонация сгенерирована контекстными '
-        'правилами и требует вычитки; синтез не запускался.**',
+        state,
         '',
         'Ударения перенесены из зафиксированного исходника. Ремарки в цитатах не '
         'озвучивать. В движок отправляется только поле text из JSON, а не весь документ.',
@@ -529,11 +549,55 @@ def write_human(ch: dict, ch_num: int, segments: list, out: Path):
     (folder / 'human.md').write_text('\n'.join(lines), encoding='utf-8')
 
 
-def build_chapter(ch: dict, cast: dict, out: Path):
-    ctx = annotation_context(ch)
+def expand_review(reviewed, roles):
+    """Validate reviewed ranges and expand them to per-segment tags/direction."""
+    if not reviewed:
+        raise ValueError('empty review')
+    ranges = reviewed.get('ranges')
+    if not isinstance(ranges, list) or not ranges:
+        raise ValueError('review ranges must be a non-empty list')
+    n = len(roles)
+    tags_by_id, direction_by_id = {}, {}
+    expected = 1
+    for item in ranges:
+        try:
+            start, end = int(item['start']), int(item['end'])
+            tags = item['tags']
+            direction = str(item['direction']).strip()
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f'malformed range: {item!r}') from exc
+        if start != expected or end < start or end > n:
+            raise ValueError(f'range {start}-{end} breaks coverage at {expected}')
+        if any(not isinstance(t, str) or t not in TAG_SET for t in tags):
+            raise ValueError(f'range {start}-{end}: unknown tag')
+        if not 1 <= len(tags) <= 2:
+            raise ValueError(f'range {start}-{end}: need 1-2 tags')
+        if len(set(tags)) != len(tags):
+            raise ValueError(f'range {start}-{end}: duplicate tags')
+        if not 10 <= len(direction) <= 400:
+            raise ValueError(f'range {start}-{end}: direction length {len(direction)}')
+        if len(set(roles[start - 1:end])) != 1:
+            raise ValueError(f'range {start}-{end}: crosses a role change')
+        for i in range(start, end + 1):
+            tags_by_id[i] = tags
+            direction_by_id[i] = direction
+        expected = end + 1
+    if expected != n + 1:
+        raise ValueError(f'review covers {expected - 1} of {n} phrases')
+    return tags_by_id, direction_by_id
+
+
+def build_chapter(ch: dict, cast: dict, out: Path, reviewed=None):
+    reviewed_tags, reviewed_dirs = ((None, None) if reviewed is None
+                                    else expand_review(reviewed, [s['role'] for s in ch['segments']]))
+    ctx = None if reviewed is not None else annotation_context(ch)
     segments = []
     for seg in ch['segments']:
-        tags, direction = annotate_segment(ch, seg, ctx)
+        if reviewed is not None:
+            tags = reviewed_tags[seg['id']]
+            direction = reviewed_dirs[seg['id']]
+        else:
+            tags, direction = annotate_segment(ch, seg, ctx)
         row = dict(seg)
         row['text'] = ' '.join(f'[{t}]' for t in tags) + ' ' + seg['spoken_text']
         row['tags'] = tags
@@ -550,25 +614,31 @@ def build_chapter(ch: dict, cast: dict, out: Path):
         'synthesis_status': 'NOT_RUN_SCRIPT_ONLY',
         'synthesis_allowed': False,
         'voice_assignment': 'DRAFT: generated cast; approve before synthesis',
-        'intonation_review': 'GENERATED_RULE_BASED_FIRST_PASS_NEEDS_HUMAN_REVIEW',
+        'intonation_review': ('FULL_CONTEXTUAL_REVIEW' if reviewed is not None
+                              else 'GENERATED_RULE_BASED_FIRST_PASS_NEEDS_HUMAN_REVIEW'),
         'source': {
             'path': f'../clockwork-rocket-roles_full/{ch["path"].name}',
             'sha256': ch['source_sha256'],
         },
         'roles': {r: r for r in sorted({s['role'] for s in segments})},
+        'role_corrections': ch.get('role_corrections', []),
         'default_gap': ch['default_gap'],
         'segments': segments,
     }
     write_json(out / 'chapters' / f'script-ch{ch_num:02}.json', script)
-    write_json(out / 'intonation' / f'ch{ch_num:02}.json', {
+    intonation = {
         'chapter': ch_num,
         'source_sha256': ch['source_sha256'],
-        'review_method': 'generated_rule_based_first_pass',
-        'generated': True,
+        'review_method': ('full_contextual_review' if reviewed is not None
+                          else 'generated_rule_based_first_pass'),
+        'generated': reviewed is None,
         'segments': [{'id': s['id'], 'tags': s['tags'], 'direction': s['direction']}
                      for s in segments],
-    })
-    write_human(ch, ch_num, segments, out)
+    }
+    if reviewed is not None:
+        intonation['ranges'] = reviewed['ranges']
+    write_json(out / 'intonation' / f'ch{ch_num:02}.json', intonation)
+    write_human(ch, ch_num, segments, out, reviewed=reviewed is not None)
     return script, segments
 
 
@@ -590,10 +660,19 @@ def write_cast_md(cast: dict, out: Path):
     (out / 'CAST.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
-def write_readme(chapters, total_segments, total_chars, cast, out: Path):
+def write_readme(chapters, total_segments, total_chars, cast, out: Path, reviewed=False):
+    state = ('**Интонация прошла полную вычитку по тексту. Синтез не запускался.**' if reviewed
+             else '**Черновая генерация сценариев озвучки. Синтез не запускался.**')
+    limitation = ('**Теги и ремарки вычитаны по контексту вручную.** '
+                  'Перед синтезом стоит ещё раз проверить каст и выборочные сцены. '
+                  'Никакой ASR или прослушивания ещё не было.' if reviewed else
+                  '**Интонация сгенерирована контекстными правилами, а не вычитана человеком.**\n'
+                  'Это первый проход: теги и ремарки нужно прочитать и поправить перед синтезом.\n'
+                  'Поля intonation_review и review_method говорят об этом прямо. Никакой ASR\n'
+                  'или прослушивания ещё не было.')
     text = f'''# Заводная ракета / Clockwork Rocket — ElevenLabs {VERSION}
 
-**Черновая генерация сценариев озвучки. Синтез не запускался.**
+{state}
 
 Это отдельная редакция на ElevenLabs: существующие аудио и видео не заменены.
 24 главы разобраны на {total_segments} фраз ({total_chars} символов); для каждой
@@ -609,17 +688,14 @@ intonation/chNN.json.
   ударения не придумывались, буквы не менялись. Буква ё сохранена.
 - Каждая реплика разрезана на фразы по границам предложений; пауза 0,5 с
   сохраняется на границе исходной реплики, внутри реплики новой паузы нет.
-- Для каждой фразы сгенерированы 1–2 тега подачи из канонического словаря
+- Для каждой фразы назначены 1–2 тега подачи из канонического словаря
   (66 тегов) и русская режиссёрская ремарка.
 - Каст ElevenLabs назначен отдельно для этой книги: ведущие роли — отдельные
   голоса, второстепенные могут делить голос. Таблица — в CAST.md.
 
 ## Важное ограничение
 
-**Интонация сгенерирована контекстными правилами, а не вычитана человеком.**
-Это первый проход: теги и ремарки нужно прочитать и поправить перед синтезом.
-Поля intonation_review и review_method говорят об этом прямо. Никакой ASR
-или прослушивания ещё не было.
+{limitation}
 
 ## Файлы
 
@@ -679,6 +755,7 @@ def build():
             'phrases': len(segments),
             'characters': sum(len(s['spoken_text']) for s in segments),
             'roles': sorted({s['role'] for s in segments}),
+            'role_corrections': ch.get('role_corrections', []),
         })
 
     write_json(OUTPUT / 'cast.json', cast)
@@ -700,10 +777,12 @@ def build():
         'roles': len(cast),
         'synthesis_allowed': False,
         'intonation_review': 'GENERATED_RULE_BASED_FIRST_PASS_NEEDS_HUMAN_REVIEW',
+        'role_corrections': [dict(item, chapter=row['chapter']) for row in chapter_rows
+                             for item in row.get('role_corrections', [])],
         'chapter_list': chapter_rows,
     })
     write_cast_md(cast, OUTPUT)
-    write_readme(chapters, total_segments, total_chars, cast, OUTPUT)
+    write_readme(chapters, total_segments, total_chars, cast, OUTPUT, reviewed=False)
     write_json(OUTPUT / 'source-issues.json', {
         'notes': [
             'Existing +vowel stress markers converted to vowel+U+0301; no new stresses inferred.',
@@ -766,11 +845,52 @@ def validate():
         raise SystemExit(1)
 
 
+def apply_reviews(review_dir: Path):
+    review_dir = Path(review_dir)
+    paths = sorted(SOURCE.glob('roles_full-ch*.md'))
+    if len(paths) != CHAPTERS:
+        raise ValueError(f'Expected {CHAPTERS} chapters, found {len(paths)}')
+    cast_md = parse_cast_md(SOURCE / 'cast.md')
+    chapters = [parse_chapter(p) for p in paths]
+    cast = assign_voices(cast_md)
+    total_segments = 0
+    total_chars = 0
+    for ch in chapters:
+        ch_num = int(re.search(r'ch(\d+)', ch['path'].name)[1])
+        path = review_dir / f'ch{ch_num:02}.json'
+        if not path.is_file():
+            raise FileNotFoundError(f'missing review: {path}')
+        reviewed = read_json(path)
+        if int(reviewed.get('chapter', 0)) != ch_num:
+            raise ValueError(f'{path}: chapter mismatch')
+        _, segments = build_chapter(ch, cast, OUTPUT, reviewed=reviewed)
+        total_segments += len(segments)
+        total_chars += sum(len(s['spoken_text']) for s in segments)
+    manifest = read_json(OUTPUT / 'manifest.json')
+    manifest['intonation_review'] = 'FULL_CONTEXTUAL_REVIEW'
+    manifest['phrases'] = total_segments
+    manifest['characters'] = total_chars
+    corrections = []
+    for ch in chapters:
+        ch_num = int(re.search(r'ch(\d+)', ch['path'].name)[1])
+        for item in ch.get('role_corrections', []):
+            corrections.append(dict(item, chapter=ch_num))
+    manifest['role_corrections'] = corrections
+    write_json(OUTPUT / 'manifest.json', manifest)
+    write_readme(chapters, total_segments, total_chars, cast, OUTPUT, reviewed=True)
+    validate()
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('stage', choices=['build', 'validate'])
+    parser.add_argument('stage', choices=['build', 'validate', 'apply'])
+    parser.add_argument('--review-dir', type=Path, default=None)
     args = parser.parse_args()
     if args.stage == 'build':
         build()
+    elif args.stage == 'apply':
+        if args.review_dir is None:
+            parser.error('--review-dir is required for apply')
+        apply_reviews(args.review_dir)
     else:
         validate()

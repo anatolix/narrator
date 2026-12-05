@@ -11,7 +11,7 @@
   "stress_marks": 84263,
   "roles": 85,
   "synthesis_allowed": false,
-  "intonation_review": "GENERATED_RULE_BASED_FIRST_PASS_NEEDS_HUMAN_REVIEW",
+  "intonation_review": "FULL_CONTEXTUAL_REVIEW",
   "chapter_list": [
     {
       "chapter": 1,
@@ -469,6 +469,43 @@
         "ГРЕГ_ИГАН",
         "ДИКТОР"
       ]
+    }
+  ],
+  "role_corrections": [
+    {
+      "line": 433,
+      "from": "ДАРИЯ",
+      "to": "ДАРИО",
+      "reason": "male Dario mislabeled as female Daria in source",
+      "chapter": 1
+    },
+    {
+      "line": 437,
+      "from": "ДАРИЯ",
+      "to": "ДАРИО",
+      "reason": "male Dario mislabeled as female Daria in source",
+      "chapter": 1
+    },
+    {
+      "line": 655,
+      "from": "ДАРИЯ",
+      "to": "ДАРИО",
+      "reason": "male Dario mislabeled as female Daria in source",
+      "chapter": 1
+    },
+    {
+      "line": 659,
+      "from": "ДАРИЯ",
+      "to": "ДАРИО",
+      "reason": "male Dario mislabeled as female Daria in source",
+      "chapter": 1
+    },
+    {
+      "line": 671,
+      "from": "ДАРИЯ",
+      "to": "ДАРИО",
+      "reason": "male Dario mislabeled as female Daria in source",
+      "chapter": 1
     }
   ]
 }
