@@ -4,7 +4,7 @@
   "chapter": 24,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_24",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -1492,5 +1492,14 @@
       ],
       "direction": "Коротко, как дата под текстом; без вопросительной интонации, точка спокойная."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch24.mp3",
+    "duration_seconds": 672.992653,
+    "bytes": 16152582,
+    "sha256": "fec8882d07d1d848cbfb98933ff4b5c7f86be45c3255993eb7e9ab2fa0ceb678",
+    "chunks": 36,
+    "srt_cues": 78,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch24.mp3"
+  }
 }

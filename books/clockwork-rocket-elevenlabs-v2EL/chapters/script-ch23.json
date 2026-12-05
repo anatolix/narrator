@@ -4,7 +4,7 @@
   "chapter": 23,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_23",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -1463,5 +1463,14 @@
       ],
       "direction": "Сухо, с едва заметной усмешкой; после «удаётся» — пауза, «Чаще нет» — почти без выражения, коротко."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch23.mp3",
+    "duration_seconds": 658.311837,
+    "bytes": 15800243,
+    "sha256": "66460c46a19cac2d3884c0a570cf82c77c1a5ee3c72c004b12abfde515d1a6cb",
+    "chunks": 26,
+    "srt_cues": 76,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch23.mp3"
+  }
 }

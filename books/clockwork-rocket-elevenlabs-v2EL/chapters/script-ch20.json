@@ -4,7 +4,7 @@
   "chapter": 20,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_20",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -2498,5 +2498,14 @@
       ],
       "direction": "Тихо и светло, без нажима; на «разделили свет» — пауза, последнюю фразу — почти шёпотом."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch20.mp3",
+    "duration_seconds": 805.929796,
+    "bytes": 19343074,
+    "sha256": "2edd2c27b595cbe0e225eab9b0fa40f8653ad65ca64bc2eba5122d3f4b47ed8d",
+    "chunks": 79,
+    "srt_cues": 131,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch20.mp3"
+  }
 }

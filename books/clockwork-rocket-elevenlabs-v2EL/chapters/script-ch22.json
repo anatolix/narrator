@@ -4,7 +4,7 @@
   "chapter": 22,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_22",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -1083,5 +1083,14 @@
       ],
       "direction": "Итог главы: ровно и уверенно, «на 78» — с нажимом, к концу не ускорять; закончить спокойно, без пафоса."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch22.mp3",
+    "duration_seconds": 525.688163,
+    "bytes": 12617274,
+    "sha256": "e54ceeed68c0fe75dffa81d02631760a1d0b74c64398b676d2ca6c697570fe0c",
+    "chunks": 42,
+    "srt_cues": 56,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch22.mp3"
+  }
 }

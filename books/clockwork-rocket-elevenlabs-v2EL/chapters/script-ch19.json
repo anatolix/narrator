@@ -4,7 +4,7 @@
   "chapter": 19,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_19",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -8055,5 +8055,14 @@
       ],
       "direction": "Медленно и веско; на «отныне и навсегда» — последняя точка, не тянуть."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch19.mp3",
+    "duration_seconds": 2394.827755,
+    "bytes": 57476625,
+    "sha256": "a60a09c8611594c22f7f3f337cc26d03a84fba91126a499180671d0023df9187",
+    "chunks": 313,
+    "srt_cues": 426,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch19.mp3"
+  }
 }

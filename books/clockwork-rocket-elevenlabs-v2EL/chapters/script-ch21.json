@@ -4,7 +4,7 @@
   "chapter": 21,
   "model_id": "eleven_v4",
   "language_code": "ru",
-  "synthesis_status": "NOT_RUN_SCRIPT_ONLY",
+  "synthesis_status": "SYNTHESIZED_CHAPTER_21",
   "synthesis_allowed": false,
   "voice_assignment": "DRAFT: generated cast; approve before synthesis",
   "intonation_review": "FULL_CONTEXTUAL_REVIEW",
@@ -455,5 +455,14 @@
       ],
       "direction": "Тепло, почти по-дружески; адрес сайта — раздельно и внятно, подпись с датой — с паузой перед концом."
     }
-  ]
+  ],
+  "audio_receipt": {
+    "file": "clockwork-rocket-v2EL-ch21.mp3",
+    "duration_seconds": 334.628571,
+    "bytes": 8031844,
+    "sha256": "1739744a32d7042ffe165b0ac15fc0a57d57914f6d2cd97b52e1968964e7e8df",
+    "chunks": 10,
+    "srt_cues": 23,
+    "disk_path": "disk:/Juno/clockwork rocket v2EL/clockwork-rocket-v2EL-ch21.mp3"
+  }
 }
