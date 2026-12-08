@@ -20,7 +20,8 @@ intonation/chNN.json.
 - 24 MP4, суммарно 1 374 706 671 байт; 1920x1080, H.264 3 fps, AAC 128k, встроенные отключаемые русские субтитры mov_text.
 - Папка: disk:/Juno/clockwork rocket V2EL/; файлы clockwork-rocket-v2EL-chNN.mp4.
 - Слайдшоу по сценам books/clockwork-rocket-scenes/scenes.md и scenes-img/; главы 21–24 — титульные карточки.
-- Манифест: video-production.json.
+- Манифест: video-production.json; публикация VK — vk-video-production.json.
+- VK Video (публичный плейлист): https://vkvideo.ru/playlist/-241955746_2 — 24 главы по порядку, подписи и описания на русском.
 
 ## Что сделано
 
