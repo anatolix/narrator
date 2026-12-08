@@ -1,0 +1,307 @@
+{
+  "checked": 1796732719.3410475,
+  "status": "BATCH_COMPLETE",
+  "batch_chapters": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "total_replaced": 40,
+  "next_chapter": 41,
+  "playlist_id": "PLFv_3wzTNhJY",
+  "playlist_count": 42,
+  "order_verified": true,
+  "chapters41_42_unchanged": true,
+  "old1_40_absent": true,
+  "new1_40_public_processed": true,
+  "batch_captions_serving": true,
+  "videos": {
+    "1": {
+      "id": "HTlgPm6_V5I",
+      "old_id": "AwsEegJvxOI",
+      "source_sha256": "5662e3ce33f42109cf6e765c07f2b77f0710623b0a41ca04985bbd6168451421",
+      "caption_id": "AUieDabf4KTrat9cKcAsHQe8fLvagp7yOwwqe2WUctsX9mvkMkDFlO0NpClJW6uFxoP0VOdRaA",
+      "completed": 1796395564.1641674
+    },
+    "2": {
+      "id": "x34yCV1B8So",
+      "old_id": "2B1s-M2eRUA",
+      "source_sha256": "0a88a670153cb82a273aa279434fa9e3fa0ec29b8adc377263fb2419b998c682",
+      "caption_id": "AUieDaaxHf6Rb8ZD91DKt4Yybm41u1-aocTzk1UeOXlt8hL50nEVD0xXr4YPqstnlj5KhRHlow",
+      "completed": 1796395684.8751357
+    },
+    "3": {
+      "id": "4rZrUWhaC9U",
+      "old_id": "xYOCdzdHl14",
+      "source_sha256": "bfb1681c7a3c9cadccfaa4070b924b3802bbd16fdb0bda3c87f5421ddbe82aa4",
+      "caption_id": "AUieDaaIFKVbh3MTaoEA_jMiwAqw-WhhEE04AsfMIAILXC7FbEhpChYcgEDfJlwjdfI7a1iQ7g",
+      "completed": 1796395774.6159635
+    },
+    "4": {
+      "id": "DHdLF6wBWcM",
+      "old_id": "u-e3hYLsHXs",
+      "source_sha256": "65f8b0956dbb1a9ba7ceee4535cafab4bb6b8e07ae5f55fcf2da4b7d62890392",
+      "caption_id": "AUieDabMfTSadDEV5TOI83c4HA_LLXP_Z0LBovKApDxjTKmEhyBapprQlbMeF1ivwuLGvTXVMg",
+      "completed": 1796395846.2915099
+    },
+    "5": {
+      "id": "IGjorSVT_Lg",
+      "old_id": "RIgj0-yKmpA",
+      "source_sha256": "34f26980e22d0496b3e00d565af7f40b593cf4f6af4c2c434d257dfe15de7860",
+      "caption_id": "AUieDaY7w4HTWwqF7udiY0ebzzj-sSJ2DslNojD4YAf6zz5uwzj5xM_GpoBq4BmewVPSsToSxg",
+      "completed": 1796395926.9265614
+    },
+    "6": {
+      "id": "TF0OXKQqiIA",
+      "old_id": "-MBaDK5htF4",
+      "source_sha256": "8fd3ae7bb65407df727b6966d7411fe47018f7d2ca9f216fdfff259655248b40",
+      "caption_id": "AUieDaaCdfPwCKCkVN46Vk68Y3EDJ-_retnlvTyuc64TQfsABcNFnzr-6SrQzfNMv7ah74XswQ",
+      "completed": 1796395993.053765
+    },
+    "7": {
+      "id": "2qD24wKpFEQ",
+      "old_id": "vdUMA9IgqzM",
+      "source_sha256": "8116855cfa216f70dfd5c05e0e9812245128312a603e0bde0856ba811f5381ba",
+      "caption_id": "AUieDab6AnyaJ41G_pyjHlCMU8_iyLMYJGnUl0ZqfdF0mRSvcxtpALgaMT84aHs5w4EkthXbEg",
+      "completed": 1796396111.350159
+    },
+    "8": {
+      "id": "fDNeIjyj3pU",
+      "old_id": "S3Uy4TjLM-o",
+      "source_sha256": "f80d22ef82a0d28745fe2a1f5c01f7c41fd00391362f42148f4675a288d3bcc4",
+      "caption_id": "AUieDabRU8xEXo5tqmu6QcMM3fVq0BywxrFqxxBi9Ol8SBX9JWXZMPB5LrDBRHKiPRr8TteZqQ",
+      "completed": 1796396202.5977697
+    },
+    "9": {
+      "id": "GkguXPuKgOk",
+      "old_id": "6TSwmxT7QKQ",
+      "source_sha256": "dfd317de5dee480db248c2af62afb3b1d7a5508578e162ddb4e09bb223bf429c",
+      "caption_id": "AUieDaYwcUlm9R6XJ6AyCg53RTdFME5KdwcqgwKku7f8f5SA2UzPR6gfa0oxeeycNeaIXJfbOg",
+      "completed": 1796396266.2859225
+    },
+    "10": {
+      "id": "PynaSRTwbLg",
+      "old_id": "oPHtOcYp4uo",
+      "source_sha256": "a901684be95996b40454986da336dc569e0c9c2ec25f248a3798c2f5cccfa490",
+      "caption_id": "AUieDabssahYBVtLRdvkyaQCUrNKGnLJda830fdZn8DnUDUkTSgSi00SczVNIQoxE7OtggRxUg",
+      "completed": 1796396408.492644
+    },
+    "11": {
+      "id": "e5qrfKz-J9M",
+      "old_id": "8npZxriW5as",
+      "source_sha256": "aee75803bb8b88ea05eebdf6f0d6f8960355f8db5c0d8d44d21bca929dbba33c",
+      "caption_id": "AUieDaYtZ-UGQA4EgPjA5zsGQA7oUVShQbKFJwJ17pSl2dBKl9hesY4zx6tGUDcnyeDUZ-YZdg",
+      "completed": 1796557816.490018
+    },
+    "12": {
+      "id": "QQypX25zJ08",
+      "old_id": "L3ovh6Z7nvc",
+      "source_sha256": "b530793b63c429640002f7ab4983b9faf4e27544f7bf7d2387515f53fb35426d",
+      "caption_id": "AUieDab_mHg9gk7j2JJyYVcziaaO5vdmfaDL2LJPyuLweK5uhejpFMTubnGYHn-M-CZ-5h6h9Q",
+      "completed": 1796557888.5177813
+    },
+    "13": {
+      "id": "NsqlR13iH3c",
+      "old_id": "npmecbeAuVg",
+      "source_sha256": "f3bfda37a85b59087d728c2258ad0e72427a746f0f66bc2ef9ab77ea3fd96dcc",
+      "caption_id": "AUieDaZq7qsuHBYLsOeZArUlcAn733wLQrO-vQLq5lK2BVrG07SdN8hb5NVQKvWEYXZrjoXF7A",
+      "completed": 1796557941.5485418
+    },
+    "14": {
+      "id": "rA2BsaO5jrI",
+      "old_id": "pbR0ndXLCVg",
+      "source_sha256": "bae043826b6b301b9bf142c528f7e8db9838c0e77f508c228b2a6d55fa9a15f1",
+      "caption_id": "AUieDabnS80KAjW4y18IlL73QyyLtxUIX69BUrlrRRKoVFqVP3nRCvMwlpw5y066CPOE3Ug0Eg",
+      "completed": 1796557996.062822
+    },
+    "15": {
+      "id": "iwBX8gsOswE",
+      "old_id": "6bHgNLvoN78",
+      "source_sha256": "5c07f3e9e50d505a38d0b0a7e20157f6e3b03654f82437a719425bdd0c77d792",
+      "caption_id": "AUieDaaegi3yCmq9mzrS6YqgAgGiUP3tVtfqwy6xBevjm7hN9B0bokgLZgEa56QeuSSmpO_uOQ",
+      "completed": 1796558066.6468287
+    },
+    "16": {
+      "id": "I452I6HDQNM",
+      "old_id": "4LUQlYZPdz8",
+      "source_sha256": "aa349a0f7f3b4408fba1ba55ee30140e95041d9f547251fce216ef92fd8e95a0",
+      "caption_id": "AUieDaaWps_wH3-Kl78R1u2e23wfKGmti86Jg6GFmjyIhM7mTkk2tj9aw6vwveo9J9QZnv0_2A",
+      "completed": 1796558152.241584
+    },
+    "17": {
+      "id": "RwilMust0dY",
+      "old_id": "ZPuIr5qA0_0",
+      "source_sha256": "f99c7c77dd2e2d3bb2acaeb46d2ce5aac658a4823a703c49c6fd600b27702059",
+      "caption_id": "AUieDabQtr4IZHCKdyWP9qPkd1xGpGMeZqTNELv_iDCguFOY3RkS3qTH8BZNjpWIsx0DQESWdg",
+      "completed": 1796558219.5997038
+    },
+    "18": {
+      "id": "XlPeYW1kqzI",
+      "old_id": "KAxKaPFQGF0",
+      "source_sha256": "b58c6d1d008002c1abff70776924b9dbd4e59ff07f1a9ae069a64ed899c4b458",
+      "caption_id": "AUieDaa12sEKiGPUOWxkbI2uskRzKlFHWNOWOFzLK6Zm85ZuwSqmbzdUosrmWpn5vZIfky6NPA",
+      "completed": 1796558300.563625
+    },
+    "19": {
+      "id": "3QbKG9ZWq6s",
+      "old_id": "ZE4rPACKAR0",
+      "source_sha256": "17b75dcf128f93b7c0260ea98206861e218ba36ef4c90b2918cba76530247ecd",
+      "caption_id": "AUieDabotvl0MzskcTSJ_o6Ggy1UBTtC2dHB1UwbFJajmBAhG61Z_81L48ApfpWELV7V1ZGK_g",
+      "completed": 1796558392.4683084
+    },
+    "20": {
+      "id": "iBEs7UcF97w",
+      "old_id": "I-vfjpbM9Ms",
+      "source_sha256": "6fd8cce06816d1bf2438f5db021c077e86479d07c15d491e6fd3fcf9802bf797",
+      "caption_id": "AUieDaYZFLoSobv56Jr4zuhB1HIn0d_OsTlfQHbNgAQ661qdleJHnxL77idNnYNXOzzdLwX0hQ",
+      "completed": 1796558506.9463167
+    },
+    "21": {
+      "id": "tDGuiXVfSjo",
+      "old_id": "6VWGlvyLgxM",
+      "source_sha256": "2da17f6a1d43e329060dddc208dfabec793521d6eaadacb70762df5e99ec00b9",
+      "caption_id": "AUieDaa1fjauNvTv0M4rVWcvEHBHIEYi6jnfIHHSf8LnLnZ0qk7x3Nf-2GP8QI8KMDWFSXhtCA",
+      "completed": 1796647163.853733
+    },
+    "22": {
+      "id": "YkINz0dlYDs",
+      "old_id": "bhdg0w7ipyM",
+      "source_sha256": "a8481b85cb8eb177c12bfbc57f040baf1f320d054725de32c37e7ab0bf8f0f74",
+      "caption_id": "AUieDaa8gTfGPatB7QhT74c_aOnfO8ELLv-dISqhUyZrBwxOb1W89NchedOhuWYcFKpsufrYhw",
+      "completed": 1796647217.3819685
+    },
+    "23": {
+      "id": "JaNABHqZbkA",
+      "old_id": "N1ke5SUOfAE",
+      "source_sha256": "dc153ba78ec4aeb61c77af7fa6422a5b8e050c637a7e81bb837992ea74ba89d3",
+      "caption_id": "AUieDaZtP8HrU990hCHq1cnR2pGsB41RF6hYup2gJAMrdfLPAwfx-f7klqnyZiF14tX5PCHJlA",
+      "completed": 1796647267.5805674
+    },
+    "24": {
+      "id": "wdJKhDVuGxI",
+      "old_id": "MLavazU6sG0",
+      "source_sha256": "5c37acd67d349a43dda6053d2f288758dd2112cf00f6a100b123bb7c7495b175",
+      "caption_id": "AUieDaZ6LcLTEmiS0otRzIAavT94PCcMxxgNVusKI4T2duYC_7dz_19xFHCnOJ84iPAHVHEeKQ",
+      "completed": 1796647349.2569647
+    },
+    "25": {
+      "id": "fpyAiWzt4Og",
+      "old_id": "_ZPUSs5HbNE",
+      "source_sha256": "708f13c16f42b52279c4b927cb2d5c4524a1558cb33c77db44aaea34e9e20ba6",
+      "caption_id": "AUieDaZ50MZWw7cqpSFgbxtaVsx0AtIV3uF6NcmLx-Cb15vi63D4nclO9Qr7F7PY3aR-Yw_Z0w",
+      "completed": 1796647408.7035847
+    },
+    "26": {
+      "id": "PjPwwNBo1j0",
+      "old_id": "bavyKUklN4w",
+      "source_sha256": "a587a21a5ec869526c67d781f3da34a453fb7affb926977fbdf3150be06e3d22",
+      "caption_id": "AUieDaa5TMfr5077OnnQWHPsWXBGaCJef_Qt4qIlHIDU5cywo-puOx4zILhfoXRDzM7EaxSftA",
+      "completed": 1796647470.4907393
+    },
+    "27": {
+      "id": "_lGd49ltCWs",
+      "old_id": "bK8JnWxDTL0",
+      "source_sha256": "c4544885c3adf6abe409033563f276043d676d4447d8994794772a143b077736",
+      "caption_id": "AUieDabo5Xou4N8JPLj1bDBIM69sfAJtrNaTL4CA2j-HdOWy465aeyYwirhkMVk0UTJvrThUCg",
+      "completed": 1796647555.8331888
+    },
+    "28": {
+      "id": "GPu_RIpwjJk",
+      "old_id": "4gv1M65ADNs",
+      "source_sha256": "dcc83192e76787afe0c2e574fc84376d1557fd248f59a505f5457ff1dff97bd1",
+      "caption_id": "AUieDabn50e31uTDJvWs1CXgy6Eh2d4zLgWu2Hbg4S8QkH89x7U_ftNsR3Wl_2r4r6cEYWddvg",
+      "completed": 1796647625.1181204
+    },
+    "29": {
+      "id": "nf59IbCyVGY",
+      "old_id": "P4YqJKOHJ94",
+      "source_sha256": "2ef7cf22acce7e477b64c5f5e10e5a9c612c1b1d710adacc836971f4cf4211ef",
+      "caption_id": "AUieDabItw2RPefXz1OpW4Xp98I4x-rdO7QS1Wr5lGBCGLOA8Z0B-cmkmZa4XeRBqpDqzYbmJA",
+      "completed": 1796647736.6565235
+    },
+    "30": {
+      "id": "ph49alF3PT4",
+      "old_id": "31uMKPmPC7U",
+      "source_sha256": "9f0da57a1822a07a100281e42010bbecd99e70a8a510312cedb02dd90568ca44",
+      "caption_id": "AUieDaaZYHSoIYtaG1w4uCM-5GoAaCeZ-Cq-H_QhOQYlRRnPTnRWHz4By0-U3bJ2B24-b5OZ7Q",
+      "completed": 1796647805.7164927
+    },
+    "31": {
+      "id": "G-dqfxYvUak",
+      "old_id": "CWm49r2c8ww",
+      "source_sha256": "ade6242b2dc2aa8ba46d60acb7e638e0367a0e0ae6ff8c10fad586b1a79e2ca8",
+      "caption_id": "AUieDab980KP1fxVm165KjZ2L_vW9axaaLwKYIXueyQauYjQsTmtamIUbDlLx2HKEbTk_outsg",
+      "completed": 1796732131.0733747
+    },
+    "32": {
+      "id": "lpyDpJrgzBQ",
+      "old_id": "zVJoXoNIwLs",
+      "source_sha256": "2f0b61f43401f842e693b9d3b122a434b43161f9dca4e6fabe623cfb762bbfa7",
+      "caption_id": "AUieDabN1VOMVFM6irYM2fiOgQj3MrtjCiy4uIzAueg6jcWQlrq_sn323oNybPJzOvFje-b8YQ",
+      "completed": 1796732196.0149586
+    },
+    "33": {
+      "id": "fdEFPIDanVQ",
+      "old_id": "KgqFxL7KbQk",
+      "source_sha256": "def826fe51b52583c0a7043d0194028670e7a780c61d2d7949dc7c564e309bfe",
+      "caption_id": "AUieDaY0JkGIogsklY0MPhlLHeksLkO-ZRwNIM7ZoN3Wb62BNBKHEvQKCVyktwPI2vE6BnSQCQ",
+      "completed": 1796732235.758793
+    },
+    "34": {
+      "id": "79W6yJr4TF0",
+      "old_id": "jIKxgDYj4lY",
+      "source_sha256": "e32e6c09ff5cd764c60370f3b1f9afc99916225c9e8178b442cc3de2cf30bb88",
+      "caption_id": "AUieDaakdA_JtYjshI2FWo031kiz-Vc6AsK-FT3FXsrL2yzX29KZv0Tajut2oVSQY4zmjTsf1A",
+      "completed": 1796732320.1057148
+    },
+    "35": {
+      "id": "lURaaX44U3k",
+      "old_id": "gGwfJwmSzSw",
+      "source_sha256": "883193bc66a664a2c5a9f8b015f498b7bb7c449f1c32ccabe8aa122bd3c1e025",
+      "caption_id": "AUieDaYJkh37-Lig0nZflZjoWEiRyYUJQDASH0_FuVjH_-TCmrV9zfiZVmZCHEIEuj3sAkee5g",
+      "completed": 1796732370.6263242
+    },
+    "36": {
+      "id": "o8uzph-EWB8",
+      "old_id": "EZhv4HSHOpc",
+      "source_sha256": "c3b8be0a9e940388c8540d77f073cb1638b72621a7ff8be56054f6ba9132e98e",
+      "caption_id": "AUieDabPLo93DdClleheuvDFG04qiuT_pMhYIy4ZZPLqCIXppwiCwJNawhW-Wqai5z9VP_1TTg",
+      "completed": 1796732441.9374566
+    },
+    "37": {
+      "id": "0FgdMVuyVMA",
+      "old_id": "pfTDJPpWiXE",
+      "source_sha256": "02dcf49be53e70e2fe1e3691dfd035dea6beae3bcbd773e83797eef0bbd99644",
+      "caption_id": "AUieDabKGJju4O9KbBYjfKhjuB9UKfmhuPBquHWPRgXIczmApNMxTnngilk9J9Wj0NVJGyjsQQ",
+      "completed": 1796732527.0806808
+    },
+    "38": {
+      "id": "OS6uWGk2lFE",
+      "old_id": "REybl_HLe1E",
+      "source_sha256": "cbcd38ee2716b8a68209ca004314319ec7f49fd57ea0ba45598bf942385a839a",
+      "caption_id": "AUieDaZmRjY0YJyiKBrNpzVunpeUiiJ33dfOK4yi1x_VJI0i9wWGFRSPKBYgWr4alLP73dyV4A",
+      "completed": 1796732584.3145432
+    },
+    "39": {
+      "id": "F5VW7059phA",
+      "old_id": "CCkO_k7ai_g",
+      "source_sha256": "99b273414e6420beaaeeef7107416fc443fe44e7f5405554a165f9a2b1a6ed7a",
+      "caption_id": "AUieDaY9f3CqZ2lETfocchQ0m2rbLOx74L3a4wOsA8eLXlbHf9LclAjIGiSuaFvMi1R3Imk5hw",
+      "completed": 1796732636.9549077
+    },
+    "40": {
+      "id": "Q1M5FFUsBKs",
+      "old_id": "sj0EKwItUrA",
+      "source_sha256": "338600d88c892a349e09a17a59f696e96fa64155e4a7ec0b0b2298294c34408c",
+      "caption_id": "AUieDaZtfXp3gd7-JINMEtikeo29nt6iyaDZKS2-zMnI17EEgiRn_706fXYPNNmm_RbFMz85dQ",
+      "completed": 1796732710.5896544
+    }
+  }
+}
