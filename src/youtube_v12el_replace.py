@@ -129,9 +129,12 @@ class Runner:
   assert 'Версия: v12EL' in v['snippet']['description']
   assert v['status']['uploadStatus']=='processed' and v['status']['privacyStatus']=='public'
   return v
- def run(self):
+ def run(self,stop_after=42):
+  assert 1<=stop_after<=42, "Invalid chapter boundary"
   assert [x['id'] for x in self.api('channels',{'part':'id','mine':'true'})['items']]==[CHANNEL]
   for ch,oldid in enumerate(self.old,1):
+   if ch>stop_after:
+    self.phase('BATCH_COMPLETE',stop_after);return
    rec=self.st['records'].setdefault(str(ch),{})
    if rec.get('done'):continue
    self.phase('PREFLIGHT',ch);d=W/f'art/fine-structure-elevenlabs/video-v12EL/ch{ch:02d}'
@@ -204,10 +207,17 @@ if __name__=='__main__':
    calls.append(params)
    return {'items':[{'id':'b'}]} if params.get('pageToken')=='next' else {'items':[{'id':'a'}],'nextPageToken':'next'}
   mock.api=fake;assert mock.playlist()==[{'id':'a'},{'id':'b'}];assert len(calls)==2
-  print('Playlist guards and pagination PASS');sys.exit(0)
+  mock.old=old;mock.st={'records':{str(n):{'done':True} for n in range(1,41)}}
+  mock.api=lambda *args: {'items':[{'id':CHANNEL}]};phases=[];mock.phase=lambda *args:phases.append(args)
+  mock.run(stop_after=40);assert phases==[('BATCH_COMPLETE',40)] and '41' not in mock.st['records']
+  try:mock.run(stop_after=43)
+  except AssertionError:pass
+  else:raise AssertionError('Invalid chapter cap accepted')
+  mock.st['records'].update({'41':{'done':True},'42':{'done':True}});phases.clear();mock.run();assert phases==[('COMPLETE',)]
+  print('Playlist, pagination and batch boundary guards PASS');sys.exit(0)
  ROOT.mkdir(exist_ok=True);lock=(ROOT/'queue.lock').open('a');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
  r=Runner()
- try:r.run()
+ try:r.run(stop_after=int(os.environ.get('YT_STOP_AFTER_CHAPTER','42')))
  except Limit as e:r.phase('LIMIT_REACHED');log(str(e));sys.exit(2)
  except Exception as e:
   r.st['halt_reason']=(type(e).__name__+': '+str(e)) if isinstance(e,(Halt,AssertionError)) else type(e).__name__
