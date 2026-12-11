@@ -3,8 +3,9 @@
   "playlist_url": "https://www.youtube.com/playlist?list=PLTsPp9Aofoyk",
   "title": "Заводная ракета — Грег Иган | аудиокнига-слайдшоу (AI-озвучка, 24 главы)",
   "published": "2026-12-10",
+  "updated": "2026-12-11",
   "status": "PARTIAL_DAILY_UPLOAD_LIMIT",
-  "limit_note": "uploadLimitExceeded at chapter 09; 8 of 24 uploaded",
+  "limit_note": "uploadLimitExceeded at chapter 19; 18 of 24 uploaded",
   "videos": [
     {
       "chapter": 1,
@@ -53,19 +54,69 @@
       "video_id": "lY1Bo3we-Hw",
       "title": "Заводная ракета — глава 08/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
       "position": 7
+    },
+    {
+      "chapter": 9,
+      "video_id": "Tn4XCl7Fodk",
+      "title": "Заводная ракета — глава 09/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 8
+    },
+    {
+      "chapter": 10,
+      "video_id": "fCHOeIYVCJU",
+      "title": "Заводная ракета — глава 10/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 9
+    },
+    {
+      "chapter": 11,
+      "video_id": "JPILA--OKns",
+      "title": "Заводная ракета — глава 11/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 10
+    },
+    {
+      "chapter": 12,
+      "video_id": "plx01vZH964",
+      "title": "Заводная ракета — глава 12/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 11
+    },
+    {
+      "chapter": 13,
+      "video_id": "L2Yd-WVxibs",
+      "title": "Заводная ракета — глава 13/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 12
+    },
+    {
+      "chapter": 14,
+      "video_id": "NmedRHUN1Pg",
+      "title": "Заводная ракета — глава 14/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 13
+    },
+    {
+      "chapter": 15,
+      "video_id": "MUOmdxoX9Mk",
+      "title": "Заводная ракета — глава 15/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 14
+    },
+    {
+      "chapter": 16,
+      "video_id": "4ncvV0oFCgM",
+      "title": "Заводная ракета — глава 16/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 15
+    },
+    {
+      "chapter": 17,
+      "video_id": "7Rlr4eaThJU",
+      "title": "Заводная ракета — глава 17/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 16
+    },
+    {
+      "chapter": 18,
+      "video_id": "bNbpqFuRvt8",
+      "title": "Заводная ракета — глава 18/24 | Грег Иган (Clockwork Rocket, Greg Egan)",
+      "position": 17
     }
   ],
   "remaining_chapters": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
     19,
     20,
     21,
