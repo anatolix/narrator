@@ -21,7 +21,7 @@ intonation/chNN.json.
 - Папка: disk:/Juno/clockwork rocket V2EL/; файлы clockwork-rocket-v2EL-chNN.mp4.
 - Слайдшоу по сценам books/clockwork-rocket-scenes/scenes.md и scenes-img/; главы 21–24 — титульные карточки.
 - Манифест: video-production.json; публикация VK — vk-video-production.json.
-- YouTube (публичный плейлист, загружено 18 из 24): https://www.youtube.com/playlist?list=PLTsPp9Aofoyk — главы 19–24 после сброса суточного лимита.
+- YouTube (публичный плейлист, все 24 главы): https://www.youtube.com/playlist?list=PLTsPp9Aofoyk — главы 10 и 11 ждут замены после правок ударений.
 - VK Video (публичный плейлист): https://vkvideo.ru/playlist/-241955746_2 — 24 главы по порядку, подписи и описания на русском.
 
 ## Что сделано
