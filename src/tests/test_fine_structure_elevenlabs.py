@@ -42,7 +42,7 @@ class BookArtifactTests(unittest.TestCase):
   self.assertEqual(result['chapters'],42)
   self.assertEqual(result['phrases'],10378)
   self.assertEqual(result['source_blocks'],4020)
-  self.assertEqual(result['stress_marks'],83152)
+  self.assertEqual(result['stress_marks'],83159)
  def test_all_source_snapshots_unchanged(self):
   for p in (m.DEFAULT_OUTPUT/'source').glob('*.md'):
    self.assertEqual(p.read_bytes(),(m.DEFAULT_SOURCE/p.name).read_bytes(),p.name)

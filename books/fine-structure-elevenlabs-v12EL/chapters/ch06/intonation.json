@@ -1219,7 +1219,7 @@
       ],
       "authored_tags": [
         "dry",
-        "matter-of-fact"
+        "tense"
       ]
     },
     {
@@ -1234,8 +1234,7 @@
         274
       ],
       "authored_tags": [
-        "measured",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -2417,7 +2416,8 @@
         345
       ],
       "authored_tags": [
-        "speculative"
+        "reflective",
+        "ominous"
       ]
     },
     {
@@ -2432,7 +2432,6 @@
         351
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },

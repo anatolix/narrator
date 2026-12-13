@@ -1,6 +1,6 @@
 {
   "chapter": 41,
-  "source_sha256": "c98240b30853dda185bc632748c04e51afb8db4617027373636796f2a4db7995",
+  "source_sha256": "733c5c6a551c01dca7a01fa2a86ffee7749bed29fb52c7ebbb0e723b1714e3fd",
   "review_method": "contextual_manual_read",
   "segments": [
     {
@@ -2532,8 +2532,8 @@
         42
       ],
       "authored_tags": [
-        "exhausted",
-        "pained"
+        "weary",
+        "sorrowful"
       ]
     },
     {
@@ -2548,8 +2548,7 @@
         43
       ],
       "authored_tags": [
-        "descriptive",
-        "weary"
+        "measured"
       ]
     },
     {
@@ -4878,7 +4877,6 @@
         181
       ],
       "authored_tags": [
-        "automatic",
         "resolute"
       ]
     },
@@ -4894,8 +4892,7 @@
         185
       ],
       "authored_tags": [
-        "impatient",
-        "restless"
+        "measured"
       ]
     },
     {
@@ -6885,7 +6882,7 @@
         301
       ],
       "authored_tags": [
-        "insistent",
+        "insisting",
         "reassuring"
       ]
     },
@@ -6901,8 +6898,7 @@
         302
       ],
       "authored_tags": [
-        "urgent",
-        "strained"
+        "measured"
       ]
     },
     {
@@ -6934,8 +6930,7 @@
         304
       ],
       "authored_tags": [
-        "urgent",
-        "strained"
+        "measured"
       ]
     },
     {
@@ -7189,7 +7184,7 @@
         319
       ],
       "authored_tags": [
-        "confused",
+        "uncertain",
         "alarmed"
       ]
     },
@@ -7205,8 +7200,7 @@
         320
       ],
       "authored_tags": [
-        "mysterious",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -7238,8 +7232,7 @@
         322
       ],
       "authored_tags": [
-        "mysterious",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -7358,7 +7351,7 @@
       ],
       "authored_tags": [
         "alarmed",
-        "demanding"
+        "commanding"
       ]
     },
     {
@@ -7373,8 +7366,7 @@
         330
       ],
       "authored_tags": [
-        "urgent",
-        "loud"
+        "measured"
       ]
     },
     {
@@ -7441,7 +7433,7 @@
         334
       ],
       "authored_tags": [
-        "threatening",
+        "menacing",
         "hushed"
       ]
     },
@@ -7457,8 +7449,7 @@
         335
       ],
       "authored_tags": [
-        "mysterious",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
