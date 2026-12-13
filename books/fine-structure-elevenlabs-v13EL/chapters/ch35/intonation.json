@@ -1,0 +1,1714 @@
+{
+  "chapter": 35,
+  "source_sha256": "708c001d17fb36720db2b7795bceb8ed9c105d9bc8277954077456cbb70846d1",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет главу и её короткое название.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        18,
+        19
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет главу и её короткое название.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        18,
+        19
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно вводит историю лаборатории и её военную задачу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        20,
+        23
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно вводит историю лаборатории и её военную задачу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        20,
+        23
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно вводит историю лаборатории и её военную задачу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        20,
+        23
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно вводит историю лаборатории и её военную задачу.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        20,
+        23
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "explaining",
+        "ironic"
+      ],
+      "direction": "Разъясняет «нападение вне контекста» через яркие аналогии, с сухой интеллектуальной иронией.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        24,
+        26
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ironic"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "explaining",
+        "ironic"
+      ],
+      "direction": "Разъясняет «нападение вне контекста» через яркие аналогии, с сухой интеллектуальной иронией.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        24,
+        26
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ironic"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "explaining",
+        "ironic"
+      ],
+      "direction": "Разъясняет «нападение вне контекста» через яркие аналогии, с сухой интеллектуальной иронией.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        24,
+        26
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ironic"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "measured",
+        "serious"
+      ],
+      "direction": "Переходит от запретов к меметической войне, размеренно уточняя новый тип оружия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        27,
+        30
+      ],
+      "authored_tags": [
+        "measured",
+        "serious"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "measured",
+        "serious"
+      ],
+      "direction": "Переходит от запретов к меметической войне, размеренно уточняя новый тип оружия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        27,
+        30
+      ],
+      "authored_tags": [
+        "measured",
+        "serious"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "measured",
+        "serious"
+      ],
+      "direction": "Переходит от запретов к меметической войне, размеренно уточняя новый тип оружия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        27,
+        30
+      ],
+      "authored_tags": [
+        "measured",
+        "serious"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "measured",
+        "serious"
+      ],
+      "direction": "Переходит от запретов к меметической войне, размеренно уточняя новый тип оружия.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        27,
+        30
+      ],
+      "authored_tags": [
+        "measured",
+        "serious"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Описывает раннее обращение к Рецепту и опасное неведение исследователей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        31,
+        35
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Описывает раннее обращение к Рецепту и опасное неведение исследователей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        31,
+        35
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Описывает раннее обращение к Рецепту и опасное неведение исследователей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        31,
+        35
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Описывает раннее обращение к Рецепту и опасное неведение исследователей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        31,
+        35
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Описывает раннее обращение к Рецепту и опасное неведение исследователей.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        31,
+        35
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Приводит бытовую аналогию с реактором, оставляя безопасность зловещей оговоркой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        36,
+        39
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Приводит бытовую аналогию с реактором, оставляя безопасность зловещей оговоркой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        36,
+        39
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Приводит бытовую аналогию с реактором, оставляя безопасность зловещей оговоркой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        36,
+        39
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "ironic",
+        "ominous"
+      ],
+      "direction": "Приводит бытовую аналогию с реактором, оставляя безопасность зловещей оговоркой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        36,
+        39
+      ],
+      "authored_tags": [
+        "ironic",
+        "ominous"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Вводит Яйцо Ула как загадочный артефакт с подчёркнутыми пробелами в происхождении.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        40,
+        44
+      ],
+      "authored_tags": [
+        "curious",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Вводит Яйцо Ула как загадочный артефакт с подчёркнутыми пробелами в происхождении.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        40,
+        44
+      ],
+      "authored_tags": [
+        "curious",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Вводит Яйцо Ула как загадочный артефакт с подчёркнутыми пробелами в происхождении.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        40,
+        44
+      ],
+      "authored_tags": [
+        "curious",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Вводит Яйцо Ула как загадочный артефакт с подчёркнутыми пробелами в происхождении.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        40,
+        44
+      ],
+      "authored_tags": [
+        "curious",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Вводит Яйцо Ула как загадочный артефакт с подчёркнутыми пробелами в происхождении.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        40,
+        44
+      ],
+      "authored_tags": [
+        "curious",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Перечисляет исчезнувшие носители памяти, всё сильнее подчеркивая масштаб утраты.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        45,
+        48
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Перечисляет исчезнувшие носители памяти, всё сильнее подчеркивая масштаб утраты.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        45,
+        48
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Перечисляет исчезнувшие носители памяти, всё сильнее подчеркивая масштаб утраты.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        45,
+        48
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Перечисляет исчезнувшие носители памяти, всё сильнее подчеркивая масштаб утраты.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        45,
+        48
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Показывает обрывочные свидетельства и почти полное незнание сотрудников.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        49,
+        52
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Показывает обрывочные свидетельства и почти полное незнание сотрудников.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        49,
+        52
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Показывает обрывочные свидетельства и почти полное незнание сотрудников.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        49,
+        52
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Показывает обрывочные свидетельства и почти полное незнание сотрудников.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        49,
+        52
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "precise",
+        "serious"
+      ],
+      "direction": "Формулирует криминалистический метод: изучать не улики, а отсутствие данных.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        53,
+        54
+      ],
+      "authored_tags": [
+        "analytical",
+        "serious"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "precise",
+        "serious"
+      ],
+      "direction": "Формулирует криминалистический метод: изучать не улики, а отсутствие данных.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        53,
+        54
+      ],
+      "authored_tags": [
+        "analytical",
+        "serious"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Излагает гипотезу информационного взрыва и его уничтожающий радиус.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        55,
+        58
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Излагает гипотезу информационного взрыва и его уничтожающий радиус.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        55,
+        58
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Излагает гипотезу информационного взрыва и его уничтожающий радиус.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        55,
+        58
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Излагает гипотезу информационного взрыва и его уничтожающий радиус.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        55,
+        58
+      ],
+      "authored_tags": [
+        "grave",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Осторожно предлагает версию самопроизвольного испытания и случайного ущерба.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        59,
+        60
+      ],
+      "authored_tags": [
+        "uncertain",
+        "analytical"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Осторожно предлагает версию самопроизвольного испытания и случайного ущерба.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        59,
+        60
+      ],
+      "authored_tags": [
+        "uncertain",
+        "analytical"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "questioning",
+        "measured"
+      ],
+      "direction": "Коротко вводит альтернативу с третьей стороной.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        61,
+        61
+      ],
+      "authored_tags": [
+        "questioning",
+        "measured"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "resolute",
+        "reflective"
+      ],
+      "direction": "Объявляет третье объяснение наиболее убедительным.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        62,
+        62
+      ],
+      "authored_tags": [
+        "resolute",
+        "reflective"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Называет Ул почти непостижимым гипероружием с космическим размахом.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        63,
+        63
+      ],
+      "authored_tags": [
+        "grandiose",
+        "ominous"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "grave",
+        "awed"
+      ],
+      "direction": "Предупреждает о разрушительной мощи и личном опыте столкновения.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        64,
+        65
+      ],
+      "authored_tags": [
+        "grave",
+        "awed"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "grave",
+        "awed"
+      ],
+      "direction": "Предупреждает о разрушительной мощи и личном опыте столкновения.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        64,
+        65
+      ],
+      "authored_tags": [
+        "grave",
+        "awed"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "reassuring",
+        "ironic"
+      ],
+      "direction": "Уверенно сообщает об изоляции угрозы, с мрачной иронией в словах о хорошей новости.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        66,
+        69
+      ],
+      "authored_tags": [
+        "reassuring",
+        "ironic"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "reassuring",
+        "ironic"
+      ],
+      "direction": "Уверенно сообщает об изоляции угрозы, с мрачной иронией в словах о хорошей новости.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        66,
+        69
+      ],
+      "authored_tags": [
+        "reassuring",
+        "ironic"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "reassuring",
+        "ironic"
+      ],
+      "direction": "Уверенно сообщает об изоляции угрозы, с мрачной иронией в словах о хорошей новости.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        66,
+        69
+      ],
+      "authored_tags": [
+        "reassuring",
+        "ironic"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "reassuring",
+        "ironic"
+      ],
+      "direction": "Уверенно сообщает об изоляции угрозы, с мрачной иронией в словах о хорошей новости.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        66,
+        69
+      ],
+      "authored_tags": [
+        "reassuring",
+        "ironic"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко отсылает к уже известному продолжению.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        70,
+        70
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "clinical",
+        "serious"
+      ],
+      "direction": "Сухо объясняет физические свойства яйца и необходимость смертельного эксперимента.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        71,
+        73
+      ],
+      "authored_tags": [
+        "clinical",
+        "serious"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "clinical",
+        "serious"
+      ],
+      "direction": "Сухо объясняет физические свойства яйца и необходимость смертельного эксперимента.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        71,
+        73
+      ],
+      "authored_tags": [
+        "clinical",
+        "serious"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "clinical",
+        "serious"
+      ],
+      "direction": "Сухо объясняет физические свойства яйца и необходимость смертельного эксперимента.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        71,
+        73
+      ],
+      "authored_tags": [
+        "clinical",
+        "serious"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "grave",
+        "restrained"
+      ],
+      "direction": "Невозмутимо сообщает о казни Зыкова, не скрывая мрачной сути.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        74,
+        75
+      ],
+      "authored_tags": [
+        "grave",
+        "restrained"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "grave",
+        "restrained"
+      ],
+      "direction": "Невозмутимо сообщает о казни Зыкова, не скрывая мрачной сути.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        74,
+        75
+      ],
+      "authored_tags": [
+        "grave",
+        "restrained"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Разбирает невозможное различие живого и мёртвого и позднее понимание разумности яйца.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        76,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Разбирает невозможное различие живого и мёртвого и позднее понимание разумности яйца.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        76,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Разбирает невозможное различие живого и мёртвого и позднее понимание разумности яйца.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        76,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "precise",
+        "ominous"
+      ],
+      "direction": "Разбирает невозможное различие живого и мёртвого и позднее понимание разумности яйца.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        76,
+        79
+      ],
+      "authored_tags": [
+        "analytical",
+        "ominous"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Показывает потребность Ула в носителе и манипуляцию учёными.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        80,
+        81
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Показывает потребность Ула в носителе и манипуляцию учёными.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        80,
+        81
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и жёстко описывает захват мозга, убийства и бетонную изоляцию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        82,
+        84
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и жёстко описывает захват мозга, убийства и бетонную изоляцию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        82,
+        84
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "urgent"
+      ],
+      "direction": "Быстро и жёстко описывает захват мозга, убийства и бетонную изоляцию.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        82,
+        84
+      ],
+      "authored_tags": [
+        "violent",
+        "urgent"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Проводит через официальное забвение лаборатории и распад исторической памяти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        85,
+        87
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Проводит через официальное забвение лаборатории и распад исторической памяти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        85,
+        87
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Проводит через официальное забвение лаборатории и распад исторической памяти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        85,
+        87
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Открытие туннеля и работающего молотка поданы как тревожная улика.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        88,
+        89
+      ],
+      "authored_tags": [
+        "curious",
+        "ominous"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "curious",
+        "ominous"
+      ],
+      "direction": "Открытие туннеля и работающего молотка поданы как тревожная улика.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        88,
+        89
+      ],
+      "authored_tags": [
+        "curious",
+        "ominous"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Фиксирует побег и долгие годы свободы без смягчения.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        90,
+        91
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Фиксирует побег и долгие годы свободы без смягчения.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        90,
+        91
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Описывает влиятельное положение Зыкова и неясность его полномочий.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        92,
+        94
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Описывает влиятельное положение Зыкова и неясность его полномочий.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        92,
+        94
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Описывает влиятельное положение Зыкова и неясность его полномочий.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        92,
+        94
+      ],
+      "authored_tags": [
+        "uncertain",
+        "questioning"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Разоблачает Зыкова как оружие и перечисляет сеть учёных и технологий вокруг него.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        95,
+        101
+      ],
+      "authored_tags": [
+        "ominous",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Связывает Зыкова с самоубийством Аккера, Рождениями и Архангельской катастрофой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Связывает Зыкова с самоубийством Аккера, Рождениями и Архангельской катастрофой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Связывает Зыкова с самоубийством Аккера, Рождениями и Архангельской катастрофой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Связывает Зыкова с самоубийством Аккера, Рождениями и Архангельской катастрофой.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Перечисляет возможные следующие ходы, наращивая угрозу для мира и будущего.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        106,
+        109
+      ],
+      "authored_tags": [
+        "foreboding",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Перечисляет возможные следующие ходы, наращивая угрозу для мира и будущего.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        106,
+        109
+      ],
+      "authored_tags": [
+        "foreboding",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Перечисляет возможные следующие ходы, наращивая угрозу для мира и будущего.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        106,
+        109
+      ],
+      "authored_tags": [
+        "foreboding",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "ominous",
+        "explaining"
+      ],
+      "direction": "Перечисляет возможные следующие ходы, наращивая угрозу для мира и будущего.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        106,
+        109
+      ],
+      "authored_tags": [
+        "foreboding",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "ominous",
+        "uncertain"
+      ],
+      "direction": "Допускает худшие варианты и сводит их к единому исходу — смерти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "ominous",
+        "uncertain"
+      ],
+      "direction": "Допускает худшие варианты и сводит их к единому исходу — смерти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "ominous",
+        "uncertain"
+      ],
+      "direction": "Допускает худшие варианты и сводит их к единому исходу — смерти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "ominous",
+        "uncertain"
+      ],
+      "direction": "Допускает худшие варианты и сводит их к единому исходу — смерти.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "ominous",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "resolute",
+        "commanding"
+      ],
+      "direction": "Подводит обвинительный итог и требует остановить Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        114,
+        118
+      ],
+      "authored_tags": [
+        "resolute",
+        "commanding"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "resolute",
+        "commanding"
+      ],
+      "direction": "Подводит обвинительный итог и требует остановить Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        114,
+        118
+      ],
+      "authored_tags": [
+        "resolute",
+        "commanding"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "resolute",
+        "commanding"
+      ],
+      "direction": "Подводит обвинительный итог и требует остановить Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        114,
+        118
+      ],
+      "authored_tags": [
+        "resolute",
+        "commanding"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "resolute",
+        "commanding"
+      ],
+      "direction": "Подводит обвинительный итог и требует остановить Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        114,
+        118
+      ],
+      "authored_tags": [
+        "resolute",
+        "commanding"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "resolute",
+        "commanding"
+      ],
+      "direction": "Подводит обвинительный итог и требует остановить Зыкова.",
+      "annotation_batch": 16,
+      "annotation_range": [
+        114,
+        118
+      ],
+      "authored_tags": [
+        "resolute",
+        "commanding"
+      ]
+    }
+  ]
+}

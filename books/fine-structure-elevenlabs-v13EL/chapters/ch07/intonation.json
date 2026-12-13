@@ -1,0 +1,794 @@
+{
+  "chapter": 7,
+  "source_sha256": "2e307c53545164a8f0c4ec901686b6279b2392eb4f3e7db161a64514430c716a",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко объявить номер главы.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        403,
+        403
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Название произнести с ощущением лишения и одиночества.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        404,
+        404
+      ],
+      "authored_tags": [
+        "grave",
+        "reflective"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "reflective",
+        "hopeful"
+      ],
+      "direction": "Гэри начинает как человек, мысленно устремлённый вперёд.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        405,
+        405
+      ],
+      "authored_tags": [
+        "reflective",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно обозначить говорящего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        406,
+        406
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "excited",
+        "reflective"
+      ],
+      "direction": "Гэри с нарастающим воодушевлением перечисляет человеческие планы и жажду космоса.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        407,
+        413
+      ],
+      "authored_tags": [
+        "inspired",
+        "reflective"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "excited",
+        "hopeful"
+      ],
+      "direction": "Дать мечте размах и восторг, особенно на возможности сверхсвета и Вселенной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        414,
+        417
+      ],
+      "authored_tags": [
+        "excited",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "excited",
+        "hopeful"
+      ],
+      "direction": "Дать мечте размах и восторг, особенно на возможности сверхсвета и Вселенной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        414,
+        417
+      ],
+      "authored_tags": [
+        "excited",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "excited",
+        "hopeful"
+      ],
+      "direction": "Дать мечте размах и восторг, особенно на возможности сверхсвета и Вселенной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        414,
+        417
+      ],
+      "authored_tags": [
+        "excited",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "excited",
+        "hopeful"
+      ],
+      "direction": "Дать мечте размах и восторг, особенно на возможности сверхсвета и Вселенной.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        414,
+        417
+      ],
+      "authored_tags": [
+        "excited",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "grave",
+        "dismissive"
+      ],
+      "direction": "Голос холодно обрывает мечту простым фактом.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        418,
+        418
+      ],
+      "authored_tags": [
+        "grave",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Медленно показать чёрное небо и равнодушные огни города.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        419,
+        420
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Медленно показать чёрное небо и равнодушные огни города.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        419,
+        420
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Гэри сдержанно формулирует единственную цель — выживание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        421,
+        421
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко обозначить его ответ.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        422,
+        422
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Гэри убеждённо и всё более отчаянно объясняет необходимость будущего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        423,
+        428
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Гэри убеждённо и всё более отчаянно объясняет необходимость будущего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        423,
+        428
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Гэри убеждённо и всё более отчаянно объясняет необходимость будущего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        423,
+        428
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Гэри убеждённо и всё более отчаянно объясняет необходимость будущего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        423,
+        428
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Гэри убеждённо и всё более отчаянно объясняет необходимость будущего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        423,
+        428
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "urgent",
+        "pleading"
+      ],
+      "direction": "Гэри убеждённо и всё более отчаянно объясняет необходимость будущего.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        423,
+        428
+      ],
+      "authored_tags": [
+        "urgent",
+        "pleading"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "detached",
+        "matter-of-fact"
+      ],
+      "direction": "Голос безэмоционально отрицает его аргумент.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        429,
+        429
+      ],
+      "authored_tags": [
+        "cold",
+        "flat"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "tense",
+        "measured"
+      ],
+      "direction": "Описать дрожь и попытку удержать самообладание.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        430,
+        430
+      ],
+      "authored_tags": [
+        "tense",
+        "measured"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "serious",
+        "pleading"
+      ],
+      "direction": "Гэри раскрывает внутреннюю потребность в цели, свете и вдохновении, почти умоляя.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        431,
+        437
+      ],
+      "authored_tags": [
+        "earnest",
+        "pleading"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "detached",
+        "dismissive"
+      ],
+      "direction": "Голос коротко и безжалостно отвергает саму потребность.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        438,
+        438
+      ],
+      "authored_tags": [
+        "cold",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Снова дать городским огням контраст и спокойно подвести к голосу.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        439,
+        441
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Снова дать городским огням контраст и спокойно подвести к голосу.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        439,
+        441
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Снова дать городским огням контраст и спокойно подвести к голосу.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        439,
+        441
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "accusing"
+      ],
+      "direction": "Голос говорит от лица высшей силы: величественно, но с холодным обвинением человечества.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        442,
+        445
+      ],
+      "authored_tags": [
+        "grand",
+        "accusing"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "accusing"
+      ],
+      "direction": "Голос говорит от лица высшей силы: величественно, но с холодным обвинением человечества.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        442,
+        445
+      ],
+      "authored_tags": [
+        "grand",
+        "accusing"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "accusing"
+      ],
+      "direction": "Голос говорит от лица высшей силы: величественно, но с холодным обвинением человечества.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        442,
+        445
+      ],
+      "authored_tags": [
+        "grand",
+        "accusing"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "accusing"
+      ],
+      "direction": "Голос говорит от лица высшей силы: величественно, но с холодным обвинением человечества.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        442,
+        445
+      ],
+      "authored_tags": [
+        "grand",
+        "accusing"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широкое финальное описание затмения и одиночества — медленно, безысходно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широкое финальное описание затмения и одиночества — медленно, безысходно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широкое финальное описание затмения и одиночества — медленно, безысходно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Широкое финальное описание затмения и одиночества — медленно, безысходно.",
+      "annotation_batch": 3,
+      "annotation_range": [
+        446,
+        449
+      ],
+      "authored_tags": [
+        "grave",
+        "desolate"
+      ]
+    }
+  ]
+}

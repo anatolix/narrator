@@ -1,0 +1,426 @@
+{
+  "chapter": 32,
+  "source_sha256": "fe636b22dc0c12a6d189f9682e1a8e8823ff5c02b386a5d22cc9954173305147",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет следующую часть и имя Майка Мёрфи.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        91,
+        93
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет следующую часть и имя Майка Мёрфи.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        91,
+        93
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально объявляет следующую часть и имя Майка Мёрфи.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        91,
+        93
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "reflective",
+        "matter-of-fact"
+      ],
+      "direction": "Сдержанно обозначает научное достижение как вход в воспоминание.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        94,
+        94
+      ],
+      "authored_tags": [
+        "reflective",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Созерцательно перечисляет ночную работу проекта, с уважением к людям и лёгкой горечью в финале.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        95,
+        102
+      ],
+      "authored_tags": [
+        "reflective",
+        "admiring"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Говорит о цене проекта и боли от последних фотографий.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        103,
+        104
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "sorrowful",
+        "restrained"
+      ],
+      "direction": "Говорит о цене проекта и боли от последних фотографий.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        103,
+        104
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "restrained"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "awed",
+        "serious"
+      ],
+      "direction": "С искренним восхищением описывает Майка и его возвышенную убеждённость.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        105,
+        106
+      ],
+      "authored_tags": [
+        "admiring",
+        "earnest"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "awed",
+        "serious"
+      ],
+      "direction": "С искренним восхищением описывает Майка и его возвышенную убеждённость.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        105,
+        106
+      ],
+      "authored_tags": [
+        "admiring",
+        "earnest"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Переходит к сухим медицинским срокам, за которыми слышна обречённость.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        107,
+        109
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Переходит к сухим медицинским срокам, за которыми слышна обречённость.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        107,
+        109
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "grave",
+        "matter-of-fact"
+      ],
+      "direction": "Переходит к сухим медицинским срокам, за которыми слышна обречённость.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        107,
+        109
+      ],
+      "authored_tags": [
+        "grave",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "hopeful",
+        "reflective"
+      ],
+      "direction": "Представляет неизменный оптимизм Майка даже перед смертью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "hopeful",
+        "elegiac"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "hopeful",
+        "reflective"
+      ],
+      "direction": "Представляет неизменный оптимизм Майка даже перед смертью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "hopeful",
+        "elegiac"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "hopeful",
+        "reflective"
+      ],
+      "direction": "Представляет неизменный оптимизм Майка даже перед смертью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "hopeful",
+        "elegiac"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "hopeful",
+        "reflective"
+      ],
+      "direction": "Представляет неизменный оптимизм Майка даже перед смертью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        110,
+        113
+      ],
+      "authored_tags": [
+        "hopeful",
+        "elegiac"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "resolute",
+        "sorrowful"
+      ],
+      "direction": "Отказывает Митчу твёрдо, подчёркивая неприемлемую цену.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        114,
+        115
+      ],
+      "authored_tags": [
+        "firm",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "resolute",
+        "sorrowful"
+      ],
+      "direction": "Отказывает Митчу твёрдо, подчёркивая неприемлемую цену.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        114,
+        115
+      ],
+      "authored_tags": [
+        "firm",
+        "sorrowful"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2292 @@
+{
+  "chapter": 39,
+  "source_sha256": "87e4c090985fa88e289b570e0946eee079ba302480f8421f361bf6925b96490f",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Заголовок третьей части звучит спокойно, но «последняя копия» получает мрачный акцент.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        417,
+        419
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Заголовок третьей части звучит спокойно, но «последняя копия» получает мрачный акцент.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        417,
+        419
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "grave"
+      ],
+      "direction": "Заголовок третьей части звучит спокойно, но «последняя копия» получает мрачный акцент.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        417,
+        419
+      ],
+      "authored_tags": [
+        "measured",
+        "grave"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "tense",
+        "sorrowful"
+      ],
+      "direction": "Описывает жёсткое падение и боль, затем отмечает относительную удачу Митча.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        420,
+        421
+      ],
+      "authored_tags": [
+        "tense",
+        "painful"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "tense",
+        "sorrowful"
+      ],
+      "direction": "Описывает жёсткое падение и боль, затем отмечает относительную удачу Митча.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        420,
+        421
+      ],
+      "authored_tags": [
+        "tense",
+        "painful"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "tense",
+        "hushed"
+      ],
+      "direction": "Грохот выстрелов затихает, оставляя тревожную паузу.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        422,
+        422
+      ],
+      "authored_tags": [
+        "tense",
+        "hushed"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Митч требует немедленный путь к спасению.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        423,
+        423
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Диктор отмечает его непривычку к новой оболочке и болезненно поднимающуюся женщину.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        424,
+        425
+      ],
+      "authored_tags": [
+        "observant",
+        "painful"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Диктор отмечает его непривычку к новой оболочке и болезненно поднимающуюся женщину.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        424,
+        425
+      ],
+      "authored_tags": [
+        "observant",
+        "painful"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Серия коротких вопросов Митча лихорадочно ищет людей, направление и безопасное убежище.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        426,
+        429
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Серия коротких вопросов Митча лихорадочно ищет людей, направление и безопасное убежище.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        426,
+        429
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Серия коротких вопросов Митча лихорадочно ищет людей, направление и безопасное убежище.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        426,
+        429
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Серия коротких вопросов Митча лихорадочно ищет людей, направление и безопасное убежище.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        426,
+        429
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "weary",
+        "alarmed"
+      ],
+      "direction": "Линисд говорит о возможных переломах и крови, испуганно оценивая состояние.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        430,
+        431
+      ],
+      "authored_tags": [
+        "weak",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "weary",
+        "alarmed"
+      ],
+      "direction": "Линисд говорит о возможных переломах и крови, испуганно оценивая состояние.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        430,
+        431
+      ],
+      "authored_tags": [
+        "weak",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "conversational",
+        "questioning"
+      ],
+      "direction": "Митч требует имя, пытаясь установить контакт.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        432,
+        432
+      ],
+      "authored_tags": [
+        "direct",
+        "questioning"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "incredulous",
+        "questioning"
+      ],
+      "direction": "Линисд возмущённо не верит, что он не знает.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        433,
+        433
+      ],
+      "authored_tags": [
+        "incredulous",
+        "questioning"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "urgent",
+        "insisting"
+      ],
+      "direction": "Митч повторяет вопрос, усиливая давление.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        434,
+        434
+      ],
+      "authored_tags": [
+        "urgent",
+        "insistent"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Линисд сначала называет себя, затем полное имя — как осторожное возвращение к личности.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        435,
+        436
+      ],
+      "authored_tags": [
+        "hesitant",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Линисд сначала называет себя, затем полное имя — как осторожное возвращение к личности.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        435,
+        436
+      ],
+      "authored_tags": [
+        "hesitant",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Митч отодвигает разговор о ранах и требует маршрут наружу.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        437,
+        438
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Митч отодвигает разговор о ранах и требует маршрут наружу.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        437,
+        438
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "incredulous",
+        "frustrated"
+      ],
+      "direction": "Линисд возражает, напоминая о недавнем разговоре, с растущим раздражением.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        439,
+        440
+      ],
+      "authored_tags": [
+        "incredulous",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "incredulous",
+        "frustrated"
+      ],
+      "direction": "Линисд возражает, напоминая о недавнем разговоре, с растущим раздражением.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        439,
+        440
+      ],
+      "authored_tags": [
+        "incredulous",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "frustrated",
+        "urgent"
+      ],
+      "direction": "Митч признаёт незнание и быстро перебирает направления, стены и транспорт, не давая разговору остановиться.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        441,
+        446
+      ],
+      "authored_tags": [
+        "frustrated",
+        "urgent"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "frustrated",
+        "urgent"
+      ],
+      "direction": "Митч признаёт незнание и быстро перебирает направления, стены и транспорт, не давая разговору остановиться.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        441,
+        446
+      ],
+      "authored_tags": [
+        "frustrated",
+        "urgent"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "frustrated",
+        "urgent"
+      ],
+      "direction": "Митч признаёт незнание и быстро перебирает направления, стены и транспорт, не давая разговору остановиться.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        441,
+        446
+      ],
+      "authored_tags": [
+        "frustrated",
+        "urgent"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "frustrated",
+        "urgent"
+      ],
+      "direction": "Митч признаёт незнание и быстро перебирает направления, стены и транспорт, не давая разговору остановиться.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        441,
+        446
+      ],
+      "authored_tags": [
+        "frustrated",
+        "urgent"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "frustrated",
+        "urgent"
+      ],
+      "direction": "Митч признаёт незнание и быстро перебирает направления, стены и транспорт, не давая разговору остановиться.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        441,
+        446
+      ],
+      "authored_tags": [
+        "frustrated",
+        "urgent"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "frustrated",
+        "urgent"
+      ],
+      "direction": "Митч признаёт незнание и быстро перебирает направления, стены и транспорт, не давая разговору остановиться.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        441,
+        446
+      ],
+      "authored_tags": [
+        "frustrated",
+        "urgent"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "urgent",
+        "conversational"
+      ],
+      "direction": "Линисд коротко указывает направление.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        447,
+        447
+      ],
+      "authored_tags": [
+        "urgent",
+        "direct"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Диктор показывает, как Митч крепко удерживает её и ведёт вперёд.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        448,
+        448
+      ],
+      "authored_tags": [
+        "tense",
+        "determined"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Спокойная география туннеля сразу сталкивается с тем, что Митч не пускает её в лифт.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        449,
+        450
+      ],
+      "authored_tags": [
+        "observant",
+        "tense"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Спокойная география туннеля сразу сталкивается с тем, что Митч не пускает её в лифт.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        449,
+        450
+      ],
+      "authored_tags": [
+        "observant",
+        "tense"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Митч быстро перечисляет возможные медицинские средства, цепляясь за шанс помочь.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        451,
+        453
+      ],
+      "authored_tags": [
+        "urgent",
+        "enumerating"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Митч быстро перечисляет возможные медицинские средства, цепляясь за шанс помочь.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        451,
+        453
+      ],
+      "authored_tags": [
+        "urgent",
+        "enumerating"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "urgent",
+        "explaining"
+      ],
+      "direction": "Митч быстро перечисляет возможные медицинские средства, цепляясь за шанс помочь.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        451,
+        453
+      ],
+      "authored_tags": [
+        "urgent",
+        "enumerating"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "hesitant",
+        "matter-of-fact"
+      ],
+      "direction": "Линисд отвечает коротким отрицанием, ещё не уверенная.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        454,
+        454
+      ],
+      "authored_tags": [
+        "hesitant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Диктор нейтрально вводит её ответ.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        455,
+        455
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "observant"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "grave",
+        "resolute"
+      ],
+      "direction": "Линисд уточняет, что помощи нет именно здесь.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        456,
+        456
+      ],
+      "authored_tags": [
+        "grave",
+        "definitive"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Лифт ускоряется, а Митч следит за этажами — повествование удерживает ожидание следующей угрозы.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        457,
+        459
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Лифт ускоряется, а Митч следит за этажами — повествование удерживает ожидание следующей угрозы.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        457,
+        459
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "tense",
+        "anticipatory"
+      ],
+      "direction": "Лифт ускоряется, а Митч следит за этажами — повествование удерживает ожидание следующей угрозы.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        457,
+        459
+      ],
+      "authored_tags": [
+        "tense",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "dry",
+        "skeptical"
+      ],
+      "direction": "Митч сухо оценивает научный комплекс, оставляя недоверие перед продолжением.",
+      "annotation_batch": 17,
+      "annotation_range": [
+        460,
+        460
+      ],
+      "authored_tags": [
+        "dry",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "dry",
+        "matter-of-fact"
+      ],
+      "direction": "Диктор сухо вводит реплику Митча о слабости комплекса.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "dry",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "curious",
+        "urgent"
+      ],
+      "direction": "Митч продолжает настойчиво расспрашивать про верхний этаж.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        2,
+        2
+      ],
+      "authored_tags": [
+        "curious",
+        "pressing"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "resigned",
+        "conversational"
+      ],
+      "direction": "Линисд коротко и устало называет цель — крышу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        3,
+        3
+      ],
+      "authored_tags": [
+        "resigned",
+        "direct"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "curious",
+        "urgent"
+      ],
+      "direction": "Митч тут же уточняет, что их ждёт на крыше.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        4,
+        4
+      ],
+      "authored_tags": [
+        "curious",
+        "urgent"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "sorrowful"
+      ],
+      "direction": "Диктор отмечает, как Линисд снова шикает и сжимает раненую руку.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        5,
+        5
+      ],
+      "authored_tags": [
+        "observant",
+        "pained"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "impatient",
+        "matter-of-fact"
+      ],
+      "direction": "Линисд отвечает одним словом — летательный аппарат.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        6,
+        6
+      ],
+      "authored_tags": [
+        "terse",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Митч быстро уточняет тип машины и умение ею управлять.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        7,
+        8
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Митч быстро уточняет тип машины и умение ею управлять.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        7,
+        8
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Диктор отмечает раздражённый взгляд Линисд.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        9,
+        9
+      ],
+      "authored_tags": [
+        "observant",
+        "annoyed"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Митч резко обрывает разговор одним словом, требуя внимания.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        10,
+        10
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "explaining",
+        "hesitant"
+      ],
+      "direction": "Митч честно и почти беззащитно объясняет, что прежнего человека больше нет, а он — другой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        11,
+        16
+      ],
+      "authored_tags": [
+        "explaining",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "explaining",
+        "hesitant"
+      ],
+      "direction": "Митч честно и почти беззащитно объясняет, что прежнего человека больше нет, а он — другой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        11,
+        16
+      ],
+      "authored_tags": [
+        "explaining",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "explaining",
+        "hesitant"
+      ],
+      "direction": "Митч честно и почти беззащитно объясняет, что прежнего человека больше нет, а он — другой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        11,
+        16
+      ],
+      "authored_tags": [
+        "explaining",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "explaining",
+        "hesitant"
+      ],
+      "direction": "Митч честно и почти беззащитно объясняет, что прежнего человека больше нет, а он — другой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        11,
+        16
+      ],
+      "authored_tags": [
+        "explaining",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "explaining",
+        "hesitant"
+      ],
+      "direction": "Митч честно и почти беззащитно объясняет, что прежнего человека больше нет, а он — другой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        11,
+        16
+      ],
+      "authored_tags": [
+        "explaining",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "explaining",
+        "hesitant"
+      ],
+      "direction": "Митч честно и почти беззащитно объясняет, что прежнего человека больше нет, а он — другой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        11,
+        16
+      ],
+      "authored_tags": [
+        "explaining",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Линисд недоверчиво спрашивает, откуда тогда он знает язык.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        17,
+        17
+      ],
+      "authored_tags": [
+        "skeptical",
+        "questioning"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Диктор ворчливо описывает, как Линисд прислоняется к стене.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        18,
+        18
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "grave",
+        "concerned"
+      ],
+      "direction": "Диктор раскрывает, что травма Линисд серьёзна, а не пустяковая.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        19,
+        19
+      ],
+      "authored_tags": [
+        "grave",
+        "concerned"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Диктор сухо признаёт, что Митч всё равно не знает, как помочь.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        20,
+        20
+      ],
+      "authored_tags": [
+        "dry",
+        "self-aware"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "concerned",
+        "urgent"
+      ],
+      "direction": "Митч настаивает на том, чтобы отвести её к врачу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        21,
+        21
+      ],
+      "authored_tags": [
+        "concerned",
+        "urgent"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "dry",
+        "matter-of-fact"
+      ],
+      "direction": "Линисд сухо поправляет — она сама врач.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        22,
+        22
+      ],
+      "authored_tags": [
+        "dry",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "urgent",
+        "insisting"
+      ],
+      "direction": "Митч требует врача и пункт первой помощи, не понимая контекста.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        23,
+        24
+      ],
+      "authored_tags": [
+        "urgent",
+        "insistent"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "urgent",
+        "insisting"
+      ],
+      "direction": "Митч требует врача и пункт первой помощи, не понимая контекста.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        23,
+        24
+      ],
+      "authored_tags": [
+        "urgent",
+        "insistent"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "uncertain",
+        "defensive"
+      ],
+      "direction": "Линисд не понимает, о чём он говорит.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        25,
+        25
+      ],
+      "authored_tags": [
+        "puzzled",
+        "defensive"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "gentle"
+      ],
+      "direction": "Диктор отмечает, как Митч делает ещё одну попытку объясниться.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        26,
+        26
+      ],
+      "authored_tags": [
+        "observant",
+        "patient"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "explaining",
+        "questioning"
+      ],
+      "direction": "Митч ищет общий язык, спрашивая про срочную медицинскую помощь и больницы.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        27,
+        28
+      ],
+      "authored_tags": [
+        "explaining",
+        "questioning"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "explaining",
+        "questioning"
+      ],
+      "direction": "Митч ищет общий язык, спрашивая про срочную медицинскую помощь и больницы.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        27,
+        28
+      ],
+      "authored_tags": [
+        "explaining",
+        "questioning"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Диктор замечает, как Линисд начинает бледнеть.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        29,
+        29
+      ],
+      "authored_tags": [
+        "observant",
+        "ominous"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "matter-of-fact",
+        "grave"
+      ],
+      "direction": "Линисд называет храмы единственной альтернативой.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        30,
+        30
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "grim"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Линисд с горечью описывает магию и веру взамен медицины их мира.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "bitter",
+        "explaining"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Линисд с горечью описывает магию и веру взамен медицины их мира.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "bitter",
+        "explaining"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "bitter",
+        "explaining"
+      ],
+      "direction": "Линисд с горечью описывает магию и веру взамен медицины их мира.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        31,
+        33
+      ],
+      "authored_tags": [
+        "bitter",
+        "explaining"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "incredulous",
+        "frustrated"
+      ],
+      "direction": "Митч не может поверить, что нейробиология и космос сосуществуют с отсутствием элементарной медицины.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        34,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "incredulous",
+        "frustrated"
+      ],
+      "direction": "Митч не может поверить, что нейробиология и космос сосуществуют с отсутствием элементарной медицины.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        34,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "incredulous",
+        "frustrated"
+      ],
+      "direction": "Митч не может поверить, что нейробиология и космос сосуществуют с отсутствием элементарной медицины.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        34,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "incredulous",
+        "frustrated"
+      ],
+      "direction": "Митч не может поверить, что нейробиология и космос сосуществуют с отсутствием элементарной медицины.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        34,
+        37
+      ],
+      "authored_tags": [
+        "incredulous",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Линисд защищается, объясняя разницу между информационными системами и сложностью тела.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        38,
+        40
+      ],
+      "authored_tags": [
+        "defensive",
+        "explaining"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Линисд защищается, объясняя разницу между информационными системами и сложностью тела.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        38,
+        40
+      ],
+      "authored_tags": [
+        "defensive",
+        "explaining"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "defensive",
+        "explaining"
+      ],
+      "direction": "Линисд защищается, объясняя разницу между информационными системами и сложностью тела.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        38,
+        40
+      ],
+      "authored_tags": [
+        "defensive",
+        "explaining"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "apologetic",
+        "dry"
+      ],
+      "direction": "Митч признаёт свою прежнюю самоуверенность сломленной.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        41,
+        41
+      ],
+      "authored_tags": [
+        "humbled",
+        "dry"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "tense",
+        "determined"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "tense",
+        "determined"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "tense",
+        "determined"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "tense",
+        "resolute"
+      ],
+      "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        42,
+        45
+      ],
+      "authored_tags": [
+        "tense",
+        "determined"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Митч быстро спрашивает о переливании крови и вакцинах.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        46,
+        47
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "urgent",
+        "questioning"
+      ],
+      "direction": "Митч быстро спрашивает о переливании крови и вакцинах.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        46,
+        47
+      ],
+      "authored_tags": [
+        "urgent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "weary",
+        "resigned"
+      ],
+      "direction": "Линисд дважды отвечает «нет», теряя силы.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        48,
+        49
+      ],
+      "authored_tags": [
+        "weak",
+        "resigned"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "weary",
+        "resigned"
+      ],
+      "direction": "Линисд дважды отвечает «нет», теряя силы.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        48,
+        49
+      ],
+      "authored_tags": [
+        "weak",
+        "resigned"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Диктор описывает возню с дверным механизмом и автоматическое открытие аварийного выхода.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        50,
+        52
+      ],
+      "authored_tags": [
+        "tense",
+        "practical"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Диктор описывает возню с дверным механизмом и автоматическое открытие аварийного выхода.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        50,
+        52
+      ],
+      "authored_tags": [
+        "tense",
+        "practical"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "tense",
+        "precise"
+      ],
+      "direction": "Диктор описывает возню с дверным механизмом и автоматическое открытие аварийного выхода.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        50,
+        52
+      ],
+      "authored_tags": [
+        "tense",
+        "practical"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает бескрайнюю раскалённую крышу Зала.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        53,
+        55
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает бескрайнюю раскалённую крышу Зала.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        53,
+        55
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает бескрайнюю раскалённую крышу Зала.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        53,
+        55
+      ],
+      "authored_tags": [
+        "awed",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Диктор резко передаёт грохот обрушения машины сквозь световой люк.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        56,
+        56
+      ],
+      "authored_tags": [
+        "ominous",
+        "explosive"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Диктор замечает пару вертолётов на дальней платформе.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        57,
+        57
+      ],
+      "authored_tags": [
+        "observant",
+        "descriptive"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "desperate",
+        "uncertain"
+      ],
+      "direction": "Митч тащит Линисд к вертолёту, не зная, как им управлять.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        58,
+        60
+      ],
+      "authored_tags": [
+        "desperate",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "desperate",
+        "uncertain"
+      ],
+      "direction": "Митч тащит Линисд к вертолёту, не зная, как им управлять.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        58,
+        60
+      ],
+      "authored_tags": [
+        "desperate",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "desperate",
+        "uncertain"
+      ],
+      "direction": "Митч тащит Линисд к вертолёту, не зная, как им управлять.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        58,
+        60
+      ],
+      "authored_tags": [
+        "desperate",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "curious",
+        "anticipatory"
+      ],
+      "direction": "Диктор описывает, как Митч ищет в памяти навыки пилота, приближаясь к краю крыши.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        61,
+        62
+      ],
+      "authored_tags": [
+        "searching",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "curious",
+        "anticipatory"
+      ],
+      "direction": "Диктор описывает, как Митч ищет в памяти навыки пилота, приближаясь к краю крыши.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        61,
+        62
+      ],
+      "authored_tags": [
+        "searching",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Диктор коротко вводит открывающийся вид на Наукоград.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        63,
+        63
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "observant"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "reflective",
+        "grave"
+      ],
+      "direction": "Диктор определяет космопорт как важнейшую роль города за века.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        64,
+        64
+      ],
+      "authored_tags": [
+        "reflective",
+        "grave"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор разворачивает долгую историю цивилизаций, перестраивавших и почитавших Наукоград.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        65,
+        67
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор разворачивает долгую историю цивилизаций, перестраивавших и почитавших Наукоград.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        65,
+        67
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор разворачивает долгую историю цивилизаций, перестраивавших и почитавших Наукоград.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        65,
+        67
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает ангары, кварталы и дороги исполинского масштаба.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        68,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "awed"
+      ],
+      "direction": "Диктор описывает ангары, кварталы и дороги исполинского масштаба.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        68,
+        69
+      ],
+      "authored_tags": [
+        "descriptive",
+        "awed"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Диктор признаёт, что архитектура превосходит восприятие Митча.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        70,
+        71
+      ],
+      "authored_tags": [
+        "disoriented",
+        "reflective"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Диктор признаёт, что архитектура превосходит восприятие Митча.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        70,
+        71
+      ],
+      "authored_tags": [
+        "disoriented",
+        "reflective"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "awed",
+        "anticipatory"
+      ],
+      "direction": "Диктор описывает ракеты на горизонте и взлёт одной из них.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        72,
+        73
+      ],
+      "authored_tags": [
+        "awed",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "awed",
+        "anticipatory"
+      ],
+      "direction": "Диктор описывает ракеты на горизонте и взлёт одной из них.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        72,
+        73
+      ],
+      "authored_tags": [
+        "awed",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает бунт внизу — транспаранты, огонь, выстрелы, ликующую толпу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        74,
+        77
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает бунт внизу — транспаранты, огонь, выстрелы, ликующую толпу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        74,
+        77
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает бунт внизу — транспаранты, огонь, выстрелы, ликующую толпу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        74,
+        77
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор описывает бунт внизу — транспаранты, огонь, выстрелы, ликующую толпу.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        74,
+        77
+      ],
+      "authored_tags": [
+        "tense",
+        "observant"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Диктор отмечает, что взгляд Митча прикован к взлетающей ракете, а не к беспорядкам.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        78,
+        79
+      ],
+      "authored_tags": [
+        "determined",
+        "focused"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "resolute",
+        "focused"
+      ],
+      "direction": "Диктор отмечает, что взгляд Митча прикован к взлетающей ракете, а не к беспорядкам.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        78,
+        79
+      ],
+      "authored_tags": [
+        "determined",
+        "focused"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "reflective",
+        "awed"
+      ],
+      "direction": "Диктор произносит почти возвышенную оду пустыне и космонавтике как смыслу существования цивилизации.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        80,
+        86
+      ],
+      "authored_tags": [
+        "reflective",
+        "awed"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "weary",
+        "resolute"
+      ],
+      "direction": "Линисд через силу говорит, что возьмёт управление на себя.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        87,
+        87
+      ],
+      "authored_tags": [
+        "weak",
+        "resolute"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Диктор отмечает, с каким трудом она это произносит.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        88,
+        88
+      ],
+      "authored_tags": [
+        "observant",
+        "strained"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "weary",
+        "urgent"
+      ],
+      "direction": "Линисд просит помочь ей забраться, запинаясь.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        89,
+        89
+      ],
+      "authored_tags": [
+        "weak",
+        "urgent"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Диктор резко сообщает, что она теряет сознание.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        90,
+        90
+      ],
+      "authored_tags": [
+        "grave",
+        "sudden"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "ominous",
+        "awed"
+      ],
+      "direction": "Диктор завершает главу космической картиной гибнущего Солнца и несущейся воронки.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        91,
+        92
+      ],
+      "authored_tags": [
+        "ominous",
+        "awed"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "ominous",
+        "awed"
+      ],
+      "direction": "Диктор завершает главу космической картиной гибнущего Солнца и несущейся воронки.",
+      "annotation_batch": 18,
+      "annotation_range": [
+        91,
+        92
+      ],
+      "authored_tags": [
+        "ominous",
+        "awed"
+      ]
+    }
+  ]
+}

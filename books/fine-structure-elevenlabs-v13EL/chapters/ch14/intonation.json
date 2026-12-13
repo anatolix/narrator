@@ -1,0 +1,2122 @@
+{
+  "chapter": 14,
+  "source_sha256": "5e463da22aa48d71101a093c77e959c2fc78968f56d9a28c3bd092d303b36fbb",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "measured"
+      ],
+      "direction": "Холодно объявить главу и её историко-фантастический заголовок.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        12,
+        13
+      ],
+      "authored_tags": [
+        "formal",
+        "measured"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "measured"
+      ],
+      "direction": "Холодно объявить главу и её историко-фантастический заголовок.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        12,
+        13
+      ],
+      "authored_tags": [
+        "formal",
+        "measured"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Заголовок постановки опыта звучит как начало протокола.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        14,
+        14
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "impatient",
+        "matter-of-fact"
+      ],
+      "direction": "Зеф произносит предмет с деловой проверочной интонацией.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        15,
+        15
+      ],
+      "authored_tags": [
+        "terse",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор связывает реплику с поворотом Жозефины к входящему Митчу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        16,
+        16
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Митч появляется напряжённым и мокрым; описание рюкзака сохраняет лёгкую иронию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        17,
+        18
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Митч появляется напряжённым и мокрым; описание рюкзака сохраняет лёгкую иронию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        17,
+        18
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "urgent",
+        "defensive"
+      ],
+      "direction": "Митч торопливо оправдывает опоздание пробками и сразу ставит жёсткий предел разговору.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "hurried",
+        "defensive"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "urgent",
+        "defensive"
+      ],
+      "direction": "Митч торопливо оправдывает опоздание пробками и сразу ставит жёсткий предел разговору.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "hurried",
+        "defensive"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "urgent",
+        "defensive"
+      ],
+      "direction": "Митч торопливо оправдывает опоздание пробками и сразу ставит жёсткий предел разговору.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "hurried",
+        "defensive"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "urgent",
+        "defensive"
+      ],
+      "direction": "Митч торопливо оправдывает опоздание пробками и сразу ставит жёсткий предел разговору.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "hurried",
+        "defensive"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "urgent",
+        "defensive"
+      ],
+      "direction": "Митч торопливо оправдывает опоздание пробками и сразу ставит жёсткий предел разговору.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        19,
+        23
+      ],
+      "authored_tags": [
+        "hurried",
+        "defensive"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "warm",
+        "hesitant"
+      ],
+      "direction": "Зеф осторожно предлагает перенести встречу, не споря с его спешкой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        24,
+        24
+      ],
+      "authored_tags": [
+        "polite",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "conversational"
+      ],
+      "direction": "Авторски описать резкое, но практичное усаживание Митча.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        25,
+        25
+      ],
+      "authored_tags": [
+        "observant",
+        "conversational"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Митч возвращает разговор к делу и требует узнать результаты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        26,
+        27
+      ],
+      "authored_tags": [
+        "direct",
+        "curious"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "conversational",
+        "curious"
+      ],
+      "direction": "Митч возвращает разговор к делу и требует узнать результаты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        26,
+        27
+      ],
+      "authored_tags": [
+        "direct",
+        "curious"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно раскрыть газетную загадку: пропажа денег, отсутствие следов и исчезнувшая пачка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        28,
+        32
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно раскрыть газетную загадку: пропажа денег, отсутствие следов и исчезнувшая пачка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        28,
+        32
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно раскрыть газетную загадку: пропажа денег, отсутствие следов и исчезнувшая пачка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        28,
+        32
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно раскрыть газетную загадку: пропажа денег, отсутствие следов и исчезнувшая пачка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        28,
+        32
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Ровно раскрыть газетную загадку: пропажа денег, отсутствие следов и исчезнувшая пачка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        28,
+        32
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "formal",
+        "dry"
+      ],
+      "direction": "Заголовок подать коротко, с сухой газетной иронией.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        33,
+        34
+      ],
+      "authored_tags": [
+        "formal",
+        "dry"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "formal",
+        "dry"
+      ],
+      "direction": "Заголовок подать коротко, с сухой газетной иронией.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        33,
+        34
+      ],
+      "authored_tags": [
+        "formal",
+        "dry"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор отмечает, что Митч уже знает материал и читает не впервые.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        35,
+        36
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор отмечает, что Митч уже знает материал и читает не впервые.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        35,
+        36
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "explaining",
+        "resolute"
+      ],
+      "direction": "Зеф начинает разбор способности как практическое ограничение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        37,
+        37
+      ],
+      "authored_tags": [
+        "explanatory",
+        "firm"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить, что это говорит Жозефина.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        38,
+        38
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Зеф демонстрирует дедукцию и объявляет Митча первым суперзлодеем с насмешливой уверенностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        39,
+        41
+      ],
+      "authored_tags": [
+        "teasing",
+        "confident"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Зеф демонстрирует дедукцию и объявляет Митча первым суперзлодеем с насмешливой уверенностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        39,
+        41
+      ],
+      "authored_tags": [
+        "teasing",
+        "confident"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "playful",
+        "confident"
+      ],
+      "direction": "Зеф демонстрирует дедукцию и объявляет Митча первым суперзлодеем с насмешливой уверенностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        39,
+        41
+      ],
+      "authored_tags": [
+        "teasing",
+        "confident"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор показывает пойманного с поличным ребёнка и его попытку увеличить дистанцию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        42,
+        43
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор показывает пойманного с поличным ребёнка и его попытку увеличить дистанцию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        42,
+        43
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "hesitant",
+        "resigned"
+      ],
+      "direction": "Митч стонет и признаёт катастрофу, не находя защиты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        44,
+        45
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "resigned"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "hesitant",
+        "resigned"
+      ],
+      "direction": "Митч стонет и признаёт катастрофу, не находя защиты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        44,
+        45
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "resigned"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "ironic",
+        "confident"
+      ],
+      "direction": "Зеф язвительно снижает образ суперзлодея и хвастается простотой своей дедукции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        46,
+        48
+      ],
+      "authored_tags": [
+        "ironic",
+        "confident"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "ironic",
+        "confident"
+      ],
+      "direction": "Зеф язвительно снижает образ суперзлодея и хвастается простотой своей дедукции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        46,
+        48
+      ],
+      "authored_tags": [
+        "ironic",
+        "confident"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "ironic",
+        "confident"
+      ],
+      "direction": "Зеф язвительно снижает образ суперзлодея и хвастается простотой своей дедукции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        46,
+        48
+      ],
+      "authored_tags": [
+        "ironic",
+        "confident"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "confident"
+      ],
+      "direction": "Автор объясняет, что смущение Митча, а не агрессия, и было её расчётом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        49,
+        51
+      ],
+      "authored_tags": [
+        "observant",
+        "knowing"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "confident"
+      ],
+      "direction": "Автор объясняет, что смущение Митча, а не агрессия, и было её расчётом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        49,
+        51
+      ],
+      "authored_tags": [
+        "observant",
+        "knowing"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "confident"
+      ],
+      "direction": "Автор объясняет, что смущение Митча, а не агрессия, и было её расчётом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        49,
+        51
+      ],
+      "authored_tags": [
+        "observant",
+        "knowing"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "defensive",
+        "concerned"
+      ],
+      "direction": "Митч признаёт преимущество Зеф, оставляя фразу открытой и уязвимой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        52,
+        52
+      ],
+      "authored_tags": [
+        "defensive",
+        "cautious"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "confident",
+        "menacing"
+      ],
+      "direction": "Зеф спокойно утверждает превосходство знаниями, описывает путь к банку и напоминает о полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        53,
+        58
+      ],
+      "authored_tags": [
+        "confident",
+        "threatening"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "confident",
+        "menacing"
+      ],
+      "direction": "Зеф спокойно утверждает превосходство знаниями, описывает путь к банку и напоминает о полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        53,
+        58
+      ],
+      "authored_tags": [
+        "confident",
+        "threatening"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "confident",
+        "menacing"
+      ],
+      "direction": "Зеф спокойно утверждает превосходство знаниями, описывает путь к банку и напоминает о полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        53,
+        58
+      ],
+      "authored_tags": [
+        "confident",
+        "threatening"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "confident",
+        "menacing"
+      ],
+      "direction": "Зеф спокойно утверждает превосходство знаниями, описывает путь к банку и напоминает о полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        53,
+        58
+      ],
+      "authored_tags": [
+        "confident",
+        "threatening"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "confident",
+        "menacing"
+      ],
+      "direction": "Зеф спокойно утверждает превосходство знаниями, описывает путь к банку и напоминает о полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        53,
+        58
+      ],
+      "authored_tags": [
+        "confident",
+        "threatening"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "confident",
+        "menacing"
+      ],
+      "direction": "Зеф спокойно утверждает превосходство знаниями, описывает путь к банку и напоминает о полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        53,
+        58
+      ],
+      "authored_tags": [
+        "confident",
+        "threatening"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Она методично проверяет, как Митч проник и касался ли денег голыми руками.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "questioning",
+        "suspicious"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Она методично проверяет, как Митч проник и касался ли денег голыми руками.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "questioning",
+        "suspicious"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Она методично проверяет, как Митч проник и касался ли денег голыми руками.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "questioning",
+        "suspicious"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Она методично проверяет, как Митч проник и касался ли денег голыми руками.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        59,
+        62
+      ],
+      "authored_tags": [
+        "questioning",
+        "suspicious"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "hesitant",
+        "uncertain"
+      ],
+      "direction": "Митч неловко признаёт, что, вероятно, да.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        63,
+        63
+      ],
+      "authored_tags": [
+        "sheepish",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "questioning",
+        "precise"
+      ],
+      "direction": "Зеф уточняет, не использовал ли он перчатки или приводы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        64,
+        64
+      ],
+      "authored_tags": [
+        "questioning",
+        "practical"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "alarmed",
+        "defensive"
+      ],
+      "direction": "Митч резко отрицает наличие приводов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        65,
+        65
+      ],
+      "authored_tags": [
+        "alarmed",
+        "defensive"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "matter-of-fact",
+        "reassuring"
+      ],
+      "direction": "Зеф предлагает юридически безопасный выход, без лишней жестокости.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        66,
+        66
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор подчёркивает ошарашенность Митча перед следующим признанием.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        67,
+        67
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "defensive",
+        "frustrated"
+      ],
+      "direction": "Митч цепляется за цену снаряжения как за последнее оправдание.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        68,
+        68
+      ],
+      "authored_tags": [
+        "defensive",
+        "complaining"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "angry",
+        "urgent"
+      ],
+      "direction": "Зеф резко останавливает его и читает воспитательную нотацию о примере, ответственности и дорогостоящей ошибке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        69,
+        78
+      ],
+      "authored_tags": [
+        "scolding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "accusing",
+        "dry"
+      ],
+      "direction": "Митч самоуверенно утверждает, что тюрьма его не удержит.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        79,
+        79
+      ],
+      "authored_tags": [
+        "defiant",
+        "dry"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "concerned",
+        "resolute"
+      ],
+      "direction": "Зеф объясняет, что способности лишь ухудшат обвинения и последствия побега.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        80,
+        82
+      ],
+      "authored_tags": [
+        "warning",
+        "firm"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "concerned",
+        "resolute"
+      ],
+      "direction": "Зеф объясняет, что способности лишь ухудшат обвинения и последствия побега.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        80,
+        82
+      ],
+      "authored_tags": [
+        "warning",
+        "firm"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "concerned",
+        "resolute"
+      ],
+      "direction": "Зеф объясняет, что способности лишь ухудшат обвинения и последствия побега.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        80,
+        82
+      ],
+      "authored_tags": [
+        "warning",
+        "firm"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Автор сообщает о смертоносной возможности и сознательном умолчании Зеф.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        83,
+        84
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "restrained"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Автор сообщает о смертоносной возможности и сознательном умолчании Зеф.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        83,
+        84
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "restrained"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "persuasive",
+        "warm"
+      ],
+      "direction": "Зеф переводит выговор в убеждение: законная жизнь удобна, Митч порядочен и не обязан становиться злодеем.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        85,
+        92
+      ],
+      "authored_tags": [
+        "persuasive",
+        "warm"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Автор перечисляет борющиеся на лице Митча вину, негодование и защиту.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        93,
+        93
+      ],
+      "authored_tags": [
+        "observant",
+        "empathetic"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "hesitant",
+        "defensive"
+      ],
+      "direction": "Митч оправдывает кражу учительской зарплатой, долгом и дорогой аспирантурой, всё более неловко.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        94,
+        99
+      ],
+      "authored_tags": [
+        "hesitant",
+        "defensive"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "hesitant",
+        "defensive"
+      ],
+      "direction": "Митч оправдывает кражу учительской зарплатой, долгом и дорогой аспирантурой, всё более неловко.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        94,
+        99
+      ],
+      "authored_tags": [
+        "hesitant",
+        "defensive"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "hesitant",
+        "defensive"
+      ],
+      "direction": "Митч оправдывает кражу учительской зарплатой, долгом и дорогой аспирантурой, всё более неловко.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        94,
+        99
+      ],
+      "authored_tags": [
+        "hesitant",
+        "defensive"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "hesitant",
+        "defensive"
+      ],
+      "direction": "Митч оправдывает кражу учительской зарплатой, долгом и дорогой аспирантурой, всё более неловко.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        94,
+        99
+      ],
+      "authored_tags": [
+        "hesitant",
+        "defensive"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "hesitant",
+        "defensive"
+      ],
+      "direction": "Митч оправдывает кражу учительской зарплатой, долгом и дорогой аспирантурой, всё более неловко.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        94,
+        99
+      ],
+      "authored_tags": [
+        "hesitant",
+        "defensive"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "hesitant",
+        "defensive"
+      ],
+      "direction": "Митч оправдывает кражу учительской зарплатой, долгом и дорогой аспирантурой, всё более неловко.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        94,
+        99
+      ],
+      "authored_tags": [
+        "hesitant",
+        "defensive"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "hesitant",
+        "matter-of-fact"
+      ],
+      "direction": "Зеф нехотя признаёт очевидность финансовой трудности.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        100,
+        100
+      ],
+      "authored_tags": [
+        "reluctant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор подчёркивает, что согласие Зеф вырвано неохотно.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        101,
+        101
+      ],
+      "authored_tags": [
+        "observant",
+        "reluctant"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Митч добавляет историю о съехавших соседях и заканчивает беспомощным признанием сложности.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Митч добавляет историю о съехавших соседях и заканчивает беспомощным признанием сложности.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Митч добавляет историю о съехавших соседях и заканчивает беспомощным признанием сложности.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Митч добавляет историю о съехавших соседях и заканчивает беспомощным признанием сложности.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        102,
+        105
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "skeptical"
+      ],
+      "direction": "Автор оставляет сомнение: это факт или ещё одна удобная отговорка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        106,
+        106
+      ],
+      "authored_tags": [
+        "skeptical",
+        "observant"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "curious",
+        "conversational"
+      ],
+      "direction": "Зеф внезапно предлагает более мрачное объяснение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        107,
+        107
+      ],
+      "authored_tags": [
+        "probing",
+        "blunt"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "frustrated",
+        "angry"
+      ],
+      "direction": "Митч возмущённо отбрасывает вопрос.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        108,
+        108
+      ],
+      "authored_tags": [
+        "exasperated",
+        "offended"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Автор показывает, как Митч уходит от неё, а Зеф поднимает руки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        109,
+        110
+      ],
+      "authored_tags": [
+        "frustrated",
+        "observant"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Автор показывает, как Митч уходит от неё, а Зеф поднимает руки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        109,
+        110
+      ],
+      "authored_tags": [
+        "frustrated",
+        "observant"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Зеф отступает, извиняется и просит Митча хотя бы немного ей поверить.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        111,
+        114
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Зеф отступает, извиняется и просит Митча хотя бы немного ей поверить.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        111,
+        114
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Зеф отступает, извиняется и просит Митча хотя бы немного ей поверить.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        111,
+        114
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "apologetic",
+        "pleading"
+      ],
+      "direction": "Зеф отступает, извиняется и просит Митча хотя бы немного ей поверить.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        111,
+        114
+      ],
+      "authored_tags": [
+        "apologetic",
+        "pleading"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "frustrated",
+        "serious"
+      ],
+      "direction": "Митч резко отвечает, что именно это и пытается делать.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        115,
+        115
+      ],
+      "authored_tags": [
+        "frustrated",
+        "earnest"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "defensive"
+      ],
+      "direction": "Авторски отметить закрытую позу Митча со сложенными руками.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        116,
+        116
+      ],
+      "authored_tags": [
+        "defensive",
+        "observant"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "measured",
+        "reassuring"
+      ],
+      "direction": "Зеф принимает его ответ и переходит к практическому плану.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        117,
+        117
+      ],
+      "authored_tags": [
+        "measured",
+        "conciliatory"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает ответ Зеф.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        118,
+        118
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "precise",
+        "confident"
+      ],
+      "direction": "Зеф предлагает вернуть деньги, инсценировать ошибку и обменять это на год осторожного исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        119,
+        128
+      ],
+      "authored_tags": [
+        "practical",
+        "confident"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "questioning",
+        "conversational"
+      ],
+      "direction": "Зеф проверяет согласие после чёткого предложения.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        129,
+        129
+      ],
+      "authored_tags": [
+        "questioning",
+        "direct"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "frustrated"
+      ],
+      "direction": "Автор отмечает, что Митч уступает лишь с остатком негодования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        130,
+        130
+      ],
+      "authored_tags": [
+        "observant",
+        "irritated"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "resigned",
+        "matter-of-fact"
+      ],
+      "direction": "Митч соглашается коротко, уступая предложению.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        131,
+        131
+      ],
+      "authored_tags": [
+        "resigned",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует его ответ.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        132,
+        132
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "playful",
+        "commanding"
+      ],
+      "direction": "Зеф возвращается к его жалобе на время и шутливо выгоняет его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        133,
+        135
+      ],
+      "authored_tags": [
+        "teasing",
+        "commanding"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "playful",
+        "commanding"
+      ],
+      "direction": "Зеф возвращается к его жалобе на время и шутливо выгоняет его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        133,
+        135
+      ],
+      "authored_tags": [
+        "teasing",
+        "commanding"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "playful",
+        "commanding"
+      ],
+      "direction": "Зеф возвращается к его жалобе на время и шутливо выгоняет его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        133,
+        135
+      ],
+      "authored_tags": [
+        "teasing",
+        "commanding"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Митч уходит ворча, а Зеф весело возвращается к работе и тюремной фантазии.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        136,
+        137
+      ],
+      "authored_tags": [
+        "observant",
+        "ironic"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "ironic"
+      ],
+      "direction": "Митч уходит ворча, а Зеф весело возвращается к работе и тюремной фантазии.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        136,
+        137
+      ],
+      "authored_tags": [
+        "observant",
+        "ironic"
+      ]
+    }
+  ]
+}

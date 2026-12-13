@@ -1,0 +1,1248 @@
+{
+  "status": "ASSIGNED_SEQUENTIAL_SYNTHESIS",
+  "roles": {
+    "ГОЛОС": {
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "01": "zahar neutral 1.1",
+        "02": "madirus neutral 1.1",
+        "04": "madirus neutral 1.1",
+        "06": "madirus neutral 1.1",
+        "07": "madirus neutral 1.1",
+        "08": "ermil neutral 1.1",
+        "12": "madirus neutral 1.1",
+        "17": "madirus neutral 1.1",
+        "18": null,
+        "19": "madirus neutral 1.1",
+        "23": "zahar neutral 1.1",
+        "41": "madirus neutral 1.1"
+      },
+      "voice_name": "Brian",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ДИКТОР": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "01": "filipp neutral 1.15",
+        "02": "filipp neutral 1.15",
+        "03": "filipp neutral 1.15",
+        "04": "filipp neutral 1.15",
+        "05": "filipp neutral 1.15",
+        "06": "filipp neutral 1.15",
+        "07": "filipp neutral 1.15",
+        "08": "filipp neutral 1.15",
+        "09": "filipp neutral 1.15",
+        "10": "filipp neutral 1.15",
+        "11": "filipp neutral 1.15",
+        "12": "filipp neutral 1.15",
+        "13": "filipp neutral 1.15",
+        "14": "filipp neutral 1.15",
+        "15": "filipp neutral 1.15",
+        "16": "filipp neutral 1.15",
+        "17": "filipp neutral 1.15",
+        "18": "filipp neutral 1.15",
+        "19": "filipp neutral 1.15",
+        "20": "filipp neutral 1.15",
+        "21": "filipp neutral 1.15",
+        "22": "filipp neutral 1.15",
+        "23": "filipp neutral 1.15",
+        "24": "filipp neutral 1.15",
+        "25": "filipp neutral 1.15",
+        "26": "filipp neutral 1.15",
+        "27": "filipp neutral 1.15",
+        "28": "filipp neutral 1.15",
+        "29": "filipp neutral 1.15",
+        "30": "filipp neutral 1.15",
+        "31": "filipp neutral 1.15",
+        "32": "filipp neutral 1.15",
+        "33": "filipp neutral 1.15",
+        "34": "filipp neutral 1.15",
+        "35": "filipp neutral 1.15",
+        "36": "filipp neutral 1.15",
+        "37": "filipp neutral 1.15",
+        "38": "filipp neutral 1.15",
+        "39": "filipp neutral 1.15",
+        "40": "filipp neutral 1.15",
+        "41": "filipp neutral 1.15",
+        "42": "filipp neutral 1.15"
+      },
+      "voice_name": "George",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "mature",
+        "language": "en",
+        "use_case": "narrative_story",
+        "accent": "british",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "МЁРФИ": {
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "02": "zahar neutral 1.1",
+        "20": "zahar neutral 1.1",
+        "21": "zahar neutral 1.1",
+        "25": "zahar neutral 1.1",
+        "28": "zahar neutral 1.1",
+        "29": "zahar neutral 1.1"
+      },
+      "voice_name": "Brian",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ЗЕФ": {
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "02": "jane neutral 1.05",
+        "09": "jane neutral 1.05",
+        "14": "jane neutral 1.05",
+        "20": "jane neutral 1.05",
+        "21": "jane neutral 1.05",
+        "28": "jane neutral 1.05",
+        "29": "jane neutral 1.05"
+      },
+      "voice_name": "Sarah",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "entertainment_tv",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "ФИЛИП": {
+      "voice_id": "iP95p4xoKVk53GoZ742B",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "02": "ermil neutral 1.0"
+      },
+      "voice_name": "Chris",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "casual",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ДЭВИС": {
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "02": "madirus neutral 1.05",
+        "36": "madirus neutral 1.05"
+      },
+      "voice_name": "Adam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ЧЭН": {
+      "voice_id": "iP95p4xoKVk53GoZ742B",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "02": "ermil neutral 1.05",
+        "11": "ermil neutral 1.05",
+        "12": "ermil neutral 1.05",
+        "20": "ermil neutral 1.05",
+        "21": "ermil neutral 1.05",
+        "22": "ermil neutral 1.05",
+        "25": "ermil neutral 1.05",
+        "28": "ermil neutral 1.05",
+        "29": "ermil neutral 1.05",
+        "32": "ermil neutral 1.05",
+        "33": "ermil neutral 1.05",
+        "34": "ermil neutral 1.05",
+        "42": "ermil neutral 1.05"
+      },
+      "voice_name": "Chris",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "casual",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ЗЕД": {
+      "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "02": "ermil neutral 1.15",
+        "38": "ermil neutral 1.15"
+      },
+      "voice_name": "Liam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ДЖЕЙСОН": {
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "03": "zahar neutral 1.05",
+        "04": "zahar neutral 1.05",
+        "11": "zahar neutral 1.05",
+        "12": "zahar neutral 1.05",
+        "20": "zahar neutral 1.05",
+        "28": "zahar neutral 1.05"
+      },
+      "voice_name": "Eric",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ЦЕНТР": {
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "03": "zahar neutral 1.1"
+      },
+      "voice_name": "Daniel",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "formal",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "РАССКАЗЧИК": {
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "04": "ermil neutral 1.0"
+      },
+      "voice_name": "River",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "calm",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "neutral",
+        "age": "middle_aged"
+      }
+    },
+    "МИТЧ": {
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "05": "zahar neutral 1.0",
+        "09": "zahar neutral 1.0",
+        "14": "zahar neutral 1.0",
+        "18": "zahar neutral 1.0",
+        "20": "zahar neutral 1.0",
+        "21": "zahar neutral 1.0",
+        "22": "zahar neutral 1.0",
+        "28": "zahar neutral 1.0",
+        "29": "zahar neutral 1.0",
+        "31": "zahar neutral 1.0",
+        "34": "zahar neutral 1.0",
+        "35": "zahar neutral 1.0",
+        "36": "zahar neutral 1.0",
+        "37": "zahar neutral 1.0",
+        "38": "zahar neutral 1.0",
+        "39": "zahar neutral 1.0",
+        "40": "zahar neutral 1.0",
+        "41": "zahar neutral 1.0",
+        "42": "zahar neutral 1.0"
+      },
+      "voice_name": "Daniel",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "formal",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "НОТА": {
+      "voice_id": "bIHbv24MWmeRgasZH58o",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "05": "ermil neutral 1.05"
+      },
+      "voice_name": "Will",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "chill",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ЭШМОР": {
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "06": "zahar neutral 1.0",
+        "08": "zahar neutral 1.0",
+        "10": "zahar neutral 1.0",
+        "13": "zahar neutral 1.0",
+        "19": "zahar neutral 1.0"
+      },
+      "voice_name": "Eric",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "МУОКА": {
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "06": "ermil neutral 1.1",
+        "10": "ermil neutral 1.1",
+        "13": "ermil neutral 1.1",
+        "20": "ermil neutral 1.1",
+        "21": "ermil neutral 1.1"
+      },
+      "voice_name": "River",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "calm",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "neutral",
+        "age": "middle_aged"
+      }
+    },
+    "ХЭДДОН": {
+      "voice_id": "pqHfZKP75CvOlQylNhV4",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "06": "madirus neutral 1.0",
+        "08": "madirus neutral 1.0",
+        "10": "madirus neutral 1.0"
+      },
+      "voice_name": "Bill",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "crisp",
+        "language": "en",
+        "use_case": "advertisement",
+        "accent": "american",
+        "gender": "male",
+        "age": "old"
+      }
+    },
+    "ДЖЕФФ": {
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "06": "zahar neutral 1.15"
+      },
+      "voice_name": "Charlie",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "hyped",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "australian",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "АДАМ": {
+      "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "06": "ermil neutral 1.15"
+      },
+      "voice_name": "Liam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ГЭРИ": {
+      "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "07": "zahar neutral 1.05",
+        "42": "zahar neutral 1.05"
+      },
+      "voice_name": "Roger",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ШАПУР": {
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "08": "jane neutral 1.05",
+        "10": "jane neutral 1.05"
+      },
+      "voice_name": "Sarah",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "entertainment_tv",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "АРИКА": {
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "11": "jane neutral 1.1",
+        "12": "jane neutral 1.1",
+        "20": "jane neutral 1.1",
+        "22": "jane neutral 1.1",
+        "26": "jane neutral 1.1",
+        "27": "jane neutral 1.1",
+        "29": "jane neutral 1.1",
+        "34": "jane neutral 1.1",
+        "36": "jane neutral 1.1",
+        "41": "jane neutral 1.1"
+      },
+      "voice_name": "Lily",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "МОКСОН": {
+      "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "11": "madirus neutral 1.15",
+        "12": "madirus neutral 1.15",
+        "27": "madirus neutral 1.15",
+        "36": "madirus neutral 1.15"
+      },
+      "voice_name": "Callum",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "language": "en",
+        "use_case": "characters_animation",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ДЖЕРРИ": {
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "11": "zahar neutral 1.15",
+        "12": "zahar neutral 1.15"
+      },
+      "voice_name": "Charlie",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "hyped",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "australian",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "АКС": {
+      "voice_id": "bIHbv24MWmeRgasZH58o",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "15": "ermil neutral 1.05",
+        "16": "ermil neutral 1.05",
+        "17": "ermil neutral 1.05",
+        "18": "ermil neutral 1.05"
+      },
+      "voice_name": "Will",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "chill",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ИЛЛУ": {
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "15": "zahar neutral 1.1",
+        "16": "zahar neutral 1.15",
+        "17": "zahar neutral 1.15",
+        "18": "zahar neutral 1.15"
+      },
+      "voice_name": "Brian",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ГИЛЛАНД": {
+      "voice_id": "pqHfZKP75CvOlQylNhV4",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "15": "madirus neutral 1.0"
+      },
+      "voice_name": "Bill",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "crisp",
+        "language": "en",
+        "use_case": "advertisement",
+        "accent": "american",
+        "gender": "male",
+        "age": "old"
+      }
+    },
+    "ЮЭН": {
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "16": "jane neutral 1.05",
+        "17": "jane neutral 1.05"
+      },
+      "voice_name": "Alice",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ЛИФФИ": {
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "16": "zahar neutral 1.1"
+      },
+      "voice_name": "Eric",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "КВОНД": {
+      "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "17": "zahar neutral 1.0"
+      },
+      "voice_name": "Callum",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "language": "en",
+        "use_case": "characters_animation",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "КОМЕНДАНТ": {
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "17": "madirus neutral 1.0"
+      },
+      "voice_name": "Daniel",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "formal",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "АННА": {
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "18": "jane neutral 1.05",
+        "37": "jane neutral 1.05",
+        "41": "jane neutral 1.05",
+        "42": "jane neutral 1.05"
+      },
+      "voice_name": "Sarah",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "entertainment_tv",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "МАРИ": {
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "19": "jane neutral 1.1"
+      },
+      "voice_name": "Lily",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ДРЮ": {
+      "voice_id": "iP95p4xoKVk53GoZ742B",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "19": "ermil neutral 1.05"
+      },
+      "voice_name": "Chris",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "casual",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "СЬЮЗИ": {
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "22": "jane neutral 1.15",
+        "26": "jane neutral 1.15",
+        "27": "jane neutral 1.15",
+        "28": "jane neutral 1.15"
+      },
+      "voice_name": "Jessica",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "cute",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "РУЛА": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "24": "jane neutral 1.1"
+      },
+      "voice_name": "Matilda",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "upbeat",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "american",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "АЛЕКСАНДР": {
+      "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "24": "zahar neutral 1.0"
+      },
+      "voice_name": "Roger",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ПАУЛЬ": {
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "25": "ermil neutral 1.0"
+      },
+      "voice_name": "River",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "calm",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "neutral",
+        "age": "middle_aged"
+      }
+    },
+    "ДЖАНЕТ": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "28": "jane neutral 1.1"
+      },
+      "voice_name": "Matilda",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "upbeat",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "american",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ЗЫКОВ": {
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "30": "madirus neutral 1.0",
+        "36": "madirus neutral 1.0"
+      },
+      "voice_name": "Adam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "АНУ": {
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "30": "jane neutral 1.1"
+      },
+      "voice_name": "Alice",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ОТЕЦ": {
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "30": "zahar neutral 1.05"
+      },
+      "voice_name": "Brian",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "МАТЬ": {
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "30": "jane neutral 1.15"
+      },
+      "voice_name": "Bella",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "american",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ДОКТОР": {
+      "voice_id": "pqHfZKP75CvOlQylNhV4",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "37": "zahar neutral 1.05"
+      },
+      "voice_name": "Bill",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "crisp",
+        "language": "en",
+        "use_case": "advertisement",
+        "accent": "american",
+        "gender": "male",
+        "age": "old"
+      }
+    },
+    "УЧЁНАЯ": {
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "37": "jane neutral 1.15"
+      },
+      "voice_name": "Alice",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ЛИНИСД": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "39": "jane neutral 1.1",
+        "40": "jane neutral 1.1"
+      },
+      "voice_name": "Matilda",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "upbeat",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "american",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ККО": {
+      "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "40": "zahar neutral 1.1"
+      },
+      "voice_name": "Harry",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "rough",
+        "language": "en",
+        "use_case": "characters_animation",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "АДЕПТ": {
+      "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "40": "ermil neutral 1.1",
+        "41": "ermil neutral 1.1",
+        "42": "ermil neutral 1.1"
+      },
+      "voice_name": "Liam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "МАРК": {
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "41": "zahar neutral 1.1"
+      },
+      "voice_name": "Eric",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ЖАКЛИН": {
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "41": "jane neutral 1.15"
+      },
+      "voice_name": "Jessica",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "cute",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "КСЕЙО": {
+      "voice_id": "SOYHLrjzK2X1ezoPC6cr",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "41": "zahar neutral 1.05"
+      },
+      "voice_name": "Harry",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "rough",
+        "language": "en",
+        "use_case": "characters_animation",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ХОЗЯИН": {
+      "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "41": "ermil neutral 1.05"
+      },
+      "voice_name": "Roger",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "classy",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "ДЖУЛС": {
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "omazh neutral 1.0"
+      },
+      "voice_name": "Lily",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ДЖЕЙМС": {
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "zahar neutral 1.15"
+      },
+      "voice_name": "Charlie",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "hyped",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "australian",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ЭЛЛИ": {
+      "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "jane neutral 1.1"
+      },
+      "voice_name": "Laura",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "sassy",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "ИНЬ": {
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "jane neutral 1.15"
+      },
+      "voice_name": "Jessica",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "cute",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "ТРОН": {
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "madirus neutral 1.0"
+      },
+      "voice_name": "Adam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "СТЕФ": {
+      "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "alena neutral 1.0"
+      },
+      "voice_name": "Laura",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "sassy",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    "БЕН": {
+      "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "ermil neutral 1.15"
+      },
+      "voice_name": "Liam",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "confident",
+        "language": "en",
+        "use_case": "social_media",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ТИМ": {
+      "voice_id": "bIHbv24MWmeRgasZH58o",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "ermil neutral 1.0"
+      },
+      "voice_name": "Will",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "chill",
+        "language": "en",
+        "use_case": "conversational",
+        "accent": "american",
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    "ДИАНА": {
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "jane neutral 1.0"
+      },
+      "voice_name": "Bella",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "professional",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "american",
+        "gender": "female",
+        "age": "middle_aged"
+      }
+    },
+    "ГОЛОС2": {
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "madirus neutral 1.1"
+      },
+      "voice_name": "Daniel",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "descriptive": "formal",
+        "language": "en",
+        "use_case": "informative_educational",
+        "accent": "british",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    },
+    "БОГ": {
+      "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+      "status": "ASSIGNED",
+      "legacy_settings": {
+        "42": "madirus neutral 1.05"
+      },
+      "voice_name": "Callum",
+      "selection_basis": "Editorial casting; established character gender preserved from legacy cast; distinct main-character timbres; minor roles may share voices",
+      "voice_labels": {
+        "language": "en",
+        "use_case": "characters_animation",
+        "accent": "american",
+        "gender": "male",
+        "age": "middle_aged"
+      }
+    }
+  },
+  "assignment_date": "2026-12-01",
+  "authorized_synthesis_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "cloned_voices_used": false,
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "model_id": "eleven_v4",
+  "language_code": "ru",
+  "note": "Dec2: user authorized further chapters strictly sequentially with credit monitoring and commit/push before every chapter. Stock voices unchanged."
+}

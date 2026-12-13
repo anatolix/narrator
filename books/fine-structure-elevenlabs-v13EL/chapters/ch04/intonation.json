@@ -1,0 +1,729 @@
+{
+  "chapter": 4,
+  "source_sha256": "a621dcf880bee2449212ccec58d03d1e2b9f047fcba8f448f789ca09b721b327",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Чётко открыть новую главу и её многозначительный заголовок.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        324,
+        325
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "anticipatory"
+      ],
+      "direction": "Чётко открыть новую главу и её многозначительный заголовок.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        324,
+        325
+      ],
+      "authored_tags": [
+        "formal",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Тихо и многозначительно обозначить временную метку — год шестнадцатый.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        326,
+        326
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "alarmed",
+        "hushed"
+      ],
+      "direction": "Джейсон тихо и потрясённо узнать собеседника: «Это вы».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        327,
+        327
+      ],
+      "authored_tags": [
+        "alarmed",
+        "hushed"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Обрывочно и напряжённо передать безуспешную борьбу и узнавание культового костюма.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        328,
+        329
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Обрывочно и напряжённо передать безуспешную борьбу и узнавание культового костюма.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        328,
+        329
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Приглушённо процитировать предсказание о месте и времени происходящего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        330,
+        331
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Приглушённо процитировать предсказание о месте и времени происходящего.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        330,
+        331
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "alarmed",
+        "questioning"
+      ],
+      "direction": "Рассказчик потрясённо и обрывочно спрашивает: «Я? Почему я?»",
+      "annotation_batch": 2,
+      "annotation_range": [
+        332,
+        333
+      ],
+      "authored_tags": [
+        "alarmed",
+        "questioning"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "alarmed",
+        "questioning"
+      ],
+      "direction": "Рассказчик потрясённо и обрывочно спрашивает: «Я? Почему я?»",
+      "annotation_batch": 2,
+      "annotation_range": [
+        332,
+        333
+      ],
+      "authored_tags": [
+        "alarmed",
+        "questioning"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "matter-of-fact",
+        "restrained"
+      ],
+      "direction": "Коротко и сдержанно назвать вспышку раздражения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        334,
+        334
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "restrained"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "matter-of-fact",
+        "reassuring"
+      ],
+      "direction": "Джейсон спокойно, но без обещаний признать: «Мы не знаем».",
+      "annotation_batch": 2,
+      "annotation_range": [
+        335,
+        335
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "sorrowful",
+        "tense"
+      ],
+      "direction": "Физически точно и болезненно описать иглу, входящую через рубашку.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        336,
+        336
+      ],
+      "authored_tags": [
+        "pained",
+        "tense"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "matter-of-fact",
+        "reassuring"
+      ],
+      "direction": "Джейсон деловито пояснить, что это наркоз.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        337,
+        337
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "explaining",
+        "reassuring"
+      ],
+      "direction": "Ровно объяснить глубокую кому, паралич и срок действия, стараясь успокоить пациента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        338,
+        340
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "explaining",
+        "reassuring"
+      ],
+      "direction": "Ровно объяснить глубокую кому, паралич и срок действия, стараясь успокоить пациента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        338,
+        340
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "explaining",
+        "reassuring"
+      ],
+      "direction": "Ровно объяснить глубокую кому, паралич и срок действия, стараясь успокоить пациента.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        338,
+        340
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reassuring"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "alarmed",
+        "uncertain"
+      ],
+      "direction": "Рассказчик испуганно начинает возражать, но обрывается на вопросе о вреде.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        341,
+        341
+      ],
+      "authored_tags": [
+        "alarmed",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "sorrowful",
+        "hushed"
+      ],
+      "direction": "Приглушённо передать, как сознание и чувства обволакивает изоляция.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        342,
+        342
+      ],
+      "authored_tags": [
+        "pained",
+        "hushed"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "reassuring",
+        "uncertain"
+      ],
+      "direction": "Мягко попросить доверия, сразу признавая возможность неудачи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        343,
+        344
+      ],
+      "authored_tags": [
+        "reassuring",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "reassuring",
+        "uncertain"
+      ],
+      "direction": "Мягко попросить доверия, сразу признавая возможность неудачи.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        343,
+        344
+      ],
+      "authored_tags": [
+        "reassuring",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Приглушённо и дезориентированно описать ослепительный свет перед глазами.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        345,
+        345
+      ],
+      "authored_tags": [
+        "descriptive",
+        "hushed"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Коротко назвать Солнце и падение на песок как обрывочные ощущения пробуждения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        346,
+        347
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Коротко назвать Солнце и падение на песок как обрывочные ощущения пробуждения.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        346,
+        347
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Нейтрально ввести потрескивающий голос перед новой операцией.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        348,
+        348
+      ],
+      "authored_tags": [
+        "descriptive",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Отрывисто передать оперативное сообщение и продолжающийся отсчёт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        349,
+        350
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "urgent",
+        "commanding"
+      ],
+      "direction": "Отрывисто передать оперативное сообщение и продолжающийся отсчёт.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        349,
+        350
+      ],
+      "authored_tags": [
+        "urgent",
+        "commanding"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Резко отдать команду выдвигаться.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        351,
+        351
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Создать гнетущую паузу после далёкого сверхзвукового удара.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        352,
+        353
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "ominous",
+        "hushed"
+      ],
+      "direction": "Создать гнетущую паузу после далёкого сверхзвукового удара.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        352,
+        353
+      ],
+      "authored_tags": [
+        "ominous",
+        "hushed"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "sorrowful",
+        "hushed"
+      ],
+      "direction": "Приглушённо и отстранённо передать жжение глаз и головную боль как чужое сообщение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        354,
+        356
+      ],
+      "authored_tags": [
+        "pained",
+        "hushed"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "sorrowful",
+        "hushed"
+      ],
+      "direction": "Приглушённо и отстранённо передать жжение глаз и головную боль как чужое сообщение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        354,
+        356
+      ],
+      "authored_tags": [
+        "pained",
+        "hushed"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "sorrowful",
+        "hushed"
+      ],
+      "direction": "Приглушённо и отстранённо передать жжение глаз и головную боль как чужое сообщение.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        354,
+        356
+      ],
+      "authored_tags": [
+        "pained",
+        "hushed"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно показать приближение фигуры, мельчайшие черты и узнавание одинаковых карих глаз.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        357,
+        359
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно показать приближение фигуры, мельчайшие черты и узнавание одинаковых карих глаз.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        357,
+        359
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "tense"
+      ],
+      "direction": "Медленно показать приближение фигуры, мельчайшие черты и узнавание одинаковых карих глаз.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        357,
+        359
+      ],
+      "authored_tags": [
+        "descriptive",
+        "tense"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "sorrowful",
+        "tense"
+      ],
+      "direction": "Резко отметить судорогу, пробегающую по пальцам.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        360,
+        360
+      ],
+      "authored_tags": [
+        "pained",
+        "tense"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "hushed",
+        "ominous"
+      ],
+      "direction": "Оборвать фразу на многоточии перед провалом в неизвестность.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        361,
+        361
+      ],
+      "authored_tags": [
+        "hushed",
+        "ominous"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "weary",
+        "uncertain"
+      ],
+      "direction": "Дезориентированно передать пробуждение и первые заплетающиеся шаги к дюне.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        362,
+        364
+      ],
+      "authored_tags": [
+        "weary",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "weary",
+        "uncertain"
+      ],
+      "direction": "Дезориентированно передать пробуждение и первые заплетающиеся шаги к дюне.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        362,
+        364
+      ],
+      "authored_tags": [
+        "weary",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "weary",
+        "uncertain"
+      ],
+      "direction": "Дезориентированно передать пробуждение и первые заплетающиеся шаги к дюне.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        362,
+        364
+      ],
+      "authored_tags": [
+        "weary",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "resolute",
+        "anticipatory"
+      ],
+      "direction": "Собраться и решительно перейти от прыжка к полёту.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        365,
+        365
+      ],
+      "authored_tags": [
+        "resolute",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "relieved",
+        "warm"
+      ],
+      "direction": "Тёпло и с облегчением заключить: сегодня замечательный день.",
+      "annotation_batch": 2,
+      "annotation_range": [
+        366,
+        366
+      ],
+      "authored_tags": [
+        "relieved",
+        "warm"
+      ]
+    }
+  ]
+}

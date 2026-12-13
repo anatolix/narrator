@@ -1,0 +1,400 @@
+{
+  "chapter": 31,
+  "source_sha256": "a45aeab66bb881fd63028ec4440215bb0ac4e93bf92155f16734468f731c4fe9",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко и нейтрально объявляет заголовок главы и имя героя.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        67,
+        69
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко и нейтрально объявляет заголовок главы и имя героя.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        67,
+        69
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко и нейтрально объявляет заголовок главы и имя героя.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        67,
+        69
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "measured",
+        "warm"
+      ],
+      "direction": "Перечисляет внешние черты с тихой личной теплотой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        70,
+        72
+      ],
+      "authored_tags": [
+        "measured",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "measured",
+        "warm"
+      ],
+      "direction": "Перечисляет внешние черты с тихой личной теплотой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        70,
+        72
+      ],
+      "authored_tags": [
+        "measured",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "measured",
+        "warm"
+      ],
+      "direction": "Перечисляет внешние черты с тихой личной теплотой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        70,
+        72
+      ],
+      "authored_tags": [
+        "measured",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Вспоминает её привычки и семью с искренней нежностью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        73,
+        77
+      ],
+      "authored_tags": [
+        "warm",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Вспоминает её привычки и семью с искренней нежностью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        73,
+        77
+      ],
+      "authored_tags": [
+        "warm",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Вспоминает её привычки и семью с искренней нежностью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        73,
+        77
+      ],
+      "authored_tags": [
+        "warm",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Вспоминает её привычки и семью с искренней нежностью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        73,
+        77
+      ],
+      "authored_tags": [
+        "warm",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Вспоминает её привычки и семью с искренней нежностью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        73,
+        77
+      ],
+      "authored_tags": [
+        "warm",
+        "affectionate"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Живо и ласково отмечает любопытство, внимательность и научный ум.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        78,
+        81
+      ],
+      "authored_tags": [
+        "observant",
+        "warm"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Живо и ласково отмечает любопытство, внимательность и научный ум.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        78,
+        81
+      ],
+      "authored_tags": [
+        "observant",
+        "warm"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Живо и ласково отмечает любопытство, внимательность и научный ум.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        78,
+        81
+      ],
+      "authored_tags": [
+        "observant",
+        "warm"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Живо и ласково отмечает любопытство, внимательность и научный ум.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        78,
+        81
+      ],
+      "authored_tags": [
+        "observant",
+        "warm"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "regretful",
+        "sorrowful"
+      ],
+      "direction": "Митч признаёт вину и говорит с мучительным раскаянием.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        82,
+        83
+      ],
+      "authored_tags": [
+        "remorseful",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "regretful",
+        "sorrowful"
+      ],
+      "direction": "Митч признаёт вину и говорит с мучительным раскаянием.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        82,
+        83
+      ],
+      "authored_tags": [
+        "remorseful",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Оплакивает уничтожение личности, сдерживая сильное горе.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        84,
+        86
+      ],
+      "authored_tags": [
+        "grave",
+        "grief-stricken"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Оплакивает уничтожение личности, сдерживая сильное горе.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        84,
+        86
+      ],
+      "authored_tags": [
+        "grave",
+        "grief-stricken"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "grave",
+        "sorrowful"
+      ],
+      "direction": "Оплакивает уничтожение личности, сдерживая сильное горе.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        84,
+        86
+      ],
+      "authored_tags": [
+        "grave",
+        "grief-stricken"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "angry",
+        "sorrowful"
+      ],
+      "direction": "Боль переходит в ненависть и требование вернуть его домой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "angry",
+        "grief-stricken"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "angry",
+        "sorrowful"
+      ],
+      "direction": "Боль переходит в ненависть и требование вернуть его домой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "angry",
+        "grief-stricken"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "angry",
+        "sorrowful"
+      ],
+      "direction": "Боль переходит в ненависть и требование вернуть его домой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "angry",
+        "grief-stricken"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "angry",
+        "sorrowful"
+      ],
+      "direction": "Боль переходит в ненависть и требование вернуть его домой.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        87,
+        90
+      ],
+      "authored_tags": [
+        "angry",
+        "grief-stricken"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "chapter": 13,
+    "source_line": 63,
+    "before": "Прим+ьера",
+    "after": "Примье́ра",
+    "reason": "Existing stress marker precedes a soft sign, not a vowel. Move it past the soft sign onto the following е; preserve all letters. No dictionary/stress model run.",
+    "status": "MECHANICAL_MARKER_REPAIR"
+  },
+  {
+    "chapter": 37,
+    "source_line": 57,
+    "before": "+…или",
+    "after": "…или",
+    "reason": "Orphan plus before ellipsis is not a vowel stress marker. Remove only the markup plus; do not infer any replacement stress.",
+    "status": "REMOVE_DANGLING_MARKUP"
+  }
+]

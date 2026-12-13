@@ -1,0 +1,2832 @@
+{
+  "chapter": 15,
+  "source_sha256": "66e9c9f67b0f67eb0a637563dbb050163a748c129ffd3ed4d7ffa2f9eb27ad37",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Холодно объявить главу, историческую часть и название катаклизма.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        138,
+        140
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Холодно объявить главу, историческую часть и название катаклизма.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        138,
+        140
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Холодно объявить главу, историческую часть и название катаклизма.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        138,
+        140
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Пробку и взгляд Акс на окно подать как внезапное начало наблюдения.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        141,
+        141
+      ],
+      "authored_tags": [
+        "observant",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "excited",
+        "urgent"
+      ],
+      "direction": "Акс несколько раз выкрикивает обнаружение, всё настойчивее привлекая Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "excited",
+        "urgent"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "excited",
+        "urgent"
+      ],
+      "direction": "Акс несколько раз выкрикивает обнаружение, всё настойчивее привлекая Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "excited",
+        "urgent"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "excited",
+        "urgent"
+      ],
+      "direction": "Акс несколько раз выкрикивает обнаружение, всё настойчивее привлекая Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "excited",
+        "urgent"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "excited",
+        "urgent"
+      ],
+      "direction": "Акс несколько раз выкрикивает обнаружение, всё настойчивее привлекая Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        142,
+        145
+      ],
+      "authored_tags": [
+        "excited",
+        "urgent"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "uncertain",
+        "questioning"
+      ],
+      "direction": "Иллу требует уточнить, кого именно он увидел.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        146,
+        146
+      ],
+      "authored_tags": [
+        "confused",
+        "questioning"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Автор описывает жест Акса сквозь приоткрытое окно.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        147,
+        147
+      ],
+      "authored_tags": [
+        "observant",
+        "measured"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Акс указывает на магазин, название, женщину и её отличительные приметы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        148,
+        152
+      ],
+      "authored_tags": [
+        "excited",
+        "pointing"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Акс указывает на магазин, название, женщину и её отличительные приметы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        148,
+        152
+      ],
+      "authored_tags": [
+        "excited",
+        "pointing"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Акс указывает на магазин, название, женщину и её отличительные приметы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        148,
+        152
+      ],
+      "authored_tags": [
+        "excited",
+        "pointing"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Акс указывает на магазин, название, женщину и её отличительные приметы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        148,
+        152
+      ],
+      "authored_tags": [
+        "excited",
+        "pointing"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "excited"
+      ],
+      "direction": "Акс указывает на магазин, название, женщину и её отличительные приметы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        148,
+        152
+      ],
+      "authored_tags": [
+        "excited",
+        "pointing"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "sarcastic",
+        "dismissive"
+      ],
+      "direction": "Иллу самоуничижительно объясняет ненависть к истории и случайный выбор полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        153,
+        155
+      ],
+      "authored_tags": [
+        "sarcastic",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "sarcastic",
+        "dismissive"
+      ],
+      "direction": "Иллу самоуничижительно объясняет ненависть к истории и случайный выбор полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        153,
+        155
+      ],
+      "authored_tags": [
+        "sarcastic",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "sarcastic",
+        "dismissive"
+      ],
+      "direction": "Иллу самоуничижительно объясняет ненависть к истории и случайный выбор полиции.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        153,
+        155
+      ],
+      "authored_tags": [
+        "sarcastic",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "commanding",
+        "urgent"
+      ],
+      "direction": "Акс резко требует остановить машину.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        156,
+        156
+      ],
+      "authored_tags": [
+        "commanding",
+        "urgent"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор с лёгкой иронией замечает, что пробка уже почти остановила её.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        157,
+        157
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "dismissive",
+        "conversational"
+      ],
+      "direction": "Иллу предупреждает, что затея не стоит бумажной волокиты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        158,
+        158
+      ],
+      "authored_tags": [
+        "dismissive",
+        "conversational"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Переход из машины в ранний дождливый вечер описать спокойно и ощутимо.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        159,
+        159
+      ],
+      "authored_tags": [
+        "observant",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "История района разворачивается размеренно, как слои последовательно разрушавшихся и возрождавшихся городов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        160,
+        164
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "История района разворачивается размеренно, как слои последовательно разрушавшихся и возрождавшихся городов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        160,
+        164
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "История района разворачивается размеренно, как слои последовательно разрушавшихся и возрождавшихся городов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        160,
+        164
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "История района разворачивается размеренно, как слои последовательно разрушавшихся и возрождавшихся городов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        160,
+        164
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "reflective",
+        "explaining"
+      ],
+      "direction": "История района разворачивается размеренно, как слои последовательно разрушавшихся и возрождавшихся городов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        160,
+        164
+      ],
+      "authored_tags": [
+        "reflective",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Современный деловой район описать широко: людская суета исчезла под дождём и пробкой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        165,
+        169
+      ],
+      "authored_tags": [
+        "observant",
+        "immersive"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Современный деловой район описать широко: людская суета исчезла под дождём и пробкой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        165,
+        169
+      ],
+      "authored_tags": [
+        "observant",
+        "immersive"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Современный деловой район описать широко: людская суета исчезла под дождём и пробкой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        165,
+        169
+      ],
+      "authored_tags": [
+        "observant",
+        "immersive"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Современный деловой район описать широко: людская суета исчезла под дождём и пробкой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        165,
+        169
+      ],
+      "authored_tags": [
+        "observant",
+        "immersive"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Современный деловой район описать широко: людская суета исчезла под дождём и пробкой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        165,
+        169
+      ],
+      "authored_tags": [
+        "observant",
+        "immersive"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "urgent",
+        "dry"
+      ],
+      "direction": "Акс пробирается сквозь поток, автор подчёркивает нелепую встречу на ботинках и мокрую аллею.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "brisk",
+        "dry"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "urgent",
+        "dry"
+      ],
+      "direction": "Акс пробирается сквозь поток, автор подчёркивает нелепую встречу на ботинках и мокрую аллею.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "brisk",
+        "dry"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "urgent",
+        "dry"
+      ],
+      "direction": "Акс пробирается сквозь поток, автор подчёркивает нелепую встречу на ботинках и мокрую аллею.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        170,
+        172
+      ],
+      "authored_tags": [
+        "brisk",
+        "dry"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Аллея постепенно отсекает шум улицы; тишина, свет и чёрный плющ создают иной мир.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        173,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Аллея постепенно отсекает шум улицы; тишина, свет и чёрный плющ создают иной мир.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        173,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Аллея постепенно отсекает шум улицы; тишина, свет и чёрный плющ создают иной мир.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        173,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Аллея постепенно отсекает шум улицы; тишина, свет и чёрный плющ создают иной мир.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        173,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Аллея постепенно отсекает шум улицы; тишина, свет и чёрный плющ создают иной мир.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        173,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "hushed"
+      ],
+      "direction": "Аллея постепенно отсекает шум улицы; тишина, свет и чёрный плющ создают иной мир.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        173,
+        178
+      ],
+      "authored_tags": [
+        "hushed",
+        "atmospheric"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        179,
+        182
+      ],
+      "authored_tags": [
+        "observant",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        179,
+        182
+      ],
+      "authored_tags": [
+        "observant",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        179,
+        182
+      ],
+      "authored_tags": [
+        "observant",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        179,
+        182
+      ],
+      "authored_tags": [
+        "observant",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "hesitant",
+        "questioning"
+      ],
+      "direction": "Акс начинает неуместный вопрос на ходу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        183,
+        183
+      ],
+      "authored_tags": [
+        "awkward",
+        "questioning"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор показывает, как Акс осознаёт неподготовленность вопроса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        184,
+        184
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "observant"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "hesitant",
+        "hopeful"
+      ],
+      "direction": "Акс договаривает обращение к женщине уже вслед ей.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        185,
+        185
+      ],
+      "authored_tags": [
+        "hesitant",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор описывает недоумение женщины и её намеренный уход в дверь.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        186,
+        186
+      ],
+      "authored_tags": [
+        "embarrassed",
+        "observant"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "hesitant",
+        "hopeful"
+      ],
+      "direction": "Акс направляется к ней, стараясь выглядеть обнадёживающе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        187,
+        187
+      ],
+      "authored_tags": [
+        "hesitant",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "hesitant",
+        "questioning"
+      ],
+      "direction": "Акс начинает назвать её, но запаздывает с обращением.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        188,
+        188
+      ],
+      "authored_tags": [
+        "hesitant",
+        "questioning"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        189,
+        194
+      ],
+      "authored_tags": [
+        "awkward",
+        "dry"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        189,
+        194
+      ],
+      "authored_tags": [
+        "awkward",
+        "dry"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        189,
+        194
+      ],
+      "authored_tags": [
+        "awkward",
+        "dry"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        189,
+        194
+      ],
+      "authored_tags": [
+        "awkward",
+        "dry"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        189,
+        194
+      ],
+      "authored_tags": [
+        "awkward",
+        "dry"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        189,
+        194
+      ],
+      "authored_tags": [
+        "awkward",
+        "dry"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "horrified",
+        "dry"
+      ],
+      "direction": "Акс признаётся себе в безумии происходящего.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        195,
+        195
+      ],
+      "authored_tags": [
+        "distressed",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор повторяет признание уже в машине, сохраняя комическую неловкость.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        196,
+        197
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Автор повторяет признание уже в машине, сохраняя комическую неловкость.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        196,
+        197
+      ],
+      "authored_tags": [
+        "observant",
+        "dry"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "sarcastic",
+        "impatient"
+      ],
+      "direction": "Иллу жестом и короткими вопросами требует отчёта, насмешливо подталкивая напарника.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        198,
+        200
+      ],
+      "authored_tags": [
+        "mocking",
+        "impatient"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "sarcastic",
+        "impatient"
+      ],
+      "direction": "Иллу жестом и короткими вопросами требует отчёта, насмешливо подталкивая напарника.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        198,
+        200
+      ],
+      "authored_tags": [
+        "mocking",
+        "impatient"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "sarcastic",
+        "impatient"
+      ],
+      "direction": "Иллу жестом и короткими вопросами требует отчёта, насмешливо подталкивая напарника.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        198,
+        200
+      ],
+      "authored_tags": [
+        "mocking",
+        "impatient"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "hesitant",
+        "frustrated"
+      ],
+      "direction": "Акс пытается объяснить, сбивается и не может закончить фразу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        201,
+        201
+      ],
+      "authored_tags": [
+        "hesitant",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает, что Акс лишь указывает на дорогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        202,
+        202
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "dismissive",
+        "resolute"
+      ],
+      "direction": "Он сдаётся, велит забыть и ехать.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        203,
+        204
+      ],
+      "authored_tags": [
+        "dismissive",
+        "decisive"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "dismissive",
+        "resolute"
+      ],
+      "direction": "Он сдаётся, велит забыть и ехать.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        203,
+        204
+      ],
+      "authored_tags": [
+        "dismissive",
+        "decisive"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "playful",
+        "curious"
+      ],
+      "direction": "Иллу поддразнивает его и возвращает разговор к странной исторической находке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        205,
+        206
+      ],
+      "authored_tags": [
+        "teasing",
+        "curious"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "playful",
+        "curious"
+      ],
+      "direction": "Иллу поддразнивает его и возвращает разговор к странной исторической находке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        205,
+        206
+      ],
+      "authored_tags": [
+        "teasing",
+        "curious"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "uncertain",
+        "explaining"
+      ],
+      "direction": "Акс осторожно признаёт, что не уверен.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        207,
+        207
+      ],
+      "authored_tags": [
+        "uncertain",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально атрибутирует ответ Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        208,
+        208
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "uncertain",
+        "explaining"
+      ],
+      "direction": "Акс объясняет, что ему нужно проверить старые учебники.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        209,
+        209
+      ],
+      "authored_tags": [
+        "uncertain",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Автор широко описывает университет внутри древнего купола, соединяя инженерное чудо с исторической глубиной.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        210,
+        215
+      ],
+      "authored_tags": [
+        "awed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Автор широко описывает университет внутри древнего купола, соединяя инженерное чудо с исторической глубиной.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        210,
+        215
+      ],
+      "authored_tags": [
+        "awed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Автор широко описывает университет внутри древнего купола, соединяя инженерное чудо с исторической глубиной.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        210,
+        215
+      ],
+      "authored_tags": [
+        "awed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Автор широко описывает университет внутри древнего купола, соединяя инженерное чудо с исторической глубиной.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        210,
+        215
+      ],
+      "authored_tags": [
+        "awed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Автор широко описывает университет внутри древнего купола, соединяя инженерное чудо с исторической глубиной.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        210,
+        215
+      ],
+      "authored_tags": [
+        "awed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "awed",
+        "explaining"
+      ],
+      "direction": "Автор широко описывает университет внутри древнего купола, соединяя инженерное чудо с исторической глубиной.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        210,
+        215
+      ],
+      "authored_tags": [
+        "awed",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Описание сопоставляет современную архитектуру, землетрясения и загадочную прочность каменного панциря.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        216,
+        220
+      ],
+      "authored_tags": [
+        "reflective",
+        "analytical"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Описание сопоставляет современную архитектуру, землетрясения и загадочную прочность каменного панциря.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        216,
+        220
+      ],
+      "authored_tags": [
+        "reflective",
+        "analytical"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Описание сопоставляет современную архитектуру, землетрясения и загадочную прочность каменного панциря.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        216,
+        220
+      ],
+      "authored_tags": [
+        "reflective",
+        "analytical"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Описание сопоставляет современную архитектуру, землетрясения и загадочную прочность каменного панциря.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        216,
+        220
+      ],
+      "authored_tags": [
+        "reflective",
+        "analytical"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "reflective",
+        "precise"
+      ],
+      "direction": "Описание сопоставляет современную архитектуру, землетрясения и загадочную прочность каменного панциря.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        216,
+        220
+      ],
+      "authored_tags": [
+        "reflective",
+        "analytical"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "uncertain",
+        "reflective"
+      ],
+      "direction": "Короткий вопрос оставляет происхождение сооружения открытым.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        221,
+        221
+      ],
+      "authored_tags": [
+        "uncertain",
+        "reflective"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Автор перечисляет другие купола и нынешнюю университетскую функцию без спешки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        222,
+        226
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Автор перечисляет другие купола и нынешнюю университетскую функцию без спешки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        222,
+        226
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Автор перечисляет другие купола и нынешнюю университетскую функцию без спешки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        222,
+        226
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Автор перечисляет другие купола и нынешнюю университетскую функцию без спешки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        222,
+        226
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Автор перечисляет другие купола и нынешнюю университетскую функцию без спешки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        222,
+        226
+      ],
+      "authored_tags": [
+        "measured",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Профессорский кабинет и головокружительный вид подвести к встрече с ответом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        227,
+        229
+      ],
+      "authored_tags": [
+        "observant",
+        "wry"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Профессорский кабинет и головокружительный вид подвести к встрече с ответом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        227,
+        229
+      ],
+      "authored_tags": [
+        "observant",
+        "wry"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Профессорский кабинет и головокружительный вид подвести к встрече с ответом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        227,
+        229
+      ],
+      "authored_tags": [
+        "observant",
+        "wry"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "confident",
+        "curious"
+      ],
+      "direction": "Акс уверенно заявляет, что за наблюдением есть закономерность.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        230,
+        230
+      ],
+      "authored_tags": [
+        "certain",
+        "intrigued"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Автор объясняет недельное расследование, ностальгию по университету и его сомнения в возрасте кабинета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        231,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Автор объясняет недельное расследование, ностальгию по университету и его сомнения в возрасте кабинета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        231,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Автор объясняет недельное расследование, ностальгию по университету и его сомнения в возрасте кабинета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        231,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Автор объясняет недельное расследование, ностальгию по университету и его сомнения в возрасте кабинета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        231,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Автор объясняет недельное расследование, ностальгию по университету и его сомнения в возрасте кабинета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        231,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Автор объясняет недельное расследование, ностальгию по университету и его сомнения в возрасте кабинета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        231,
+        236
+      ],
+      "authored_tags": [
+        "reflective",
+        "self-conscious"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "measured",
+        "commanding"
+      ],
+      "direction": "Гилланд начинает лекционное объяснение о повторяющемся уровне технологий.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        237,
+        237
+      ],
+      "authored_tags": [
+        "measured",
+        "authoritative"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить ответ профессора.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        238,
+        238
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "precise",
+        "skeptical"
+      ],
+      "direction": "Гилланд разбирает поиски связи, статистику и пределы данных, спокойно охлаждая энтузиазм Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        239,
+        246
+      ],
+      "authored_tags": [
+        "analytical",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "reflective",
+        "conversational"
+      ],
+      "direction": "Акс признаёт, что это старый спор.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        247,
+        247
+      ],
+      "authored_tags": [
+        "reflective",
+        "agreeing"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает признание Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        248,
+        248
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "dry",
+        "confident"
+      ],
+      "direction": "Гилланд добавляет, что спор старше всего остального.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        249,
+        249
+      ],
+      "authored_tags": [
+        "dry",
+        "knowing"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально атрибутирует замечание Гилланда.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        250,
+        250
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "excited",
+        "confident"
+      ],
+      "direction": "Акс защищает озарение: увиденное внезапно связало все факты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        251,
+        252
+      ],
+      "authored_tags": [
+        "excited",
+        "certain"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "excited",
+        "confident"
+      ],
+      "direction": "Акс защищает озарение: увиденное внезапно связало все факты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        251,
+        252
+      ],
+      "authored_tags": [
+        "excited",
+        "certain"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Гилланд обрывает пафос формулой про экстраординарные утверждения.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        253,
+        253
+      ],
+      "authored_tags": [
+        "skeptical",
+        "dry"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Акс осторожно вводит легенду и приводит две мрачные версии бессмертной женщины.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        254,
+        257
+      ],
+      "authored_tags": [
+        "hesitant",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Акс осторожно вводит легенду и приводит две мрачные версии бессмертной женщины.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        254,
+        257
+      ],
+      "authored_tags": [
+        "hesitant",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Акс осторожно вводит легенду и приводит две мрачные версии бессмертной женщины.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        254,
+        257
+      ],
+      "authored_tags": [
+        "hesitant",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "hesitant",
+        "explaining"
+      ],
+      "direction": "Акс осторожно вводит легенду и приводит две мрачные версии бессмертной женщины.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        254,
+        257
+      ],
+      "authored_tags": [
+        "hesitant",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "skeptical",
+        "matter-of-fact"
+      ],
+      "direction": "Гилланд расширяет контекст, не признавая аргумент доказательством.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        258,
+        258
+      ],
+      "authored_tags": [
+        "skeptical",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "insisting",
+        "hopeful"
+      ],
+      "direction": "Акс связывает последний катаклизм и Далако с общей закономерностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        259,
+        259
+      ],
+      "authored_tags": [
+        "insistent",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "dismissive",
+        "explaining"
+      ],
+      "direction": "Гилланд последовательно разбирает мифологию как повторяющиеся мотивы и советует обратиться к антропологу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        260,
+        268
+      ],
+      "authored_tags": [
+        "dismissive",
+        "explanatory"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Акс мрачно листает рисунки; скрип комнаты и вздрагивание усиливают его тревогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        269,
+        271
+      ],
+      "authored_tags": [
+        "somber",
+        "observant"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Акс мрачно листает рисунки; скрип комнаты и вздрагивание усиливают его тревогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        269,
+        271
+      ],
+      "authored_tags": [
+        "somber",
+        "observant"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Акс мрачно листает рисунки; скрип комнаты и вздрагивание усиливают его тревогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        269,
+        271
+      ],
+      "authored_tags": [
+        "somber",
+        "observant"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "playful",
+        "curious"
+      ],
+      "direction": "Гилланд мягко поддевает его страх перед шумом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        272,
+        272
+      ],
+      "authored_tags": [
+        "teasing",
+        "curious"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "reflective",
+        "dry"
+      ],
+      "direction": "Акс объясняет, почему в университете предпочитал внутренние комнаты.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        273,
+        273
+      ],
+      "authored_tags": [
+        "reflective",
+        "dry"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально атрибутирует ответ Акса.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        274,
+        274
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "reflective",
+        "dry"
+      ],
+      "direction": "Акс шутит о естественном свете и возможности сорваться с крыши.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        275,
+        275
+      ],
+      "authored_tags": [
+        "reflective",
+        "dry"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "precise",
+        "conversational"
+      ],
+      "direction": "Гилланд завершает спор, напоминает о занятиях и сообщает о новом куполе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        276,
+        278
+      ],
+      "authored_tags": [
+        "practical",
+        "conversational"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "precise",
+        "conversational"
+      ],
+      "direction": "Гилланд завершает спор, напоминает о занятиях и сообщает о новом куполе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        276,
+        278
+      ],
+      "authored_tags": [
+        "practical",
+        "conversational"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "precise",
+        "conversational"
+      ],
+      "direction": "Гилланд завершает спор, напоминает о занятиях и сообщает о новом куполе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        276,
+        278
+      ],
+      "authored_tags": [
+        "practical",
+        "conversational"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор описывает, как Акс собирается уходить вместе с книгами и пальто.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        279,
+        279
+      ],
+      "authored_tags": [
+        "observant",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Акс коротко признаётся, что не знал.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        280,
+        280
+      ],
+      "authored_tags": [
+        "surprised",
+        "brief"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Гилланд описывает нетронутый антарктический купол, лёд и запечатанные входы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Гилланд описывает нетронутый антарктический купол, лёд и запечатанные входы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Гилланд описывает нетронутый антарктический купол, лёд и запечатанные входы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "explaining",
+        "ominous"
+      ],
+      "direction": "Гилланд описывает нетронутый антарктический купол, лёд и запечатанные входы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        281,
+        284
+      ],
+      "authored_tags": [
+        "explanatory",
+        "ominous"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "questioning",
+        "concerned"
+      ],
+      "direction": "Акс уточняет, защищают ли замки людей от чего-то внутри.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        285,
+        285
+      ],
+      "authored_tags": [
+        "questioning",
+        "concerned"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "dry",
+        "questioning"
+      ],
+      "direction": "Гилланд возвращает вопрос как загадку.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        286,
+        286
+      ],
+      "authored_tags": [
+        "wry",
+        "questioning"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор спокойно переводит их к лифтам и показывает, как полицейские истории заполняют дорогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        287,
+        289
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "observant"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор спокойно переводит их к лифтам и показывает, как полицейские истории заполняют дорогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        287,
+        289
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "observant"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор спокойно переводит их к лифтам и показывает, как полицейские истории заполняют дорогу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        287,
+        289
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "observant"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "precise",
+        "conversational"
+      ],
+      "direction": "Гилланд обозначает свой выход к занятиям.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        290,
+        291
+      ],
+      "authored_tags": [
+        "practical",
+        "conversational"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "precise",
+        "conversational"
+      ],
+      "direction": "Гилланд обозначает свой выход к занятиям.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        290,
+        291
+      ],
+      "authored_tags": [
+        "practical",
+        "conversational"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор фиксирует сообщение Гилланда.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        292,
+        292
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Акс признаёт, что ему тоже скоро заступать на смену.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        293,
+        293
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает ответ Акса и направление полицейского участка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        294,
+        295
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает ответ Акса и направление полицейского участка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        294,
+        295
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "hesitant",
+        "warm"
+      ],
+      "direction": "Гилланд осторожно признаётся, что не знает, что ещё сказать Аксу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        296,
+        296
+      ],
+      "authored_tags": [
+        "hesitant",
+        "supportive"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально атрибутирует слова Гилланда.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        297,
+        297
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "resolute",
+        "reassuring"
+      ],
+      "direction": "Гилланд требует доказательств, источников, исследования и библиотеки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        298,
+        301
+      ],
+      "authored_tags": [
+        "firm",
+        "encouraging"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "resolute",
+        "reassuring"
+      ],
+      "direction": "Гилланд требует доказательств, источников, исследования и библиотеки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        298,
+        301
+      ],
+      "authored_tags": [
+        "firm",
+        "encouraging"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "resolute",
+        "reassuring"
+      ],
+      "direction": "Гилланд требует доказательств, источников, исследования и библиотеки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        298,
+        301
+      ],
+      "authored_tags": [
+        "firm",
+        "encouraging"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "resolute",
+        "reassuring"
+      ],
+      "direction": "Гилланд требует доказательств, источников, исследования и библиотеки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        298,
+        301
+      ],
+      "authored_tags": [
+        "firm",
+        "encouraging"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Он просит не преследовать женщину, допускает один разговор лишь при полной уверенности и предупреждает об одержимости.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        302,
+        306
+      ],
+      "authored_tags": [
+        "cautious",
+        "protective"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Он просит не преследовать женщину, допускает один разговор лишь при полной уверенности и предупреждает об одержимости.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        302,
+        306
+      ],
+      "authored_tags": [
+        "cautious",
+        "protective"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Он просит не преследовать женщину, допускает один разговор лишь при полной уверенности и предупреждает об одержимости.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        302,
+        306
+      ],
+      "authored_tags": [
+        "cautious",
+        "protective"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Он просит не преследовать женщину, допускает один разговор лишь при полной уверенности и предупреждает об одержимости.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        302,
+        306
+      ],
+      "authored_tags": [
+        "cautious",
+        "protective"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "concerned"
+      ],
+      "direction": "Он просит не преследовать женщину, допускает один разговор лишь при полной уверенности и предупреждает об одержимости.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        302,
+        306
+      ],
+      "authored_tags": [
+        "cautious",
+        "protective"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "dry",
+        "warm"
+      ],
+      "direction": "Мягкое, но точное сравнение полицейского и историка завершает наставление.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        307,
+        307
+      ],
+      "authored_tags": [
+        "dry",
+        "affectionate"
+      ]
+    }
+  ]
+}

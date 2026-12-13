@@ -1,0 +1,4867 @@
+{
+  "chapter": 28,
+  "source_sha256": "4556f85984ba5ab9cd3cc0101c439fbc4373d5b174ba6e73845c4cb789ce0558",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "measured",
+        "formal"
+      ],
+      "direction": "Чётко объявить главу и её заголовок.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        111,
+        112
+      ],
+      "authored_tags": [
+        "measured",
+        "ceremonial"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "measured",
+        "formal"
+      ],
+      "direction": "Чётко объявить главу и её заголовок.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        111,
+        112
+      ],
+      "authored_tags": [
+        "measured",
+        "ceremonial"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Коротко обозначить начало первой части.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        113,
+        113
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "warm",
+        "relieved"
+      ],
+      "direction": "Джейсон радостно сообщить жене, что всё кончено.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        114,
+        114
+      ],
+      "authored_tags": [
+        "warm",
+        "relieved"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "warm",
+        "conversational"
+      ],
+      "direction": "Домашним темпом показать его возвращение, гордость и внезапную нежность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        115,
+        119
+      ],
+      "authored_tags": [
+        "warm",
+        "conversational"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "warm",
+        "conversational"
+      ],
+      "direction": "Домашним темпом показать его возвращение, гордость и внезапную нежность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        115,
+        119
+      ],
+      "authored_tags": [
+        "warm",
+        "conversational"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "warm",
+        "conversational"
+      ],
+      "direction": "Домашним темпом показать его возвращение, гордость и внезапную нежность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        115,
+        119
+      ],
+      "authored_tags": [
+        "warm",
+        "conversational"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "warm",
+        "conversational"
+      ],
+      "direction": "Домашним темпом показать его возвращение, гордость и внезапную нежность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        115,
+        119
+      ],
+      "authored_tags": [
+        "warm",
+        "conversational"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "warm",
+        "conversational"
+      ],
+      "direction": "Домашним темпом показать его возвращение, гордость и внезапную нежность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        115,
+        119
+      ],
+      "authored_tags": [
+        "warm",
+        "conversational"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "resolute",
+        "relieved"
+      ],
+      "direction": "Просто и окончательно отказаться от полётов и экспериментов.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        120,
+        122
+      ],
+      "authored_tags": [
+        "resolute",
+        "relieved"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "resolute",
+        "relieved"
+      ],
+      "direction": "Просто и окончательно отказаться от полётов и экспериментов.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        120,
+        122
+      ],
+      "authored_tags": [
+        "resolute",
+        "relieved"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "resolute",
+        "relieved"
+      ],
+      "direction": "Просто и окончательно отказаться от полётов и экспериментов.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        120,
+        122
+      ],
+      "authored_tags": [
+        "resolute",
+        "relieved"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "relieved",
+        "curious"
+      ],
+      "direction": "Джанет с облегчением выдохнуть и осторожно уточнить, разобрались ли они.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        123,
+        125
+      ],
+      "authored_tags": [
+        "relieved",
+        "curious"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "relieved",
+        "curious"
+      ],
+      "direction": "Джанет с облегчением выдохнуть и осторожно уточнить, разобрались ли они.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        123,
+        125
+      ],
+      "authored_tags": [
+        "relieved",
+        "curious"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "relieved",
+        "curious"
+      ],
+      "direction": "Джанет с облегчением выдохнуть и осторожно уточнить, разобрались ли они.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        123,
+        125
+      ],
+      "authored_tags": [
+        "relieved",
+        "curious"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "resolute",
+        "conversational"
+      ],
+      "direction": "Джейсон спокойно объяснить выбор нормальной жизни и усталость от науки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "resolute",
+        "conversational"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "resolute",
+        "conversational"
+      ],
+      "direction": "Джейсон спокойно объяснить выбор нормальной жизни и усталость от науки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "resolute",
+        "conversational"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "resolute",
+        "conversational"
+      ],
+      "direction": "Джейсон спокойно объяснить выбор нормальной жизни и усталость от науки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "resolute",
+        "conversational"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "resolute",
+        "conversational"
+      ],
+      "direction": "Джейсон спокойно объяснить выбор нормальной жизни и усталость от науки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "resolute",
+        "conversational"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "resolute",
+        "conversational"
+      ],
+      "direction": "Джейсон спокойно объяснить выбор нормальной жизни и усталость от науки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        126,
+        130
+      ],
+      "authored_tags": [
+        "resolute",
+        "conversational"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "warm",
+        "gentle"
+      ],
+      "direction": "Коротко сохранить семейную нежность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        131,
+        131
+      ],
+      "authored_tags": [
+        "warm",
+        "gentle"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "warm",
+        "resolute"
+      ],
+      "direction": "Предпочтение реальной жизни сказать с тихой убеждённостью.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        132,
+        132
+      ],
+      "authored_tags": [
+        "warm",
+        "resolute"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "curious",
+        "playful"
+      ],
+      "direction": "Джанет бытово проверить, возвращается ли он к работе.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        133,
+        134
+      ],
+      "authored_tags": [
+        "curious",
+        "light"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "curious",
+        "playful"
+      ],
+      "direction": "Джанет бытово проверить, возвращается ли он к работе.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        133,
+        134
+      ],
+      "authored_tags": [
+        "curious",
+        "light"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "conversational",
+        "playful"
+      ],
+      "direction": "Легко перейти к планам на неделю, офисному беспорядку и чаю.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        135,
+        139
+      ],
+      "authored_tags": [
+        "conversational",
+        "light"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "conversational",
+        "playful"
+      ],
+      "direction": "Легко перейти к планам на неделю, офисному беспорядку и чаю.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        135,
+        139
+      ],
+      "authored_tags": [
+        "conversational",
+        "light"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "conversational",
+        "playful"
+      ],
+      "direction": "Легко перейти к планам на неделю, офисному беспорядку и чаю.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        135,
+        139
+      ],
+      "authored_tags": [
+        "conversational",
+        "light"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "conversational",
+        "playful"
+      ],
+      "direction": "Легко перейти к планам на неделю, офисному беспорядку и чаю.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        135,
+        139
+      ],
+      "authored_tags": [
+        "conversational",
+        "light"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "conversational",
+        "playful"
+      ],
+      "direction": "Легко перейти к планам на неделю, офисному беспорядку и чаю.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        135,
+        139
+      ],
+      "authored_tags": [
+        "conversational",
+        "light"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Домашней, расслабленной интонацией обрисовать вечер и детские занятия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        140,
+        144
+      ],
+      "authored_tags": [
+        "warm",
+        "observant"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Домашней, расслабленной интонацией обрисовать вечер и детские занятия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        140,
+        144
+      ],
+      "authored_tags": [
+        "warm",
+        "observant"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Домашней, расслабленной интонацией обрисовать вечер и детские занятия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        140,
+        144
+      ],
+      "authored_tags": [
+        "warm",
+        "observant"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Домашней, расслабленной интонацией обрисовать вечер и детские занятия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        140,
+        144
+      ],
+      "authored_tags": [
+        "warm",
+        "observant"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "warm"
+      ],
+      "direction": "Домашней, расслабленной интонацией обрисовать вечер и детские занятия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        140,
+        144
+      ],
+      "authored_tags": [
+        "warm",
+        "observant"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "relieved",
+        "resolute"
+      ],
+      "direction": "Тепло закрепить ощущение хорошего дня и защищённого дома.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        145,
+        146
+      ],
+      "authored_tags": [
+        "content",
+        "resolute"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "relieved",
+        "resolute"
+      ],
+      "direction": "Тепло закрепить ощущение хорошего дня и защищённого дома.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        145,
+        146
+      ],
+      "authored_tags": [
+        "content",
+        "resolute"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Коротко обозначить вторую часть.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        147,
+        147
+      ],
+      "authored_tags": [
+        "measured",
+        "transitioning"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Мёрфи начать осторожное признание о Клике.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        148,
+        148
+      ],
+      "authored_tags": [
+        "serious",
+        "thoughtful"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Показать, как Чэн проверяет, не услышал ли кто-то, и подбирает слова.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        149,
+        152
+      ],
+      "authored_tags": [
+        "uneasy",
+        "observant"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Показать, как Чэн проверяет, не услышал ли кто-то, и подбирает слова.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        149,
+        152
+      ],
+      "authored_tags": [
+        "uneasy",
+        "observant"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Показать, как Чэн проверяет, не услышал ли кто-то, и подбирает слова.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        149,
+        152
+      ],
+      "authored_tags": [
+        "uneasy",
+        "observant"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "anxious"
+      ],
+      "direction": "Показать, как Чэн проверяет, не услышал ли кто-то, и подбирает слова.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        149,
+        152
+      ],
+      "authored_tags": [
+        "uneasy",
+        "observant"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн тяжело и убеждённо осудить масштаб преступления и предостеречь друга.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        153,
+        161
+      ],
+      "authored_tags": [
+        "grave",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "reflective",
+        "anxious"
+      ],
+      "direction": "Мёрфи долго смотреть в бокал, не готовый отвечать.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        162,
+        162
+      ],
+      "authored_tags": [
+        "reflective",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "hushed",
+        "hesitant"
+      ],
+      "direction": "Тише высказать сомнение в вине Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        163,
+        163
+      ],
+      "authored_tags": [
+        "quiet",
+        "hesitant"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить его запоздалое признание.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        164,
+        164
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Он достаёт бумаги, не торопясь продолжить разговор.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        165,
+        165
+      ],
+      "authored_tags": [
+        "measured",
+        "observant"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "curious",
+        "serious"
+      ],
+      "direction": "Попросить внимательно посмотреть работу Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        166,
+        166
+      ],
+      "authored_tags": [
+        "curious",
+        "serious"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "precise",
+        "uncertain"
+      ],
+      "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        167,
+        169
+      ],
+      "authored_tags": [
+        "analytical",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "precise",
+        "uncertain"
+      ],
+      "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        167,
+        169
+      ],
+      "authored_tags": [
+        "analytical",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "precise",
+        "uncertain"
+      ],
+      "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        167,
+        169
+      ],
+      "authored_tags": [
+        "analytical",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "skeptical",
+        "conversational"
+      ],
+      "direction": "Потребовать от Мёрфи объяснения вместо расшифровки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        170,
+        170
+      ],
+      "authored_tags": [
+        "skeptical",
+        "direct"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Неожиданно перевести разговор к вере.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        171,
+        171
+      ],
+      "authored_tags": [
+        "curious",
+        "probing"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Длинно и педантично разложить различие между космическим богом и личным Богом.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        172,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "measured"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Длинно и педантично разложить различие между космическим богом и личным Богом.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        172,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "measured"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Длинно и педантично разложить различие между космическим богом и личным Богом.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        172,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "measured"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Длинно и педантично разложить различие между космическим богом и личным Богом.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        172,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "measured"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "explaining",
+        "measured"
+      ],
+      "direction": "Длинно и педантично разложить различие между космическим богом и личным Богом.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        172,
+        176
+      ],
+      "authored_tags": [
+        "explaining",
+        "measured"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "Свернуть аргумент к холодной аналогии с нанотехнологией и электроном.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        177,
+        178
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "Свернуть аргумент к холодной аналогии с нанотехнологией и электроном.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        177,
+        178
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "dry",
+        "ironic"
+      ],
+      "direction": "Свести аргумент к холодной аналогии с нанотехнологией.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        179,
+        179
+      ],
+      "authored_tags": [
+        "dry",
+        "ironic"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "skeptical",
+        "measured"
+      ],
+      "direction": "Мёрфи осторожно возразить, оставляя возможность Божьего интереса.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        180,
+        180
+      ],
+      "authored_tags": [
+        "skeptical",
+        "measured"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить ответ Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        181,
+        181
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Мёрфи с воодушевлением защищать масштаб творения, не переходя в проповедь.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        182,
+        186
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Мёрфи с воодушевлением защищать масштаб творения, не переходя в проповедь.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        182,
+        186
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Мёрфи с воодушевлением защищать масштаб творения, не переходя в проповедь.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        182,
+        186
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Мёрфи с воодушевлением защищать масштаб творения, не переходя в проповедь.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        182,
+        186
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "reflective",
+        "warm"
+      ],
+      "direction": "Мёрфи с воодушевлением защищать масштаб творения, не переходя в проповедь.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        182,
+        186
+      ],
+      "authored_tags": [
+        "reflective",
+        "warm"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "curious",
+        "explaining"
+      ],
+      "direction": "Чэн заинтересованно предложить аналогию с теорией множеств.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        187,
+        187
+      ],
+      "authored_tags": [
+        "curious",
+        "teaching"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        188,
+        192
+      ],
+      "authored_tags": [
+        "explaining",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        188,
+        192
+      ],
+      "authored_tags": [
+        "explaining",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        188,
+        192
+      ],
+      "authored_tags": [
+        "explaining",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        188,
+        192
+      ],
+      "authored_tags": [
+        "explaining",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        188,
+        192
+      ],
+      "authored_tags": [
+        "explaining",
+        "demonstrative"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "skeptical",
+        "dry"
+      ],
+      "direction": "Мёрфи прямо признать, что демонстрация его не убеждает.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        193,
+        193
+      ],
+      "authored_tags": [
+        "skeptical",
+        "dry"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить его ответ.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        194,
+        194
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "explaining",
+        "concerned"
+      ],
+      "direction": "Чэн ввести условную математическую аналогию.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        195,
+        195
+      ],
+      "authored_tags": [
+        "explaining",
+        "cautious"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "measured",
+        "explaining"
+      ],
+      "direction": "Нейтрально оформить его пояснение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        196,
+        196
+      ],
+      "authored_tags": [
+        "measured",
+        "explaining"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Медленно довести мысль до отсутствия вершины и нашего нижнего положения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        197,
+        200
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Медленно довести мысль до отсутствия вершины и нашего нижнего положения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        197,
+        200
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Медленно довести мысль до отсутствия вершины и нашего нижнего положения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        197,
+        200
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Медленно довести мысль до отсутствия вершины и нашего нижнего положения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        197,
+        200
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально отметить, как Чэн стирает схему.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        201,
+        201
+      ],
+      "authored_tags": [
+        "measured",
+        "observant"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Чэн снять тяжесть рассуждения, признать импровизацию и вернуть вопрос Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        202,
+        207
+      ],
+      "authored_tags": [
+        "self-deprecating",
+        "conversational"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Чэн снять тяжесть рассуждения, признать импровизацию и вернуть вопрос Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        202,
+        207
+      ],
+      "authored_tags": [
+        "self-deprecating",
+        "conversational"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Чэн снять тяжесть рассуждения, признать импровизацию и вернуть вопрос Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        202,
+        207
+      ],
+      "authored_tags": [
+        "self-deprecating",
+        "conversational"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Чэн снять тяжесть рассуждения, признать импровизацию и вернуть вопрос Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        202,
+        207
+      ],
+      "authored_tags": [
+        "self-deprecating",
+        "conversational"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Чэн снять тяжесть рассуждения, признать импровизацию и вернуть вопрос Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        202,
+        207
+      ],
+      "authored_tags": [
+        "self-deprecating",
+        "conversational"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Чэн снять тяжесть рассуждения, признать импровизацию и вернуть вопрос Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        202,
+        207
+      ],
+      "authored_tags": [
+        "self-deprecating",
+        "conversational"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Мёрфи деловито разобрать обозначения уравнений Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        208,
+        210
+      ],
+      "authored_tags": [
+        "explaining",
+        "technical"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Мёрфи деловито разобрать обозначения уравнений Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        208,
+        210
+      ],
+      "authored_tags": [
+        "explaining",
+        "technical"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "explaining",
+        "precise"
+      ],
+      "direction": "Мёрфи деловито разобрать обозначения уравнений Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        208,
+        210
+      ],
+      "authored_tags": [
+        "explaining",
+        "technical"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "measured",
+        "anxious"
+      ],
+      "direction": "Повествовательно изложить разговор, пока Чэн всё сильнее сомневается.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        211,
+        214
+      ],
+      "authored_tags": [
+        "measured",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "measured",
+        "anxious"
+      ],
+      "direction": "Повествовательно изложить разговор, пока Чэн всё сильнее сомневается.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        211,
+        214
+      ],
+      "authored_tags": [
+        "measured",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "measured",
+        "anxious"
+      ],
+      "direction": "Повествовательно изложить разговор, пока Чэн всё сильнее сомневается.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        211,
+        214
+      ],
+      "authored_tags": [
+        "measured",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "measured",
+        "anxious"
+      ],
+      "direction": "Повествовательно изложить разговор, пока Чэн всё сильнее сомневается.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        211,
+        214
+      ],
+      "authored_tags": [
+        "measured",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "skeptical",
+        "curious"
+      ],
+      "direction": "Чэн с недоверием потребовать подтверждения веры.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        215,
+        215
+      ],
+      "authored_tags": [
+        "skeptical",
+        "probing"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить вопрос Чэна.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        216,
+        216
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "resolute",
+        "hushed"
+      ],
+      "direction": "Мёрфи без колебания подтвердить.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        217,
+        217
+      ],
+      "authored_tags": [
+        "resolute",
+        "quiet"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "skeptical",
+        "frustrated"
+      ],
+      "direction": "Чэн резко разоблачать попытку примирить несовместимые системы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        218,
+        222
+      ],
+      "authored_tags": [
+        "skeptical",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "skeptical",
+        "frustrated"
+      ],
+      "direction": "Чэн резко разоблачать попытку примирить несовместимые системы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        218,
+        222
+      ],
+      "authored_tags": [
+        "skeptical",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "skeptical",
+        "frustrated"
+      ],
+      "direction": "Чэн резко разоблачать попытку примирить несовместимые системы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        218,
+        222
+      ],
+      "authored_tags": [
+        "skeptical",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "skeptical",
+        "frustrated"
+      ],
+      "direction": "Чэн резко разоблачать попытку примирить несовместимые системы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        218,
+        222
+      ],
+      "authored_tags": [
+        "skeptical",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "skeptical",
+        "frustrated"
+      ],
+      "direction": "Чэн резко разоблачать попытку примирить несовместимые системы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        218,
+        222
+      ],
+      "authored_tags": [
+        "skeptical",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "hesitant",
+        "impatient"
+      ],
+      "direction": "Мёрфи начать возражение с паузой.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        223,
+        223
+      ],
+      "authored_tags": [
+        "hesitant",
+        "interrupted"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить начало ответа.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        224,
+        224
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "insisting",
+        "impatient"
+      ],
+      "direction": "Чэн коротко и резко оборвать его.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        225,
+        225
+      ],
+      "authored_tags": [
+        "forceful",
+        "interrupting"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "defensive",
+        "insisting"
+      ],
+      "direction": "Мёрфи настаивать на иной трактовке освобождения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        226,
+        226
+      ],
+      "authored_tags": [
+        "defensive",
+        "insistent"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить повторение Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        227,
+        227
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн последовательно давить вопросами о странности и невозможности возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        228,
+        234
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Коротко обозначить третью часть.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        235,
+        235
+      ],
+      "authored_tags": [
+        "measured",
+        "transitioning"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн спросить, что вообще означает освобождение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        236,
+        236
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "hesitant",
+        "hopeful"
+      ],
+      "direction": "Мёрфи предположить, что возвращение было нежелательно.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        237,
+        237
+      ],
+      "authored_tags": [
+        "tentative",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн язвительно довести эту гипотезу до обвинения в эгоизме.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        238,
+        240
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн язвительно довести эту гипотезу до обвинения в эгоизме.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        238,
+        240
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "skeptical",
+        "questioning"
+      ],
+      "direction": "Чэн язвительно довести эту гипотезу до обвинения в эгоизме.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        238,
+        240
+      ],
+      "authored_tags": [
+        "skeptical",
+        "rhetorical"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "defensive",
+        "resolute"
+      ],
+      "direction": "Мёрфи спокойно защитить рациональность и учёность Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        241,
+        243
+      ],
+      "authored_tags": [
+        "defensive",
+        "resolute"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "defensive",
+        "resolute"
+      ],
+      "direction": "Мёрфи спокойно защитить рациональность и учёность Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        241,
+        243
+      ],
+      "authored_tags": [
+        "defensive",
+        "resolute"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "defensive",
+        "resolute"
+      ],
+      "direction": "Мёрфи спокойно защитить рациональность и учёность Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        241,
+        243
+      ],
+      "authored_tags": [
+        "defensive",
+        "resolute"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "grave",
+        "accusing"
+      ],
+      "direction": "Чэн твёрдо назвать причиной горе и потерю рассудка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        244,
+        244
+      ],
+      "authored_tags": [
+        "grave",
+        "judgmental"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально показать, что Чэн уже прочитал блог, как и весь мир.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        245,
+        246
+      ],
+      "authored_tags": [
+        "measured",
+        "observant"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Нейтрально показать, что Чэн уже прочитал блог, как и весь мир.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        245,
+        246
+      ],
+      "authored_tags": [
+        "measured",
+        "observant"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "sorrowful",
+        "accusing"
+      ],
+      "direction": "Признать человеческую веру Кли́ка, но твёрдо вынести приговор его ошибке.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "judgmental"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "sorrowful",
+        "accusing"
+      ],
+      "direction": "Признать человеческую веру Кли́ка, но твёрдо вынести приговор его ошибке.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "judgmental"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "sorrowful",
+        "accusing"
+      ],
+      "direction": "Признать человеческую веру Кли́ка, но твёрдо вынести приговор его ошибке.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "judgmental"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "sorrowful",
+        "accusing"
+      ],
+      "direction": "Признать человеческую веру Кли́ка, но твёрдо вынести приговор его ошибке.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        247,
+        250
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "judgmental"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Чэн перечислить неизвестные о шкатулке, машине и Рецепте.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "uncertain",
+        "analytical"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Чэн перечислить неизвестные о шкатулке, машине и Рецепте.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "uncertain",
+        "analytical"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Чэн перечислить неизвестные о шкатулке, машине и Рецепте.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "uncertain",
+        "analytical"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Чэн перечислить неизвестные о шкатулке, машине и Рецепте.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        251,
+        254
+      ],
+      "authored_tags": [
+        "uncertain",
+        "analytical"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Мёрфи возразить, что Рецепт действительно изменился.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        255,
+        255
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Мёрфи настойчиво связать изменение Рецепта с исчезновением работы шкатулки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        256,
+        260
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Мёрфи настойчиво связать изменение Рецепта с исчезновением работы шкатулки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        256,
+        260
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Мёрфи настойчиво связать изменение Рецепта с исчезновением работы шкатулки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        256,
+        260
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Мёрфи настойчиво связать изменение Рецепта с исчезновением работы шкатулки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        256,
+        260
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "insisting",
+        "questioning"
+      ],
+      "direction": "Мёрфи настойчиво связать изменение Рецепта с исчезновением работы шкатулки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        256,
+        260
+      ],
+      "authored_tags": [
+        "insistent",
+        "questioning"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "measured",
+        "conversational"
+      ],
+      "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        261,
+        263
+      ],
+      "authored_tags": [
+        "measured",
+        "conceding"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "measured",
+        "conversational"
+      ],
+      "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        261,
+        263
+      ],
+      "authored_tags": [
+        "measured",
+        "conceding"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "measured",
+        "conversational"
+      ],
+      "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        261,
+        263
+      ],
+      "authored_tags": [
+        "measured",
+        "conceding"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "skeptical",
+        "grave"
+      ],
+      "direction": "Чэн допустить перемещение, затем жёстко напомнить о крайней узости пригодной среды.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        264,
+        268
+      ],
+      "authored_tags": [
+        "skeptical",
+        "grave"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "skeptical",
+        "grave"
+      ],
+      "direction": "Чэн допустить перемещение, затем жёстко напомнить о крайней узости пригодной среды.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        264,
+        268
+      ],
+      "authored_tags": [
+        "skeptical",
+        "grave"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "skeptical",
+        "grave"
+      ],
+      "direction": "Чэн допустить перемещение, затем жёстко напомнить о крайней узости пригодной среды.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        264,
+        268
+      ],
+      "authored_tags": [
+        "skeptical",
+        "grave"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "skeptical",
+        "grave"
+      ],
+      "direction": "Чэн допустить перемещение, затем жёстко напомнить о крайней узости пригодной среды.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        264,
+        268
+      ],
+      "authored_tags": [
+        "skeptical",
+        "grave"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "skeptical",
+        "grave"
+      ],
+      "direction": "Чэн допустить перемещение, затем жёстко напомнить о крайней узости пригодной среды.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        264,
+        268
+      ],
+      "authored_tags": [
+        "skeptical",
+        "grave"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Мёрфи мягко предположить, что наверху действуют иные правила.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        269,
+        269
+      ],
+      "authored_tags": [
+        "curious",
+        "exploring"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить замечание Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        270,
+        270
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Мёрфи продолжить гипотезу и предложить моделирование.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        271,
+        273
+      ],
+      "authored_tags": [
+        "curious",
+        "exploring"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Мёрфи продолжить гипотезу и предложить моделирование.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        271,
+        273
+      ],
+      "authored_tags": [
+        "curious",
+        "exploring"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Мёрфи продолжить гипотезу и предложить моделирование.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        271,
+        273
+      ],
+      "authored_tags": [
+        "curious",
+        "exploring"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "dry",
+        "weary"
+      ],
+      "direction": "Чэн коротко согласиться, но показать усталость и личную перегруженность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        274,
+        276
+      ],
+      "authored_tags": [
+        "dry",
+        "weary"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "dry",
+        "weary"
+      ],
+      "direction": "Чэн коротко согласиться, но показать усталость и личную перегруженность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        274,
+        276
+      ],
+      "authored_tags": [
+        "dry",
+        "weary"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "dry",
+        "weary"
+      ],
+      "direction": "Чэн коротко согласиться, но показать усталость и личную перегруженность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        274,
+        276
+      ],
+      "authored_tags": [
+        "dry",
+        "weary"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Пауза и поворот к ещё одной стороне проблемы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        277,
+        278
+      ],
+      "authored_tags": [
+        "hesitant",
+        "reflective"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "hesitant",
+        "reflective"
+      ],
+      "direction": "Пауза и поворот к ещё одной стороне проблемы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        277,
+        278
+      ],
+      "authored_tags": [
+        "hesitant",
+        "reflective"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "grave",
+        "alarmed"
+      ],
+      "direction": "С нарастающей тревогой рассмотреть возможность правоты Мёрфи и ужас последствий.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        279,
+        285
+      ],
+      "authored_tags": [
+        "grave",
+        "alarmed"
+      ]
+    },
+    {
+      "id": 176,
+      "tags": [
+        "uncertain",
+        "concerned"
+      ],
+      "direction": "Зеф осторожно признать запутанность и обозначить практическую потребность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        286,
+        288
+      ],
+      "authored_tags": [
+        "confused",
+        "cautious"
+      ]
+    },
+    {
+      "id": 177,
+      "tags": [
+        "uncertain",
+        "concerned"
+      ],
+      "direction": "Зеф осторожно признать запутанность и обозначить практическую потребность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        286,
+        288
+      ],
+      "authored_tags": [
+        "confused",
+        "cautious"
+      ]
+    },
+    {
+      "id": 178,
+      "tags": [
+        "uncertain",
+        "concerned"
+      ],
+      "direction": "Зеф осторожно признать запутанность и обозначить практическую потребность.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        286,
+        288
+      ],
+      "authored_tags": [
+        "confused",
+        "cautious"
+      ]
+    },
+    {
+      "id": 179,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить добавление Чэна.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        289,
+        289
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 180,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 181,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 182,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 183,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 184,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 185,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 186,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 187,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Чэн отстранённо свести откровение к наблюдениям и спросить, что дальше.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        290,
+        297
+      ],
+      "authored_tags": [
+        "grave",
+        "philosophical"
+      ]
+    },
+    {
+      "id": 188,
+      "tags": [
+        "reflective",
+        "hushed"
+      ],
+      "direction": "Мёрфи согласиться с рациональным выводом, но не с его эмоциональной ценой.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        298,
+        298
+      ],
+      "authored_tags": [
+        "reflective",
+        "quiet"
+      ]
+    },
+    {
+      "id": 189,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить согласие Мёрфи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        299,
+        299
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 190,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Мёрфи признаться, что не может принять случайность трагедии Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        300,
+        304
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reluctant"
+      ]
+    },
+    {
+      "id": 191,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Мёрфи признаться, что не может принять случайность трагедии Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        300,
+        304
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reluctant"
+      ]
+    },
+    {
+      "id": 192,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Мёрфи признаться, что не может принять случайность трагедии Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        300,
+        304
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reluctant"
+      ]
+    },
+    {
+      "id": 193,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Мёрфи признаться, что не может принять случайность трагедии Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        300,
+        304
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reluctant"
+      ]
+    },
+    {
+      "id": 194,
+      "tags": [
+        "sorrowful",
+        "hesitant"
+      ],
+      "direction": "Мёрфи признаться, что не может принять случайность трагедии Кли́ка.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        300,
+        304
+      ],
+      "authored_tags": [
+        "sorrowful",
+        "reluctant"
+      ]
+    },
+    {
+      "id": 195,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Коротко обозначить третью часть.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        305,
+        305
+      ],
+      "authored_tags": [
+        "measured",
+        "transitioning"
+      ]
+    },
+    {
+      "id": 196,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Чэн перечислить реальные условия, в которых они с Арикой пытаются выжить.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "grave",
+        "practical"
+      ]
+    },
+    {
+      "id": 197,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Чэн перечислить реальные условия, в которых они с Арикой пытаются выжить.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "grave",
+        "practical"
+      ]
+    },
+    {
+      "id": 198,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Чэн перечислить реальные условия, в которых они с Арикой пытаются выжить.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "grave",
+        "practical"
+      ]
+    },
+    {
+      "id": 199,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Чэн перечислить реальные условия, в которых они с Арикой пытаются выжить.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "grave",
+        "practical"
+      ]
+    },
+    {
+      "id": 200,
+      "tags": [
+        "grave",
+        "precise"
+      ],
+      "direction": "Чэн перечислить реальные условия, в которых они с Арикой пытаются выжить.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        306,
+        310
+      ],
+      "authored_tags": [
+        "grave",
+        "practical"
+      ]
+    },
+    {
+      "id": 201,
+      "tags": [
+        "concerned",
+        "frustrated"
+      ],
+      "direction": "С болью подчеркнуть необходимость терапии и искалеченное состояние Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        311,
+        312
+      ],
+      "authored_tags": [
+        "concerned",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 202,
+      "tags": [
+        "concerned",
+        "frustrated"
+      ],
+      "direction": "С болью подчеркнуть необходимость терапии и искалеченное состояние Арики.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        311,
+        312
+      ],
+      "authored_tags": [
+        "concerned",
+        "frustrated"
+      ]
+    },
+    {
+      "id": 203,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 204,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 205,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 206,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 207,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 208,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 209,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 210,
+      "tags": [
+        "urgent",
+        "grave"
+      ],
+      "direction": "Раскрыть масштаб будущей войны и опасность раскрытия личности сверхлюдей.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        313,
+        320
+      ],
+      "authored_tags": [
+        "urgent",
+        "grave"
+      ]
+    },
+    {
+      "id": 211,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Признать трудность времени и предложить Сьюзи выбор ради безопасности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        321,
+        325
+      ],
+      "authored_tags": [
+        "resolute",
+        "protective"
+      ]
+    },
+    {
+      "id": 212,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Признать трудность времени и предложить Сьюзи выбор ради безопасности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        321,
+        325
+      ],
+      "authored_tags": [
+        "resolute",
+        "protective"
+      ]
+    },
+    {
+      "id": 213,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Признать трудность времени и предложить Сьюзи выбор ради безопасности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        321,
+        325
+      ],
+      "authored_tags": [
+        "resolute",
+        "protective"
+      ]
+    },
+    {
+      "id": 214,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Признать трудность времени и предложить Сьюзи выбор ради безопасности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        321,
+        325
+      ],
+      "authored_tags": [
+        "resolute",
+        "protective"
+      ]
+    },
+    {
+      "id": 215,
+      "tags": [
+        "resolute",
+        "concerned"
+      ],
+      "direction": "Признать трудность времени и предложить Сьюзи выбор ради безопасности.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        321,
+        325
+      ],
+      "authored_tags": [
+        "resolute",
+        "protective"
+      ]
+    },
+    {
+      "id": 216,
+      "tags": [
+        "warm",
+        "sorrowful"
+      ],
+      "direction": "Признаться в любви, сразу оговорив цену близости.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        326,
+        328
+      ],
+      "authored_tags": [
+        "warm",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 217,
+      "tags": [
+        "warm",
+        "sorrowful"
+      ],
+      "direction": "Признаться в любви, сразу оговорив цену близости.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        326,
+        328
+      ],
+      "authored_tags": [
+        "warm",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 218,
+      "tags": [
+        "warm",
+        "sorrowful"
+      ],
+      "direction": "Признаться в любви, сразу оговорив цену близости.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        326,
+        328
+      ],
+      "authored_tags": [
+        "warm",
+        "sorrowful"
+      ]
+    },
+    {
+      "id": 219,
+      "tags": [
+        "accusing",
+        "sorrowful"
+      ],
+      "direction": "Сьюзи точно вскрыть, что его тревога сосредоточена на Арике.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        329,
+        329
+      ],
+      "authored_tags": [
+        "accusatory",
+        "hurt"
+      ]
+    },
+    {
+      "id": 220,
+      "tags": [
+        "pleading",
+        "defensive"
+      ],
+      "direction": "Чэн попросить не говорить так и настаивать на общей тревоге.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        330,
+        332
+      ],
+      "authored_tags": [
+        "pleading",
+        "defensive"
+      ]
+    },
+    {
+      "id": 221,
+      "tags": [
+        "pleading",
+        "defensive"
+      ],
+      "direction": "Чэн попросить не говорить так и настаивать на общей тревоге.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        330,
+        332
+      ],
+      "authored_tags": [
+        "pleading",
+        "defensive"
+      ]
+    },
+    {
+      "id": 222,
+      "tags": [
+        "pleading",
+        "defensive"
+      ],
+      "direction": "Чэн попросить не говорить так и настаивать на общей тревоге.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        330,
+        332
+      ],
+      "authored_tags": [
+        "pleading",
+        "defensive"
+      ]
+    },
+    {
+      "id": 223,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Прикрыть личную вовлечённость языком учёного и невозможностью понять Рецепт.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        333,
+        337
+      ],
+      "authored_tags": [
+        "analytical",
+        "strained"
+      ]
+    },
+    {
+      "id": 224,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Прикрыть личную вовлечённость языком учёного и невозможностью понять Рецепт.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        333,
+        337
+      ],
+      "authored_tags": [
+        "analytical",
+        "strained"
+      ]
+    },
+    {
+      "id": 225,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Прикрыть личную вовлечённость языком учёного и невозможностью понять Рецепт.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        333,
+        337
+      ],
+      "authored_tags": [
+        "analytical",
+        "strained"
+      ]
+    },
+    {
+      "id": 226,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Прикрыть личную вовлечённость языком учёного и невозможностью понять Рецепт.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        333,
+        337
+      ],
+      "authored_tags": [
+        "analytical",
+        "strained"
+      ]
+    },
+    {
+      "id": 227,
+      "tags": [
+        "precise",
+        "tense"
+      ],
+      "direction": "Прикрыть личную вовлечённость языком учёного и невозможностью понять Рецепт.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        333,
+        337
+      ],
+      "authored_tags": [
+        "analytical",
+        "strained"
+      ]
+    },
+    {
+      "id": 228,
+      "tags": [
+        "angry",
+        "accusing"
+      ],
+      "direction": "Сьюзи резко обвинить Рецепт во влиянии на его разум.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        338,
+        338
+      ],
+      "authored_tags": [
+        "angry",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 229,
+      "tags": [
+        "defensive",
+        "urgent"
+      ],
+      "direction": "Чэн возразить, что увиденное изменило бы и её.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        339,
+        339
+      ],
+      "authored_tags": [
+        "defensive",
+        "urgent"
+      ]
+    },
+    {
+      "id": 230,
+      "tags": [
+        "sorrowful",
+        "accusing"
+      ],
+      "direction": "Сьюзи тихо, но больно усомниться в его заботе.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        340,
+        340
+      ],
+      "authored_tags": [
+        "hurt",
+        "accusatory"
+      ]
+    },
+    {
+      "id": 231,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить её возражение.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        341,
+        341
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 232,
+      "tags": [
+        "defensive",
+        "emphatic"
+      ],
+      "direction": "Чэн немедленно отрицать и почти выкрикнуть, что это неправда.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        342,
+        343
+      ],
+      "authored_tags": [
+        "defensive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 233,
+      "tags": [
+        "defensive",
+        "emphatic"
+      ],
+      "direction": "Чэн немедленно отрицать и почти выкрикнуть, что это неправда.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        342,
+        343
+      ],
+      "authored_tags": [
+        "defensive",
+        "emphatic"
+      ]
+    },
+    {
+      "id": 234,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Передать внезапное осознание собственной лжи.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        344,
+        344
+      ],
+      "authored_tags": [
+        "shocked",
+        "realizing"
+      ]
+    },
+    {
+      "id": 235,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Коротко обозначить четвёртую часть.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        345,
+        345
+      ],
+      "authored_tags": [
+        "measured",
+        "transitioning"
+      ]
+    },
+    {
+      "id": 236,
+      "tags": [
+        "curious",
+        "gentle"
+      ],
+      "direction": "Зеф лениво окликнуть Митча в дождливый день.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        346,
+        346
+      ],
+      "authored_tags": [
+        "curious",
+        "gentle"
+      ]
+    },
+    {
+      "id": 237,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить её вопрос.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        347,
+        347
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 238,
+      "tags": [
+        "hushed",
+        "conversational"
+      ],
+      "direction": "Митч спокойно откликнуться.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        348,
+        348
+      ],
+      "authored_tags": [
+        "quiet",
+        "responsive"
+      ]
+    },
+    {
+      "id": 239,
+      "tags": [
+        "curious",
+        "grave"
+      ],
+      "direction": "Зеф прямо спросить о смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        349,
+        349
+      ],
+      "authored_tags": [
+        "curious",
+        "grave"
+      ]
+    },
+    {
+      "id": 240,
+      "tags": [
+        "gentle"
+      ],
+      "direction": "Замедлить долгую мыслительную паузу Митча.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        350,
+        350
+      ],
+      "authored_tags": [
+        "patient",
+        "observant"
+      ]
+    },
+    {
+      "id": 241,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Зеф добавить вопрос о происхождении.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        351,
+        351
+      ],
+      "authored_tags": [
+        "curious",
+        "probing"
+      ]
+    },
+    {
+      "id": 242,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить её добавление.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        352,
+        352
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 243,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно объяснить трёхмерную оболочку и ограниченность своего истинного я.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        353,
+        355
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 244,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно объяснить трёхмерную оболочку и ограниченность своего истинного я.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        353,
+        355
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 245,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "Митч спокойно объяснить трёхмерную оболочку и ограниченность своего истинного я.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        353,
+        355
+      ],
+      "authored_tags": [
+        "explaining",
+        "reflective"
+      ]
+    },
+    {
+      "id": 246,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Развернуть образ невидимых конечностей и тюремной камеры.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        356,
+        358
+      ],
+      "authored_tags": [
+        "metaphorical",
+        "weary"
+      ]
+    },
+    {
+      "id": 247,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Развернуть образ невидимых конечностей и тюремной камеры.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        356,
+        358
+      ],
+      "authored_tags": [
+        "metaphorical",
+        "weary"
+      ]
+    },
+    {
+      "id": 248,
+      "tags": [
+        "weary"
+      ],
+      "direction": "Развернуть образ невидимых конечностей и тюремной камеры.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        356,
+        358
+      ],
+      "authored_tags": [
+        "metaphorical",
+        "weary"
+      ]
+    },
+    {
+      "id": 249,
+      "tags": [
+        "awed",
+        "uncertain"
+      ],
+      "direction": "Показать огромную внешнюю мощь, связь и трудность объяснения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        359,
+        362
+      ],
+      "authored_tags": [
+        "awing",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 250,
+      "tags": [
+        "awed",
+        "uncertain"
+      ],
+      "direction": "Показать огромную внешнюю мощь, связь и трудность объяснения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        359,
+        362
+      ],
+      "authored_tags": [
+        "awing",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 251,
+      "tags": [
+        "awed",
+        "uncertain"
+      ],
+      "direction": "Показать огромную внешнюю мощь, связь и трудность объяснения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        359,
+        362
+      ],
+      "authored_tags": [
+        "awing",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 252,
+      "tags": [
+        "awed",
+        "uncertain"
+      ],
+      "direction": "Показать огромную внешнюю мощь, связь и трудность объяснения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        359,
+        362
+      ],
+      "authored_tags": [
+        "awing",
+        "uncertain"
+      ]
+    },
+    {
+      "id": 253,
+      "tags": [
+        "curious",
+        "concerned"
+      ],
+      "direction": "Зеф уточнить последствия смерти оболочки.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        363,
+        363
+      ],
+      "authored_tags": [
+        "curious",
+        "concerned"
+      ]
+    },
+    {
+      "id": 254,
+      "tags": [
+        "uncertain",
+        "hushed"
+      ],
+      "direction": "Митч честно признать незнание.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        364,
+        364
+      ],
+      "authored_tags": [
+        "uncertain",
+        "quiet"
+      ]
+    },
+    {
+      "id": 255,
+      "tags": [
+        "measured",
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально оформить его ответ.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        365,
+        365
+      ],
+      "authored_tags": [
+        "measured",
+        "reporting"
+      ]
+    },
+    {
+      "id": 256,
+      "tags": [
+        "uncertain",
+        "grave"
+      ],
+      "direction": "Перебрать возможные исходы, постепенно склоняясь к смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        366,
+        368
+      ],
+      "authored_tags": [
+        "uncertain",
+        "grave"
+      ]
+    },
+    {
+      "id": 257,
+      "tags": [
+        "uncertain",
+        "grave"
+      ],
+      "direction": "Перебрать возможные исходы, постепенно склоняясь к смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        366,
+        368
+      ],
+      "authored_tags": [
+        "uncertain",
+        "grave"
+      ]
+    },
+    {
+      "id": 258,
+      "tags": [
+        "uncertain",
+        "grave"
+      ],
+      "direction": "Перебрать возможные исходы, постепенно склоняясь к смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        366,
+        368
+      ],
+      "authored_tags": [
+        "uncertain",
+        "grave"
+      ]
+    },
+    {
+      "id": 259,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Резко закрепить окончательность и распад силы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        369,
+        370
+      ],
+      "authored_tags": [
+        "grave",
+        "final"
+      ]
+    },
+    {
+      "id": 260,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Резко закрепить окончательность и распад силы.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        369,
+        370
+      ],
+      "authored_tags": [
+        "grave",
+        "final"
+      ]
+    },
+    {
+      "id": 261,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Сравнить себя с Хокингом и признать страх утраты последнего движения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        371,
+        374
+      ],
+      "authored_tags": [
+        "reflective",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 262,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Сравнить себя с Хокингом и признать страх утраты последнего движения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        371,
+        374
+      ],
+      "authored_tags": [
+        "reflective",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 263,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Сравнить себя с Хокингом и признать страх утраты последнего движения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        371,
+        374
+      ],
+      "authored_tags": [
+        "reflective",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 264,
+      "tags": [
+        "reflective",
+        "hesitant"
+      ],
+      "direction": "Сравнить себя с Хокингом и признать страх утраты последнего движения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        371,
+        374
+      ],
+      "authored_tags": [
+        "reflective",
+        "vulnerable"
+      ]
+    },
+    {
+      "id": 265,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Холодно разобрать варианты повреждения и неизвестность телесной смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 266,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Холодно разобрать варианты повреждения и неизвестность телесной смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 267,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Холодно разобрать варианты повреждения и неизвестность телесной смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 268,
+      "tags": [
+        "measured",
+        "ominous"
+      ],
+      "direction": "Холодно разобрать варианты повреждения и неизвестность телесной смерти.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        375,
+        378
+      ],
+      "authored_tags": [
+        "measured",
+        "ominous"
+      ]
+    },
+    {
+      "id": 269,
+      "tags": [
+        "curious",
+        "precise"
+      ],
+      "direction": "Зеф предложить математический путь к проверке.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        379,
+        379
+      ],
+      "authored_tags": [
+        "curious",
+        "analytical"
+      ]
+    },
+    {
+      "id": 270,
+      "tags": [
+        "matter-of-fact",
+        "apologetic"
+      ],
+      "direction": "Митч подтвердить принципиальную возможность, но признать нехватку знаний.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        380,
+        381
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "humble"
+      ]
+    },
+    {
+      "id": 271,
+      "tags": [
+        "matter-of-fact",
+        "apologetic"
+      ],
+      "direction": "Митч подтвердить принципиальную возможность, но признать нехватку знаний.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        380,
+        381
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "humble"
+      ]
+    },
+    {
+      "id": 272,
+      "tags": [
+        "curious"
+      ],
+      "direction": "Зеф коротко спросить о причине.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        382,
+        382
+      ],
+      "authored_tags": [
+        "curious",
+        "probing"
+      ]
+    },
+    {
+      "id": 273,
+      "tags": [
+        "conversational",
+        "explaining"
+      ],
+      "direction": "Митч перевести ответ к масштабу происхождения и субатомной физике.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        383,
+        384
+      ],
+      "authored_tags": [
+        "conversational",
+        "teaching"
+      ]
+    },
+    {
+      "id": 274,
+      "tags": [
+        "conversational",
+        "explaining"
+      ],
+      "direction": "Митч перевести ответ к масштабу происхождения и субатомной физике.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        383,
+        384
+      ],
+      "authored_tags": [
+        "conversational",
+        "teaching"
+      ]
+    },
+    {
+      "id": 275,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "С запинками уточнить, что речь о знаниях обычного человека.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        385,
+        387
+      ],
+      "authored_tags": [
+        "hesitant",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 276,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "С запинками уточнить, что речь о знаниях обычного человека.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        385,
+        387
+      ],
+      "authored_tags": [
+        "hesitant",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 277,
+      "tags": [
+        "hesitant",
+        "dry"
+      ],
+      "direction": "С запинками уточнить, что речь о знаниях обычного человека.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        385,
+        387
+      ],
+      "authored_tags": [
+        "hesitant",
+        "self-deprecating"
+      ]
+    },
+    {
+      "id": 278,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Сухо пошутить о человеческой малости и невежественном сверхбоге.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        388,
+        389
+      ],
+      "authored_tags": [
+        "dry",
+        "playful"
+      ]
+    },
+    {
+      "id": 279,
+      "tags": [
+        "dry",
+        "playful"
+      ],
+      "direction": "Сухо пошутить о человеческой малости и невежественном сверхбоге.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        388,
+        389
+      ],
+      "authored_tags": [
+        "dry",
+        "playful"
+      ]
+    },
+    {
+      "id": 280,
+      "tags": [
+        "weary",
+        "concerned"
+      ],
+      "direction": "Вернуться к осторожности и отказу испытывать судьбу.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        390,
+        390
+      ],
+      "authored_tags": [
+        "weary",
+        "cautious"
+      ]
+    },
+    {
+      "id": 281,
+      "tags": [
+        "hesitant",
+        "curious"
+      ],
+      "direction": "Зеф не договорить вопрос, оставив паузу.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        391,
+        391
+      ],
+      "authored_tags": [
+        "hesitant",
+        "probing"
+      ]
+    },
+    {
+      "id": 282,
+      "tags": [
+        "dry",
+        "incredulous"
+      ],
+      "direction": "Митч уловить скрытый мотив с лёгкой иронией.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        392,
+        392
+      ],
+      "authored_tags": [
+        "dry",
+        "incredulous"
+      ]
+    },
+    {
+      "id": 283,
+      "tags": [
+        "excited",
+        "hopeful"
+      ],
+      "direction": "Зеф оживлённо сообщить о найденном способе возвращения.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        393,
+        393
+      ],
+      "authored_tags": [
+        "excited",
+        "hopeful"
+      ]
+    },
+    {
+      "id": 284,
+      "tags": [
+        "sarcastic",
+        "anxious"
+      ],
+      "direction": "Митч едко распознать опасный наводящий вопрос и встревожиться.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        394,
+        395
+      ],
+      "authored_tags": [
+        "sarcastic",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 285,
+      "tags": [
+        "sarcastic",
+        "anxious"
+      ],
+      "direction": "Митч едко распознать опасный наводящий вопрос и встревожиться.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        394,
+        395
+      ],
+      "authored_tags": [
+        "sarcastic",
+        "uneasy"
+      ]
+    },
+    {
+      "id": 286,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Зеф признать запутанность и спокойно перечислить необходимые условия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        396,
+        398
+      ],
+      "authored_tags": [
+        "uncertain",
+        "practical"
+      ]
+    },
+    {
+      "id": 287,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Зеф признать запутанность и спокойно перечислить необходимые условия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        396,
+        398
+      ],
+      "authored_tags": [
+        "uncertain",
+        "practical"
+      ]
+    },
+    {
+      "id": 288,
+      "tags": [
+        "uncertain",
+        "precise"
+      ],
+      "direction": "Зеф признать запутанность и спокойно перечислить необходимые условия.",
+      "annotation_batch": 13,
+      "annotation_range": [
+        396,
+        398
+      ],
+      "authored_tags": [
+        "uncertain",
+        "practical"
+      ]
+    }
+  ]
+}

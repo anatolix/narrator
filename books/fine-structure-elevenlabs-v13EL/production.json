@@ -1,0 +1,849 @@
+{
+  "version": "v13EL",
+  "cast": "cast.json",
+  "cast_status": "ASSIGNED",
+  "authorized_synthesis_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "other_chapters_synthesis_allowed": false,
+  "note": "v13EL audio delivered; text/intonation fixes applied locally",
+  "chapter_01": {
+    "status": "DELIVERED",
+    "file": "01 - Зрелище на грани фантастики.mp3",
+    "title": "01 — Зрелище на грани фантастики",
+    "duration_seconds": 544.679184,
+    "bytes": 13073128,
+    "sha256": "151902103be724ad6aba3673dd0f309d3a2969bdebe9f81ae0b1c8cbbb95077f",
+    "disk_path": "/Juno/fine structure A13EL/01 - Зрелище на грани фантастики.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch01/01 - Зрелище на грани фантастики.mp3",
+    "delivery": {
+      "chapter": 1,
+      "path": "/Juno/fine structure A13EL/01 - Зрелище на грани фантастики.mp3",
+      "size": 13073128,
+      "sha256": "151902103be724ad6aba3673dd0f309d3a2969bdebe9f81ae0b1c8cbbb95077f",
+      "duration": 544.679184,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch01/human.md"
+  },
+  "chapter_02": {
+    "status": "DELIVERED",
+    "file": "02 - О цифровых крайностях.mp3",
+    "title": "02 — О цифровых крайностях",
+    "duration_seconds": 1990.347755,
+    "bytes": 47769163,
+    "sha256": "6d81142802f7dc9632cd6553f8845cb6e58266a07b966e606b074aa48b68cb9c",
+    "disk_path": "/Juno/fine structure A13EL/02 - О цифровых крайностях.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch02/02 - О цифровых крайностях.mp3",
+    "delivery": {
+      "chapter": 2,
+      "path": "/Juno/fine structure A13EL/02 - О цифровых крайностях.mp3",
+      "size": 47769163,
+      "sha256": "6d81142802f7dc9632cd6553f8845cb6e58266a07b966e606b074aa48b68cb9c",
+      "duration": 1990.347755,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch02/human.md"
+  },
+  "chapter_03": {
+    "status": "DELIVERED",
+    "file": "03 - Сила удвоения.mp3",
+    "title": "03 — Сила удвоения",
+    "duration_seconds": 1709.348571,
+    "bytes": 41025167,
+    "sha256": "6c23f6d8009389c3fa9e6eae4744e0dea4d5c21be393cf81553a35e3dac00e3a",
+    "disk_path": "/Juno/fine structure A13EL/03 - Сила удвоения.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch03/03 - Сила удвоения.mp3",
+    "delivery": {
+      "chapter": 3,
+      "path": "/Juno/fine structure A13EL/03 - Сила удвоения.mp3",
+      "size": 41025167,
+      "sha256": "6c23f6d8009389c3fa9e6eae4744e0dea4d5c21be393cf81553a35e3dac00e3a",
+      "duration": 1709.348571,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch03/human.md"
+  },
+  "chapter_04": {
+    "status": "DELIVERED",
+    "file": "04 - Объездчик каналов.mp3",
+    "title": "04 — Объездчик каналов",
+    "duration_seconds": 167.131429,
+    "bytes": 4011964,
+    "sha256": "d54164a04657dbbe2e63a212cef18ca5c28c3e05f503284b0bb87706fa7e964a",
+    "disk_path": "/Juno/fine structure A13EL/04 - Объездчик каналов.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch04/04 - Объездчик каналов.mp3",
+    "delivery": {
+      "chapter": 4,
+      "path": "/Juno/fine structure A13EL/04 - Объездчик каналов.mp3",
+      "size": 4011964,
+      "sha256": "d54164a04657dbbe2e63a212cef18ca5c28c3e05f503284b0bb87706fa7e964a",
+      "duration": 167.131429,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch04/human.md"
+  },
+  "chapter_05": {
+    "status": "DELIVERED",
+    "file": "05 - Под гнётом земли.mp3",
+    "title": "05 — Под гнётом земли",
+    "duration_seconds": 1170.625306,
+    "bytes": 28095814,
+    "sha256": "37e0f5fa317275e570d0f7fd1fca1d42a5513d3c99c06dd6cba8e8d6fc87d293",
+    "disk_path": "/Juno/fine structure A13EL/05 - Под гнётом земли.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch05/05 - Под гнётом земли.mp3",
+    "delivery": {
+      "chapter": 5,
+      "path": "/Juno/fine structure A13EL/05 - Под гнётом земли.mp3",
+      "size": 28095814,
+      "sha256": "37e0f5fa317275e570d0f7fd1fca1d42a5513d3c99c06dd6cba8e8d6fc87d293",
+      "duration": 1170.625306,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch05/human.md"
+  },
+  "chapter_06": {
+    "status": "DELIVERED",
+    "file": "06 - Тафофобия.mp3",
+    "title": "06 — Тафофобия",
+    "duration_seconds": 954.070204,
+    "bytes": 22898479,
+    "sha256": "72aa30498fab63419eb265d2e828549ed4d1b80a766db1138fe821417066991f",
+    "disk_path": "/Juno/fine structure A13EL/06 - Тафофобия.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch06/06 - Тафофобия.mp3",
+    "delivery": {
+      "chapter": 6,
+      "path": "/Juno/fine structure A13EL/06 - Тафофобия.mp3",
+      "size": 22898479,
+      "sha256": "72aa30498fab63419eb265d2e828549ed4d1b80a766db1138fe821417066991f",
+      "duration": 954.070204,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch06/human.md"
+  },
+  "chapter_07": {
+    "status": "DELIVERED",
+    "file": "07 - Лишения астронома.mp3",
+    "title": "07 — Лишения астронома",
+    "duration_seconds": 213.211429,
+    "bytes": 5117884,
+    "sha256": "7639b103227ef755f3b1e0b765ff61abc8c2b1f1e09588abe1c48e8799636780",
+    "disk_path": "/Juno/fine structure A13EL/07 - Лишения астронома.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch07/07 - Лишения астронома.mp3",
+    "delivery": {
+      "chapter": 7,
+      "path": "/Juno/fine structure A13EL/07 - Лишения астронома.mp3",
+      "size": 5117884,
+      "sha256": "7639b103227ef755f3b1e0b765ff61abc8c2b1f1e09588abe1c48e8799636780",
+      "duration": 213.211429,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch07/human.md"
+  },
+  "chapter_08": {
+    "status": "DELIVERED",
+    "file": "08 - Янтарь.mp3",
+    "title": "08 — Янтарь",
+    "duration_seconds": 743.993469,
+    "bytes": 17856632,
+    "sha256": "21adaffc407ef2daa019a2c4ead466dfea91744e3cc72276ca75e78112ce814d",
+    "disk_path": "/Juno/fine structure A13EL/08 - Янтарь.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch08/08 - Янтарь.mp3",
+    "delivery": {
+      "chapter": 8,
+      "path": "/Juno/fine structure A13EL/08 - Янтарь.mp3",
+      "size": 17856632,
+      "sha256": "21adaffc407ef2daa019a2c4ead466dfea91744e3cc72276ca75e78112ce814d",
+      "duration": 743.993469,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch08/human.md"
+  },
+  "chapter_09": {
+    "status": "DELIVERED",
+    "file": "09 - Совсем как магия.mp3",
+    "title": "09 — Совсем как магия",
+    "duration_seconds": 578.115918,
+    "bytes": 13875589,
+    "sha256": "dfbdff71a3f9be9164d357c780ca7894fe2fdc5b09bcb5d595667e493db400bb",
+    "disk_path": "/Juno/fine structure A13EL/09 - Совсем как магия.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch09/09 - Совсем как магия.mp3",
+    "delivery": {
+      "chapter": 9,
+      "path": "/Juno/fine structure A13EL/09 - Совсем как магия.mp3",
+      "size": 13875589,
+      "sha256": "dfbdff71a3f9be9164d357c780ca7894fe2fdc5b09bcb5d595667e493db400bb",
+      "duration": 578.115918,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch09/human.md"
+  },
+  "chapter_10": {
+    "status": "DELIVERED",
+    "file": "10 - Бумажная Вселенная.mp3",
+    "title": "10 — Бумажная Вселенная",
+    "duration_seconds": 850.886531,
+    "bytes": 20422088,
+    "sha256": "ea8a8ed9d038b1777c753616984a7a42f5ba10125ef2d94da079a6963e9d52ad",
+    "disk_path": "/Juno/fine structure A13EL/10 - Бумажная Вселенная.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch10/10 - Бумажная Вселенная.mp3",
+    "delivery": {
+      "chapter": 10,
+      "path": "/Juno/fine structure A13EL/10 - Бумажная Вселенная.mp3",
+      "size": 20422088,
+      "sha256": "ea8a8ed9d038b1777c753616984a7a42f5ba10125ef2d94da079a6963e9d52ad",
+      "duration": 850.886531,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch10/human.md"
+  },
+  "chapter_11": {
+    "status": "DELIVERED",
+    "file": "11 - Экспоненты.mp3",
+    "title": "11 — Экспоненты",
+    "duration_seconds": 876.826122,
+    "bytes": 21044623,
+    "sha256": "1057151520165c038f8bd9a396a73c12d492f0288c68d495db00bbca194f5ff8",
+    "disk_path": "/Juno/fine structure A13EL/11 - Экспоненты.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch11/11 - Экспоненты.mp3",
+    "delivery": {
+      "chapter": 11,
+      "path": "/Juno/fine structure A13EL/11 - Экспоненты.mp3",
+      "size": 21044623,
+      "sha256": "1057151520165c038f8bd9a396a73c12d492f0288c68d495db00bbca194f5ff8",
+      "duration": 876.826122,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch11/human.md"
+  },
+  "chapter_12": {
+    "status": "DELIVERED",
+    "file": "12 - Две тысячи сорок восьмой.mp3",
+    "title": "12 — Две тысячи сорок восьмой",
+    "duration_seconds": 1182.328163,
+    "bytes": 28376697,
+    "sha256": "3b913e373d4907aa48da92bd7bda0dd69383394cdbe06dc49a0872e8bac1ac29",
+    "disk_path": "/Juno/fine structure A13EL/12 - Две тысячи сорок восьмой.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch12/12 - Две тысячи сорок восьмой.mp3",
+    "delivery": {
+      "chapter": 12,
+      "path": "/Juno/fine structure A13EL/12 - Две тысячи сорок восьмой.mp3",
+      "size": 28376697,
+      "sha256": "3b913e373d4907aa48da92bd7bda0dd69383394cdbe06dc49a0872e8bac1ac29",
+      "duration": 1182.328163,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch12/human.md"
+  },
+  "chapter_13": {
+    "status": "DELIVERED",
+    "file": "13 - Двое погибших в «инциденте с телепортом».mp3",
+    "title": "13 — Двое погибших в «инциденте с телепортом»",
+    "duration_seconds": 753.188571,
+    "bytes": 18077377,
+    "sha256": "431ad1a42450dcefa6ce0505c7298e7e7381820a898f68236434209ef36fd008",
+    "disk_path": "/Juno/fine structure A13EL/13 - Двое погибших в «инциденте с телепортом».mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch13/13 - Двое погибших в «инциденте с телепортом».mp3",
+    "delivery": {
+      "chapter": 13,
+      "path": "/Juno/fine structure A13EL/13 - Двое погибших в «инциденте с телепортом».mp3",
+      "size": 18077377,
+      "sha256": "431ad1a42450dcefa6ce0505c7298e7e7381820a898f68236434209ef36fd008",
+      "duration": 753.188571,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch13/human.md"
+  },
+  "chapter_14": {
+    "status": "DELIVERED",
+    "file": "14 - Четырёхмерный человек.mp3",
+    "title": "14 — Четырёхмерный человек",
+    "duration_seconds": 521.508571,
+    "bytes": 12517023,
+    "sha256": "d3b0913eb4e9db760360791f3aa4b4b6b7741da11e2df794faadd4e3dd01eb68",
+    "disk_path": "/Juno/fine structure A13EL/14 - Четырёхмерный человек.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch14/14 - Четырёхмерный человек.mp3",
+    "delivery": {
+      "chapter": 14,
+      "path": "/Juno/fine structure A13EL/14 - Четырёхмерный человек.mp3",
+      "size": 12517023,
+      "sha256": "d3b0913eb4e9db760360791f3aa4b4b6b7741da11e2df794faadd4e3dd01eb68",
+      "duration": 521.508571,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch14/human.md"
+  },
+  "chapter_15": {
+    "status": "DELIVERED",
+    "file": "15 - Тысяча девятьсот семидесятый — (…часть 1).mp3",
+    "title": "15 — Тысяча девятьсот семидесятый — (…часть 1)",
+    "duration_seconds": 943.020408,
+    "bytes": 22633342,
+    "sha256": "e5d8ac60ba8140765c3d734ff1647df890d06322192060f720833939249ca5d4",
+    "disk_path": "/Juno/fine structure A13EL/15 - Тысяча девятьсот семидесятый — (…часть 1).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch15/15 - Тысяча девятьсот семидесятый — (…часть 1).mp3",
+    "delivery": {
+      "chapter": 15,
+      "path": "/Juno/fine structure A13EL/15 - Тысяча девятьсот семидесятый — (…часть 1).mp3",
+      "size": 22633342,
+      "sha256": "e5d8ac60ba8140765c3d734ff1647df890d06322192060f720833939249ca5d4",
+      "duration": 943.020408,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch15/human.md"
+  },
+  "chapter_16": {
+    "status": "DELIVERED",
+    "file": "16 - Тысяча девятьсот семидесятый — (…часть 2).mp3",
+    "title": "16 — Тысяча девятьсот семидесятый — (…часть 2)",
+    "duration_seconds": 993.776327,
+    "bytes": 23851484,
+    "sha256": "48d6df17b21bf27e894d5522dce964690e34d8d89ed2bcba087babc933a3264b",
+    "disk_path": "/Juno/fine structure A13EL/16 - Тысяча девятьсот семидесятый — (…часть 2).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch16/16 - Тысяча девятьсот семидесятый — (…часть 2).mp3",
+    "delivery": {
+      "chapter": 16,
+      "path": "/Juno/fine structure A13EL/16 - Тысяча девятьсот семидесятый — (…часть 2).mp3",
+      "size": 23851484,
+      "sha256": "48d6df17b21bf27e894d5522dce964690e34d8d89ed2bcba087babc933a3264b",
+      "duration": 993.776327,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch16/human.md"
+  },
+  "chapter_17": {
+    "status": "DELIVERED",
+    "file": "17 - Тысяча девятьсот семидесятый — (…часть 3).mp3",
+    "title": "17 — Тысяча девятьсот семидесятый — (…часть 3)",
+    "duration_seconds": 1107.487347,
+    "bytes": 26580549,
+    "sha256": "0f839b59cd2399ecb5a5253b2070f7f556eac85a8252e35e5e1d807174c038ef",
+    "disk_path": "/Juno/fine structure A13EL/17 - Тысяча девятьсот семидесятый — (…часть 3).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch17/17 - Тысяча девятьсот семидесятый — (…часть 3).mp3",
+    "delivery": {
+      "chapter": 17,
+      "path": "/Juno/fine structure A13EL/17 - Тысяча девятьсот семидесятый — (…часть 3).mp3",
+      "size": 26580549,
+      "sha256": "0f839b59cd2399ecb5a5253b2070f7f556eac85a8252e35e5e1d807174c038ef",
+      "duration": 1107.487347,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch17/human.md"
+  },
+  "chapter_18": {
+    "status": "DELIVERED",
+    "file": "18 - Тысяча девятьсот семидесятый — (…часть 4).mp3",
+    "title": "18 — Тысяча девятьсот семидесятый — (…часть 4)",
+    "duration_seconds": 1489.449796,
+    "bytes": 35747648,
+    "sha256": "e11cea1253b382804c17d2351a677d20eabc7e6b734359e40a70df84338d20fe",
+    "disk_path": "/Juno/fine structure A13EL/18 - Тысяча девятьсот семидесятый — (…часть 4).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch18/18 - Тысяча девятьсот семидесятый — (…часть 4).mp3",
+    "delivery": {
+      "chapter": 18,
+      "path": "/Juno/fine structure A13EL/18 - Тысяча девятьсот семидесятый — (…часть 4).mp3",
+      "size": 35747648,
+      "sha256": "e11cea1253b382804c17d2351a677d20eabc7e6b734359e40a70df84338d20fe",
+      "duration": 1489.449796,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch18/human.md"
+  },
+  "chapter_19": {
+    "status": "DELIVERED",
+    "file": "19 - Режим отказа.mp3",
+    "title": "19 — Режим отказа",
+    "duration_seconds": 1503.085714,
+    "bytes": 36074857,
+    "sha256": "f6ec3d5eb302534a8d3277ff06d234ca4fc045a365492b057facabdd7ea17098",
+    "disk_path": "/Juno/fine structure A13EL/19 - Режим отказа.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch19/19 - Режим отказа.mp3",
+    "delivery": {
+      "chapter": 19,
+      "path": "/Juno/fine structure A13EL/19 - Режим отказа.mp3",
+      "size": 36074857,
+      "sha256": "f6ec3d5eb302534a8d3277ff06d234ca4fc045a365492b057facabdd7ea17098",
+      "duration": 1503.085714,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch19/human.md"
+  },
+  "chapter_20": {
+    "status": "DELIVERED",
+    "file": "20 - Коротко о главном.mp3",
+    "title": "20 — Коротко о главном",
+    "duration_seconds": 2349.766531,
+    "bytes": 56395205,
+    "sha256": "4ce3d43297c5badd90c80e3c53a604244c934dad7456a237a32401c38b414593",
+    "disk_path": "/Juno/fine structure A13EL/20 - Коротко о главном.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch20/20 - Коротко о главном.mp3",
+    "delivery": {
+      "chapter": 20,
+      "path": "/Juno/fine structure A13EL/20 - Коротко о главном.mp3",
+      "size": 56395205,
+      "sha256": "4ce3d43297c5badd90c80e3c53a604244c934dad7456a237a32401c38b414593",
+      "duration": 2349.766531,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch20/human.md"
+  },
+  "chapter_21": {
+    "status": "DELIVERED",
+    "file": "21 - Закат.mp3",
+    "title": "21 — Закат",
+    "duration_seconds": 1215.529796,
+    "bytes": 29173502,
+    "sha256": "355c59965b7214f4550d625fad28e82d30723221d6b70c6a40c2e99d56c6d3e6",
+    "disk_path": "/Juno/fine structure A13EL/21 - Закат.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch21/21 - Закат.mp3",
+    "delivery": {
+      "chapter": 21,
+      "path": "/Juno/fine structure A13EL/21 - Закат.mp3",
+      "size": 29173502,
+      "sha256": "355c59965b7214f4550d625fad28e82d30723221d6b70c6a40c2e99d56c6d3e6",
+      "duration": 1215.529796,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch21/human.md"
+  },
+  "chapter_22": {
+    "status": "DELIVERED",
+    "file": "22 - Покидая реальный мир.mp3",
+    "title": "22 — Покидая реальный мир",
+    "duration_seconds": 602.958367,
+    "bytes": 14471815,
+    "sha256": "64de83fdb1c82e3c3207a577ef0270d32cac73f95200b6724727976731e7e111",
+    "disk_path": "/Juno/fine structure A13EL/22 - Покидая реальный мир.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch22/22 - Покидая реальный мир.mp3",
+    "delivery": {
+      "chapter": 22,
+      "path": "/Juno/fine structure A13EL/22 - Покидая реальный мир.mp3",
+      "size": 14471815,
+      "sha256": "64de83fdb1c82e3c3207a577ef0270d32cac73f95200b6724727976731e7e111",
+      "duration": 602.958367,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch22/human.md"
+  },
+  "chapter_23": {
+    "status": "DELIVERED",
+    "file": "23 - Яйцо Ула(часть 1).mp3",
+    "title": "23 — Яйцо Ула(часть 1)",
+    "duration_seconds": 529.580408,
+    "bytes": 12710735,
+    "sha256": "ac1f8ab26d1abde76e9e4f52002ebcad80b214cc96a5a247db58c0f8ad1f5163",
+    "disk_path": "/Juno/fine structure A13EL/23 - Яйцо Ула(часть 1).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch23/23 - Яйцо Ула(часть 1).mp3",
+    "delivery": {
+      "chapter": 23,
+      "path": "/Juno/fine structure A13EL/23 - Яйцо Ула(часть 1).mp3",
+      "size": 12710735,
+      "sha256": "ac1f8ab26d1abde76e9e4f52002ebcad80b214cc96a5a247db58c0f8ad1f5163",
+      "duration": 529.580408,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch23/human.md"
+  },
+  "chapter_24": {
+    "status": "DELIVERED",
+    "file": "24 - Яйцо Ула(часть 2).mp3",
+    "title": "24 — Яйцо Ула(часть 2)",
+    "duration_seconds": 1278.354286,
+    "bytes": 30681308,
+    "sha256": "8a6213a15772e1aeefd3327ad80eb5e6258adef00e735fb12f73df94c32f13e3",
+    "disk_path": "/Juno/fine structure A13EL/24 - Яйцо Ула(часть 2).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch24/24 - Яйцо Ула(часть 2).mp3",
+    "delivery": {
+      "chapter": 24,
+      "path": "/Juno/fine structure A13EL/24 - Яйцо Ула(часть 2).mp3",
+      "size": 30681308,
+      "sha256": "8a6213a15772e1aeefd3327ad80eb5e6258adef00e735fb12f73df94c32f13e3",
+      "duration": 1278.354286,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch24/human.md"
+  },
+  "chapter_25": {
+    "status": "DELIVERED",
+    "file": "25 - Череп и кости.mp3",
+    "title": "25 — Череп и кости",
+    "duration_seconds": 1304.633469,
+    "bytes": 31312004,
+    "sha256": "3fd06f777a2ba159198205ffe3d5e74bd41fe39d052ca12b8c821db232744b78",
+    "disk_path": "/Juno/fine structure A13EL/25 - Череп и кости.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch25/25 - Череп и кости.mp3",
+    "delivery": {
+      "chapter": 25,
+      "path": "/Juno/fine structure A13EL/25 - Череп и кости.mp3",
+      "size": 31312004,
+      "sha256": "3fd06f777a2ba159198205ffe3d5e74bd41fe39d052ca12b8c821db232744b78",
+      "duration": 1304.633469,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch25/human.md"
+  },
+  "chapter_26": {
+    "status": "DELIVERED",
+    "file": "26 - Сцена боя(часть 1).mp3",
+    "title": "26 — Сцена боя(часть 1)",
+    "duration_seconds": 902.922449,
+    "bytes": 21670946,
+    "sha256": "b9e0cc93ae8ed2b20a96fa75cb5088228c8f88155ae646e8d37ce7bc4ba983c1",
+    "disk_path": "/Juno/fine structure A13EL/26 - Сцена боя(часть 1).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch26/26 - Сцена боя(часть 1).mp3",
+    "delivery": {
+      "chapter": 26,
+      "path": "/Juno/fine structure A13EL/26 - Сцена боя(часть 1).mp3",
+      "size": 21670946,
+      "sha256": "b9e0cc93ae8ed2b20a96fa75cb5088228c8f88155ae646e8d37ce7bc4ba983c1",
+      "duration": 902.922449,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch26/human.md"
+  },
+  "chapter_27": {
+    "status": "DELIVERED",
+    "file": "27 - Сцена боя(часть 2).mp3",
+    "title": "27 — Сцена боя(часть 2)",
+    "duration_seconds": 1600.653061,
+    "bytes": 38416481,
+    "sha256": "fdb5da8b11c7b15625e56d59087f94bb782ae99b049393cc3e1f1dbe60f8a27b",
+    "disk_path": "/Juno/fine structure A13EL/27 - Сцена боя(часть 2).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch27/27 - Сцена боя(часть 2).mp3",
+    "delivery": {
+      "chapter": 27,
+      "path": "/Juno/fine structure A13EL/27 - Сцена боя(часть 2).mp3",
+      "size": 38416481,
+      "sha256": "fdb5da8b11c7b15625e56d59087f94bb782ae99b049393cc3e1f1dbe60f8a27b",
+      "duration": 1600.653061,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch27/human.md"
+  },
+  "chapter_28": {
+    "status": "DELIVERED",
+    "file": "28 - Младшие разряды.mp3",
+    "title": "28 — Младшие разряды",
+    "duration_seconds": 1175.301224,
+    "bytes": 28208035,
+    "sha256": "00a53178fa319f4749d6add5842da0bcf5176fd735926a38e5dcab21fb0e8df9",
+    "disk_path": "/Juno/fine structure A13EL/28 - Младшие разряды.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch28/28 - Младшие разряды.mp3",
+    "delivery": {
+      "chapter": 28,
+      "path": "/Juno/fine structure A13EL/28 - Младшие разряды.mp3",
+      "size": 28208035,
+      "sha256": "00a53178fa319f4749d6add5842da0bcf5176fd735926a38e5dcab21fb0e8df9",
+      "duration": 1175.301224,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch28/human.md"
+  },
+  "chapter_29": {
+    "status": "DELIVERED",
+    "file": "29 - Вселенский хор.mp3",
+    "title": "29 — Вселенский хор",
+    "duration_seconds": 1956.597551,
+    "bytes": 46959145,
+    "sha256": "0518f973650782d9cfb108b5509bc710fa0f8123feabdd4338de5c383ec5cb75",
+    "disk_path": "/Juno/fine structure A13EL/29 - Вселенский хор.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch29/29 - Вселенский хор.mp3",
+    "delivery": {
+      "chapter": 29,
+      "path": "/Juno/fine structure A13EL/29 - Вселенский хор.mp3",
+      "size": 46959145,
+      "sha256": "0518f973650782d9cfb108b5509bc710fa0f8123feabdd4338de5c383ec5cb75",
+      "duration": 1956.597551,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch29/human.md"
+  },
+  "chapter_30": {
+    "status": "DELIVERED",
+    "file": "30 - Здесь должна быть притча о силе воображения.mp3",
+    "title": "30 — Здесь должна быть притча о силе воображения",
+    "duration_seconds": 1204.506122,
+    "bytes": 28909003,
+    "sha256": "e4c2ab03d03a0b7f29c98b64cd0432f3b92f641e92a5ac7286aadc1c08c8c741",
+    "disk_path": "/Juno/fine structure A13EL/30 - Здесь должна быть притча о силе воображения.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch30/30 - Здесь должна быть притча о силе воображения.mp3",
+    "delivery": {
+      "chapter": 30,
+      "path": "/Juno/fine structure A13EL/30 - Здесь должна быть притча о силе воображения.mp3",
+      "size": 28909003,
+      "sha256": "e4c2ab03d03a0b7f29c98b64cd0432f3b92f641e92a5ac7286aadc1c08c8c741",
+      "duration": 1204.506122,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch30/human.md"
+  },
+  "chapter_31": {
+    "status": "DELIVERED",
+    "file": "31 - Ради этого и жизни не жалко(часть 1).mp3",
+    "title": "31 — Ради этого и жизни не жалко(часть 1)",
+    "duration_seconds": 147.121633,
+    "bytes": 3531759,
+    "sha256": "bffb8b3bd6c70bc3f548e18cceed071584c73ca597aad015c1d309bd82ff8162",
+    "disk_path": "/Juno/fine structure A13EL/31 - Ради этого и жизни не жалко(часть 1).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch31/31 - Ради этого и жизни не жалко(часть 1).mp3",
+    "delivery": {
+      "chapter": 31,
+      "path": "/Juno/fine structure A13EL/31 - Ради этого и жизни не жалко(часть 1).mp3",
+      "size": 3531759,
+      "sha256": "bffb8b3bd6c70bc3f548e18cceed071584c73ca597aad015c1d309bd82ff8162",
+      "duration": 147.121633,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch31/human.md"
+  },
+  "chapter_32": {
+    "status": "DELIVERED",
+    "file": "32 - Ради этого и жизни не жалко(часть 2).mp3",
+    "title": "32 — Ради этого и жизни не жалко(часть 2)",
+    "duration_seconds": 148.427755,
+    "bytes": 3563106,
+    "sha256": "a274a0959ad7186939f6da8982ad805a05a120d084ddbaf634c60b8511c371d7",
+    "disk_path": "/Juno/fine structure A13EL/32 - Ради этого и жизни не жалко(часть 2).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch32/32 - Ради этого и жизни не жалко(часть 2).mp3",
+    "delivery": {
+      "chapter": 32,
+      "path": "/Juno/fine structure A13EL/32 - Ради этого и жизни не жалко(часть 2).mp3",
+      "size": 3563106,
+      "sha256": "a274a0959ad7186939f6da8982ad805a05a120d084ddbaf634c60b8511c371d7",
+      "duration": 148.427755,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch32/human.md"
+  },
+  "chapter_33": {
+    "status": "DELIVERED",
+    "file": "33 - Ради этого и жизни не жалко(часть 3).mp3",
+    "title": "33 — Ради этого и жизни не жалко(часть 3)",
+    "duration_seconds": 193.149388,
+    "bytes": 4636425,
+    "sha256": "b1dabc565b56971ef1e421ddeccdc8df23c01cbffe6efcf215d9986ff69187dd",
+    "disk_path": "/Juno/fine structure A13EL/33 - Ради этого и жизни не жалко(часть 3).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch33/33 - Ради этого и жизни не жалко(часть 3).mp3",
+    "delivery": {
+      "chapter": 33,
+      "path": "/Juno/fine structure A13EL/33 - Ради этого и жизни не жалко(часть 3).mp3",
+      "size": 4636425,
+      "sha256": "b1dabc565b56971ef1e421ddeccdc8df23c01cbffe6efcf215d9986ff69187dd",
+      "duration": 193.149388,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch33/human.md"
+  },
+  "chapter_34": {
+    "status": "DELIVERED",
+    "file": "34 - Утечки не было.mp3",
+    "title": "34 — Утечки не было",
+    "duration_seconds": 1611.937959,
+    "bytes": 38687314,
+    "sha256": "579fb5a4ab604301b90892bebb2cc5c171fdf6aedbf47ae5a52e430ed6e60180",
+    "disk_path": "/Juno/fine structure A13EL/34 - Утечки не было.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch34/34 - Утечки не было.mp3",
+    "delivery": {
+      "chapter": 34,
+      "path": "/Juno/fine structure A13EL/34 - Утечки не было.mp3",
+      "size": 38687314,
+      "sha256": "579fb5a4ab604301b90892bebb2cc5c171fdf6aedbf47ae5a52e430ed6e60180",
+      "duration": 1611.937959,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch34/human.md"
+  },
+  "chapter_35": {
+    "status": "DELIVERED",
+    "file": "35 - Хаотик.mp3",
+    "title": "35 — Хаотик",
+    "duration_seconds": 866.011429,
+    "bytes": 20785063,
+    "sha256": "4028b1f11db7bdb062c0e335c5cec9ab8e72de7bc97686f69a5cb86912b62719",
+    "disk_path": "/Juno/fine structure A13EL/35 - Хаотик.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch35/35 - Хаотик.mp3",
+    "delivery": {
+      "chapter": 35,
+      "path": "/Juno/fine structure A13EL/35 - Хаотик.mp3",
+      "size": 20785063,
+      "sha256": "4028b1f11db7bdb062c0e335c5cec9ab8e72de7bc97686f69a5cb86912b62719",
+      "duration": 866.011429,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch35/human.md"
+  },
+  "chapter_36": {
+    "status": "DELIVERED",
+    "file": "36 - Это не конец, я всё ещё жив.mp3",
+    "title": "36 — Это не конец, я всё ещё жив",
+    "duration_seconds": 1693.23102,
+    "bytes": 40638368,
+    "sha256": "28bfab2adb8deefd67d2ce0150e3a3ee6a28bd63f2f02c90c4fa7d35e83af11b",
+    "disk_path": "/Juno/fine structure A13EL/36 - Это не конец, я всё ещё жив.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch36/36 - Это не конец, я всё ещё жив.mp3",
+    "delivery": {
+      "chapter": 36,
+      "path": "/Juno/fine structure A13EL/36 - Это не конец, я всё ещё жив.mp3",
+      "size": 40638368,
+      "sha256": "28bfab2adb8deefd67d2ce0150e3a3ee6a28bd63f2f02c90c4fa7d35e83af11b",
+      "duration": 1693.23102,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch36/human.md"
+  },
+  "chapter_37": {
+    "status": "DELIVERED",
+    "file": "37 - Мир на краю(часть 1).mp3",
+    "title": "37 — Мир на краю(часть 1)",
+    "duration_seconds": 1317.799184,
+    "bytes": 31627991,
+    "sha256": "b4f65c5e1a32e4d16b53597cee97502927acde5cc9f24aa627ca8871b301dd65",
+    "disk_path": "/Juno/fine structure A13EL/37 - Мир на краю(часть 1).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch37/37 - Мир на краю(часть 1).mp3",
+    "delivery": {
+      "chapter": 37,
+      "path": "/Juno/fine structure A13EL/37 - Мир на краю(часть 1).mp3",
+      "size": 31627991,
+      "sha256": "b4f65c5e1a32e4d16b53597cee97502927acde5cc9f24aa627ca8871b301dd65",
+      "duration": 1317.799184,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch37/human.md"
+  },
+  "chapter_38": {
+    "status": "DELIVERED",
+    "file": "38 - Мир на краю(часть 2).mp3",
+    "title": "38 — Мир на краю(часть 2)",
+    "duration_seconds": 895.738776,
+    "bytes": 21498541,
+    "sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+    "disk_path": "/Juno/fine structure A13EL/38 - Мир на краю(часть 2).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch38/38 - Мир на краю(часть 2).mp3",
+    "delivery": {
+      "chapter": 38,
+      "path": "/Juno/fine structure A13EL/38 - Мир на краю(часть 2).mp3",
+      "size": 21498541,
+      "sha256": "17d18acefcc4f8b6dfa98cf019361489b602221e8f8ee637d6b1eabbccedf026",
+      "duration": 895.738776,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch38/human.md"
+  },
+  "chapter_39": {
+    "status": "DELIVERED",
+    "file": "39 - Мир на краю(часть 3).mp3",
+    "title": "39 — Мир на краю(часть 3)",
+    "duration_seconds": 810.161633,
+    "bytes": 19444690,
+    "sha256": "24bc2618e4079b935ef4ce618da88654f9f803434843c1bf43634b9ccc115408",
+    "disk_path": "/Juno/fine structure A13EL/39 - Мир на краю(часть 3).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch39/39 - Мир на краю(часть 3).mp3",
+    "delivery": {
+      "chapter": 39,
+      "path": "/Juno/fine structure A13EL/39 - Мир на краю(часть 3).mp3",
+      "size": 19444690,
+      "sha256": "24bc2618e4079b935ef4ce618da88654f9f803434843c1bf43634b9ccc115408",
+      "duration": 810.161633,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch39/human.md"
+  },
+  "chapter_40": {
+    "status": "DELIVERED",
+    "file": "40 - Мир на краю(часть 4).mp3",
+    "title": "40 — Мир на краю(часть 4)",
+    "duration_seconds": 1300.976327,
+    "bytes": 31224242,
+    "sha256": "349f7559a7f183c67b77df0ab8b293d98ba96619ee4fa89a40d60fb52f242fa5",
+    "disk_path": "/Juno/fine structure A13EL/40 - Мир на краю(часть 4).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch40/40 - Мир на краю(часть 4).mp3",
+    "delivery": {
+      "chapter": 40,
+      "path": "/Juno/fine structure A13EL/40 - Мир на краю(часть 4).mp3",
+      "size": 31224242,
+      "sha256": "349f7559a7f183c67b77df0ab8b293d98ba96619ee4fa89a40d60fb52f242fa5",
+      "duration": 1300.976327,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch40/human.md"
+  },
+  "chapter_41": {
+    "status": "DELIVERED",
+    "file": "41 - Мир на краю(часть 5).mp3",
+    "title": "41 — Мир на краю(часть 5)",
+    "duration_seconds": 3460.649796,
+    "bytes": 83056406,
+    "sha256": "8c8a945cf1d25d68c806f5598f3e02e82cd2a599c5d3cb336a3b0876f7a23faf",
+    "disk_path": "/Juno/fine structure A13EL/41 - Мир на краю(часть 5).mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch41/41 - Мир на краю(часть 5).mp3",
+    "delivery": {
+      "chapter": 41,
+      "path": "/Juno/fine structure A13EL/41 - Мир на краю(часть 5).mp3",
+      "size": 83056406,
+      "sha256": "8c8a945cf1d25d68c806f5598f3e02e82cd2a599c5d3cb336a3b0876f7a23faf",
+      "duration": 3460.649796,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch41/human.md"
+  },
+  "chapter_42": {
+    "status": "DELIVERED",
+    "file": "42 - Научно-фантастическое будущее.mp3",
+    "title": "42 — Научно-фантастическое будущее",
+    "duration_seconds": 9825.697959,
+    "bytes": 235817584,
+    "sha256": "9667eb68ca5036c3e311ef497e27307aa9d28dc910c66835c2325d49a757fdbb",
+    "disk_path": "/Juno/fine structure A13EL/42 - Научно-фантастическое будущее.mp3",
+    "audio_artifact": "/home/deepseek/deepseek/work/art/fine-structure-elevenlabs/v13EL/ch42/42 - Научно-фантастическое будущее.mp3",
+    "delivery": {
+      "chapter": 42,
+      "path": "/Juno/fine structure A13EL/42 - Научно-фантастическое будущее.mp3",
+      "size": 235817584,
+      "sha256": "9667eb68ca5036c3e311ef497e27307aa9d28dc910c66835c2325d49a757fdbb",
+      "duration": 9825.697959,
+      "verification": "local ffprobe/sha256; Disk upload checked separately"
+    },
+    "human_md": "chapters/ch42/human.md"
+  }
+}

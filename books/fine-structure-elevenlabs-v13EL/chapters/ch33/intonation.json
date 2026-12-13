@@ -1,0 +1,369 @@
+{
+  "chapter": 33,
+  "source_sha256": "1732da60ace3d2bf05392b2520720ce716a610ebd50a2353f984aa87c9cc8357",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко объявляет главу, часть и имя Джима Аккера.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        116,
+        118
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко объявляет главу, часть и имя Джима Аккера.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        116,
+        118
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Чётко объявляет главу, часть и имя Джима Аккера.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        116,
+        118
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой иронией описывает стереотипный образ интеллектуального затворника.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        119,
+        120
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой иронией описывает стереотипный образ интеллектуального затворника.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        119,
+        120
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "dry",
+        "skeptical"
+      ],
+      "direction": "Разрушает романтический миф о творческой жизни сухим, приземляющим тоном.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "dry",
+        "critical"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "dry",
+        "skeptical"
+      ],
+      "direction": "Разрушает романтический миф о творческой жизни сухим, приземляющим тоном.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "dry",
+        "critical"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "dry",
+        "skeptical"
+      ],
+      "direction": "Разрушает романтический миф о творческой жизни сухим, приземляющим тоном.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        121,
+        123
+      ],
+      "authored_tags": [
+        "dry",
+        "critical"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко и прозаично возвращает рассказ к необходимости есть.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        124,
+        124
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показывает, как открытие стало определяющей и поглощающей страстью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        125,
+        126
+      ],
+      "authored_tags": [
+        "grave",
+        "absorbed"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "grave"
+      ],
+      "direction": "Показывает, как открытие стало определяющей и поглощающей страстью.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        125,
+        126
+      ],
+      "authored_tags": [
+        "grave",
+        "absorbed"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Размеренно описывает исчезновение личной жизни и распад обычного ритма.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        127,
+        129
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Размеренно описывает исчезновение личной жизни и распад обычного ритма.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        127,
+        129
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Размеренно описывает исчезновение личной жизни и распад обычного ритма.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        127,
+        129
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "uncertain",
+        "grave"
+      ],
+      "direction": "Говорит о неизвестности и последующей деградации без сенсационности.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        130,
+        131
+      ],
+      "authored_tags": [
+        "uncertain",
+        "grave"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "uncertain",
+        "grave"
+      ],
+      "direction": "Говорит о неизвестности и последующей деградации без сенсационности.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        130,
+        131
+      ],
+      "authored_tags": [
+        "uncertain",
+        "grave"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Спокойно объясняет, как Зыков захватил разум и оказался в ловушке.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        132,
+        133
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "ominous",
+        "measured"
+      ],
+      "direction": "Спокойно объясняет, как Зыков захватил разум и оказался в ловушке.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        132,
+        133
+      ],
+      "authored_tags": [
+        "ominous",
+        "measured"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Наращивает ужас осознания и парализующие последствия контакта.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        134,
+        136
+      ],
+      "authored_tags": [
+        "horrified",
+        "grave"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Наращивает ужас осознания и парализующие последствия контакта.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        134,
+        136
+      ],
+      "authored_tags": [
+        "horrified",
+        "grave"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "horrified",
+        "grave"
+      ],
+      "direction": "Наращивает ужас осознания и парализующие последствия контакта.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        134,
+        136
+      ],
+      "authored_tags": [
+        "horrified",
+        "grave"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "grave",
+        "urgent"
+      ],
+      "direction": "Подчёркивает последнее связное предупреждение как отчаянное наследие.",
+      "annotation_batch": 15,
+      "annotation_range": [
+        137,
+        137
+      ],
+      "authored_tags": [
+        "grave",
+        "urgent"
+      ]
+    }
+  ]
+}

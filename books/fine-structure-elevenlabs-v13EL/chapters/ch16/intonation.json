@@ -1,0 +1,2897 @@
+{
+  "chapter": 16,
+  "source_sha256": "4b09fe627ed97ed1bba911ac9b3e2f31ed5a512b573095205aea0d2548070cbb",
+  "review_method": "contextual_manual_read",
+  "segments": [
+    {
+      "id": 1,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Объявить следующую главу, историческую часть и тему оружия с холодной ясностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        308,
+        310
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 2,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Объявить следующую главу, историческую часть и тему оружия с холодной ясностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        308,
+        310
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 3,
+      "tags": [
+        "formal",
+        "grave"
+      ],
+      "direction": "Объявить следующую главу, историческую часть и тему оружия с холодной ясностью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        308,
+        310
+      ],
+      "authored_tags": [
+        "formal",
+        "grave"
+      ]
+    },
+    {
+      "id": 4,
+      "tags": [
+        "matter-of-fact",
+        "ominous"
+      ],
+      "direction": "Автор кратко сообщает о покупке книги у загадочной хозяйки.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        311,
+        311
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 5,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Историю магазина подать подробно и образно: самолёт, дуб, плющ и странная перестройка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        312,
+        316
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 6,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Историю магазина подать подробно и образно: самолёт, дуб, плющ и странная перестройка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        312,
+        316
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 7,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Историю магазина подать подробно и образно: самолёт, дуб, плющ и странная перестройка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        312,
+        316
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 8,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Историю магазина подать подробно и образно: самолёт, дуб, плющ и странная перестройка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        312,
+        316
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 9,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Историю магазина подать подробно и образно: самолёт, дуб, плющ и странная перестройка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        312,
+        316
+      ],
+      "authored_tags": [
+        "descriptive",
+        "wry"
+      ]
+    },
+    {
+      "id": 10,
+      "tags": [
+        "dry"
+      ],
+      "direction": "С лёгкой комической точностью показать, как Акс выводит историю из удара головой.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        317,
+        317
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 11,
+      "tags": [
+        "shocked"
+      ],
+      "direction": "Акс вскрикивает от удара.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        318,
+        318
+      ],
+      "authored_tags": [
+        "startled"
+      ]
+    },
+    {
+      "id": 12,
+      "tags": [
+        "shocked",
+        "apologetic"
+      ],
+      "direction": "Юэн вскрикивает, извиняется и объясняет повреждённую подкладку.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        319,
+        321
+      ],
+      "authored_tags": [
+        "startled",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 13,
+      "tags": [
+        "shocked",
+        "apologetic"
+      ],
+      "direction": "Юэн вскрикивает, извиняется и объясняет повреждённую подкладку.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        319,
+        321
+      ],
+      "authored_tags": [
+        "startled",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 14,
+      "tags": [
+        "shocked",
+        "apologetic"
+      ],
+      "direction": "Юэн вскрикивает, извиняется и объясняет повреждённую подкладку.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        319,
+        321
+      ],
+      "authored_tags": [
+        "startled",
+        "apologetic"
+      ]
+    },
+    {
+      "id": 15,
+      "tags": [
+        "precise"
+      ],
+      "direction": "Автор описывает её поспешную помощь и опасный край самолёта на уровне лба.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        322,
+        323
+      ],
+      "authored_tags": [
+        "observant",
+        "practical"
+      ]
+    },
+    {
+      "id": 16,
+      "tags": [
+        "precise"
+      ],
+      "direction": "Автор описывает её поспешную помощь и опасный край самолёта на уровне лба.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        322,
+        323
+      ],
+      "authored_tags": [
+        "observant",
+        "practical"
+      ]
+    },
+    {
+      "id": 17,
+      "tags": [
+        "concerned",
+        "warm"
+      ],
+      "direction": "Юэн искренне проверяет, не пострадал ли Акс.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        324,
+        324
+      ],
+      "authored_tags": [
+        "concerned",
+        "polite"
+      ]
+    },
+    {
+      "id": 18,
+      "tags": [
+        "reassuring",
+        "warm"
+      ],
+      "direction": "Акс вежливо заверяет её, что всё в порядке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        325,
+        325
+      ],
+      "authored_tags": [
+        "reassuring",
+        "polite"
+      ]
+    },
+    {
+      "id": 19,
+      "tags": [
+        "conversational",
+        "dry"
+      ],
+      "direction": "Юэн буднично объясняет, почему посетители постоянно ударяются об эту штуку.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        326,
+        326
+      ],
+      "authored_tags": [
+        "conversational",
+        "wry"
+      ]
+    },
+    {
+      "id": 20,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 21,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 22,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 23,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 24,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 25,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 26,
+      "tags": [
+        "hesitant"
+      ],
+      "direction": "Автор узнаёт женщину и подробно отмечает её вид, взаимное притворство и негласное соглашение.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        327,
+        333
+      ],
+      "authored_tags": [
+        "observant",
+        "awkward"
+      ]
+    },
+    {
+      "id": 27,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Тусклый свет, самолёт и книжный лабиринт создают тесную, древнюю среду магазина.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        334,
+        336
+      ],
+      "authored_tags": [
+        "atmospheric",
+        "observant"
+      ]
+    },
+    {
+      "id": 28,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Тусклый свет, самолёт и книжный лабиринт создают тесную, древнюю среду магазина.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        334,
+        336
+      ],
+      "authored_tags": [
+        "atmospheric",
+        "observant"
+      ]
+    },
+    {
+      "id": 29,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Тусклый свет, самолёт и книжный лабиринт создают тесную, древнюю среду магазина.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        334,
+        336
+      ],
+      "authored_tags": [
+        "atmospheric",
+        "observant"
+      ]
+    },
+    {
+      "id": 30,
+      "tags": [
+        "conversational",
+        "hesitant"
+      ],
+      "direction": "Акс сообщает о цели визита, осторожно открывая тему исследования.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        337,
+        337
+      ],
+      "authored_tags": [
+        "direct",
+        "tentative"
+      ]
+    },
+    {
+      "id": 31,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор отмечает, что Акс говорит это вслух.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        338,
+        338
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 32,
+      "tags": [
+        "explaining",
+        "conversational"
+      ],
+      "direction": "Акс уточняет, что ищет не конкретную книгу, а материал.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        339,
+        339
+      ],
+      "authored_tags": [
+        "clarifying",
+        "conversational"
+      ]
+    },
+    {
+      "id": 33,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Автор описывает помощь Юэн, редкий журнал, древний язык и неожиданно низкую цену.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        340,
+        343
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 34,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Автор описывает помощь Юэн, редкий журнал, древний язык и неожиданно низкую цену.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        340,
+        343
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 35,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Автор описывает помощь Юэн, редкий журнал, древний язык и неожиданно низкую цену.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        340,
+        343
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 36,
+      "tags": [
+        "explaining",
+        "matter-of-fact"
+      ],
+      "direction": "Автор описывает помощь Юэн, редкий журнал, древний язык и неожиданно низкую цену.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        340,
+        343
+      ],
+      "authored_tags": [
+        "explanatory",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 37,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История находки журналов и пластиковой бумаги звучит как спокойная археологическая справка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        344,
+        346
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 38,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История находки журналов и пластиковой бумаги звучит как спокойная археологическая справка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        344,
+        346
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 39,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История находки журналов и пластиковой бумаги звучит как спокойная археологическая справка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        344,
+        346
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 40,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 41,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 42,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 43,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 44,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 45,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 46,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 47,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Фотография Советницы раскрывается медленно, через тяжёлую мантию, маску, белый грим и гигантский трон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        347,
+        354
+      ],
+      "authored_tags": [
+        "descriptive",
+        "mysterious"
+      ]
+    },
+    {
+      "id": 48,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Акс узнаёт образ, затем автор объясняет масштаб древней должности и державы Орота.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        355,
+        359
+      ],
+      "authored_tags": [
+        "realizing",
+        "historical"
+      ]
+    },
+    {
+      "id": 49,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Акс узнаёт образ, затем автор объясняет масштаб древней должности и державы Орота.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        355,
+        359
+      ],
+      "authored_tags": [
+        "realizing",
+        "historical"
+      ]
+    },
+    {
+      "id": 50,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Акс узнаёт образ, затем автор объясняет масштаб древней должности и державы Орота.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        355,
+        359
+      ],
+      "authored_tags": [
+        "realizing",
+        "historical"
+      ]
+    },
+    {
+      "id": 51,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Акс узнаёт образ, затем автор объясняет масштаб древней должности и державы Орота.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        355,
+        359
+      ],
+      "authored_tags": [
+        "realizing",
+        "historical"
+      ]
+    },
+    {
+      "id": 52,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Акс узнаёт образ, затем автор объясняет масштаб древней должности и державы Орота.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        355,
+        359
+      ],
+      "authored_tags": [
+        "realizing",
+        "historical"
+      ]
+    },
+    {
+      "id": 53,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 54,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 55,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 56,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 57,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 58,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 59,
+      "tags": [
+        "explaining",
+        "reflective"
+      ],
+      "direction": "История должности проходит от жреца-астролога к современной бюрократии и сохраняющемуся ритуальному мегафону.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        360,
+        366
+      ],
+      "authored_tags": [
+        "explanatory",
+        "reflective"
+      ]
+    },
+    {
+      "id": 60,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Сравнение Куллы с бронзовым вождём и повтор «контактные линзы» звучат с мягкой иронией.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        367,
+        369
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 61,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Сравнение Куллы с бронзовым вождём и повтор «контактные линзы» звучат с мягкой иронией.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        367,
+        369
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 62,
+      "tags": [
+        "dry"
+      ],
+      "direction": "Сравнение Куллы с бронзовым вождём и повтор «контактные линзы» звучат с мягкой иронией.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        367,
+        369
+      ],
+      "authored_tags": [
+        "dry",
+        "observant"
+      ]
+    },
+    {
+      "id": 63,
+      "tags": [
+        "matter-of-fact",
+        "weary"
+      ],
+      "direction": "Автор пересказывает заголовок, полицейскую занятость Акса и нудное самостоятельное изучение языка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "weary"
+      ]
+    },
+    {
+      "id": 64,
+      "tags": [
+        "matter-of-fact",
+        "weary"
+      ],
+      "direction": "Автор пересказывает заголовок, полицейскую занятость Акса и нудное самостоятельное изучение языка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "weary"
+      ]
+    },
+    {
+      "id": 65,
+      "tags": [
+        "matter-of-fact",
+        "weary"
+      ],
+      "direction": "Автор пересказывает заголовок, полицейскую занятость Акса и нудное самостоятельное изучение языка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "weary"
+      ]
+    },
+    {
+      "id": 66,
+      "tags": [
+        "matter-of-fact",
+        "weary"
+      ],
+      "direction": "Автор пересказывает заголовок, полицейскую занятость Акса и нудное самостоятельное изучение языка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "weary"
+      ]
+    },
+    {
+      "id": 67,
+      "tags": [
+        "matter-of-fact",
+        "weary"
+      ],
+      "direction": "Автор пересказывает заголовок, полицейскую занятость Акса и нудное самостоятельное изучение языка.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        370,
+        374
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "weary"
+      ]
+    },
+    {
+      "id": 68,
+      "tags": [
+        "measured",
+        "anticipatory"
+      ],
+      "direction": "Месяц работы передать коротким итогом перед найденным переводом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        375,
+        375
+      ],
+      "authored_tags": [
+        "measured",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 69,
+      "tags": [
+        "formal"
+      ],
+      "direction": "Заголовок статьи звучит как официальная формула эпохи.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        376,
+        376
+      ],
+      "authored_tags": [
+        "formal",
+        "grand"
+      ]
+    },
+    {
+      "id": 70,
+      "tags": [
+        "excited",
+        "warm"
+      ],
+      "direction": "Юэн с живым восхищением называет текст чистым золотом.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        377,
+        377
+      ],
+      "authored_tags": [
+        "enthusiastic",
+        "warm"
+      ]
+    },
+    {
+      "id": 71,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Автор переносит интервью в оранжерею до рассвета, от темноты к розовому свету.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        378,
+        380
+      ],
+      "authored_tags": [
+        "atmospheric",
+        "observant"
+      ]
+    },
+    {
+      "id": 72,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Автор переносит интервью в оранжерею до рассвета, от темноты к розовому свету.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        378,
+        380
+      ],
+      "authored_tags": [
+        "atmospheric",
+        "observant"
+      ]
+    },
+    {
+      "id": 73,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Автор переносит интервью в оранжерею до рассвета, от темноты к розовому свету.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        378,
+        380
+      ],
+      "authored_tags": [
+        "atmospheric",
+        "observant"
+      ]
+    },
+    {
+      "id": 74,
+      "tags": [
+        "reflective",
+        "dry"
+      ],
+      "direction": "Юэн уважительно говорит о научной традиции, затем шутит о тяжести короны и шеи.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        381,
+        384
+      ],
+      "authored_tags": [
+        "reflective",
+        "wry"
+      ]
+    },
+    {
+      "id": 75,
+      "tags": [
+        "reflective",
+        "dry"
+      ],
+      "direction": "Юэн уважительно говорит о научной традиции, затем шутит о тяжести короны и шеи.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        381,
+        384
+      ],
+      "authored_tags": [
+        "reflective",
+        "wry"
+      ]
+    },
+    {
+      "id": 76,
+      "tags": [
+        "reflective",
+        "dry"
+      ],
+      "direction": "Юэн уважительно говорит о научной традиции, затем шутит о тяжести короны и шеи.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        381,
+        384
+      ],
+      "authored_tags": [
+        "reflective",
+        "wry"
+      ]
+    },
+    {
+      "id": 77,
+      "tags": [
+        "reflective",
+        "dry"
+      ],
+      "direction": "Юэн уважительно говорит о научной традиции, затем шутит о тяжести короны и шеи.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        381,
+        384
+      ],
+      "authored_tags": [
+        "reflective",
+        "wry"
+      ]
+    },
+    {
+      "id": 78,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Автор сопоставляет непогрешимый публичный образ Советницы с маленькой рассеянной женщиной перед интервью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        385,
+        389
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 79,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Автор сопоставляет непогрешимый публичный образ Советницы с маленькой рассеянной женщиной перед интервью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        385,
+        389
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 80,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Автор сопоставляет непогрешимый публичный образ Советницы с маленькой рассеянной женщиной перед интервью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        385,
+        389
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 81,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Автор сопоставляет непогрешимый публичный образ Советницы с маленькой рассеянной женщиной перед интервью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        385,
+        389
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 82,
+      "tags": [
+        "reflective",
+        "ironic"
+      ],
+      "direction": "Автор сопоставляет непогрешимый публичный образ Советницы с маленькой рассеянной женщиной перед интервью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        385,
+        389
+      ],
+      "authored_tags": [
+        "reflective",
+        "ironic"
+      ]
+    },
+    {
+      "id": 83,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 84,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 85,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 86,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 87,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 88,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 89,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 90,
+      "tags": [
+        "serious",
+        "reflective"
+      ],
+      "direction": "Юэн объясняет ответственность ритуальной роли, ценность традиции и необходимость доверия.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        390,
+        397
+      ],
+      "authored_tags": [
+        "serious",
+        "reflective"
+      ]
+    },
+    {
+      "id": 91,
+      "tags": [
+        "grave",
+        "reflective"
+      ],
+      "direction": "Автор неохотно сводит публичного и частного человека к маскам.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        398,
+        398
+      ],
+      "authored_tags": [
+        "somber",
+        "reflective"
+      ]
+    },
+    {
+      "id": 92,
+      "tags": [
+        "measured"
+      ],
+      "direction": "Пустая строка сохраняет паузу после признания.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        399,
+        399
+      ],
+      "authored_tags": [
+        "measured"
+      ]
+    },
+    {
+      "id": 93,
+      "tags": [
+        "weary",
+        "matter-of-fact"
+      ],
+      "direction": "Юэн продолжает о перегрузе информацией, недосыпе и бесконечном потоке документов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        400,
+        401
+      ],
+      "authored_tags": [
+        "weary",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 94,
+      "tags": [
+        "weary",
+        "matter-of-fact"
+      ],
+      "direction": "Юэн продолжает о перегрузе информацией, недосыпе и бесконечном потоке документов.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        400,
+        401
+      ],
+      "authored_tags": [
+        "weary",
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 95,
+      "tags": [
+        "explaining",
+        "dry"
+      ],
+      "direction": "Автор поясняет образ «пожарной кишки» как внутренний жаргон.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        402,
+        402
+      ],
+      "authored_tags": [
+        "explanatory",
+        "dry"
+      ]
+    },
+    {
+      "id": 96,
+      "tags": [
+        "grave",
+        "conversational"
+      ],
+      "direction": "Юэн честно говорит о тяжести должности и необходимости мастерства следующего Советника.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        403,
+        404
+      ],
+      "authored_tags": [
+        "grave",
+        "candid"
+      ]
+    },
+    {
+      "id": 97,
+      "tags": [
+        "grave",
+        "conversational"
+      ],
+      "direction": "Юэн честно говорит о тяжести должности и необходимости мастерства следующего Советника.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        403,
+        404
+      ],
+      "authored_tags": [
+        "grave",
+        "candid"
+      ]
+    },
+    {
+      "id": 98,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Лиффи прерывает интервью удивлённым вопросом о секретности отбора.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        405,
+        406
+      ],
+      "authored_tags": [
+        "surprised",
+        "questioning"
+      ]
+    },
+    {
+      "id": 99,
+      "tags": [
+        "shocked",
+        "questioning"
+      ],
+      "direction": "Лиффи прерывает интервью удивлённым вопросом о секретности отбора.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        405,
+        406
+      ],
+      "authored_tags": [
+        "surprised",
+        "questioning"
+      ]
+    },
+    {
+      "id": 100,
+      "tags": [
+        "concerned",
+        "restrained"
+      ],
+      "direction": "Юэн исправляется и ограничивает сведения, оставляя возможность мужского преемника, но не обещая его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "cautious",
+        "guarded"
+      ]
+    },
+    {
+      "id": 101,
+      "tags": [
+        "concerned",
+        "restrained"
+      ],
+      "direction": "Юэн исправляется и ограничивает сведения, оставляя возможность мужского преемника, но не обещая его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "cautious",
+        "guarded"
+      ]
+    },
+    {
+      "id": 102,
+      "tags": [
+        "concerned",
+        "restrained"
+      ],
+      "direction": "Юэн исправляется и ограничивает сведения, оставляя возможность мужского преемника, но не обещая его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "cautious",
+        "guarded"
+      ]
+    },
+    {
+      "id": 103,
+      "tags": [
+        "concerned",
+        "restrained"
+      ],
+      "direction": "Юэн исправляется и ограничивает сведения, оставляя возможность мужского преемника, но не обещая его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "cautious",
+        "guarded"
+      ]
+    },
+    {
+      "id": 104,
+      "tags": [
+        "concerned",
+        "restrained"
+      ],
+      "direction": "Юэн исправляется и ограничивает сведения, оставляя возможность мужского преемника, но не обещая его.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        407,
+        411
+      ],
+      "authored_tags": [
+        "cautious",
+        "guarded"
+      ]
+    },
+    {
+      "id": 105,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Автор подводит к будущему и отмечает нетерпение Куллы к отставке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        412,
+        413
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "observant"
+      ]
+    },
+    {
+      "id": 106,
+      "tags": [
+        "anticipatory"
+      ],
+      "direction": "Автор подводит к будущему и отмечает нетерпение Куллы к отставке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        412,
+        413
+      ],
+      "authored_tags": [
+        "anticipatory",
+        "observant"
+      ]
+    },
+    {
+      "id": 107,
+      "tags": [
+        "hopeful",
+        "warm"
+      ],
+      "direction": "Кулла мечтает о солнечном уединении с мягкой усталостью.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        414,
+        414
+      ],
+      "authored_tags": [
+        "hopeful",
+        "warm"
+      ]
+    },
+    {
+      "id": 108,
+      "tags": [
+        "restrained",
+        "measured"
+      ],
+      "direction": "Автор отмечает отказ от намёков, переход к менее секретной теме и паузу монтажа.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        415,
+        417
+      ],
+      "authored_tags": [
+        "guarded",
+        "measured"
+      ]
+    },
+    {
+      "id": 109,
+      "tags": [
+        "restrained",
+        "measured"
+      ],
+      "direction": "Автор отмечает отказ от намёков, переход к менее секретной теме и паузу монтажа.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        415,
+        417
+      ],
+      "authored_tags": [
+        "guarded",
+        "measured"
+      ]
+    },
+    {
+      "id": 110,
+      "tags": [
+        "restrained",
+        "measured"
+      ],
+      "direction": "Автор отмечает отказ от намёков, переход к менее секретной теме и паузу монтажа.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        415,
+        417
+      ],
+      "authored_tags": [
+        "guarded",
+        "measured"
+      ]
+    },
+    {
+      "id": 111,
+      "tags": [
+        "grave",
+        "confident"
+      ],
+      "direction": "Юэн признаёт историческую ценность открытий, но убеждённо формулирует тезис о тупике.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        418,
+        422
+      ],
+      "authored_tags": [
+        "grave",
+        "certain"
+      ]
+    },
+    {
+      "id": 112,
+      "tags": [
+        "grave",
+        "confident"
+      ],
+      "direction": "Юэн признаёт историческую ценность открытий, но убеждённо формулирует тезис о тупике.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        418,
+        422
+      ],
+      "authored_tags": [
+        "grave",
+        "certain"
+      ]
+    },
+    {
+      "id": 113,
+      "tags": [
+        "grave",
+        "confident"
+      ],
+      "direction": "Юэн признаёт историческую ценность открытий, но убеждённо формулирует тезис о тупике.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        418,
+        422
+      ],
+      "authored_tags": [
+        "grave",
+        "certain"
+      ]
+    },
+    {
+      "id": 114,
+      "tags": [
+        "grave",
+        "confident"
+      ],
+      "direction": "Юэн признаёт историческую ценность открытий, но убеждённо формулирует тезис о тупике.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        418,
+        422
+      ],
+      "authored_tags": [
+        "grave",
+        "certain"
+      ]
+    },
+    {
+      "id": 115,
+      "tags": [
+        "grave",
+        "confident"
+      ],
+      "direction": "Юэн признаёт историческую ценность открытий, но убеждённо формулирует тезис о тупике.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        418,
+        422
+      ],
+      "authored_tags": [
+        "grave",
+        "certain"
+      ]
+    },
+    {
+      "id": 116,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 117,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 118,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 119,
+      "tags": [
+        "reflective",
+        "ominous"
+      ],
+      "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        423,
+        426
+      ],
+      "authored_tags": [
+        "reflective",
+        "ominous"
+      ]
+    },
+    {
+      "id": 120,
+      "tags": [
+        "grave",
+        "commanding"
+      ],
+      "direction": "Юэн утверждает наличие причины, отделяет известное от неизвестного и уверенно исключает атомную теорию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        427,
+        431
+      ],
+      "authored_tags": [
+        "grave",
+        "authoritative"
+      ]
+    },
+    {
+      "id": 121,
+      "tags": [
+        "grave",
+        "commanding"
+      ],
+      "direction": "Юэн утверждает наличие причины, отделяет известное от неизвестного и уверенно исключает атомную теорию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        427,
+        431
+      ],
+      "authored_tags": [
+        "grave",
+        "authoritative"
+      ]
+    },
+    {
+      "id": 122,
+      "tags": [
+        "grave",
+        "commanding"
+      ],
+      "direction": "Юэн утверждает наличие причины, отделяет известное от неизвестного и уверенно исключает атомную теорию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        427,
+        431
+      ],
+      "authored_tags": [
+        "grave",
+        "authoritative"
+      ]
+    },
+    {
+      "id": 123,
+      "tags": [
+        "grave",
+        "commanding"
+      ],
+      "direction": "Юэн утверждает наличие причины, отделяет известное от неизвестного и уверенно исключает атомную теорию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        427,
+        431
+      ],
+      "authored_tags": [
+        "grave",
+        "authoritative"
+      ]
+    },
+    {
+      "id": 124,
+      "tags": [
+        "grave",
+        "commanding"
+      ],
+      "direction": "Юэн утверждает наличие причины, отделяет известное от неизвестного и уверенно исключает атомную теорию.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        427,
+        431
+      ],
+      "authored_tags": [
+        "grave",
+        "authoritative"
+      ]
+    },
+    {
+      "id": 125,
+      "tags": [
+        "formal"
+      ],
+      "direction": "Стук, слуга, отчёты и макияж переводят сцену в точный хроникальный финал.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        432,
+        434
+      ],
+      "authored_tags": [
+        "observant",
+        "formal"
+      ]
+    },
+    {
+      "id": 126,
+      "tags": [
+        "formal"
+      ],
+      "direction": "Стук, слуга, отчёты и макияж переводят сцену в точный хроникальный финал.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        432,
+        434
+      ],
+      "authored_tags": [
+        "observant",
+        "formal"
+      ]
+    },
+    {
+      "id": 127,
+      "tags": [
+        "formal"
+      ],
+      "direction": "Стук, слуга, отчёты и макияж переводят сцену в точный хроникальный финал.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        432,
+        434
+      ],
+      "authored_tags": [
+        "observant",
+        "formal"
+      ]
+    },
+    {
+      "id": 128,
+      "tags": [
+        "matter-of-fact",
+        "anticipatory"
+      ],
+      "direction": "На следующий день автор возвращает нас к Аксу и показывает, как план встречи рушится из-за Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        435,
+        437
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 129,
+      "tags": [
+        "matter-of-fact",
+        "anticipatory"
+      ],
+      "direction": "На следующий день автор возвращает нас к Аксу и показывает, как план встречи рушится из-за Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        435,
+        437
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 130,
+      "tags": [
+        "matter-of-fact",
+        "anticipatory"
+      ],
+      "direction": "На следующий день автор возвращает нас к Аксу и показывает, как план встречи рушится из-за Иллу.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        435,
+        437
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "anticipatory"
+      ]
+    },
+    {
+      "id": 131,
+      "tags": [
+        "playful",
+        "curious"
+      ],
+      "direction": "Иллу с поддразниванием спрашивает о девушке.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        438,
+        438
+      ],
+      "authored_tags": [
+        "teasing",
+        "curious"
+      ]
+    },
+    {
+      "id": 132,
+      "tags": [
+        "defensive",
+        "precise"
+      ],
+      "direction": "Акс поправляет формулировку и называет Юэн.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        439,
+        440
+      ],
+      "authored_tags": [
+        "defensive",
+        "precise"
+      ]
+    },
+    {
+      "id": 133,
+      "tags": [
+        "defensive",
+        "precise"
+      ],
+      "direction": "Акс поправляет формулировку и называет Юэн.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        439,
+        440
+      ],
+      "authored_tags": [
+        "defensive",
+        "precise"
+      ]
+    },
+    {
+      "id": 134,
+      "tags": [
+        "curious",
+        "excited"
+      ],
+      "direction": "Иллу требует фотографию, место работы и подтверждение теории.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        441,
+        443
+      ],
+      "authored_tags": [
+        "probing",
+        "excited"
+      ]
+    },
+    {
+      "id": 135,
+      "tags": [
+        "curious",
+        "excited"
+      ],
+      "direction": "Иллу требует фотографию, место работы и подтверждение теории.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        441,
+        443
+      ],
+      "authored_tags": [
+        "probing",
+        "excited"
+      ]
+    },
+    {
+      "id": 136,
+      "tags": [
+        "curious",
+        "excited"
+      ],
+      "direction": "Иллу требует фотографию, место работы и подтверждение теории.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        441,
+        443
+      ],
+      "authored_tags": [
+        "probing",
+        "excited"
+      ]
+    },
+    {
+      "id": 137,
+      "tags": [
+        "matter-of-fact",
+        "defensive"
+      ],
+      "direction": "Акс спокойно признаёт, что фотографии Юэн у него нет.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        444,
+        444
+      ],
+      "authored_tags": [
+        "matter-of-fact",
+        "defensive"
+      ]
+    },
+    {
+      "id": 138,
+      "tags": [
+        "emphatic"
+      ],
+      "direction": "Автор показывает, как Акс достаёт журнал и открывает портрет Советницы.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        445,
+        445
+      ],
+      "authored_tags": [
+        "observant",
+        "dramatic"
+      ]
+    },
+    {
+      "id": 139,
+      "tags": [
+        "excited",
+        "defensive"
+      ],
+      "direction": "Акс предъявляет снимок как доказательство безумной теории.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        446,
+        446
+      ],
+      "authored_tags": [
+        "excited",
+        "defensive"
+      ]
+    },
+    {
+      "id": 140,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Автор нейтрально атрибутирует его ответ.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        447,
+        447
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 141,
+      "tags": [
+        "questioning",
+        "dismissive"
+      ],
+      "direction": "Акс спрашивает, что именно в этом необычного.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        448,
+        448
+      ],
+      "authored_tags": [
+        "questioning",
+        "dismissive"
+      ]
+    },
+    {
+      "id": 142,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Иллу выкладывает грубый фотостат, а автор подробно раскрывает лицо женщины на полицейском эскизе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        449,
+        451
+      ],
+      "authored_tags": [
+        "ominous",
+        "observant"
+      ]
+    },
+    {
+      "id": 143,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Иллу выкладывает грубый фотостат, а автор подробно раскрывает лицо женщины на полицейском эскизе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        449,
+        451
+      ],
+      "authored_tags": [
+        "ominous",
+        "observant"
+      ]
+    },
+    {
+      "id": 144,
+      "tags": [
+        "ominous"
+      ],
+      "direction": "Иллу выкладывает грубый фотостат, а автор подробно раскрывает лицо женщины на полицейском эскизе.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        449,
+        451
+      ],
+      "authored_tags": [
+        "ominous",
+        "observant"
+      ]
+    },
+    {
+      "id": 145,
+      "tags": [
+        "measured",
+        "curious"
+      ],
+      "direction": "Внимательно проследить, как Иллу поворачивает рисунок и сопоставляет два портрета.",
+      "annotation_batch": 6,
+      "annotation_range": [
+        452,
+        452
+      ],
+      "authored_tags": [
+        "measured",
+        "curious"
+      ]
+    },
+    {
+      "id": 146,
+      "tags": [
+        "reflective"
+      ],
+      "direction": "Иллу вспоминает найденное с осторожной, чуть задумчивой интонацией.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        1,
+        1
+      ],
+      "authored_tags": [
+        "reflective"
+      ]
+    },
+    {
+      "id": 147,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Коротко и нейтрально сообщить, что это слова из отчёта.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        2,
+        2
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 148,
+      "tags": [
+        "skeptical"
+      ],
+      "direction": "Сдержанно предложить Акс рассмотреть сходство как аргумент.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        3,
+        3
+      ],
+      "authored_tags": [
+        "skeptical"
+      ]
+    },
+    {
+      "id": 149,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Акс начинает осторожно оговариваться, не решаясь утверждать.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        4,
+        4
+      ],
+      "authored_tags": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": 150,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойлая авторская ремарка, обозначающая говорящего.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        5,
+        5
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 151,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Акс уверенно узнаёт женщину и сразу переходит к настойчивым вопросам.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        6,
+        8
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 152,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Акс уверенно узнаёт женщину и сразу переходит к настойчивым вопросам.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        6,
+        8
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 153,
+      "tags": [
+        "curious",
+        "questioning"
+      ],
+      "direction": "Акс уверенно узнаёт женщину и сразу переходит к настойчивым вопросам.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        6,
+        8
+      ],
+      "authored_tags": [
+        "curious",
+        "questioning"
+      ]
+    },
+    {
+      "id": 154,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Иллу начинает сухо объяснять, кто такая женщина.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        9,
+        9
+      ],
+      "authored_tags": [
+        "explaining"
+      ]
+    },
+    {
+      "id": 155,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально обозначить ответ Иллу перед перечнем.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        10,
+        10
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 156,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Перечислять преступления Иллу серьёзно и без лишней драматизации, наращивая угрозу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 157,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Перечислять преступления Иллу серьёзно и без лишней драматизации, наращивая угрозу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 158,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Перечислять преступления Иллу серьёзно и без лишней драматизации, наращивая угрозу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 159,
+      "tags": [
+        "grave",
+        "explaining"
+      ],
+      "direction": "Перечислять преступления Иллу серьёзно и без лишней драматизации, наращивая угрозу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        11,
+        14
+      ],
+      "authored_tags": [
+        "grave",
+        "explaining"
+      ]
+    },
+    {
+      "id": 160,
+      "tags": [
+        "questioning",
+        "skeptical"
+      ],
+      "direction": "Акс осторожно формулирует догадку, оставляя её недосказанной.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        15,
+        15
+      ],
+      "authored_tags": [
+        "questioning",
+        "skeptical"
+      ]
+    },
+    {
+      "id": 161,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойная ремарка о том, что Акс говорит.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        16,
+        16
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 162,
+      "tags": [
+        "resolute",
+        "questioning"
+      ],
+      "direction": "Акс быстро связывает факты и проверяет Иллу вопросом о термине.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        17,
+        19
+      ],
+      "authored_tags": [
+        "resolute",
+        "questioning"
+      ]
+    },
+    {
+      "id": 163,
+      "tags": [
+        "resolute",
+        "questioning"
+      ],
+      "direction": "Акс быстро связывает факты и проверяет Иллу вопросом о термине.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        17,
+        19
+      ],
+      "authored_tags": [
+        "resolute",
+        "questioning"
+      ]
+    },
+    {
+      "id": 164,
+      "tags": [
+        "resolute",
+        "questioning"
+      ],
+      "direction": "Акс быстро связывает факты и проверяет Иллу вопросом о термине.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        17,
+        19
+      ],
+      "authored_tags": [
+        "resolute",
+        "questioning"
+      ]
+    },
+    {
+      "id": 165,
+      "tags": [
+        "uncertain"
+      ],
+      "direction": "Иллу признаётся в незнании беззащитно и немного неловко.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        20,
+        20
+      ],
+      "authored_tags": [
+        "uncertain"
+      ]
+    },
+    {
+      "id": 166,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Нейтрально отметить признание Иллу.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        21,
+        21
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 167,
+      "tags": [
+        "explaining"
+      ],
+      "direction": "Акс спокойно выводит дату из эскиза.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        22,
+        22
+      ],
+      "authored_tags": [
+        "explaining"
+      ]
+    },
+    {
+      "id": 168,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Краткая авторская ремарка о замечании Акса.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        23,
+        23
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 169,
+      "tags": [
+        "dry",
+        "conversational"
+      ],
+      "direction": "Иллу делает суховатое, неожиданно бытовое сопоставление.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        24,
+        24
+      ],
+      "authored_tags": [
+        "dry",
+        "conversational"
+      ]
+    },
+    {
+      "id": 170,
+      "tags": [
+        "hushed",
+        "questioning"
+      ],
+      "direction": "Иллу понижает тон и предлагает тихую операцию, проверяя готовность Акса.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        25,
+        27
+      ],
+      "authored_tags": [
+        "conspiratorial",
+        "questioning"
+      ]
+    },
+    {
+      "id": 171,
+      "tags": [
+        "hushed",
+        "questioning"
+      ],
+      "direction": "Иллу понижает тон и предлагает тихую операцию, проверяя готовность Акса.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        25,
+        27
+      ],
+      "authored_tags": [
+        "conspiratorial",
+        "questioning"
+      ]
+    },
+    {
+      "id": 172,
+      "tags": [
+        "hushed",
+        "questioning"
+      ],
+      "direction": "Иллу понижает тон и предлагает тихую операцию, проверяя готовность Акса.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        25,
+        27
+      ],
+      "authored_tags": [
+        "conspiratorial",
+        "questioning"
+      ]
+    },
+    {
+      "id": 173,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Акс коротко и твёрдо снимает сомнение.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        28,
+        28
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    },
+    {
+      "id": 174,
+      "tags": [
+        "matter-of-fact"
+      ],
+      "direction": "Спокойно описать действие Акса между репликами.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        29,
+        29
+      ],
+      "authored_tags": [
+        "matter-of-fact"
+      ]
+    },
+    {
+      "id": 175,
+      "tags": [
+        "resolute"
+      ],
+      "direction": "Акс принимает участие без колебаний.",
+      "annotation_batch": 7,
+      "annotation_range": [
+        30,
+        30
+      ],
+      "authored_tags": [
+        "resolute"
+      ]
+    }
+  ]
+}
