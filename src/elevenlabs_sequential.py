@@ -51,7 +51,7 @@ class Queue:
   return commit
  def prepare(self,ch):
   folder=self.project/'production'/f'ch{ch:02}';job=self.root/f'ch{ch:02}';folder.mkdir(parents=True,exist_ok=True);job.mkdir(parents=True,exist_ok=True)
-  source=self.project/'chapters'/f'script-ch{ch:02}.json';human=self.project/'chapters'/f'ch{ch:02}'/'human.md';castpath=self.project/'cast.json';s=load(source);cast=load(castpath);assert s['chapter']==ch
+  source=self.project/'chapters'/f'ch{ch:02}'/'script.json';human=self.project/'chapters'/f'ch{ch:02}'/'human.md';castpath=self.project/'cast.json';s=load(source);cast=load(castpath);assert s['chapter']==ch
   title=s['segments'][1]['spoken_text'].replace('\u0301','').rstrip('.');title=re.sub(r'[/\\:*?"<>|]','-',title)
   chunks=[]
   for (block,role),rs in itertools.groupby(s['segments'],key=lambda x:(x['source_block'],x['role'])):
@@ -136,7 +136,7 @@ class Queue:
   for ch in range(2,43):
    prod=load(self.project/'production.json')
    if prod.get(f'chapter_{ch:02}',{}).get('status')=='DELIVERED':continue
-   q=self.quota();raw=load(self.project/'chapters'/f'script-ch{ch:02}.json');needed=sum(len(x['text'])+1 for x in raw['segments'])
+   q=self.quota();raw=load(self.project/'chapters'/f'ch{ch:02}'/'script.json');needed=sum(len(x['text'])+1 for x in raw['segments'])
    if self.low(q,needed):
     self.status('HALTED_CREDITS',ch,quota=q,conservative_next_chapter_characters=needed)
     self.warn(f'Озвучка остановлена перед главой {ch}: осталось {q["remaining"]:,} кредитов ElevenLabs. Для следующей главы консервативная оценка — до {needed:,}; оставляю запас, тариф и оплату не меняю.','credits-'+str(ch));self.wake('Credit guard stopped the queue; report the actual balance and delivered chapters, do not restart or purchase credits.');return

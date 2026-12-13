@@ -21,12 +21,18 @@
 - Каждая фраза связана с исходной строкой, блоком и диапазоном символов. Исходные паузы 0,5 с сохранены на границах блоков; между фразами одного блока новая фиксированная пауза не добавлена.
 - Человеческий Markdown и машинный JSON порождены из одной разметки.
 
+## Правки подачи (13.12.2026)
+
+- Каждая глава теперь лежит в chapters/chNN/: human.md, script.json, source.json, intonation.json.
+- 96 дикторских атрибуций после реплики нейтрализованы; у 19 реплик эмоция перенесена на саму реплику. Список — narrator-emotion-fixes.json.
+- Аудио v12EL не пересобиралось: правки только в текстовых сценариях.
+
 ## Файлы
 
 - `chapters/chNN/human.md` — сценарий для чтения: номер, роль, теги и ремарка, затем текст с ударениями.
-- `chapters/script-chNN.json` — вход ElevenLabs: в TTS передаётся **только `segments[].text`**, а не JSON целиком. `direction`, `role`, номера и provenance не озвучиваются.
-- `chapters/chNN.source.json` — промежуточный манифест без интонаций; **не вход синтеза**.
-- `intonation/chNN.json` — самостоятельная смысловая разметка каждой фразы. Сохраняется для повторной сборки; `authored_tags` хранит исходный редакторский вариант.
+- `chapters/chNN/script.json` — вход ElevenLabs: в TTS передаётся **только `segments[].text`**, а не JSON целиком. `direction`, `role`, номера и provenance не озвучиваются.
+- `chapters/chNN/source.json` — промежуточный манифест без интонаций; **не вход синтеза**.
+- `chapters/chNN/intonation.json` — самостоятельная смысловая разметка каждой фразы. Сохраняется для повторной сборки; `authored_tags` хранит исходный редакторский вариант.
 - `tag-vocabulary.json` — сведение синонимов к 66 понятным подсказкам подачи. Технические характеристики сцены вроде «cosmic» или «sectional» не отправляются как аудиотеги; их смысл остаётся в русских ремарках. Это редакторский словарь, не заявление об официальном списке поддерживаемых тегов ElevenLabs.
 - `source/` — побайтовые снимки всех 42 исходников; SHA-256 в манифестах.
 - `cast.json` — 62 исходных обозначения ролей и старые настройки SpeechKit для справки. ElevenLabs `voice_id` назначены для всех 62 ролей (21 стандартный голос; второстепенные роли могут делить голос), см. [CAST.md](CAST.md). Старые роли «ГОЛОС»/«РАССКАЗЧИК» не объединены автоматически с другими.
@@ -71,48 +77,48 @@ python -m unittest discover -s src/tests -p 'test_fine_structure_elevenlabs.py' 
 
 | № | Сценарий | Машинный файл | Фраз |
 |---|---|---|---:|
-| 01 | [Читать](chapters/ch01/human.md) | [JSON](chapters/script-ch01.json) | 71 |
-| 02 | [Читать](chapters/ch02/human.md) | [JSON](chapters/script-ch02.json) | 410 |
-| 03 | [Читать](chapters/ch03/human.md) | [JSON](chapters/script-ch03.json) | 295 |
-| 04 | [Читать](chapters/ch04/human.md) | [JSON](chapters/script-ch04.json) | 43 |
-| 05 | [Читать](chapters/ch05/human.md) | [JSON](chapters/script-ch05.json) | 277 |
-| 06 | [Читать](chapters/ch06/human.md) | [JSON](chapters/script-ch06.json) | 202 |
-| 07 | [Читать](chapters/ch07/human.md) | [JSON](chapters/script-ch07.json) | 47 |
-| 08 | [Читать](chapters/ch08/human.md) | [JSON](chapters/script-ch08.json) | 165 |
-| 09 | [Читать](chapters/ch09/human.md) | [JSON](chapters/script-ch09.json) | 143 |
-| 10 | [Читать](chapters/ch10/human.md) | [JSON](chapters/script-ch10.json) | 171 |
-| 11 | [Читать](chapters/ch11/human.md) | [JSON](chapters/script-ch11.json) | 154 |
-| 12 | [Читать](chapters/ch12/human.md) | [JSON](chapters/script-ch12.json) | 208 |
-| 13 | [Читать](chapters/ch13/human.md) | [JSON](chapters/script-ch13.json) | 164 |
-| 14 | [Читать](chapters/ch14/human.md) | [JSON](chapters/script-ch14.json) | 126 |
-| 15 | [Читать](chapters/ch15/human.md) | [JSON](chapters/script-ch15.json) | 170 |
-| 16 | [Читать](chapters/ch16/human.md) | [JSON](chapters/script-ch16.json) | 175 |
-| 17 | [Читать](chapters/ch17/human.md) | [JSON](chapters/script-ch17.json) | 245 |
-| 18 | [Читать](chapters/ch18/human.md) | [JSON](chapters/script-ch18.json) | 319 |
-| 19 | [Читать](chapters/ch19/human.md) | [JSON](chapters/script-ch19.json) | 369 |
-| 20 | [Читать](chapters/ch20/human.md) | [JSON](chapters/script-ch20.json) | 512 |
-| 21 | [Читать](chapters/ch21/human.md) | [JSON](chapters/script-ch21.json) | 254 |
-| 22 | [Читать](chapters/ch22/human.md) | [JSON](chapters/script-ch22.json) | 184 |
-| 23 | [Читать](chapters/ch23/human.md) | [JSON](chapters/script-ch23.json) | 98 |
-| 24 | [Читать](chapters/ch24/human.md) | [JSON](chapters/script-ch24.json) | 272 |
-| 25 | [Читать](chapters/ch25/human.md) | [JSON](chapters/script-ch25.json) | 317 |
-| 26 | [Читать](chapters/ch26/human.md) | [JSON](chapters/script-ch26.json) | 167 |
-| 27 | [Читать](chapters/ch27/human.md) | [JSON](chapters/script-ch27.json) | 305 |
-| 28 | [Читать](chapters/ch28/human.md) | [JSON](chapters/script-ch28.json) | 288 |
-| 29 | [Читать](chapters/ch29/human.md) | [JSON](chapters/script-ch29.json) | 370 |
-| 30 | [Читать](chapters/ch30/human.md) | [JSON](chapters/script-ch30.json) | 225 |
-| 31 | [Читать](chapters/ch31/human.md) | [JSON](chapters/script-ch31.json) | 24 |
-| 32 | [Читать](chapters/ch32/human.md) | [JSON](chapters/script-ch32.json) | 25 |
-| 33 | [Читать](chapters/ch33/human.md) | [JSON](chapters/script-ch33.json) | 22 |
-| 34 | [Читать](chapters/ch34/human.md) | [JSON](chapters/script-ch34.json) | 335 |
-| 35 | [Читать](chapters/ch35/human.md) | [JSON](chapters/script-ch35.json) | 101 |
-| 36 | [Читать](chapters/ch36/human.md) | [JSON](chapters/script-ch36.json) | 274 |
-| 37 | [Читать](chapters/ch37/human.md) | [JSON](chapters/script-ch37.json) | 227 |
-| 38 | [Читать](chapters/ch38/human.md) | [JSON](chapters/script-ch38.json) | 183 |
-| 39 | [Читать](chapters/ch39/human.md) | [JSON](chapters/script-ch39.json) | 136 |
-| 40 | [Читать](chapters/ch40/human.md) | [JSON](chapters/script-ch40.json) | 164 |
-| 41 | [Читать](chapters/ch41/human.md) | [JSON](chapters/script-ch41.json) | 463 |
-| 42 | [Читать](chapters/ch42/human.md) | [JSON](chapters/script-ch42.json) | 1678 |
+| 01 | [Читать](chapters/ch01/human.md) | [JSON](chapters/ch01/script.json) | 71 |
+| 02 | [Читать](chapters/ch02/human.md) | [JSON](chapters/ch02/script.json) | 410 |
+| 03 | [Читать](chapters/ch03/human.md) | [JSON](chapters/ch03/script.json) | 295 |
+| 04 | [Читать](chapters/ch04/human.md) | [JSON](chapters/ch04/script.json) | 43 |
+| 05 | [Читать](chapters/ch05/human.md) | [JSON](chapters/ch05/script.json) | 277 |
+| 06 | [Читать](chapters/ch06/human.md) | [JSON](chapters/ch06/script.json) | 202 |
+| 07 | [Читать](chapters/ch07/human.md) | [JSON](chapters/ch07/script.json) | 47 |
+| 08 | [Читать](chapters/ch08/human.md) | [JSON](chapters/ch08/script.json) | 165 |
+| 09 | [Читать](chapters/ch09/human.md) | [JSON](chapters/ch09/script.json) | 143 |
+| 10 | [Читать](chapters/ch10/human.md) | [JSON](chapters/ch10/script.json) | 171 |
+| 11 | [Читать](chapters/ch11/human.md) | [JSON](chapters/ch11/script.json) | 154 |
+| 12 | [Читать](chapters/ch12/human.md) | [JSON](chapters/ch12/script.json) | 208 |
+| 13 | [Читать](chapters/ch13/human.md) | [JSON](chapters/ch13/script.json) | 164 |
+| 14 | [Читать](chapters/ch14/human.md) | [JSON](chapters/ch14/script.json) | 126 |
+| 15 | [Читать](chapters/ch15/human.md) | [JSON](chapters/ch15/script.json) | 170 |
+| 16 | [Читать](chapters/ch16/human.md) | [JSON](chapters/ch16/script.json) | 175 |
+| 17 | [Читать](chapters/ch17/human.md) | [JSON](chapters/ch17/script.json) | 245 |
+| 18 | [Читать](chapters/ch18/human.md) | [JSON](chapters/ch18/script.json) | 319 |
+| 19 | [Читать](chapters/ch19/human.md) | [JSON](chapters/ch19/script.json) | 369 |
+| 20 | [Читать](chapters/ch20/human.md) | [JSON](chapters/ch20/script.json) | 512 |
+| 21 | [Читать](chapters/ch21/human.md) | [JSON](chapters/ch21/script.json) | 254 |
+| 22 | [Читать](chapters/ch22/human.md) | [JSON](chapters/ch22/script.json) | 184 |
+| 23 | [Читать](chapters/ch23/human.md) | [JSON](chapters/ch23/script.json) | 98 |
+| 24 | [Читать](chapters/ch24/human.md) | [JSON](chapters/ch24/script.json) | 272 |
+| 25 | [Читать](chapters/ch25/human.md) | [JSON](chapters/ch25/script.json) | 317 |
+| 26 | [Читать](chapters/ch26/human.md) | [JSON](chapters/ch26/script.json) | 167 |
+| 27 | [Читать](chapters/ch27/human.md) | [JSON](chapters/ch27/script.json) | 305 |
+| 28 | [Читать](chapters/ch28/human.md) | [JSON](chapters/ch28/script.json) | 288 |
+| 29 | [Читать](chapters/ch29/human.md) | [JSON](chapters/ch29/script.json) | 370 |
+| 30 | [Читать](chapters/ch30/human.md) | [JSON](chapters/ch30/script.json) | 225 |
+| 31 | [Читать](chapters/ch31/human.md) | [JSON](chapters/ch31/script.json) | 24 |
+| 32 | [Читать](chapters/ch32/human.md) | [JSON](chapters/ch32/script.json) | 25 |
+| 33 | [Читать](chapters/ch33/human.md) | [JSON](chapters/ch33/script.json) | 22 |
+| 34 | [Читать](chapters/ch34/human.md) | [JSON](chapters/ch34/script.json) | 335 |
+| 35 | [Читать](chapters/ch35/human.md) | [JSON](chapters/ch35/script.json) | 101 |
+| 36 | [Читать](chapters/ch36/human.md) | [JSON](chapters/ch36/script.json) | 274 |
+| 37 | [Читать](chapters/ch37/human.md) | [JSON](chapters/ch37/script.json) | 227 |
+| 38 | [Читать](chapters/ch38/human.md) | [JSON](chapters/ch38/script.json) | 183 |
+| 39 | [Читать](chapters/ch39/human.md) | [JSON](chapters/ch39/script.json) | 136 |
+| 40 | [Читать](chapters/ch40/human.md) | [JSON](chapters/ch40/script.json) | 164 |
+| 41 | [Читать](chapters/ch41/human.md) | [JSON](chapters/ch41/script.json) | 463 |
+| 42 | [Читать](chapters/ch42/human.md) | [JSON](chapters/ch42/script.json) | 1678 |
 
 
 ## Dec 2 parallel production update

@@ -37,7 +37,7 @@ class ConversionTests(unittest.TestCase):
 
 class BookArtifactTests(unittest.TestCase):
  def test_all_42_chapters_round_trip(self):
-  if not (m.DEFAULT_OUTPUT/'chapters/script-ch42.json').exists():self.skipTest('v12EL artifacts absent')
+  if not (m.DEFAULT_OUTPUT/'chapters/ch42/script.json').exists():self.skipTest('v12EL artifacts absent')
   result=m.validate()
   self.assertEqual(result['chapters'],42)
   self.assertEqual(result['phrases'],10378)
@@ -64,10 +64,10 @@ class BookArtifactTests(unittest.TestCase):
    human=m.DEFAULT_OUTPUT/'chapters'/f'ch{ch:02}'/'human.md'
    self.assertTrue(human.is_file(),str(human))
    text=human.read_text(encoding='utf-8')
-   doc=m.read_json(m.DEFAULT_OUTPUT/'chapters'/f'script-ch{ch:02}.json')
+   doc=m.read_json(m.DEFAULT_OUTPUT/'chapters'/f'ch{ch:02}'/'script.json')
    self.assertEqual(sum(line.startswith('> ') for line in text.splitlines()),len(doc['segments']))
  def test_no_synthesis_claim(self):
-  for p in (m.DEFAULT_OUTPUT/'chapters').glob('script-ch*.json'):
+  for p in (m.DEFAULT_OUTPUT/'chapters').glob('ch*/script.json'):
    d=m.read_json(p)
    self.assertFalse(d['synthesis_allowed'])
    self.assertFalse(d['audio_verified'])

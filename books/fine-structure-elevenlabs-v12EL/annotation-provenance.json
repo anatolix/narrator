@@ -1,7 +1,7 @@
 {
   "method": "contextual_director_reading",
   "batch_count": 23,
-  "frozen_annotations": "intonation/chNN.json",
+  "frozen_annotations": "chapters/chNN/intonation.json",
   "batches": [
     {
       "batch": 1,

@@ -124,7 +124,7 @@ class ParallelQueue(Queue):
         todo = [ch for ch in range(6,43) if load(self.project/'production.json').get(f'chapter_{ch:02}',{}).get('status') != 'DELIVERED']
         while todo:
             chapters = todo[:MAX_WORKERS]
-            costs = [sum(len(x['text'])+1 for x in load(self.project/'chapters'/f'script-ch{ch:02}.json')['segments']) for ch in chapters]
+            costs = [sum(len(x['text'])+1 for x in load(self.project/'chapters'/f'ch{ch:02}'/'script.json')['segments']) for ch in chapters]
             q = self.quota()
             if not wave_fits(q,costs) and len(chapters)>1 and wave_fits(q,costs[:1]):
                 chapters=chapters[:1];costs=costs[:1]

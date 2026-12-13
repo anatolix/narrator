@@ -2,7 +2,7 @@
 """Offline Fine Structure v12EL compiler. No networking, TTS, credentials or ffmpeg.
 
 prepare: snapshot role scripts, convert existing stress, create phrase manifests.
-build: join manually authored intonation/chNN.json into JSON and readable Markdown.
+build: join manually authored chapters/chNN/intonation.json into JSON and readable Markdown.
 validate: check source hashes, exact spoken content/stress, roles and annotations.
 """
 from __future__ import annotations
@@ -93,7 +93,7 @@ def prepare(source=DEFAULT_SOURCE, output=DEFAULT_OUTPUT):
             for n, (a, b, fragment) in enumerate(spans, 1):
                 segments.append({'id': len(segments)+1, 'role': role, 'spoken_text': fragment.strip(), 'source_block': block_id, 'source_line': ln, 'source_span': [a,b], 'source_fragment': fragment, 'gap_after': gap if n == len(spans) else 0.0})
         doc = {'format': 'Fine Structure v12EL working source; NOT FOR SYNTHESIS', 'version': 'v12EL', 'chapter': ch, 'model_id': 'eleven_v4', 'language_code': 'ru', 'synthesis_status': 'NOT_RUN', 'synthesis_allowed': False, 'voice_assignment': 'REQUIRED: approve ElevenLabs cast before synthesis', 'source': {'path': f'../fine-structure-roles_full/{src.name}', 'sha256': sha(raw)}, 'roles': {r:r for r in cast}, 'legacy_cast': cast, 'default_gap': gap, 'source_blocks': blocks, 'segments': segments}
-        write_json(output/'chapters'/f'ch{ch:02}.source.json', doc)
+        write_json(output/'chapters'/f'ch{ch:02}'/'source.json', doc)
         chapters.append({'chapter': ch, 'source_sha256': sha(raw), 'blocks': len(blocks), 'phrases': len(segments)})
     write_json(output/'cast.json', {'status':'UNASSIGNED_NO_SYNTHESIS', 'roles':all_roles})
     write_json(output/'source-issues.json', issues)
@@ -136,14 +136,14 @@ def check_annotations(doc, annotation):
 def build(output=DEFAULT_OUTPUT):
     output = Path(output)
     repairs = approved_repairs(output)
-    docs = sorted((output/'chapters').glob('ch*.source.json'))
+    docs = sorted((output/'chapters').glob('ch*/source.json'))
     if len(docs) != 42:
         raise ValueError('Expected 42 source manifests')
     prepared = []
     # Fail before touching final artifacts if a chapter lacks annotations.
     for path in docs:
         doc = read_json(path)
-        ann = read_json(output/'intonation'/f"ch{doc['chapter']:02}.json")
+        ann = read_json(output/'chapters'/f"ch{doc['chapter']:02}"/'intonation.json')
         prepared.append((doc, check_annotations(doc,ann)))
     totals = collections.Counter()
     for doc, ann in prepared:
@@ -165,7 +165,7 @@ def build(output=DEFAULT_OUTPUT):
             totals.update(tags)
         final = {k:v for k,v in doc.items() if k not in ('source_blocks','segments','format')}
         final.update({'format':'Per-role TTS segments; send only each text value to the engine, not the entire JSON file', 'synthesis_status':'NOT_RUN_V12EL_SCRIPT_ONLY', 'synthesis_allowed':False, 'audio_verified':False, 'intonation_review':'CONTEXTUAL_TEXT_REVIEW_AUDIO_NOT_TESTED', 'segments':segments})
-        write_json(output/'chapters'/f'script-ch{ch:02}.json',final)
+        write_json(output/'chapters'/f'ch{ch:02}'/'script.json',final)
         human = output/'chapters'/f'ch{ch:02}'/'human.md'
         human.parent.mkdir(parents=True, exist_ok=True)
         human.write_text('\n'.join(md),encoding='utf-8')
@@ -179,8 +179,8 @@ def validate(output=DEFAULT_OUTPUT):
     repairs=approved_repairs(output)
     vocabulary=read_json(output/'tag-vocabulary.json')
     report={'version':'v12EL','chapters':0,'phrases':0,'source_blocks':0,'stress_marks':0,'normalizations':len(repairs),'synthesis_calls':0,'checks':[]}
-    for path in sorted((output/'chapters').glob('ch*.source.json')):
-        doc=read_json(path);ch=doc['chapter'];final=read_json(output/'chapters'/f'script-ch{ch:02}.json')
+    for path in sorted((output/'chapters').glob('ch*/source.json')):
+        doc=read_json(path);ch=doc['chapter'];final=read_json(output/'chapters'/f'ch{ch:02}'/'script.json')
         snapshot=output/'source'/f'roles_full-ch{ch:02}.md'
         if sha(snapshot.read_bytes())!=doc['source']['sha256']:
             raise ValueError('Snapshot hash mismatch')
@@ -198,7 +198,7 @@ def validate(output=DEFAULT_OUTPUT):
                 raise ValueError('Unknown source-role recovery')
         if final['synthesis_status']!='NOT_RUN_V12EL_SCRIPT_ONLY' or final['audio_verified'] is not False:
             raise ValueError('Incorrect synthesis/review metadata')
-        rows=check_annotations(doc,read_json(output/'intonation'/f'ch{ch:02}.json'))
+        rows=check_annotations(doc,read_json(output/'chapters'/f'ch{ch:02}'/'intonation.json'))
         for row in rows:
             mapped=[]
             for tag in row['authored_tags']:
