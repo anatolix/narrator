@@ -5,12 +5,54 @@
   "playlist_url": "https://www.youtube.com/playlist?list=PLTsPp9Aofoyk",
   "total_chapters": 24,
   "replaced": [
-    {"chapter": 15, "video_id": "rRKp3L6iSzk", "old_video_id": "MUOmdxoX9Mk"},
-    {"chapter": 16, "video_id": "0uGQfWz0-ag", "old_video_id": "4ncvV0oFCgM"},
-    {"chapter": 17, "video_id": "h1EOYw3gsVg", "old_video_id": "7Rlr4eaThJU"},
-    {"chapter": 18, "video_id": "6OpWbK-yMSc", "old_video_id": "bNbpqFuRvt8"}
+    {
+      "chapter": 15,
+      "video_id": "OhWCt7W7liw",
+      "old_video_id": "rRKp3L6iSzk"
+    },
+    {
+      "chapter": 16,
+      "video_id": "0uGQfWz0-ag",
+      "old_video_id": "4ncvV0oFCgM"
+    },
+    {
+      "chapter": 17,
+      "video_id": "h1EOYw3gsVg",
+      "old_video_id": "7Rlr4eaThJU"
+    },
+    {
+      "chapter": 18,
+      "video_id": "6OpWbK-yMSc",
+      "old_video_id": "bNbpqFuRvt8"
+    }
   ],
-  "remaining": [19, 20, 21, 22, 23, 24, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+  "remaining": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
   "limit": "uploadLimitExceeded at chapter 19",
-  "note": "Existing playlist order 01-24 preserved; chapters 19-24 and 01-14 still point to v2EL until the daily limit resets."
+  "note": "Existing playlist order 01-24 preserved; chapters 19-24 and 01-14 still point to v2EL until the daily limit resets.",
+  "pending_native_fix": {
+    "chapter": 15,
+    "reason": "uploadLimitExceeded; corrected audio/video on Disk, YouTube still previous v3EL take",
+    "corrected_local_duration_seconds": 2776.137143
+  }
 }

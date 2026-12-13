@@ -91,8 +91,8 @@
     {
       "chapter": 15,
       "file": "clockwork-rocket-v3EL-ch15.mp4",
-      "bytes": 64387492,
-      "md5": "31d784d68eaf866ffa64a14eb364aad4"
+      "bytes": 64456574,
+      "md5": "be20416a079ca61bf33634f7cb8bceba"
     },
     {
       "chapter": 16,
@@ -148,5 +148,6 @@
       "bytes": 11206752,
       "md5": "078c2624017d51e2236b660da90e4c2d"
     }
-  ]
+  ],
+  "total_mp4_bytes": 1374853366
 }
