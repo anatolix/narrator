@@ -1,0 +1,387 @@
+{
+  "version": "v13EL",
+  "folder": "disk:/Juno/fine structure V13EL",
+  "count": 42,
+  "srt_count": 42,
+  "total_mp4_bytes": 1784390535,
+  "videos": [
+    {
+      "chapter": 1,
+      "mp4": "01 - Зрелище на грани фантастики.mp4",
+      "mp4_bytes": 19733628,
+      "mp4_md5": "2df7c2e6d36b70a6ea7408c80a024a36",
+      "srt": "01 - Зрелище на грани фантастики.srt",
+      "srt_bytes": 17749,
+      "duration_seconds": 544.679184
+    },
+    {
+      "chapter": 2,
+      "mp4": "02 - О цифровых крайностях.mp4",
+      "mp4_bytes": 70075164,
+      "mp4_md5": "8fdc7aa1cdc3dacd4848b1e4fe7eb575",
+      "srt": "02 - О цифровых крайностях.srt",
+      "srt_bytes": 65778,
+      "duration_seconds": 1990.347755
+    },
+    {
+      "chapter": 3,
+      "mp4": "03 - Сила удвоения.mp4",
+      "mp4_bytes": 55455425,
+      "mp4_md5": "1be48e02eaea0ff77c0c942b82d25fa6",
+      "srt": "03 - Сила удвоения.srt",
+      "srt_bytes": 55714,
+      "duration_seconds": 1709.348571
+    },
+    {
+      "chapter": 4,
+      "mp4": "04 - Объездчик каналов.mp4",
+      "mp4_bytes": 5139821,
+      "mp4_md5": "40f323c9a825c094a2e3e02a72e01d7b",
+      "srt": "04 - Объездчик каналов.srt",
+      "srt_bytes": 5029,
+      "duration_seconds": 167.131429
+    },
+    {
+      "chapter": 5,
+      "mp4": "05 - Под гнётом земли.mp4",
+      "mp4_bytes": 36798003,
+      "mp4_md5": "b65e15a66ecb936548c6901e1b36eb2a",
+      "srt": "05 - Под гнётом земли.srt",
+      "srt_bytes": 37226,
+      "duration_seconds": 1170.625306
+    },
+    {
+      "chapter": 6,
+      "mp4": "06 - Тафофобия.mp4",
+      "mp4_bytes": 31719940,
+      "mp4_md5": "ac964735884e32a653eb2e48428d89ce",
+      "srt": "06 - Тафофобия.srt",
+      "srt_bytes": 30291,
+      "duration_seconds": 954.070204
+    },
+    {
+      "chapter": 7,
+      "mp4": "07 - Лишения астронома.mp4",
+      "mp4_bytes": 6993273,
+      "mp4_md5": "614fd8f2ee804b48b584dee394dc62df",
+      "srt": "07 - Лишения астронома.srt",
+      "srt_bytes": 6772,
+      "duration_seconds": 213.211429
+    },
+    {
+      "chapter": 8,
+      "mp4": "08 - Янтарь.mp4",
+      "mp4_bytes": 22812723,
+      "mp4_md5": "f7d3e48316a6a397c1859576243ca06d",
+      "srt": "08 - Янтарь.srt",
+      "srt_bytes": 24110,
+      "duration_seconds": 743.993469
+    },
+    {
+      "chapter": 9,
+      "mp4": "09 - Совсем как магия.mp4",
+      "mp4_bytes": 20285372,
+      "mp4_md5": "22185504ed0e075e3be7b868b0fdc596",
+      "srt": "09 - Совсем как магия.srt",
+      "srt_bytes": 17988,
+      "duration_seconds": 578.115918
+    },
+    {
+      "chapter": 10,
+      "mp4": "10 - Бумажная Вселенная.mp4",
+      "mp4_bytes": 27886329,
+      "mp4_md5": "6d1a35fc0e84e1ad4f924e70ff764072",
+      "srt": "10 - Бумажная Вселенная.srt",
+      "srt_bytes": 28112,
+      "duration_seconds": 850.886531
+    },
+    {
+      "chapter": 11,
+      "mp4": "11 - Экспоненты.mp4",
+      "mp4_bytes": 30399591,
+      "mp4_md5": "6659973d1ac1a88d4abc6f3738484018",
+      "srt": "11 - Экспоненты.srt",
+      "srt_bytes": 29079,
+      "duration_seconds": 876.826122
+    },
+    {
+      "chapter": 12,
+      "mp4": "12 - Две тысячи сорок восьмой.mp4",
+      "mp4_bytes": 39885073,
+      "mp4_md5": "3a68a39e5ad968f86c9d5c3175dcb5a5",
+      "srt": "12 - Две тысячи сорок восьмой.srt",
+      "srt_bytes": 39334,
+      "duration_seconds": 1182.328163
+    },
+    {
+      "chapter": 13,
+      "mp4": "13 - Двое погибших в «инциденте с телепортом».mp4",
+      "mp4_bytes": 22999872,
+      "mp4_md5": "faf4914f4ccfb9e2ff5fcbbcde14edb4",
+      "srt": "13 - Двое погибших в «инциденте с телепортом».srt",
+      "srt_bytes": 25326,
+      "duration_seconds": 753.188571
+    },
+    {
+      "chapter": 14,
+      "mp4": "14 - Четырёхмерный человек.mp4",
+      "mp4_bytes": 16581368,
+      "mp4_md5": "3f4a1804a7ae72156f75ea7567b71f4a",
+      "srt": "14 - Четырёхмерный человек.srt",
+      "srt_bytes": 16956,
+      "duration_seconds": 521.508571
+    },
+    {
+      "chapter": 15,
+      "mp4": "15 - Тысяча девятьсот семидесятый — (…часть 1).mp4",
+      "mp4_bytes": 32928847,
+      "mp4_md5": "418fa34c0a8a2e9538bc56be8cb70261",
+      "srt": "15 - Тысяча девятьсот семидесятый — (…часть 1).srt",
+      "srt_bytes": 30490,
+      "duration_seconds": 943.020408
+    },
+    {
+      "chapter": 16,
+      "mp4": "16 - Тысяча девятьсот семидесятый — (…часть 2).mp4",
+      "mp4_bytes": 33454266,
+      "mp4_md5": "db54c7db5fd9fe9f5330402b7bb3045e",
+      "srt": "16 - Тысяча девятьсот семидесятый — (…часть 2).srt",
+      "srt_bytes": 32267,
+      "duration_seconds": 993.776327
+    },
+    {
+      "chapter": 17,
+      "mp4": "17 - Тысяча девятьсот семидесятый — (…часть 3).mp4",
+      "mp4_bytes": 35802978,
+      "mp4_md5": "e29be87932008054f57c34aa7b4ce78b",
+      "srt": "17 - Тысяча девятьсот семидесятый — (…часть 3).srt",
+      "srt_bytes": 35705,
+      "duration_seconds": 1107.487347
+    },
+    {
+      "chapter": 18,
+      "mp4": "18 - Тысяча девятьсот семидесятый — (…часть 4).mp4",
+      "mp4_bytes": 51071403,
+      "mp4_md5": "c6ff58371eb85d88ea40c438e5608b5b",
+      "srt": "18 - Тысяча девятьсот семидесятый — (…часть 4).srt",
+      "srt_bytes": 47859,
+      "duration_seconds": 1489.449796
+    },
+    {
+      "chapter": 19,
+      "mp4": "19 - Режим отказа.mp4",
+      "mp4_bytes": 42816748,
+      "mp4_md5": "21f445dc509427fd0c1eca80ea64ca99",
+      "srt": "19 - Режим отказа.srt",
+      "srt_bytes": 49187,
+      "duration_seconds": 1503.085714
+    },
+    {
+      "chapter": 20,
+      "mp4": "20 - Коротко о главном.mp4",
+      "mp4_bytes": 77387453,
+      "mp4_md5": "8323616770b82afbbefafc3570b47253",
+      "srt": "20 - Коротко о главном.srt",
+      "srt_bytes": 79108,
+      "duration_seconds": 2349.766531
+    },
+    {
+      "chapter": 21,
+      "mp4": "21 - Закат.mp4",
+      "mp4_bytes": 38614487,
+      "mp4_md5": "2798a7b008ccc4bb5e3cd5a48a96d46a",
+      "srt": "21 - Закат.srt",
+      "srt_bytes": 38377,
+      "duration_seconds": 1215.529796
+    },
+    {
+      "chapter": 22,
+      "mp4": "22 - Покидая реальный мир.mp4",
+      "mp4_bytes": 20253992,
+      "mp4_md5": "cba6d6760fb56f3d36be3b0308bf6b43",
+      "srt": "22 - Покидая реальный мир.srt",
+      "srt_bytes": 19718,
+      "duration_seconds": 602.958367
+    },
+    {
+      "chapter": 23,
+      "mp4": "23 - Яйцо Ула(часть 1).mp4",
+      "mp4_bytes": 17596451,
+      "mp4_md5": "554b02bb53946bfe7f2f95c28920dd26",
+      "srt": "23 - Яйцо Ула(часть 1).srt",
+      "srt_bytes": 17222,
+      "duration_seconds": 529.580408
+    },
+    {
+      "chapter": 24,
+      "mp4": "24 - Яйцо Ула(часть 2).mp4",
+      "mp4_bytes": 41346601,
+      "mp4_md5": "d63abc61bcd8b7ed005612e2795c2d80",
+      "srt": "24 - Яйцо Ула(часть 2).srt",
+      "srt_bytes": 40888,
+      "duration_seconds": 1278.354286
+    },
+    {
+      "chapter": 25,
+      "mp4": "25 - Череп и кости.mp4",
+      "mp4_bytes": 42975216,
+      "mp4_md5": "3f442aff23b78c7eb318f9fb081ab51f",
+      "srt": "25 - Череп и кости.srt",
+      "srt_bytes": 42550,
+      "duration_seconds": 1304.633469
+    },
+    {
+      "chapter": 26,
+      "mp4": "26 - Сцена боя(часть 1).mp4",
+      "mp4_bytes": 27045120,
+      "mp4_md5": "498a37ecce1ddead74df74e8758c86d5",
+      "srt": "26 - Сцена боя(часть 1).srt",
+      "srt_bytes": 29807,
+      "duration_seconds": 902.922449
+    },
+    {
+      "chapter": 27,
+      "mp4": "27 - Сцена боя(часть 2).mp4",
+      "mp4_bytes": 55449279,
+      "mp4_md5": "547468beb107377d64305b1ab4a5af9c",
+      "srt": "27 - Сцена боя(часть 2).srt",
+      "srt_bytes": 52663,
+      "duration_seconds": 1600.653061
+    },
+    {
+      "chapter": 28,
+      "mp4": "28 - Младшие разряды.mp4",
+      "mp4_bytes": 36980625,
+      "mp4_md5": "f40eb0d026c039e319b9c53aa6c071fe",
+      "srt": "28 - Младшие разряды.srt",
+      "srt_bytes": 38447,
+      "duration_seconds": 1175.301224
+    },
+    {
+      "chapter": 29,
+      "mp4": "29 - Вселенский хор.mp4",
+      "mp4_bytes": 65307730,
+      "mp4_md5": "e8588c8b75be29630acafc2733d72b5b",
+      "srt": "29 - Вселенский хор.srt",
+      "srt_bytes": 64508,
+      "duration_seconds": 1956.597551
+    },
+    {
+      "chapter": 30,
+      "mp4": "30 - Здесь должна быть притча о силе воображения.mp4",
+      "mp4_bytes": 37328823,
+      "mp4_md5": "d8143fc7f8e4b65ea40bb0136d3379ac",
+      "srt": "30 - Здесь должна быть притча о силе воображения.srt",
+      "srt_bytes": 38886,
+      "duration_seconds": 1204.506122
+    },
+    {
+      "chapter": 31,
+      "mp4": "31 - Ради этого и жизни не жалко(часть 1).mp4",
+      "mp4_bytes": 3949593,
+      "mp4_md5": "e03055a7b56933006a538c56df5f3822",
+      "srt": "31 - Ради этого и жизни не жалко(часть 1).srt",
+      "srt_bytes": 4436,
+      "duration_seconds": 147.121633
+    },
+    {
+      "chapter": 32,
+      "mp4": "32 - Ради этого и жизни не жалко(часть 2).mp4",
+      "mp4_bytes": 5161435,
+      "mp4_md5": "ca69e67b6bcb0f6838bbf6501532b3e7",
+      "srt": "32 - Ради этого и жизни не жалко(часть 2).srt",
+      "srt_bytes": 4876,
+      "duration_seconds": 148.427755
+    },
+    {
+      "chapter": 33,
+      "mp4": "33 - Ради этого и жизни не жалко(часть 3).mp4",
+      "mp4_bytes": 6915923,
+      "mp4_md5": "1fa9917a96f766d5f52fcc31c289ea29",
+      "srt": "33 - Ради этого и жизни не жалко(часть 3).srt",
+      "srt_bytes": 6706,
+      "duration_seconds": 193.149388
+    },
+    {
+      "chapter": 34,
+      "mp4": "34 - Утечки не было.mp4",
+      "mp4_bytes": 52063327,
+      "mp4_md5": "ba1aa30057bbf8f463a71f6fe2d57e78",
+      "srt": "34 - Утечки не было.srt",
+      "srt_bytes": 53420,
+      "duration_seconds": 1611.937959
+    },
+    {
+      "chapter": 35,
+      "mp4": "35 - Хаотик.mp4",
+      "mp4_bytes": 30066845,
+      "mp4_md5": "20b5505e7c47fac34c1ca5e0d1083d47",
+      "srt": "35 - Хаотик.srt",
+      "srt_bytes": 27758,
+      "duration_seconds": 866.011429
+    },
+    {
+      "chapter": 36,
+      "mp4": "36 - Это не конец, я всё ещё жив.mp4",
+      "mp4_bytes": 56808698,
+      "mp4_md5": "b0b24825d900ff0a764201c36a3d69d6",
+      "srt": "36 - Это не конец, я всё ещё жив.srt",
+      "srt_bytes": 55884,
+      "duration_seconds": 1693.23102
+    },
+    {
+      "chapter": 37,
+      "mp4": "37 - Мир на краю(часть 1).mp4",
+      "mp4_bytes": 42575646,
+      "mp4_md5": "5be39085eba3234ec6c59b81d275295a",
+      "srt": "37 - Мир на краю(часть 1).srt",
+      "srt_bytes": 42592,
+      "duration_seconds": 1317.799184
+    },
+    {
+      "chapter": 38,
+      "mp4": "38 - Мир на краю(часть 2).mp4",
+      "mp4_bytes": 26982331,
+      "mp4_md5": "923ec644eebf19a3866f7c90610c8a3b",
+      "srt": "38 - Мир на краю(часть 2).srt",
+      "srt_bytes": 28611,
+      "duration_seconds": 895.738776
+    },
+    {
+      "chapter": 39,
+      "mp4": "39 - Мир на краю(часть 3).mp4",
+      "mp4_bytes": 25605918,
+      "mp4_md5": "71487ab9d300251cf260df2e575d9207",
+      "srt": "39 - Мир на краю(часть 3).srt",
+      "srt_bytes": 26092,
+      "duration_seconds": 810.161633
+    },
+    {
+      "chapter": 40,
+      "mp4": "40 - Мир на краю(часть 4).mp4",
+      "mp4_bytes": 43553059,
+      "mp4_md5": "c92b25e1fbf51a8ac2df8b6a40719baf",
+      "srt": "40 - Мир на краю(часть 4).srt",
+      "srt_bytes": 42493,
+      "duration_seconds": 1300.976327
+    },
+    {
+      "chapter": 41,
+      "mp4": "41 - Мир на краю(часть 5).mp4",
+      "mp4_bytes": 104501113,
+      "mp4_md5": "1c34a43e6cb5ae2c48cd687df94e28c2",
+      "srt": "41 - Мир на краю(часть 5).srt",
+      "srt_bytes": 115251,
+      "duration_seconds": 3460.649796
+    },
+    {
+      "chapter": 42,
+      "mp4": "42 - Научно-фантастическое будущее.mp4",
+      "mp4_bytes": 323081046,
+      "mp4_md5": "fda2f0bbfcffaa11dbd8037a27a069de",
+      "srt": "42 - Научно-фантастическое будущее.srt",
+      "srt_bytes": 323287,
+      "duration_seconds": 9825.697959
+    }
+  ]
+}
