@@ -62,7 +62,7 @@ def write_json(path: Path, obj):
 
 
 def load_chapter(chapter: int):
-    script = read_json(PROJECT / 'chapters' / f'script-ch{chapter:02}.json')
+    script = read_json(PROJECT / 'chapters' / f'ch{chapter:02}' / 'script.json')
     cast = read_json(PROJECT / 'cast.json')
     return script, cast
 
@@ -301,7 +301,7 @@ def assemble(chapter: int):
     pcm_parts = []
     cursor = 0.0
     cues = []
-    script = read_json(PROJECT / 'chapters' / f'script-ch{chapter:02}.json')
+    script = read_json(PROJECT / 'chapters' / f'ch{chapter:02}' / 'script.json')
     seg_by_id = {s['id']: s for s in script['segments']}
     for chunk in chunks:
         audio, _ = cache_paths(job, chunk['key'])
@@ -361,7 +361,7 @@ def record(chapter: int):
         'output_format': OUTPUT_FORMAT,
         'chunks': receipt['chunks'],
         'characters': receipt['phrases'] and sum(len(s['text']) + 1 for s in read_json(
-            base / 'chapters' / f'script-ch{chapter:02}.json')['segments']),
+            base / 'chapters' / f'ch{chapter:02}' / 'script.json')['segments']),
         'duration_seconds': receipt['duration'],
         'bytes': receipt['bytes'],
         'sha256': receipt['sha256'],
@@ -372,7 +372,7 @@ def record(chapter: int):
     }
     prod['other_chapters'] = 'chapters not listed above are scripts and intonation only'
     write_json(prod_path, prod)
-    script_path = base / 'chapters' / f'script-ch{chapter:02}.json'
+    script_path = base / 'chapters' / f'ch{chapter:02}' / 'script.json'
     script = read_json(script_path)
     script['synthesis_status'] = f'SYNTHESIZED_CHAPTER_{chapter:02}'
     script['audio_receipt'] = {

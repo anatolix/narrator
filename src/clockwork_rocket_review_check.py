@@ -17,7 +17,7 @@ def main():
     parser.add_argument('--chapter', type=int, required=True)
     parser.add_argument('--ranges', type=Path, required=True)
     args = parser.parse_args()
-    script = json.loads((SCRIPTS / f'script-ch{args.chapter:02}.json').read_text(encoding='utf-8'))
+    script = json.loads((SCRIPTS / f'ch{args.chapter:02}' / 'script.json').read_text(encoding='utf-8'))
     roles = [s['role'] for s in script['segments']]
     review = json.loads(args.ranges.read_text(encoding='utf-8'))
     if int(review.get('chapter', 0)) != args.chapter:

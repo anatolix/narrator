@@ -45,6 +45,16 @@ TEXT_FIXES = {
     ('roles_full-ch01.md', 37): [('(The Orthogonal -1)', '(The Orthogonal one)')],
 }
 
+# Review-confirmed stress corrections. Applied to the source before +vowel -> acute
+# conversion; the extra capital letter is what forces ElevenLabs to stress the
+# right syllable in words where the model otherwise defaults incorrectly.
+STRESS_FIXES = {
+    ('roles_full-ch10.md', 191): [('крупн+ее', 'крупн+Ее')],
+    ('roles_full-ch10.md', 627): [('с+амой', 'сам+ой')],
+    ('roles_full-ch11.md', 635): [('с+амом', 'сам+ом')],
+    ('roles_full-ch12.md', 1051): [('прочн+ее', 'прочн+Ее')],
+}
+
 CANONICAL_TAGS = [
     'accusing', 'alarmed', 'amused', 'angry', 'anticipatory', 'anxious',
     'apologetic', 'awed', 'bitter', 'breathless', 'calm', 'clinical',
@@ -376,6 +386,13 @@ def parse_chapter(path: Path):
                 original = original.replace(old, new)
                 text_corrections.append({'line': ln, 'from': old, 'to': new,
                                          'reason': 'all-caps spelling caused letter-by-letter reading'})
+        for old, new in STRESS_FIXES.get((path.name, ln), []):
+            if old in original:
+                original = original.replace(old, new)
+                text_corrections.append({
+                    'line': ln, 'from': old, 'to': new,
+                    'reason': 'stress correction from listening review',
+                })
         fixed = ROLE_FIXES.get((path.name, ln))
         if fixed and fixed != role:
             role_corrections.append({'line': ln, 'from': role, 'to': fixed,
@@ -640,7 +657,7 @@ def build_chapter(ch: dict, cast: dict, out: Path, reviewed=None):
         'default_gap': ch['default_gap'],
         'segments': segments,
     }
-    write_json(out / 'chapters' / f'script-ch{ch_num:02}.json', script)
+    write_json(out / 'chapters' / f'ch{ch_num:02}' / 'script.json', script)
     intonation = {
         'chapter': ch_num,
         'source_sha256': ch['source_sha256'],
@@ -652,7 +669,7 @@ def build_chapter(ch: dict, cast: dict, out: Path, reviewed=None):
     }
     if reviewed is not None:
         intonation['ranges'] = reviewed['ranges']
-    write_json(out / 'intonation' / f'ch{ch_num:02}.json', intonation)
+    write_json(out / 'chapters' / f'ch{ch_num:02}' / 'intonation.json', intonation)
     write_human(ch, ch_num, segments, out, reviewed=reviewed is not None)
     return script, segments
 
@@ -692,8 +709,7 @@ def write_readme(chapters, total_segments, total_chars, cast, out: Path, reviewe
 Это отдельная редакция на ElevenLabs: существующие аудио и видео не заменены.
 24 главы разобраны на {total_segments} фраз ({total_chars} символов); для каждой
 главы есть человекочитаемый chapters/chNN/human.md, машинный
-chapters/script-chNN.json и отдельная интонационная разметка
-intonation/chNN.json.
+chapters/chNN/script.json и разметка chapters/chNN/intonation.json.
 
 ## Что сделано
 
@@ -716,9 +732,9 @@ intonation/chNN.json.
 
 - chapters/chNN/human.md — сценарий для чтения: номер, роль, теги, ремарка,
   затем текст с ударениями.
-- chapters/script-chNN.json — вход синтеза: в TTS передаётся только
+- chapters/chNN/script.json — вход синтеза: в TTS передаётся только
   segments[].text.
-- intonation/chNN.json — отдельная разметка, пригодная для повторной сборки.
+- chapters/chNN/intonation.json — отдельная разметка, пригодная для повторной сборки.
 - cast.json / CAST.md — голоса.
 - manifest.json — главы, хеши, объёмы.
 - tag-vocabulary.json — канонические теги.
@@ -820,7 +836,7 @@ def validate():
     for path in paths:
         ch_num = int(re.search(r'ch(\d+)', path.name)[1])
         ch = parse_chapter(path)
-        script_path = OUTPUT / 'chapters' / f'script-ch{ch_num:02}.json'
+        script_path = OUTPUT / 'chapters' / f'ch{ch_num:02}' / 'script.json'
         human_path = OUTPUT / 'chapters' / f'ch{ch_num:02}' / 'human.md'
         if not script_path.is_file() or not human_path.is_file():
             errors.append(f'ch{ch_num:02}: missing output')
@@ -862,8 +878,9 @@ def validate():
         raise SystemExit(1)
 
 
-def apply_reviews(review_dir: Path):
-    review_dir = Path(review_dir)
+def apply_reviews(review_dir: Path = None):
+    if review_dir is not None:
+        review_dir = Path(review_dir)
     paths = sorted(SOURCE.glob('roles_full-ch*.md'))
     if len(paths) != CHAPTERS:
         raise ValueError(f'Expected {CHAPTERS} chapters, found {len(paths)}')
@@ -874,7 +891,8 @@ def apply_reviews(review_dir: Path):
     total_chars = 0
     for ch in chapters:
         ch_num = int(re.search(r'ch(\d+)', ch['path'].name)[1])
-        path = review_dir / f'ch{ch_num:02}.json'
+        path = (review_dir / f'ch{ch_num:02}.json' if review_dir is not None
+                else OUTPUT / 'chapters' / f'ch{ch_num:02}' / 'intonation.json')
         if not path.is_file():
             raise FileNotFoundError(f'missing review: {path}')
         reviewed = read_json(path)
@@ -912,8 +930,6 @@ if __name__ == '__main__':
     if args.stage == 'build':
         build()
     elif args.stage == 'apply':
-        if args.review_dir is None:
-            parser.error('--review-dir is required for apply')
         apply_reviews(args.review_dir)
     else:
         validate()

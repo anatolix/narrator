@@ -5,8 +5,7 @@
 Это отдельная редакция на ElevenLabs: существующие аудио и видео не заменены.
 24 главы разобраны на 9694 фраз (876190 символов); для каждой
 главы есть человекочитаемый chapters/chNN/human.md, машинный
-chapters/script-chNN.json и отдельная интонационная разметка
-intonation/chNN.json.
+chapters/chNN/script.json и разметка chapters/chNN/intonation.json.
 
 ## Состояние озвучки
 
@@ -45,9 +44,9 @@ intonation/chNN.json.
 
 - chapters/chNN/human.md — сценарий для чтения: номер, роль, теги, ремарка,
   затем текст с ударениями.
-- chapters/script-chNN.json — вход синтеза: в TTS передаётся только
+- chapters/chNN/script.json — вход синтеза: в TTS передаётся только
   segments[].text.
-- intonation/chNN.json — отдельная разметка, пригодная для повторной сборки.
+- chapters/chNN/intonation.json — отдельная разметка, пригодная для повторной сборки.
 - cast.json / CAST.md — голоса.
 - manifest.json — главы, хеши, объёмы.
 - tag-vocabulary.json — канонические теги.
