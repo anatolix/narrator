@@ -1,0 +1,22 @@
+{
+  "version": "v3EL",
+  "chapter": 14,
+  "reason": "The laugh was on the attribution 'шутила Ялда' instead of the joke line; the attribution was also voiced by YALDA, not the narrator.",
+  "segments": {
+    "8": {
+      "role": "ДИКТОР",
+      "tags": ["amused", "dry"],
+      "direction": "С усмешкой, почти смешком; «Мастерски исполненные заводные фигурки» — тепло, запятую выдержать."
+    },
+    "9": {
+      "role": "ДИКТОР",
+      "tags": ["measured"],
+      "direction": "Коротко, нейтрально; не изображать смех."
+    },
+    "10": {
+      "role": "ДИКТОР",
+      "tags": ["dry"],
+      "direction": "Сухо продолжить мысль; на «новые протоколы» — лёгкий нажим, как на неизбежности."
+    }
+  }
+}
