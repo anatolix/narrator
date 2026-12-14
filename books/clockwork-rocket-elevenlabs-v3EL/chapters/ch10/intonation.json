@@ -1298,8 +1298,7 @@
     {
       "id": 165,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с жестом; на «подняв руку» — пауза."
     },
@@ -1741,8 +1740,7 @@
     {
       "id": 221,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с нажимом; не срываться в крик."
     },
@@ -2577,8 +2575,7 @@
     {
       "id": 327,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с нажимом; не срываться."
     },
@@ -2688,8 +2685,7 @@
     {
       "id": 341,
       "tags": [
-        "tense",
-        "anxious"
+        "measured"
       ],
       "direction": "Тихо, с нарастающей тревогой; на «циферблатом» — пауза."
     },
@@ -2767,16 +2763,14 @@
     {
       "id": 351,
       "tags": [
-        "shocked",
-        "incredulous"
+        "measured"
       ],
       "direction": "Быстрее, с нарастающим недоумением; на «спираль» — пауза."
     },
     {
       "id": 352,
       "tags": [
-        "shocked",
-        "incredulous"
+        "measured"
       ],
       "direction": "Быстрее, с нарастающим недоумением; на «спираль» — пауза."
     },
@@ -2815,16 +2809,14 @@
     {
       "id": 357,
       "tags": [
-        "shocked",
-        "restrained"
+        "measured"
       ],
       "direction": "Сдержанно, с тенью потрясения; на «вернул самообладание» — легче."
     },
     {
       "id": 358,
       "tags": [
-        "shocked",
-        "restrained"
+        "measured"
       ],
       "direction": "Сдержанно, с тенью потрясения; на «вернул самообладание» — легче."
     },
@@ -2987,8 +2979,7 @@
     {
       "id": 379,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Коротко, с удивлением; не изображать жужжание."
     },
@@ -3333,8 +3324,7 @@
     {
       "id": 423,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Коротко, с удивлением; пауза перед его репликой."
     },
@@ -3372,7 +3362,6 @@
     {
       "id": 428,
       "tags": [
-        "shocked",
         "measured"
       ],
       "direction": "Коротко, с паузой изумления; голос на миг теряет опору."
@@ -3742,8 +3731,7 @@
     {
       "id": 475,
       "tags": [
-        "measured",
-        "frustrated"
+        "measured"
       ],
       "direction": "Коротко, с раздражением; не изображать персонажа."
     },
@@ -3781,7 +3769,6 @@
     {
       "id": 480,
       "tags": [
-        "frustrated",
         "measured"
       ],
       "direction": "Коротко, с нажимом; голос набирает жёсткость."
@@ -4120,8 +4107,7 @@
     {
       "id": 523,
       "tags": [
-        "horrified",
-        "reflective"
+        "measured"
       ],
       "direction": "Тихо, с нарастающим внутренним протестом; на «абсурдным выводам» — нажим."
     },
@@ -5507,8 +5493,7 @@
       "start": 165,
       "end": 165,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с жестом; на «подняв руку» — пауза."
     },
@@ -5880,8 +5865,7 @@
       "start": 221,
       "end": 221,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с нажимом; не срываться в крик."
     },
@@ -6642,8 +6626,7 @@
       "start": 327,
       "end": 327,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с нажимом; не срываться."
     },
@@ -6731,8 +6714,7 @@
       "start": 341,
       "end": 341,
       "tags": [
-        "tense",
-        "anxious"
+        "measured"
       ],
       "direction": "Тихо, с нарастающей тревогой; на «циферблатом» — пауза."
     },
@@ -6811,8 +6793,7 @@
       "start": 351,
       "end": 352,
       "tags": [
-        "shocked",
-        "incredulous"
+        "measured"
       ],
       "direction": "Быстрее, с нарастающим недоумением; на «спираль» — пауза."
     },
@@ -6838,8 +6819,7 @@
       "start": 357,
       "end": 358,
       "tags": [
-        "shocked",
-        "restrained"
+        "measured"
       ],
       "direction": "Сдержанно, с тенью потрясения; на «вернул самообладание» — легче."
     },
@@ -7014,8 +6994,7 @@
       "start": 379,
       "end": 379,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Коротко, с удивлением; не изображать жужжание."
     },
@@ -7360,8 +7339,7 @@
       "start": 423,
       "end": 423,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Коротко, с удивлением; пауза перед его репликой."
     },
@@ -7404,7 +7382,6 @@
       "start": 428,
       "end": 428,
       "tags": [
-        "shocked",
         "measured"
       ],
       "direction": "Коротко, с паузой изумления; голос на миг теряет опору."
@@ -7759,8 +7736,7 @@
       "start": 475,
       "end": 475,
       "tags": [
-        "measured",
-        "frustrated"
+        "measured"
       ],
       "direction": "Коротко, с раздражением; не изображать персонажа."
     },
@@ -7803,7 +7779,6 @@
       "start": 480,
       "end": 480,
       "tags": [
-        "frustrated",
         "measured"
       ],
       "direction": "Коротко, с нажимом; голос набирает жёсткость."
@@ -8114,8 +8089,7 @@
       "start": 523,
       "end": 523,
       "tags": [
-        "horrified",
-        "reflective"
+        "measured"
       ],
       "direction": "Тихо, с нарастающим внутренним протестом; на «абсурдным выводам» — нажим."
     },

@@ -1618,8 +1618,7 @@
     {
       "id": 206,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Нейтрально передать изумление; не изображать его."
     },
@@ -1665,7 +1664,6 @@
     {
       "id": 212,
       "tags": [
-        "frustrated",
         "measured"
       ],
       "direction": "С раздражением, но ровно; на «осе́ла» — короткая пауза."
@@ -1997,8 +1995,7 @@
     {
       "id": 254,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Нейтрально передать удивление; не изображать его."
     },
@@ -2428,8 +2425,7 @@
     {
       "id": 309,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Нейтрально передать жар; не изображать его."
     },
@@ -3853,8 +3849,7 @@
       "start": 206,
       "end": 206,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Нейтрально передать изумление; не изображать его."
     },
@@ -3897,7 +3892,6 @@
       "start": 212,
       "end": 212,
       "tags": [
-        "frustrated",
         "measured"
       ],
       "direction": "С раздражением, но ровно; на «осе́ла» — короткая пауза."
@@ -4154,8 +4148,7 @@
       "start": 254,
       "end": 254,
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Нейтрально передать удивление; не изображать его."
     },
@@ -4578,8 +4571,7 @@
       "start": 309,
       "end": 309,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Нейтрально передать жар; не изображать его."
     },

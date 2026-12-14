@@ -840,7 +840,7 @@
     {
       "id": 108,
       "tags": [
-        "impatient"
+        "measured"
       ],
       "direction": "Коротко, с оттенком нетерпения."
     },
@@ -1348,8 +1348,7 @@
     {
       "id": 174,
       "tags": [
-        "anxious",
-        "reflective"
+        "measured"
       ],
       "direction": "С тревогой; «привела бы в ужас» — чуть быстрее."
     },
@@ -2051,8 +2050,7 @@
     {
       "id": 265,
       "tags": [
-        "grave",
-        "menacing"
+        "measured"
       ],
       "direction": "Сдержанно, но с угрозой; «не на шутку разозлился» — с нажимом."
     },
@@ -2081,8 +2079,7 @@
     {
       "id": 269,
       "tags": [
-        "tense",
-        "menacing"
+        "measured"
       ],
       "direction": "Замедлиться; «обхватил руками Амату» — с нажимом."
     },
@@ -2097,48 +2094,42 @@
     {
       "id": 271,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Быстрее; «Амата проснулась» — с нажимом."
     },
     {
       "id": 272,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "С напряжением; «упала на землю» — короткая пауза."
     },
     {
       "id": 273,
       "tags": [
-        "desperate",
-        "urgent"
+        "measured"
       ],
       "direction": "Сдавленно, быстро; «спасался бегством» — с нажимом."
     },
     {
       "id": 274,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Быстрее, с нарастанием; «двигался быстрее» — пауза."
     },
     {
       "id": 275,
       "tags": [
-        "horrified",
-        "urgent"
+        "measured"
       ],
       "direction": "С ужасом, быстрее; «схватил мальчика» — резко."
     },
     {
       "id": 276,
       "tags": [
-        "horrified",
-        "grave"
+        "measured"
       ],
       "direction": "Тише и страшнее; перед «проглотить» — пауза."
     },
@@ -2404,16 +2395,14 @@
     {
       "id": 310,
       "tags": [
-        "grave",
-        "accusing"
+        "measured"
       ],
       "direction": "Твёрдо, с горечью; «не виновата» — с нажимом."
     },
     {
       "id": 311,
       "tags": [
-        "sorrowful",
-        "emphatic"
+        "measured"
       ],
       "direction": "Тише, но с силой; «не заслужила» — пауза."
     },
@@ -2491,8 +2480,7 @@
     {
       "id": 321,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Быстрее, с напряжением; «принял фигурки за детей» — с нажимом."
     },
@@ -2523,8 +2511,7 @@
     {
       "id": 325,
       "tags": [
-        "horrified",
-        "tense"
+        "measured"
       ],
       "direction": "С ужасом, но ровно; «проглотила древесника» — пауза."
     },
@@ -2547,24 +2534,21 @@
     {
       "id": 328,
       "tags": [
-        "horrified",
-        "clinical"
+        "measured"
       ],
       "direction": "Точно, но с ужасом; «плоть перетекала» — не торопить."
     },
     {
       "id": 329,
       "tags": [
-        "desperate",
-        "focused"
+        "measured"
       ],
       "direction": "Собранно, на пределе; «отрезать звериную голову» — с нажимом."
     },
     {
       "id": 330,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "С резкой паузой; «из её груди выросла голова» — тише."
     },
@@ -2587,8 +2571,7 @@
     {
       "id": 333,
       "tags": [
-        "relieved",
-        "shocked"
+        "measured"
       ],
       "direction": "С облегчением и изумлением; «жил внутри древесника» — пауза."
     },
@@ -4177,8 +4160,7 @@
     {
       "id": 537,
       "tags": [
-        "incredulous",
-        "reflective"
+        "measured"
       ],
       "direction": "С недоверием; «не знают взрослые?» — подъём."
     },
@@ -4271,8 +4253,7 @@
     {
       "id": 549,
       "tags": [
-        "incredulous",
-        "reflective"
+        "measured"
       ],
       "direction": "С удивлением; «у своего ровесника?» — подъём."
     },
@@ -4886,8 +4867,7 @@
     {
       "id": 628,
       "tags": [
-        "excited",
-        "hopeful"
+        "measured"
       ],
       "direction": "С радостным облегчением; «наконец сумела» — с нажимом."
     },
@@ -4964,8 +4944,7 @@
     {
       "id": 638,
       "tags": [
-        "shocked",
-        "alarmed"
+        "measured"
       ],
       "direction": "С резким пробуждением; «яркое свечение» — быстрее."
     },
@@ -4980,8 +4959,7 @@
     {
       "id": 640,
       "tags": [
-        "concerned",
-        "urgent"
+        "measured"
       ],
       "direction": "С тревогой; «поднялась на ноги» — быстрее."
     },
@@ -4996,31 +4974,28 @@
     {
       "id": 642,
       "tags": [
-        "horrified",
-        "shocked"
+        "measured"
       ],
       "direction": "С ужасом; «прямо на его коже» — тише."
     },
     {
       "id": 643,
       "tags": [
-        "concerned",
-        "urgent"
+        "measured"
       ],
       "direction": "С тревогой; «метался из стороны в сторону» — быстрее."
     },
     {
       "id": 644,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "С напряжением; «они были настойчивы» — с нажимом."
     },
     {
       "id": 645,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Громче, коротко; «позвала Вито» — пауза."
     },
@@ -5043,31 +5018,27 @@
     {
       "id": 648,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстрее, собранно; «отчётливо разглядеть» — с нажимом."
     },
     {
       "id": 649,
       "tags": [
-        "clinical",
-        "horrified"
+        "measured"
       ],
       "direction": "Точно, но с ужасом; «уносили с собой частичку» — пауза."
     },
     {
       "id": 650,
       "tags": [
-        "awed",
-        "horrified"
+        "measured"
       ],
       "direction": "С изумлением и страхом; «не перенимали их свет» — тише."
     },
     {
       "id": 651,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Собранно, с тревогой; «с противоположной стороны» — пауза."
@@ -5098,7 +5069,6 @@
     {
       "id": 655,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Быстрее, с надеждой; «отец ей поможет» — пауза."
@@ -5169,16 +5139,14 @@
     {
       "id": 664,
       "tags": [
-        "horrified",
-        "precise"
+        "measured"
       ],
       "direction": "С ужасом, точно; «мерцающая жёлтая клякса» — пауза."
     },
     {
       "id": 665,
       "tags": [
-        "alarmed",
-        "precise"
+        "measured"
       ],
       "direction": "Быстрее; «с пугающей скоростью» — с нажимом."
     },
@@ -5232,8 +5200,7 @@
     {
       "id": 672,
       "tags": [
-        "alarmed",
-        "shocked"
+        "measured"
       ],
       "direction": "С резким ударом света; «стало темнее» — пауза."
     },
@@ -5248,7 +5215,6 @@
     {
       "id": 674,
       "tags": [
-        "shocked",
         "measured"
       ],
       "direction": "С паузой; «неожиданно заявил» — тише."
@@ -5280,8 +5246,7 @@
     {
       "id": 678,
       "tags": [
-        "shocked",
-        "grave"
+        "measured"
       ],
       "direction": "С паузой; «потрясена» — тише."
     },
@@ -5319,31 +5284,27 @@
     {
       "id": 683,
       "tags": [
-        "tense",
-        "horrified"
+        "measured"
       ],
       "direction": "С нарастанием; «ослепительно яркой вспышке» — пауза."
     },
     {
       "id": 684,
       "tags": [
-        "shocked",
-        "dry"
+        "measured"
       ],
       "direction": "С горькой иронией; «это был зудень» — тише."
     },
     {
       "id": 685,
       "tags": [
-        "horrified",
-        "clinical"
+        "measured"
       ],
       "direction": "С ужасом, точно; «ярче самого Солнца» — пауза."
     },
     {
       "id": 686,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Быстрее; «наполовину ослепшая» — с нажимом."
@@ -5391,8 +5352,7 @@
     {
       "id": 692,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Быстрее; «бросилась бежать» — с нажимом."
     },
@@ -5439,16 +5399,14 @@
     {
       "id": 698,
       "tags": [
-        "tense",
-        "horrified"
+        "measured"
       ],
       "direction": "С напряжением; «третья вспышка» — пауза."
     },
     {
       "id": 699,
       "tags": [
-        "shocked",
-        "horrified"
+        "measured"
       ],
       "direction": "Сбивчиво, тише; «призрачный лес» — пауза."
     },
@@ -5463,7 +5421,7 @@
     {
       "id": 701,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Коротко, громче; без паузы."
     },
@@ -5509,8 +5467,7 @@
     {
       "id": 707,
       "tags": [
-        "desperate",
-        "tense"
+        "measured"
       ],
       "direction": "Быстрее, с напряжением; «больше полагаясь на осязание» — не торопить."
     },
@@ -5533,8 +5490,7 @@
     {
       "id": 710,
       "tags": [
-        "measured",
-        "urgent"
+        "measured"
       ],
       "direction": "Ровно, но быстрее; «выбрались из леса» — пауза."
     },
@@ -5573,32 +5529,28 @@
     {
       "id": 715,
       "tags": [
-        "alarmed",
-        "shocked"
+        "measured"
       ],
       "direction": "Резко, с ударом; «порыв ветра» — быстрее."
     },
     {
       "id": 716,
       "tags": [
-        "panicked",
-        "horrified"
+        "measured"
       ],
       "direction": "С паникой; «тимпа́н застыл» — сдавленно."
     },
     {
       "id": 717,
       "tags": [
-        "horrified",
-        "uncertain"
+        "measured"
       ],
       "direction": "Сбивчиво, с ужасом; «мёртвая шелуха» — пауза."
     },
     {
       "id": 718,
       "tags": [
-        "anxious",
-        "focused"
+        "measured"
       ],
       "direction": "С тревогой; «боялась поднять глаза» — тише."
     },
@@ -6672,7 +6624,7 @@
       "start": 108,
       "end": 108,
       "tags": [
-        "impatient"
+        "measured"
       ],
       "direction": "Коротко, с оттенком нетерпения."
     },
@@ -7237,8 +7189,7 @@
       "start": 174,
       "end": 174,
       "tags": [
-        "anxious",
-        "reflective"
+        "measured"
       ],
       "direction": "С тревогой; «привела бы в ужас» — чуть быстрее."
     },
@@ -7918,8 +7869,7 @@
       "start": 265,
       "end": 265,
       "tags": [
-        "grave",
-        "menacing"
+        "measured"
       ],
       "direction": "Сдержанно, но с угрозой; «не на шутку разозлился» — с нажимом."
     },
@@ -7952,8 +7902,7 @@
       "start": 269,
       "end": 269,
       "tags": [
-        "tense",
-        "menacing"
+        "measured"
       ],
       "direction": "Замедлиться; «обхватил руками Амату» — с нажимом."
     },
@@ -7970,8 +7919,7 @@
       "start": 271,
       "end": 271,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Быстрее; «Амата проснулась» — с нажимом."
     },
@@ -7979,8 +7927,7 @@
       "start": 272,
       "end": 272,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "С напряжением; «упала на землю» — короткая пауза."
     },
@@ -7988,8 +7935,7 @@
       "start": 273,
       "end": 273,
       "tags": [
-        "desperate",
-        "urgent"
+        "measured"
       ],
       "direction": "Сдавленно, быстро; «спасался бегством» — с нажимом."
     },
@@ -7997,8 +7943,7 @@
       "start": 274,
       "end": 274,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Быстрее, с нарастанием; «двигался быстрее» — пауза."
     },
@@ -8006,8 +7951,7 @@
       "start": 275,
       "end": 275,
       "tags": [
-        "horrified",
-        "urgent"
+        "measured"
       ],
       "direction": "С ужасом, быстрее; «схватил мальчика» — резко."
     },
@@ -8015,8 +7959,7 @@
       "start": 276,
       "end": 276,
       "tags": [
-        "horrified",
-        "grave"
+        "measured"
       ],
       "direction": "Тише и страшнее; перед «проглотить» — пауза."
     },
@@ -8281,8 +8224,7 @@
       "start": 310,
       "end": 310,
       "tags": [
-        "grave",
-        "accusing"
+        "measured"
       ],
       "direction": "Твёрдо, с горечью; «не виновата» — с нажимом."
     },
@@ -8290,8 +8232,7 @@
       "start": 311,
       "end": 311,
       "tags": [
-        "sorrowful",
-        "emphatic"
+        "measured"
       ],
       "direction": "Тише, но с силой; «не заслужила» — пауза."
     },
@@ -8370,8 +8311,7 @@
       "start": 321,
       "end": 321,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Быстрее, с напряжением; «принял фигурки за детей» — с нажимом."
     },
@@ -8406,8 +8346,7 @@
       "start": 325,
       "end": 325,
       "tags": [
-        "horrified",
-        "tense"
+        "measured"
       ],
       "direction": "С ужасом, но ровно; «проглотила древесника» — пауза."
     },
@@ -8433,8 +8372,7 @@
       "start": 328,
       "end": 328,
       "tags": [
-        "horrified",
-        "clinical"
+        "measured"
       ],
       "direction": "Точно, но с ужасом; «плоть перетекала» — не торопить."
     },
@@ -8442,8 +8380,7 @@
       "start": 329,
       "end": 329,
       "tags": [
-        "desperate",
-        "focused"
+        "measured"
       ],
       "direction": "Собранно, на пределе; «отрезать звериную голову» — с нажимом."
     },
@@ -8451,8 +8388,7 @@
       "start": 330,
       "end": 330,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "С резкой паузой; «из её груди выросла голова» — тише."
     },
@@ -8478,8 +8414,7 @@
       "start": 333,
       "end": 333,
       "tags": [
-        "relieved",
-        "shocked"
+        "measured"
       ],
       "direction": "С облегчением и изумлением; «жил внутри древесника» — пауза."
     },
@@ -10101,8 +10036,7 @@
       "start": 537,
       "end": 537,
       "tags": [
-        "incredulous",
-        "reflective"
+        "measured"
       ],
       "direction": "С недоверием; «не знают взрослые?» — подъём."
     },
@@ -10207,8 +10141,7 @@
       "start": 549,
       "end": 549,
       "tags": [
-        "incredulous",
-        "reflective"
+        "measured"
       ],
       "direction": "С удивлением; «у своего ровесника?» — подъём."
     },
@@ -10856,8 +10789,7 @@
       "start": 628,
       "end": 628,
       "tags": [
-        "excited",
-        "hopeful"
+        "measured"
       ],
       "direction": "С радостным облегчением; «наконец сумела» — с нажимом."
     },
@@ -10944,8 +10876,7 @@
       "start": 638,
       "end": 638,
       "tags": [
-        "shocked",
-        "alarmed"
+        "measured"
       ],
       "direction": "С резким пробуждением; «яркое свечение» — быстрее."
     },
@@ -10962,8 +10893,7 @@
       "start": 640,
       "end": 640,
       "tags": [
-        "concerned",
-        "urgent"
+        "measured"
       ],
       "direction": "С тревогой; «поднялась на ноги» — быстрее."
     },
@@ -10980,8 +10910,7 @@
       "start": 642,
       "end": 642,
       "tags": [
-        "horrified",
-        "shocked"
+        "measured"
       ],
       "direction": "С ужасом; «прямо на его коже» — тише."
     },
@@ -10989,8 +10918,7 @@
       "start": 643,
       "end": 643,
       "tags": [
-        "concerned",
-        "urgent"
+        "measured"
       ],
       "direction": "С тревогой; «метался из стороны в сторону» — быстрее."
     },
@@ -10998,8 +10926,7 @@
       "start": 644,
       "end": 644,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "С напряжением; «они были настойчивы» — с нажимом."
     },
@@ -11007,7 +10934,7 @@
       "start": 645,
       "end": 645,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Громче, коротко; «позвала Вито» — пауза."
     },
@@ -11024,8 +10951,7 @@
       "start": 648,
       "end": 648,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстрее, собранно; «отчётливо разглядеть» — с нажимом."
     },
@@ -11033,8 +10959,7 @@
       "start": 649,
       "end": 649,
       "tags": [
-        "clinical",
-        "horrified"
+        "measured"
       ],
       "direction": "Точно, но с ужасом; «уносили с собой частичку» — пауза."
     },
@@ -11042,8 +10967,7 @@
       "start": 650,
       "end": 650,
       "tags": [
-        "awed",
-        "horrified"
+        "measured"
       ],
       "direction": "С изумлением и страхом; «не перенимали их свет» — тише."
     },
@@ -11051,7 +10975,6 @@
       "start": 651,
       "end": 651,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Собранно, с тревогой; «с противоположной стороны» — пауза."
@@ -11086,7 +11009,6 @@
       "start": 655,
       "end": 655,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Быстрее, с надеждой; «отец ей поможет» — пауза."
@@ -11158,8 +11080,7 @@
       "start": 664,
       "end": 664,
       "tags": [
-        "horrified",
-        "precise"
+        "measured"
       ],
       "direction": "С ужасом, точно; «мерцающая жёлтая клякса» — пауза."
     },
@@ -11167,8 +11088,7 @@
       "start": 665,
       "end": 665,
       "tags": [
-        "alarmed",
-        "precise"
+        "measured"
       ],
       "direction": "Быстрее; «с пугающей скоростью» — с нажимом."
     },
@@ -11220,8 +11140,7 @@
       "start": 672,
       "end": 672,
       "tags": [
-        "alarmed",
-        "shocked"
+        "measured"
       ],
       "direction": "С резким ударом света; «стало темнее» — пауза."
     },
@@ -11238,7 +11157,6 @@
       "start": 674,
       "end": 674,
       "tags": [
-        "shocked",
         "measured"
       ],
       "direction": "С паузой; «неожиданно заявил» — тише."
@@ -11265,8 +11183,7 @@
       "start": 678,
       "end": 678,
       "tags": [
-        "shocked",
-        "grave"
+        "measured"
       ],
       "direction": "С паузой; «потрясена» — тише."
     },
@@ -11309,8 +11226,7 @@
       "start": 683,
       "end": 683,
       "tags": [
-        "tense",
-        "horrified"
+        "measured"
       ],
       "direction": "С нарастанием; «ослепительно яркой вспышке» — пауза."
     },
@@ -11318,8 +11234,7 @@
       "start": 684,
       "end": 684,
       "tags": [
-        "shocked",
-        "dry"
+        "measured"
       ],
       "direction": "С горькой иронией; «это был зудень» — тише."
     },
@@ -11327,8 +11242,7 @@
       "start": 685,
       "end": 685,
       "tags": [
-        "horrified",
-        "clinical"
+        "measured"
       ],
       "direction": "С ужасом, точно; «ярче самого Солнца» — пауза."
     },
@@ -11336,7 +11250,6 @@
       "start": 686,
       "end": 686,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Быстрее; «наполовину ослепшая» — с нажимом."
@@ -11390,8 +11303,7 @@
       "start": 692,
       "end": 692,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Быстрее; «бросилась бежать» — с нажимом."
     },
@@ -11444,8 +11356,7 @@
       "start": 698,
       "end": 698,
       "tags": [
-        "tense",
-        "horrified"
+        "measured"
       ],
       "direction": "С напряжением; «третья вспышка» — пауза."
     },
@@ -11453,8 +11364,7 @@
       "start": 699,
       "end": 699,
       "tags": [
-        "shocked",
-        "horrified"
+        "measured"
       ],
       "direction": "Сбивчиво, тише; «призрачный лес» — пауза."
     },
@@ -11471,7 +11381,7 @@
       "start": 701,
       "end": 701,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Коротко, громче; без паузы."
     },
@@ -11523,8 +11433,7 @@
       "start": 707,
       "end": 707,
       "tags": [
-        "desperate",
-        "tense"
+        "measured"
       ],
       "direction": "Быстрее, с напряжением; «больше полагаясь на осязание» — не торопить."
     },
@@ -11550,8 +11459,7 @@
       "start": 710,
       "end": 710,
       "tags": [
-        "measured",
-        "urgent"
+        "measured"
       ],
       "direction": "Ровно, но быстрее; «выбрались из леса» — пауза."
     },
@@ -11595,8 +11503,7 @@
       "start": 715,
       "end": 715,
       "tags": [
-        "alarmed",
-        "shocked"
+        "measured"
       ],
       "direction": "Резко, с ударом; «порыв ветра» — быстрее."
     },
@@ -11604,8 +11511,7 @@
       "start": 716,
       "end": 716,
       "tags": [
-        "panicked",
-        "horrified"
+        "measured"
       ],
       "direction": "С паникой; «тимпа́н застыл» — сдавленно."
     },
@@ -11613,8 +11519,7 @@
       "start": 717,
       "end": 717,
       "tags": [
-        "horrified",
-        "uncertain"
+        "measured"
       ],
       "direction": "Сбивчиво, с ужасом; «мёртвая шелуха» — пауза."
     },
@@ -11622,8 +11527,7 @@
       "start": 718,
       "end": 718,
       "tags": [
-        "anxious",
-        "focused"
+        "measured"
       ],
       "direction": "С тревогой; «боялась поднять глаза» — тише."
     },

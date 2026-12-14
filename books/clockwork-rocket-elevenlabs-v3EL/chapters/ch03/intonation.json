@@ -111,16 +111,14 @@
     {
       "id": 14,
       "tags": [
-        "anticipatory",
-        "urgent"
+        "measured"
       ],
       "direction": "Собранно и быстро; часы бьют — маленькая пауза."
     },
     {
       "id": 15,
       "tags": [
-        "anticipatory",
-        "urgent"
+        "measured"
       ],
       "direction": "Собранно и быстро; часы бьют — маленькая пауза."
     },
@@ -1581,16 +1579,14 @@
     {
       "id": 201,
       "tags": [
-        "reflective",
-        "emphatic"
+        "measured"
       ],
       "direction": "Держать длинную мысль; на «недвусмысленный способ» — вес, не пафос."
     },
     {
       "id": 202,
       "tags": [
-        "reflective",
-        "emphatic"
+        "measured"
       ],
       "direction": "Держать длинную мысль; на «недвусмысленный способ» — вес, не пафос."
     },
@@ -1921,8 +1917,7 @@
     {
       "id": 244,
       "tags": [
-        "grave",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко и веско; «просто невозможно» — пауза."
     },
@@ -1960,8 +1955,7 @@
     {
       "id": 249,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Быстро, с запинкой; «выпалила» — ускорение."
     },
@@ -1984,8 +1978,7 @@
     {
       "id": 252,
       "tags": [
-        "alarmed",
-        "urgent"
+        "measured"
       ],
       "direction": "Резко, коротко; окрик."
     },
@@ -2024,8 +2017,7 @@
     {
       "id": 257,
       "tags": [
-        "excited",
-        "tense"
+        "measured"
       ],
       "direction": "Сдержанно, но с дрожью; «покалывать» — пауза."
     },
@@ -2087,8 +2079,7 @@
     {
       "id": 265,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Сдержанно, с весом; «дерзостью» — пауза."
     },
@@ -2118,16 +2109,14 @@
     {
       "id": 269,
       "tags": [
-        "shocked",
-        "hopeful"
+        "measured"
       ],
       "direction": "Почти без голоса, затем тихо — «воспринял предложение всерьёз»."
     },
     {
       "id": 270,
       "tags": [
-        "shocked",
-        "hopeful"
+        "measured"
       ],
       "direction": "Почти без голоса, затем тихо — «воспринял предложение всерьёз»."
     },
@@ -2435,8 +2424,7 @@
     {
       "id": 309,
       "tags": [
-        "matter-of-fact",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с весом; «абсолютно одинаково» — пауза."
     },
@@ -2603,8 +2591,7 @@
     {
       "id": 330,
       "tags": [
-        "impatient",
-        "dry"
+        "measured"
       ],
       "direction": "С раздражением; коротко, себе под нос."
     },
@@ -2714,8 +2701,7 @@
     {
       "id": 344,
       "tags": [
-        "precise",
-        "emphatic"
+        "measured"
       ],
       "direction": "С весом; «первую надёжную оценку» — нажим."
     },
@@ -2809,16 +2795,14 @@
     {
       "id": 356,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Коротко; затем тише и медленнее — «инфантильных оскорблений»."
     },
     {
       "id": 357,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Коротко; затем тише и медленнее — «инфантильных оскорблений»."
     },
@@ -3016,8 +3000,7 @@
     {
       "id": 382,
       "tags": [
-        "impatient",
-        "dry"
+        "measured"
       ],
       "direction": "Низко и раздражённо; коротко, почти рычание."
     },
@@ -3040,16 +3023,14 @@
     {
       "id": 385,
       "tags": [
-        "sorrowful",
-        "desperate"
+        "measured"
       ],
       "direction": "Тихо, с тяжестью; «ни за что не удастся» — вес."
     },
     {
       "id": 386,
       "tags": [
-        "sorrowful",
-        "desperate"
+        "measured"
       ],
       "direction": "Тихо, с тяжестью; «ни за что не удастся» — вес."
     },
@@ -3064,7 +3045,6 @@
     {
       "id": 388,
       "tags": [
-        "alarmed",
         "measured"
       ],
       "direction": "Резко обернуться в голосе; коротко."
@@ -3664,8 +3644,7 @@
     {
       "id": 464,
       "tags": [
-        "reflective",
-        "bitter"
+        "measured"
       ],
       "direction": "Задумчиво, с горечью; «снисходительная диатриба» — нажим."
     },
@@ -3680,8 +3659,7 @@
     {
       "id": 466,
       "tags": [
-        "anxious",
-        "dry"
+        "measured"
       ],
       "direction": "С усмешкой над собой, но с тревогой; «не спасла бы» — нажим."
     },
@@ -3728,8 +3706,7 @@
     {
       "id": 472,
       "tags": [
-        "bitter",
-        "dry"
+        "measured"
       ],
       "direction": "С горькой усмешкой; «ни с чем» — пауза."
     },
@@ -3919,8 +3896,7 @@
     {
       "id": 496,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Тише и медленнее; «целая радикальная клика» — пауза."
     },
@@ -3974,8 +3950,7 @@
     {
       "id": 503,
       "tags": [
-        "emphatic",
-        "resolute"
+        "measured"
       ],
       "direction": "Как вызов себе; «только лишь из-за того» — нажим."
     },
@@ -4698,8 +4673,7 @@
     {
       "id": 594,
       "tags": [
-        "grave",
-        "desperate"
+        "measured"
       ],
       "direction": "Тяжело, с нажимом; «до конца́ свои́х дней» — замедлиться."
     },
@@ -4876,8 +4850,7 @@
       "start": 14,
       "end": 15,
       "tags": [
-        "anticipatory",
-        "urgent"
+        "measured"
       ],
       "direction": "Собранно и быстро; часы бьют — маленькая пауза."
     },
@@ -6200,8 +6173,7 @@
       "start": 201,
       "end": 202,
       "tags": [
-        "reflective",
-        "emphatic"
+        "measured"
       ],
       "direction": "Держать длинную мысль; на «недвусмысленный способ» — вес, не пафос."
     },
@@ -6502,8 +6474,7 @@
       "start": 244,
       "end": 244,
       "tags": [
-        "grave",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко и веско; «просто невозможно» — пауза."
     },
@@ -6537,8 +6508,7 @@
       "start": 249,
       "end": 249,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Быстро, с запинкой; «выпалила» — ускорение."
     },
@@ -6555,8 +6525,7 @@
       "start": 252,
       "end": 252,
       "tags": [
-        "alarmed",
-        "urgent"
+        "measured"
       ],
       "direction": "Резко, коротко; окрик."
     },
@@ -6591,8 +6560,7 @@
       "start": 257,
       "end": 257,
       "tags": [
-        "excited",
-        "tense"
+        "measured"
       ],
       "direction": "Сдержанно, но с дрожью; «покалывать» — пауза."
     },
@@ -6644,8 +6612,7 @@
       "start": 265,
       "end": 265,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Сдержанно, с весом; «дерзостью» — пауза."
     },
@@ -6670,8 +6637,7 @@
       "start": 269,
       "end": 270,
       "tags": [
-        "shocked",
-        "hopeful"
+        "measured"
       ],
       "direction": "Почти без голоса, затем тихо — «воспринял предложение всерьёз»."
     },
@@ -6928,8 +6894,7 @@
       "start": 309,
       "end": 309,
       "tags": [
-        "matter-of-fact",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с весом; «абсолютно одинаково» — пауза."
     },
@@ -7081,8 +7046,7 @@
       "start": 330,
       "end": 330,
       "tags": [
-        "impatient",
-        "dry"
+        "measured"
       ],
       "direction": "С раздражением; коротко, себе под нос."
     },
@@ -7170,8 +7134,7 @@
       "start": 344,
       "end": 344,
       "tags": [
-        "precise",
-        "emphatic"
+        "measured"
       ],
       "direction": "С весом; «первую надёжную оценку» — нажим."
     },
@@ -7268,8 +7231,7 @@
       "start": 356,
       "end": 357,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Коротко; затем тише и медленнее — «инфантильных оскорблений»."
     },
@@ -7438,8 +7400,7 @@
       "start": 382,
       "end": 382,
       "tags": [
-        "impatient",
-        "dry"
+        "measured"
       ],
       "direction": "Низко и раздражённо; коротко, почти рычание."
     },
@@ -7465,8 +7426,7 @@
       "start": 385,
       "end": 386,
       "tags": [
-        "sorrowful",
-        "desperate"
+        "measured"
       ],
       "direction": "Тихо, с тяжестью; «ни за что не удастся» — вес."
     },
@@ -7483,7 +7443,6 @@
       "start": 388,
       "end": 388,
       "tags": [
-        "alarmed",
         "measured"
       ],
       "direction": "Резко обернуться в голосе; коротко."
@@ -8033,8 +7992,7 @@
       "start": 464,
       "end": 464,
       "tags": [
-        "reflective",
-        "bitter"
+        "measured"
       ],
       "direction": "Задумчиво, с горечью; «снисходительная диатриба» — нажим."
     },
@@ -8051,8 +8009,7 @@
       "start": 466,
       "end": 466,
       "tags": [
-        "anxious",
-        "dry"
+        "measured"
       ],
       "direction": "С усмешкой над собой, но с тревогой; «не спасла бы» — нажим."
     },
@@ -8087,8 +8044,7 @@
       "start": 472,
       "end": 472,
       "tags": [
-        "bitter",
-        "dry"
+        "measured"
       ],
       "direction": "С горькой усмешкой; «ни с чем» — пауза."
     },
@@ -8266,8 +8222,7 @@
       "start": 496,
       "end": 496,
       "tags": [
-        "tense",
-        "shocked"
+        "measured"
       ],
       "direction": "Тише и медленнее; «целая радикальная клика» — пауза."
     },
@@ -8319,8 +8274,7 @@
       "start": 503,
       "end": 503,
       "tags": [
-        "emphatic",
-        "resolute"
+        "measured"
       ],
       "direction": "Как вызов себе; «только лишь из-за того» — нажим."
     },
@@ -8937,8 +8891,7 @@
       "start": 594,
       "end": 594,
       "tags": [
-        "grave",
-        "desperate"
+        "measured"
       ],
       "direction": "Тяжело, с нажимом; «до конца́ свои́х дней» — замедлиться."
     },

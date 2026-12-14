@@ -368,16 +368,14 @@
     {
       "id": 47,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько, но сдержанно; на «смерть, достойная траура» — сухость вместо жалобы."
     },
     {
       "id": 48,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько, но сдержанно; на «смерть, достойная траура» — сухость вместо жалобы."
     },
@@ -605,16 +603,14 @@
     {
       "id": 77,
       "tags": [
-        "dry",
-        "bitter"
+        "measured"
       ],
       "direction": "Сухо и горько, почти без эмоции; на «помешательство» — вес."
     },
     {
       "id": 78,
       "tags": [
-        "dry",
-        "bitter"
+        "measured"
       ],
       "direction": "Сухо и горько, почти без эмоции; на «помешательство» — вес."
     },
@@ -637,16 +633,14 @@
     {
       "id": 81,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько и тихо; последнюю фразу вести с нажимом, без пафоса."
     },
     {
       "id": 82,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько и тихо; последнюю фразу вести с нажимом, без пафоса."
     },
@@ -1506,8 +1500,7 @@
     {
       "id": 192,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Ускориться к концу; на «схватила её за руку» — резкая пауза."
     },
@@ -1578,8 +1571,7 @@
     {
       "id": 201,
       "tags": [
-        "impatient",
-        "tense"
+        "measured"
       ],
       "direction": "Резко, с досадой; коротко."
     },
@@ -1648,8 +1640,7 @@
     {
       "id": 210,
       "tags": [
-        "shocked",
-        "tense"
+        "measured"
       ],
       "direction": "Замедлиться; на «верить ли» — пауза."
     },
@@ -3697,8 +3688,7 @@
     {
       "id": 471,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "С весом на «менялась на противоположную»."
     },
@@ -4058,8 +4048,7 @@
     {
       "id": 517,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Ускориться к тормозам; на «запаниковал» — резче."
     },
@@ -4312,8 +4301,7 @@
     {
       "id": 549,
       "tags": [
-        "horrified",
-        "hushed"
+        "measured"
       ],
       "direction": "Глухо и страшно; на «лишено конечностей» — пауза."
     },
@@ -4328,8 +4316,7 @@
     {
       "id": 551,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Быстрее; на «не реагировала» — обрыв."
     },
@@ -4375,32 +4362,28 @@
     {
       "id": 557,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро и цепко; на «ещё не поздно» — нажим."
     },
     {
       "id": 558,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро и цепко; на «ещё не поздно» — нажим."
     },
     {
       "id": 559,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Спеша; на «три маленьких зелёных кубика» — замедлиться на деталях."
     },
     {
       "id": 560,
       "tags": [
-        "horrified",
-        "hushed"
+        "measured"
       ],
       "direction": "Коротко, как удар; пауза после."
     },
@@ -4415,8 +4398,7 @@
     {
       "id": 562,
       "tags": [
-        "horrified",
-        "tense"
+        "measured"
       ],
       "direction": "Замедлиться; на «веки срослись» — вес."
     },
@@ -4439,8 +4421,7 @@
     {
       "id": 565,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "С нажимом на «усилием воли»."
     },
@@ -4463,8 +4444,7 @@
     {
       "id": 568,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро, по делу; на «срочно вызвать Дарию» — чётко."
     },
@@ -4575,16 +4555,14 @@
     {
       "id": 582,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Резко; на «вгрызаться в тимпан» — нажим."
     },
     {
       "id": 583,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро, с физическим усилием."
     },
@@ -4622,8 +4600,7 @@
     {
       "id": 588,
       "tags": [
-        "resolute",
-        "emphatic"
+        "measured"
       ],
       "direction": "Твёрдо; на «выживет» — вес."
     },
@@ -4654,16 +4631,14 @@
     {
       "id": 592,
       "tags": [
-        "grave",
-        "horrified"
+        "measured"
       ],
       "direction": "Медленно, с ужасом; на «поглотило органы зрения» — пауза."
     },
     {
       "id": 593,
       "tags": [
-        "grave",
-        "horrified"
+        "measured"
       ],
       "direction": "Медленно, с ужасом; на «поглотило органы зрения» — пауза."
     },
@@ -4701,8 +4676,7 @@
     {
       "id": 598,
       "tags": [
-        "horrified",
-        "tense"
+        "measured"
       ],
       "direction": "Замедлиться; на «поперечную борозду» — вес."
     },
@@ -4929,24 +4903,21 @@
     {
       "id": 627,
       "tags": [
-        "resolute",
-        "emphatic"
+        "measured"
       ],
       "direction": "Твёрдо, как клятва; на «никаких» — нажим."
     },
     {
       "id": 628,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько и тихо; на «иначе» — вес."
     },
     {
       "id": 629,
       "tags": [
-        "pleading",
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро; на «стала умолять» — нажим."
     },
@@ -5040,8 +5011,7 @@
     {
       "id": 641,
       "tags": [
-        "measured",
-        "bitter"
+        "measured"
       ],
       "direction": "Тихо, с горькой самоиронией; на «предательская её часть» — нажим."
     },
@@ -5418,8 +5388,7 @@
       "start": 47,
       "end": 48,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько, но сдержанно; на «смерть, достойная траура» — сухость вместо жалобы."
     },
@@ -5613,8 +5582,7 @@
       "start": 77,
       "end": 78,
       "tags": [
-        "dry",
-        "bitter"
+        "measured"
       ],
       "direction": "Сухо и горько, почти без эмоции; на «помешательство» — вес."
     },
@@ -5640,8 +5608,7 @@
       "start": 81,
       "end": 82,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько и тихо; последнюю фразу вести с нажимом, без пафоса."
     },
@@ -6443,8 +6410,7 @@
       "start": 192,
       "end": 192,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Ускориться к концу; на «схватила её за руку» — резкая пауза."
     },
@@ -6515,8 +6481,7 @@
       "start": 201,
       "end": 201,
       "tags": [
-        "impatient",
-        "tense"
+        "measured"
       ],
       "direction": "Резко, с досадой; коротко."
     },
@@ -6594,8 +6559,7 @@
       "start": 210,
       "end": 210,
       "tags": [
-        "shocked",
-        "tense"
+        "measured"
       ],
       "direction": "Замедлиться; на «верить ли» — пауза."
     },
@@ -8546,8 +8510,7 @@
       "start": 471,
       "end": 471,
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "С весом на «менялась на противоположную»."
     },
@@ -8881,8 +8844,7 @@
       "start": 517,
       "end": 517,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Ускориться к тормозам; на «запаниковал» — резче."
     },
@@ -9086,8 +9048,7 @@
       "start": 549,
       "end": 549,
       "tags": [
-        "horrified",
-        "hushed"
+        "measured"
       ],
       "direction": "Глухо и страшно; на «лишено конечностей» — пауза."
     },
@@ -9104,8 +9065,7 @@
       "start": 551,
       "end": 551,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Быстрее; на «не реагировала» — обрыв."
     },
@@ -9149,8 +9109,7 @@
       "start": 557,
       "end": 558,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро и цепко; на «ещё не поздно» — нажим."
     },
@@ -9158,8 +9117,7 @@
       "start": 559,
       "end": 559,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Спеша; на «три маленьких зелёных кубика» — замедлиться на деталях."
     },
@@ -9167,8 +9125,7 @@
       "start": 560,
       "end": 560,
       "tags": [
-        "horrified",
-        "hushed"
+        "measured"
       ],
       "direction": "Коротко, как удар; пауза после."
     },
@@ -9185,8 +9142,7 @@
       "start": 562,
       "end": 562,
       "tags": [
-        "horrified",
-        "tense"
+        "measured"
       ],
       "direction": "Замедлиться; на «веки срослись» — вес."
     },
@@ -9212,8 +9168,7 @@
       "start": 565,
       "end": 565,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "С нажимом на «усилием воли»."
     },
@@ -9230,8 +9185,7 @@
       "start": 568,
       "end": 568,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро, по делу; на «срочно вызвать Дарию» — чётко."
     },
@@ -9320,8 +9274,7 @@
       "start": 582,
       "end": 582,
       "tags": [
-        "urgent",
-        "tense"
+        "measured"
       ],
       "direction": "Резко; на «вгрызаться в тимпан» — нажим."
     },
@@ -9329,8 +9282,7 @@
       "start": 583,
       "end": 583,
       "tags": [
-        "urgent",
-        "focused"
+        "measured"
       ],
       "direction": "Быстро, с физическим усилием."
     },
@@ -9373,8 +9325,7 @@
       "start": 588,
       "end": 588,
       "tags": [
-        "resolute",
-        "emphatic"
+        "measured"
       ],
       "direction": "Твёрдо; на «выживет» — вес."
     },
@@ -9391,8 +9342,7 @@
       "start": 592,
       "end": 593,
       "tags": [
-        "grave",
-        "horrified"
+        "measured"
       ],
       "direction": "Медленно, с ужасом; на «поглотило органы зрения» — пауза."
     },
@@ -9436,8 +9386,7 @@
       "start": 598,
       "end": 598,
       "tags": [
-        "horrified",
-        "tense"
+        "measured"
       ],
       "direction": "Замедлиться; на «поперечную борозду» — вес."
     },
@@ -9676,8 +9625,7 @@
       "start": 627,
       "end": 627,
       "tags": [
-        "resolute",
-        "emphatic"
+        "measured"
       ],
       "direction": "Твёрдо, как клятва; на «никаких» — нажим."
     },
@@ -9685,8 +9633,7 @@
       "start": 628,
       "end": 628,
       "tags": [
-        "bitter",
-        "reflective"
+        "measured"
       ],
       "direction": "Горько и тихо; на «иначе» — вес."
     },
@@ -9694,8 +9641,7 @@
       "start": 629,
       "end": 629,
       "tags": [
-        "pleading",
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро; на «стала умолять» — нажим."
     },
@@ -9792,8 +9738,7 @@
       "start": 641,
       "end": 641,
       "tags": [
-        "measured",
-        "bitter"
+        "measured"
       ],
       "direction": "Тихо, с горькой самоиронией; на «предательская её часть» — нажим."
     },

@@ -3902,10 +3902,9 @@
       ],
       "source_fragment": "изуми́лась Ту́ллия.",
       "gap_after": 0.5,
-      "text": "[measured] [incredulous] изуми́лась Ту́ллия.",
+      "text": "[measured] изуми́лась Ту́ллия.",
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Нейтрально передать изумление; не изображать его."
     },
@@ -4015,9 +4014,8 @@
       ],
       "source_fragment": "В раздраже́нии Ту́ллия осе́ла, прислони́вшись спино́й к стене́:",
       "gap_after": 0.5,
-      "text": "[frustrated] [measured] В раздраже́нии Ту́ллия осе́ла, прислони́вшись спино́й к стене́:",
+      "text": "[measured] В раздраже́нии Ту́ллия осе́ла, прислони́вшись спино́й к стене́:",
       "tags": [
-        "frustrated",
         "measured"
       ],
       "direction": "С раздражением, но ровно; на «осе́ла» — короткая пауза."
@@ -4809,10 +4807,9 @@
       ],
       "source_fragment": "удиви́лась Я́лда.",
       "gap_after": 0.5,
-      "text": "[measured] [incredulous] удиви́лась Я́лда.",
+      "text": "[measured] удиви́лась Я́лда.",
       "tags": [
-        "measured",
-        "incredulous"
+        "measured"
       ],
       "direction": "Нейтрально передать удивление; не изображать его."
     },
@@ -5845,10 +5842,9 @@
       ],
       "source_fragment": "с жа́ром заяви́ла Анто́ния.",
       "gap_after": 0.5,
-      "text": "[measured] [emphatic] с жа́ром заяви́ла Анто́ния.",
+      "text": "[measured] с жа́ром заяви́ла Анто́ния.",
       "tags": [
-        "measured",
-        "emphatic"
+        "measured"
       ],
       "direction": "Нейтрально передать жар; не изображать его."
     },

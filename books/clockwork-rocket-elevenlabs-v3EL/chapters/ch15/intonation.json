@@ -552,8 +552,7 @@
     {
       "id": 70,
       "tags": [
-        "frustrated",
-        "weary"
+        "measured"
       ],
       "direction": "С усталой досадой; коротко, без мелодрамы."
     },
@@ -978,7 +977,7 @@
     {
       "id": 124,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, перекрывая шум; без игры."
     },
@@ -1323,7 +1322,7 @@
     {
       "id": 168,
       "tags": [
-        "commanding"
+        "measured"
       ],
       "direction": "Коротко, с нажимом; не смягчать."
     },
@@ -1370,7 +1369,7 @@
     {
       "id": 174,
       "tags": [
-        "alarmed"
+        "measured"
       ],
       "direction": "Резко, с шоком; не сглаживать."
     },
@@ -1425,7 +1424,7 @@
     {
       "id": 181,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с эмоциональным нажимом; без игры."
     },
@@ -2309,9 +2308,9 @@
     {
       "id": 294,
       "tags": [
-        "commanding"
+        "measured"
       ],
-      "direction": "Коротко, с нажимом."
+      "direction": "Нейтрально, как ремарка; без нажима."
     },
     {
       "id": 295,
@@ -2709,7 +2708,6 @@
     {
       "id": 345,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Быстро, с движением; затем пауза."
@@ -2733,16 +2731,14 @@
     {
       "id": 348,
       "tags": [
-        "commanding",
-        "dry"
+        "measured"
       ],
       "direction": "Ясно, как задание, с лёгкой иронией; на «консенсус» — пауза."
     },
     {
       "id": 349,
       "tags": [
-        "commanding",
-        "dry"
+        "measured"
       ],
       "direction": "Ясно, как задание, с лёгкой иронией; на «консенсус» — пауза."
     },
@@ -3450,16 +3446,14 @@
     {
       "id": 439,
       "tags": [
-        "excited",
-        "commanding"
+        "measured"
       ],
       "direction": "С восторгом и радостным жестом; не переигрывать."
     },
     {
       "id": 440,
       "tags": [
-        "excited",
-        "commanding"
+        "measured"
       ],
       "direction": "С восторгом и радостным жестом; не переигрывать."
     },
@@ -3955,8 +3949,7 @@
       "start": 70,
       "end": 70,
       "tags": [
-        "frustrated",
-        "weary"
+        "measured"
       ],
       "direction": "С усталой досадой; коротко, без мелодрамы."
     },
@@ -4291,7 +4284,7 @@
       "start": 124,
       "end": 124,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, перекрывая шум; без игры."
     },
@@ -4608,7 +4601,7 @@
       "start": 168,
       "end": 168,
       "tags": [
-        "commanding"
+        "measured"
       ],
       "direction": "Коротко, с нажимом; не смягчать."
     },
@@ -4652,7 +4645,7 @@
       "start": 174,
       "end": 174,
       "tags": [
-        "alarmed"
+        "measured"
       ],
       "direction": "Резко, с шоком; не сглаживать."
     },
@@ -4696,7 +4689,7 @@
       "start": 181,
       "end": 181,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко, с эмоциональным нажимом; без игры."
     },
@@ -5830,7 +5823,6 @@
       "start": 345,
       "end": 345,
       "tags": [
-        "urgent",
         "measured"
       ],
       "direction": "Быстро, с движением; затем пауза."
@@ -5857,8 +5849,7 @@
       "start": 348,
       "end": 349,
       "tags": [
-        "commanding",
-        "dry"
+        "measured"
       ],
       "direction": "Ясно, как задание, с лёгкой иронией; на «консенсус» — пауза."
     },
@@ -6405,8 +6396,7 @@
       "start": 439,
       "end": 440,
       "tags": [
-        "excited",
-        "commanding"
+        "measured"
       ],
       "direction": "С восторгом и радостным жестом; не переигрывать."
     },
