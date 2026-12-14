@@ -1,0 +1,8 @@
+{
+  "notes": [
+    "Existing +vowel stress markers converted to vowel+U+0301; no new stresses inferred.",
+    "Math plus signs not followed by a Cyrillic vowel are left untouched.",
+    "The source uses only part numbers; no per-chapter titles were invented.",
+    "Source header lines are skipped deliberately."
+  ]
+}
