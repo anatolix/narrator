@@ -1200,16 +1200,16 @@
     {
       "id": 63,
       "role": "ДИКТОР",
-      "spoken_text": "Пелена́ станови́лась всё плотне́е.",
+      "spoken_text": "Пелена́ станови́лась всё плотнЕ́е.",
       "source_block": 28,
       "source_line": 65,
       "source_span": [
         0,
         35
       ],
-      "source_fragment": "Пелена́ станови́лась всё плотне́е. ",
+      "source_fragment": "Пелена́ станови́лась всё плотнЕ́е. ",
       "gap_after": 0.0,
-      "text": "[measured] [concerned] Пелена́ станови́лась всё плотне́е.",
+      "text": "[measured] [concerned] Пелена́ станови́лась всё плотнЕ́е.",
       "tags": [
         "measured",
         "concerned"
@@ -4793,9 +4793,9 @@
   ],
   "audio_receipt": {
     "file": "clockwork-rocket-v4EL-ch17.mp3",
-    "duration_seconds": 2046.667755,
-    "bytes": 49120785,
-    "sha256": "4ea77bd0f32ea03d9354cf2c360dc3c955d98819f97cfbdf4c828ceac9acedab",
+    "duration_seconds": 2047.007347,
+    "bytes": 49128935,
+    "sha256": "04e983f6508616bc2f6e6195543193e02ce347a2128c1ac6aafde62cc33ee6e1",
     "chunks": 100,
     "srt_cues": 253,
     "disk_path": "disk:/Juno/clockwork rocket v4EL/clockwork-rocket-v4EL-ch17.mp3"
