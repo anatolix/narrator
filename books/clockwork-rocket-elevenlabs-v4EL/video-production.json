@@ -1,0 +1,147 @@
+{
+  "version": "v4EL",
+  "folder": "disk:/Juno/clockwork rocket V4EL",
+  "count": 23,
+  "total_bytes": 1366523343,
+  "videos": [
+    {
+      "chapter": 1,
+      "file": "clockwork-rocket-v4EL-ch01.mp4",
+      "bytes": 102548588,
+      "md5": "fa5297ba2de53d1fdb9eae0813ef2556"
+    },
+    {
+      "chapter": 2,
+      "file": "clockwork-rocket-v4EL-ch02.mp4",
+      "bytes": 59029221,
+      "md5": "21ce7f7d6a03d39a983bd57041231842"
+    },
+    {
+      "chapter": 3,
+      "file": "clockwork-rocket-v4EL-ch03.mp4",
+      "bytes": 96575676,
+      "md5": "818946dcb157ed5deb4d2402e6d7b288"
+    },
+    {
+      "chapter": 4,
+      "file": "clockwork-rocket-v4EL-ch04.mp4",
+      "bytes": 38698733,
+      "md5": "322638595071520b8fd3acfb52f0cf29"
+    },
+    {
+      "chapter": 5,
+      "file": "clockwork-rocket-v4EL-ch05.mp4",
+      "bytes": 63480574,
+      "md5": "b2b714bdbb4626ceb1aa212951695a50"
+    },
+    {
+      "chapter": 6,
+      "file": "clockwork-rocket-v4EL-ch06.mp4",
+      "bytes": 26231032,
+      "md5": "8ec9c9a5063f6e7a7183185e33205c79"
+    },
+    {
+      "chapter": 7,
+      "file": "clockwork-rocket-v4EL-ch07.mp4",
+      "bytes": 30724812,
+      "md5": "d5f5cf9e0f3835f96235653716618221"
+    },
+    {
+      "chapter": 8,
+      "file": "clockwork-rocket-v4EL-ch08.mp4",
+      "bytes": 75334504,
+      "md5": "9cfc6efa3a1b05306db432b05537ca9f"
+    },
+    {
+      "chapter": 9,
+      "file": "clockwork-rocket-v4EL-ch09.mp4",
+      "bytes": 72109586,
+      "md5": "450618001bc6f8099332f22c308a9484"
+    },
+    {
+      "chapter": 10,
+      "file": "clockwork-rocket-v4EL-ch10.mp4",
+      "bytes": 75830394,
+      "md5": "b7c27f35218d1373d590ec562568588e"
+    },
+    {
+      "chapter": 11,
+      "file": "clockwork-rocket-v4EL-ch11.mp4",
+      "bytes": 106064351,
+      "md5": "51bdf7bc5481bf563b42e2ad7e645baf"
+    },
+    {
+      "chapter": 12,
+      "file": "clockwork-rocket-v4EL-ch12.mp4",
+      "bytes": 100158235,
+      "md5": "2ed0efe24ac7a366f1a930e3a97c1585"
+    },
+    {
+      "chapter": 13,
+      "file": "clockwork-rocket-v4EL-ch13.mp4",
+      "bytes": 63622781,
+      "md5": "7adaa25cdcbf3362d39b44dec3191e3f"
+    },
+    {
+      "chapter": 14,
+      "file": "clockwork-rocket-v4EL-ch14.mp4",
+      "bytes": 86368151,
+      "md5": "3d8adb8c284b95583fa4d3db5c3ecc05"
+    },
+    {
+      "chapter": 15,
+      "file": "clockwork-rocket-v4EL-ch15.mp4",
+      "bytes": 64520439,
+      "md5": "826fbb044294f076c43e9e3c09cacddd"
+    },
+    {
+      "chapter": 16,
+      "file": "clockwork-rocket-v4EL-ch16.mp4",
+      "bytes": 82245609,
+      "md5": "5f03f26210a8c8631749ae174437151b"
+    },
+    {
+      "chapter": 17,
+      "file": "clockwork-rocket-v4EL-ch17.mp4",
+      "bytes": 48154194,
+      "md5": "bdf2f893a855f66a013b2a70d37d5735"
+    },
+    {
+      "chapter": 18,
+      "file": "clockwork-rocket-v4EL-ch18.mp4",
+      "bytes": 76761229,
+      "md5": "679cbfb627df6a3580b57a400f19aa92"
+    },
+    {
+      "chapter": 19,
+      "file": "clockwork-rocket-v4EL-ch19.mp4",
+      "bytes": 53577540,
+      "md5": "0e3264506ce662fc4e39a4f609b04ea0"
+    },
+    {
+      "chapter": 20,
+      "file": "clockwork-rocket-v4EL-ch20.mp4",
+      "bytes": 19083263,
+      "md5": "994c5cc3829b057e2be3fa2c3f98f333"
+    },
+    {
+      "chapter": 21,
+      "file": "clockwork-rocket-v4EL-ch21.mp4",
+      "bytes": 5603919,
+      "md5": "6caced9431145c96f2888ff12147e013"
+    },
+    {
+      "chapter": 22,
+      "file": "clockwork-rocket-v4EL-ch22.mp4",
+      "bytes": 8717147,
+      "md5": "27dd0a4b661792cec392285fa4624389"
+    },
+    {
+      "chapter": 23,
+      "file": "clockwork-rocket-v4EL-ch23.mp4",
+      "bytes": 11083365,
+      "md5": "15e725e0ff5897f5be260391425e6e72"
+    }
+  ],
+  "note": "Chapter 24 was not rebuilt; v3EL remains for YouTube chapter 24."
+}
