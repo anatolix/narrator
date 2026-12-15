@@ -257,8 +257,7 @@
     {
       "id": 16,
       "tags": [
-        "dry",
-        "gentle"
+        "measured"
       ],
       "direction": "Наблюдает больных без сентиментальности, затем сознательно снисходит к больнице.",
       "annotation_batch": 17,
@@ -267,8 +266,7 @@
         22
       ],
       "authored_tags": [
-        "dry",
-        "indulgent"
+        "measured"
       ]
     },
     {
@@ -458,8 +456,7 @@
     {
       "id": 28,
       "tags": [
-        "hushed",
-        "urgent"
+        "measured"
       ],
       "direction": "Голос-предупреждение тихо, но всё более настойчиво зовёт последнюю копию проснуться.",
       "annotation_batch": 17,
@@ -468,15 +465,13 @@
         36
       ],
       "authored_tags": [
-        "hushed",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 29,
       "tags": [
-        "hushed",
-        "urgent"
+        "measured"
       ],
       "direction": "Голос-предупреждение тихо, но всё более настойчиво зовёт последнюю копию проснуться.",
       "annotation_batch": 17,
@@ -485,15 +480,13 @@
         36
       ],
       "authored_tags": [
-        "hushed",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 30,
       "tags": [
-        "hushed",
-        "urgent"
+        "measured"
       ],
       "direction": "Голос-предупреждение тихо, но всё более настойчиво зовёт последнюю копию проснуться.",
       "annotation_batch": 17,
@@ -502,8 +495,7 @@
         36
       ],
       "authored_tags": [
-        "hushed",
-        "urgent"
+        "measured"
       ]
     },
     {
@@ -3382,8 +3374,7 @@
     {
       "id": 205,
       "tags": [
-        "desperate",
-        "commanding"
+        "measured"
       ],
       "direction": "Анна отказывается от помощи и кричит Митчу уходить.",
       "annotation_batch": 17,
@@ -3392,15 +3383,13 @@
         212
       ],
       "authored_tags": [
-        "desperate",
-        "commanding"
+        "measured"
       ]
     },
     {
       "id": 206,
       "tags": [
-        "desperate",
-        "commanding"
+        "measured"
       ],
       "direction": "Анна отказывается от помощи и кричит Митчу уходить.",
       "annotation_batch": 17,
@@ -3409,8 +3398,7 @@
         212
       ],
       "authored_tags": [
-        "desperate",
-        "commanding"
+        "measured"
       ]
     },
     {

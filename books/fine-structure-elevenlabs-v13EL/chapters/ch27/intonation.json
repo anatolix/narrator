@@ -1706,8 +1706,7 @@
     {
       "id": 106,
       "tags": [
-        "shocked",
-        "emphatic"
+        "measured"
       ],
       "direction": "Внутренне вспыхивает точное слово: пластичная взрывчатка.",
       "annotation_batch": 12,
@@ -1716,8 +1715,7 @@
         354
       ],
       "authored_tags": [
-        "shocked",
-        "emphatic"
+        "measured"
       ]
     },
     {
@@ -3131,7 +3129,7 @@
     {
       "id": 192,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Передать два сухих, металлических звука рассечения.",
       "annotation_batch": 12,
@@ -3140,14 +3138,13 @@
         441
       ],
       "authored_tags": [
-        "graphic",
-        "emphatic"
+        "measured"
       ]
     },
     {
       "id": 193,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Передать два сухих, металлических звука рассечения.",
       "annotation_batch": 12,
@@ -3156,8 +3153,7 @@
         441
       ],
       "authored_tags": [
-        "graphic",
-        "emphatic"
+        "measured"
       ]
     },
     {

@@ -1641,8 +1641,7 @@
     {
       "id": 98,
       "tags": [
-        "grave",
-        "emphatic"
+        "measured"
       ],
       "direction": "Трезво, с акцентом на развязке: утечки на самом деле не было.",
       "annotation_batch": 11,
@@ -1651,8 +1650,7 @@
         6
       ],
       "authored_tags": [
-        "grave",
-        "emphatic"
+        "measured"
       ]
     }
   ]

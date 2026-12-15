@@ -3728,8 +3728,7 @@
     {
       "id": 227,
       "tags": [
-        "panicked",
-        "dry"
+        "measured"
       ],
       "direction": "Передать хаос салона и сухую мысль, что безумие уже ничего не изменит.",
       "annotation_batch": 14,
@@ -3738,15 +3737,13 @@
         140
       ],
       "authored_tags": [
-        "chaotic",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 228,
       "tags": [
-        "panicked",
-        "dry"
+        "measured"
       ],
       "direction": "Передать хаос салона и сухую мысль, что безумие уже ничего не изменит.",
       "annotation_batch": 14,
@@ -3755,15 +3752,13 @@
         140
       ],
       "authored_tags": [
-        "chaotic",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 229,
       "tags": [
-        "panicked",
-        "dry"
+        "measured"
       ],
       "direction": "Передать хаос салона и сухую мысль, что безумие уже ничего не изменит.",
       "annotation_batch": 14,
@@ -3772,15 +3767,13 @@
         140
       ],
       "authored_tags": [
-        "chaotic",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 230,
       "tags": [
-        "panicked",
-        "dry"
+        "measured"
       ],
       "direction": "Передать хаос салона и сухую мысль, что безумие уже ничего не изменит.",
       "annotation_batch": 14,
@@ -3789,15 +3782,13 @@
         140
       ],
       "authored_tags": [
-        "chaotic",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 231,
       "tags": [
-        "panicked",
-        "dry"
+        "measured"
       ],
       "direction": "Передать хаос салона и сухую мысль, что безумие уже ничего не изменит.",
       "annotation_batch": 14,
@@ -3806,8 +3797,7 @@
         140
       ],
       "authored_tags": [
-        "chaotic",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -3947,8 +3937,7 @@
     {
       "id": 240,
       "tags": [
-        "measured",
-        "urgent"
+        "measured"
       ],
       "direction": "Ритмично передать серию ударов и случайные рывки самолёта.",
       "annotation_batch": 14,
@@ -3957,15 +3946,13 @@
         150
       ],
       "authored_tags": [
-        "rhythmic",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 241,
       "tags": [
-        "measured",
-        "urgent"
+        "measured"
       ],
       "direction": "Ритмично передать серию ударов и случайные рывки самолёта.",
       "annotation_batch": 14,
@@ -3974,8 +3961,7 @@
         150
       ],
       "authored_tags": [
-        "rhythmic",
-        "urgent"
+        "measured"
       ]
     },
     {

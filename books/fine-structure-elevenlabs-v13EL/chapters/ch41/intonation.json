@@ -1112,8 +1112,7 @@
     {
       "id": 67,
       "tags": [
-        "dry",
-        "warm"
+        "measured"
       ],
       "direction": "Диктор описывает многолетнюю привычку Салли предугадывать ход их спора и гасить его.",
       "annotation_batch": 18,
@@ -1122,15 +1121,13 @@
         325
       ],
       "authored_tags": [
-        "dry",
-        "warm"
+        "measured"
       ]
     },
     {
       "id": 68,
       "tags": [
-        "dry",
-        "warm"
+        "measured"
       ],
       "direction": "Диктор описывает многолетнюю привычку Салли предугадывать ход их спора и гасить его.",
       "annotation_batch": 18,
@@ -1139,15 +1136,13 @@
         325
       ],
       "authored_tags": [
-        "dry",
-        "warm"
+        "measured"
       ]
     },
     {
       "id": 69,
       "tags": [
-        "dry",
-        "warm"
+        "measured"
       ],
       "direction": "Диктор описывает многолетнюю привычку Салли предугадывать ход их спора и гасить его.",
       "annotation_batch": 18,
@@ -1156,8 +1151,7 @@
         325
       ],
       "authored_tags": [
-        "dry",
-        "warm"
+        "measured"
       ]
     },
     {
@@ -3777,8 +3771,7 @@
     {
       "id": 227,
       "tags": [
-        "emphatic",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Заголовок произнести как открытие нового стремительного эпизода.",
       "annotation_batch": 19,
@@ -3787,8 +3780,7 @@
         118
       ],
       "authored_tags": [
-        "dramatic",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -5897,8 +5889,7 @@
     {
       "id": 354,
       "tags": [
-        "emphatic",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Заголовок произнести с ощущением нового этапа и необычной способности Митча.",
       "annotation_batch": 19,
@@ -5907,8 +5898,7 @@
         245
       ],
       "authored_tags": [
-        "dramatic",
-        "anticipatory"
+        "measured"
       ]
     },
     {

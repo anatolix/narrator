@@ -267,8 +267,7 @@
     {
       "id": 17,
       "tags": [
-        "emphatic",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Заголовок произнести тихо и призрачно, открывая новую встречу.",
       "annotation_batch": 20,
@@ -277,8 +276,7 @@
         25
       ],
       "authored_tags": [
-        "dramatic",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -2737,7 +2735,6 @@
     {
       "id": 166,
       "tags": [
-        "horrified",
         "measured"
       ],
       "direction": "Митч осознаёт оружие и людей вокруг; страх сдержанный, затем масштаб толпы делает угрозу невыносимой.",
@@ -2747,14 +2744,12 @@
         178
       ],
       "authored_tags": [
-        "horrified",
-        "controlled"
+        "measured"
       ]
     },
     {
       "id": 167,
       "tags": [
-        "horrified",
         "measured"
       ],
       "direction": "Митч осознаёт оружие и людей вокруг; страх сдержанный, затем масштаб толпы делает угрозу невыносимой.",
@@ -2764,14 +2759,12 @@
         178
       ],
       "authored_tags": [
-        "horrified",
-        "controlled"
+        "measured"
       ]
     },
     {
       "id": 168,
       "tags": [
-        "horrified",
         "measured"
       ],
       "direction": "Митч осознаёт оружие и людей вокруг; страх сдержанный, затем масштаб толпы делает угрозу невыносимой.",
@@ -2781,14 +2774,12 @@
         178
       ],
       "authored_tags": [
-        "horrified",
-        "controlled"
+        "measured"
       ]
     },
     {
       "id": 169,
       "tags": [
-        "horrified",
         "measured"
       ],
       "direction": "Митч осознаёт оружие и людей вокруг; страх сдержанный, затем масштаб толпы делает угрозу невыносимой.",
@@ -2798,14 +2789,12 @@
         178
       ],
       "authored_tags": [
-        "horrified",
-        "controlled"
+        "measured"
       ]
     },
     {
       "id": 170,
       "tags": [
-        "horrified",
         "measured"
       ],
       "direction": "Митч осознаёт оружие и людей вокруг; страх сдержанный, затем масштаб толпы делает угрозу невыносимой.",
@@ -2815,8 +2804,7 @@
         178
       ],
       "authored_tags": [
-        "horrified",
-        "controlled"
+        "measured"
       ]
     },
     {
@@ -3079,8 +3067,7 @@
     {
       "id": 187,
       "tags": [
-        "emphatic",
-        "ominous"
+        "measured"
       ],
       "direction": "Заголовок обозначить как потерянное время и предстоящую попытку побега.",
       "annotation_batch": 20,
@@ -3089,8 +3076,7 @@
         195
       ],
       "authored_tags": [
-        "dramatic",
-        "foreboding"
+        "measured"
       ]
     },
     {
@@ -7871,8 +7857,7 @@
     {
       "id": 475,
       "tags": [
-        "emphatic",
-        "urgent"
+        "measured"
       ],
       "direction": "Исполнить как нарочито комиксный трейлер: коротко, резко и с финальным клиффхэнгером.",
       "annotation_batch": 21,
@@ -7881,15 +7866,13 @@
         84
       ],
       "authored_tags": [
-        "dramatic",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 476,
       "tags": [
-        "emphatic",
-        "urgent"
+        "measured"
       ],
       "direction": "Исполнить как нарочито комиксный трейлер: коротко, резко и с финальным клиффхэнгером.",
       "annotation_batch": 21,
@@ -7898,15 +7881,13 @@
         84
       ],
       "authored_tags": [
-        "dramatic",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 477,
       "tags": [
-        "emphatic",
-        "urgent"
+        "measured"
       ],
       "direction": "Исполнить как нарочито комиксный трейлер: коротко, резко и с финальным клиффхэнгером.",
       "annotation_batch": 21,
@@ -7915,15 +7896,13 @@
         84
       ],
       "authored_tags": [
-        "dramatic",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 478,
       "tags": [
-        "emphatic",
-        "urgent"
+        "measured"
       ],
       "direction": "Исполнить как нарочито комиксный трейлер: коротко, резко и с финальным клиффхэнгером.",
       "annotation_batch": 21,
@@ -7932,15 +7911,13 @@
         84
       ],
       "authored_tags": [
-        "dramatic",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 479,
       "tags": [
-        "emphatic",
-        "urgent"
+        "measured"
       ],
       "direction": "Исполнить как нарочито комиксный трейлер: коротко, резко и с финальным клиффхэнгером.",
       "annotation_batch": 21,
@@ -7949,8 +7926,7 @@
         84
       ],
       "authored_tags": [
-        "dramatic",
-        "urgent"
+        "measured"
       ]
     },
     {
@@ -12660,8 +12636,7 @@
     {
       "id": 758,
       "tags": [
-        "emphatic",
-        "grave"
+        "measured"
       ],
       "direction": "Резко и всё сильнее подчеркнуть полное отсутствие информации.",
       "annotation_batch": 22,
@@ -12670,15 +12645,13 @@
         19
       ],
       "authored_tags": [
-        "emphatic",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 759,
       "tags": [
-        "emphatic",
-        "grave"
+        "measured"
       ],
       "direction": "Резко и всё сильнее подчеркнуть полное отсутствие информации.",
       "annotation_batch": 22,
@@ -12687,15 +12660,13 @@
         19
       ],
       "authored_tags": [
-        "emphatic",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 760,
       "tags": [
-        "emphatic",
-        "grave"
+        "measured"
       ],
       "direction": "Резко и всё сильнее подчеркнуть полное отсутствие информации.",
       "annotation_batch": 22,
@@ -12704,8 +12675,7 @@
         19
       ],
       "authored_tags": [
-        "emphatic",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -13298,8 +13268,7 @@
     {
       "id": 796,
       "tags": [
-        "matter-of-fact",
-        "emphatic"
+        "measured"
       ],
       "direction": "Ответить одним словом с ощущением исчерпывающего охвата.",
       "annotation_batch": 22,
@@ -13308,8 +13277,7 @@
         55
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "emphatic"
+        "measured"
       ]
     },
     {
@@ -14898,8 +14866,7 @@
     {
       "id": 893,
       "tags": [
-        "urgent",
-        "emphatic"
+        "measured"
       ],
       "direction": "Резко перейти к бегству и сокрушительной атаке великана.",
       "annotation_batch": 22,
@@ -14908,15 +14875,13 @@
         153
       ],
       "authored_tags": [
-        "urgent",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 894,
       "tags": [
-        "urgent",
-        "emphatic"
+        "measured"
       ],
       "direction": "Резко перейти к бегству и сокрушительной атаке великана.",
       "annotation_batch": 22,
@@ -14925,8 +14890,7 @@
         153
       ],
       "authored_tags": [
-        "urgent",
-        "dramatic"
+        "measured"
       ]
     },
     {
@@ -15113,8 +15077,7 @@
     {
       "id": 906,
       "tags": [
-        "tense",
-        "emphatic"
+        "measured"
       ],
       "direction": "Наращивать ожидание второго яйца, затем передать разлом пространства-времени.",
       "annotation_batch": 22,
@@ -15123,15 +15086,13 @@
         167
       ],
       "authored_tags": [
-        "tense",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 907,
       "tags": [
-        "tense",
-        "emphatic"
+        "measured"
       ],
       "direction": "Наращивать ожидание второго яйца, затем передать разлом пространства-времени.",
       "annotation_batch": 22,
@@ -15140,15 +15101,13 @@
         167
       ],
       "authored_tags": [
-        "tense",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 908,
       "tags": [
-        "tense",
-        "emphatic"
+        "measured"
       ],
       "direction": "Наращивать ожидание второго яйца, затем передать разлом пространства-времени.",
       "annotation_batch": 22,
@@ -15157,15 +15116,13 @@
         167
       ],
       "authored_tags": [
-        "tense",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 909,
       "tags": [
-        "ominous",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко обозначить исчезновение великана и оглушительный удар.",
       "annotation_batch": 22,
@@ -15174,15 +15131,13 @@
         169
       ],
       "authored_tags": [
-        "ominous",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 910,
       "tags": [
-        "ominous",
-        "emphatic"
+        "measured"
       ],
       "direction": "Коротко обозначить исчезновение великана и оглушительный удар.",
       "annotation_batch": 22,
@@ -15191,8 +15146,7 @@
         169
       ],
       "authored_tags": [
-        "ominous",
-        "dramatic"
+        "measured"
       ]
     },
     {
@@ -21761,8 +21715,7 @@
     {
       "id": 1312,
       "tags": [
-        "emphatic",
-        "explaining"
+        "measured"
       ],
       "direction": "Явно выделить главный аргумент, с энергичным, но не театральным акцентом.",
       "annotation_batch": 23,
@@ -21771,8 +21724,7 @@
         77
       ],
       "authored_tags": [
-        "emphatic",
-        "explanatory"
+        "measured"
       ]
     },
     {
