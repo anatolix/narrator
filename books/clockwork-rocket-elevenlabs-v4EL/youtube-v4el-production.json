@@ -27,8 +27,46 @@
     13,
     14
   ],
-  "status": "blocked",
-  "error": "uploadLimitExceeded at chapter 15",
-  "uploaded": [],
-  "note": "Videos 1-23 built on Disk; chapter 24 remains v3EL and is not in the upload order."
+  "uploaded": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    1
+  ],
+  "remaining": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "videos": {
+    "15": "NwVE6sUbixg",
+    "16": "iObp-DevfPI",
+    "17": "BYZghmnAkaI",
+    "18": "zpF6cDQg78g",
+    "19": "fXuAU_VpgSY",
+    "20": "nIlsbacbJyo",
+    "21": "1-kGDPuaRJg",
+    "22": "ArTgMhFIEUA",
+    "23": "cl2HPeMmC9M",
+    "1": "gVSV0kiamxQ"
+  },
+  "status": "partial",
+  "error": "uploadLimitExceeded at chapter 02",
+  "note": "v4EL video 24 not rebuilt; chapter 24 remains v3EL. Playlist order 01-24 preserved."
 }
