@@ -108,8 +108,7 @@
     {
       "id": 7,
       "tags": [
-        "matter-of-fact",
-        "ominous"
+        "measured"
       ],
       "direction": "Сухо подвести итоги: убийства, невозможная телепортация и последствия для Анны.",
       "annotation_batch": 8,
@@ -118,8 +117,7 @@
         473
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -142,7 +140,7 @@
     {
       "id": 9,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить замечание Тома.",
       "annotation_batch": 8,
@@ -151,7 +149,7 @@
         475
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -596,7 +594,7 @@
     {
       "id": 36,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить добавление Тома.",
       "annotation_batch": 8,
@@ -605,7 +603,7 @@
         502
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -662,7 +660,7 @@
     {
       "id": 40,
       "tags": [
-        "hopeful"
+        "measured"
       ],
       "direction": "Щелчки и гул машин описать как осторожный знак надежды.",
       "annotation_batch": 8,
@@ -671,8 +669,7 @@
         506
       ],
       "authored_tags": [
-        "hopeful",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -744,7 +741,7 @@
     {
       "id": 45,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить замечание Мёрфи.",
       "annotation_batch": 8,
@@ -753,7 +750,7 @@
         511
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -793,8 +790,7 @@
     {
       "id": 48,
       "tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Начать справочное описание новых Стихий ровно, но оставить ощущение нарастающей силы.",
       "annotation_batch": 8,
@@ -803,15 +799,13 @@
         515
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 49,
       "tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Начать справочное описание новых Стихий ровно, но оставить ощущение нарастающей силы.",
       "annotation_batch": 8,
@@ -820,8 +814,7 @@
         515
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -1048,7 +1041,6 @@
     {
       "id": 63,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Сдержанно описать высадку и далёкие сирены, оставляя ощущение короткого окна до обнаружения.",
@@ -1058,14 +1050,12 @@
         16
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
     {
       "id": 64,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Сдержанно описать высадку и далёкие сирены, оставляя ощущение короткого окна до обнаружения.",
@@ -1075,14 +1065,12 @@
         16
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
     {
       "id": 65,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Сдержанно описать высадку и далёкие сирены, оставляя ощущение короткого окна до обнаружения.",
@@ -1092,7 +1080,6 @@
         16
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
@@ -1116,7 +1103,7 @@
     {
       "id": 67,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая нейтральная авторская связка после вопроса Джейсона.",
       "annotation_batch": 9,
@@ -1125,7 +1112,7 @@
         18
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1352,7 +1339,7 @@
     {
       "id": 81,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить ответ Джейсона.",
       "annotation_batch": 9,
@@ -1361,7 +1348,7 @@
         32
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1384,7 +1371,7 @@
     {
       "id": 83,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая авторская ремарка с оттенком недоумения.",
       "annotation_batch": 9,
@@ -1393,7 +1380,7 @@
         34
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2215,7 +2202,7 @@
     {
       "id": 132,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить вопрос Арики.",
       "annotation_batch": 9,
@@ -2224,7 +2211,7 @@
         83
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2247,7 +2234,7 @@
     {
       "id": 134,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая связка без отдельного акцента.",
       "annotation_batch": 9,
@@ -2256,7 +2243,7 @@
         85
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2427,7 +2414,6 @@
     {
       "id": 145,
       "tags": [
-        "conversational",
         "measured"
       ],
       "direction": "Ненавязчиво передать разговор по радио и первоначальное заполнение тишины.",
@@ -2437,14 +2423,12 @@
         97
       ],
       "authored_tags": [
-        "conversational",
         "measured"
       ]
     },
     {
       "id": 146,
       "tags": [
-        "conversational",
         "measured"
       ],
       "direction": "Ненавязчиво передать разговор по радио и первоначальное заполнение тишины.",
@@ -2454,7 +2438,6 @@
         97
       ],
       "authored_tags": [
-        "conversational",
         "measured"
       ]
     },
@@ -3209,7 +3192,7 @@
     {
       "id": 191,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная радиосвязка.",
       "annotation_batch": 9,
@@ -3218,7 +3201,7 @@
         142
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3326,7 +3309,7 @@
     {
       "id": 198,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить замечание Джейсона.",
       "annotation_batch": 9,
@@ -3335,7 +3318,7 @@
         149
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3596,7 +3579,7 @@
     {
       "id": 214,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить вопрос Джейсона.",
       "annotation_batch": 9,
@@ -3605,7 +3588,7 @@
         165
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3730,7 +3713,7 @@
     {
       "id": 222,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально передать интерес Джейсона.",
       "annotation_batch": 9,
@@ -3739,7 +3722,7 @@
         173
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3762,7 +3745,7 @@
     {
       "id": 224,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Короткий кинематографичный переход: облака и океан проходят под ними.",
       "annotation_batch": 9,
@@ -3771,8 +3754,7 @@
         175
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -3880,7 +3862,7 @@
     {
       "id": 231,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить вопрос.",
       "annotation_batch": 9,
@@ -3889,7 +3871,7 @@
         182
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4290,7 +4272,7 @@
     {
       "id": 256,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить его ответ.",
       "annotation_batch": 9,
@@ -4299,7 +4281,7 @@
         207
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4339,7 +4321,7 @@
     {
       "id": 259,
       "tags": [
-        "curious"
+        "measured"
       ],
       "direction": "Показать появление Мёрфи и пространственную необычность сцены с лёгким напряжением.",
       "annotation_batch": 9,
@@ -4348,14 +4330,13 @@
         211
       ],
       "authored_tags": [
-        "descriptive",
-        "curious"
+        "measured"
       ]
     },
     {
       "id": 260,
       "tags": [
-        "curious"
+        "measured"
       ],
       "direction": "Показать появление Мёрфи и пространственную необычность сцены с лёгким напряжением.",
       "annotation_batch": 9,
@@ -4364,8 +4345,7 @@
         211
       ],
       "authored_tags": [
-        "descriptive",
-        "curious"
+        "measured"
       ]
     },
     {
@@ -4456,8 +4436,7 @@
     {
       "id": 266,
       "tags": [
-        "explaining",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально представить способности Митча, без комического преувеличения.",
       "annotation_batch": 9,
@@ -4466,8 +4445,7 @@
         217
       ],
       "authored_tags": [
-        "explanatory",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4538,7 +4516,7 @@
     {
       "id": 271,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская связка к объяснению Зеф.",
       "annotation_batch": 9,
@@ -4547,7 +4525,7 @@
         222
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -5318,7 +5296,7 @@
     {
       "id": 317,
       "tags": [
-        "amused"
+        "measured"
       ],
       "direction": "Авторски отметить искренний восторг Митча.",
       "annotation_batch": 9,
@@ -5327,8 +5305,7 @@
         268
       ],
       "authored_tags": [
-        "amused",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -5589,7 +5566,7 @@
     {
       "id": 333,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Неспешно описать поворот к лаборатории и пояснение указателя.",
       "annotation_batch": 9,
@@ -5598,14 +5575,13 @@
         285
       ],
       "authored_tags": [
-        "descriptive",
-        "conversational"
+        "measured"
       ]
     },
     {
       "id": 334,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Неспешно описать поворот к лаборатории и пояснение указателя.",
       "annotation_batch": 9,
@@ -5614,8 +5590,7 @@
         285
       ],
       "authored_tags": [
-        "descriptive",
-        "conversational"
+        "measured"
       ]
     },
     {
@@ -5859,7 +5834,7 @@
     {
       "id": 349,
       "tags": [
-        "playful"
+        "measured"
       ],
       "direction": "Нейтрально описать парковку и отвлечённую болтовню Зеф, оставив лёгкую загадочность.",
       "annotation_batch": 9,
@@ -5868,14 +5843,13 @@
         301
       ],
       "authored_tags": [
-        "descriptive",
-        "light"
+        "measured"
       ]
     },
     {
       "id": 350,
       "tags": [
-        "playful"
+        "measured"
       ],
       "direction": "Нейтрально описать парковку и отвлечённую болтовню Зеф, оставив лёгкую загадочность.",
       "annotation_batch": 9,
@@ -5884,8 +5858,7 @@
         301
       ],
       "authored_tags": [
-        "descriptive",
-        "light"
+        "measured"
       ]
     },
     {
@@ -6095,7 +6068,7 @@
     {
       "id": 363,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Замедлить перед проверкой и точно показать солнечный момент.",
       "annotation_batch": 9,
@@ -6104,14 +6077,13 @@
         315
       ],
       "authored_tags": [
-        "anticipatory",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 364,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Замедлить перед проверкой и точно показать солнечный момент.",
       "annotation_batch": 9,
@@ -6120,8 +6092,7 @@
         315
       ],
       "authored_tags": [
-        "anticipatory",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -6142,7 +6113,7 @@
     {
       "id": 366,
       "tags": [
-        "uncertain"
+        "measured"
       ],
       "direction": "Наблюдательно описать остаточные пятна и мимолётное движение, не утверждая лишнего.",
       "annotation_batch": 9,
@@ -6151,14 +6122,13 @@
         318
       ],
       "authored_tags": [
-        "descriptive",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 367,
       "tags": [
-        "uncertain"
+        "measured"
       ],
       "direction": "Наблюдательно описать остаточные пятна и мимолётное движение, не утверждая лишнего.",
       "annotation_batch": 9,
@@ -6167,8 +6137,7 @@
         318
       ],
       "authored_tags": [
-        "descriptive",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -6514,7 +6483,7 @@
     {
       "id": 388,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Показать появление остальных как переход от частного разговора к общей сцене.",
       "annotation_batch": 9,
@@ -6523,8 +6492,7 @@
         339
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -6547,7 +6515,7 @@
     {
       "id": 390,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить её приветствие.",
       "annotation_batch": 9,
@@ -6556,7 +6524,7 @@
         341
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -6579,7 +6547,7 @@
     {
       "id": 392,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко передать шипение Митча.",
       "annotation_batch": 9,
@@ -6588,7 +6556,7 @@
         343
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -6611,7 +6579,7 @@
     {
       "id": 394,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная связка к её объяснению.",
       "annotation_batch": 9,
@@ -6620,7 +6588,7 @@
         345
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -6677,7 +6645,7 @@
     {
       "id": 398,
       "tags": [
-        "warm"
+        "measured"
       ],
       "direction": "Авторски подчеркнуть редкую горячность приветствия Чэна.",
       "annotation_batch": 9,
@@ -6686,8 +6654,7 @@
         349
       ],
       "authored_tags": [
-        "warm",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -6727,7 +6694,7 @@
     {
       "id": 401,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая ремарка с усталой интонацией.",
       "annotation_batch": 9,
@@ -6736,7 +6703,7 @@
         352
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -6759,7 +6726,7 @@
     {
       "id": 403,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его ответ.",
       "annotation_batch": 9,
@@ -6768,7 +6735,7 @@
         354
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -6842,8 +6809,7 @@
     {
       "id": 408,
       "tags": [
-        "dry",
-        "reflective"
+        "measured"
       ],
       "direction": "С лёгкой иронией отметить невероятное совпадение встречи.",
       "annotation_batch": 9,
@@ -6852,8 +6818,7 @@
         359
       ],
       "authored_tags": [
-        "wry",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -7161,7 +7126,7 @@
     {
       "id": 427,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить сообщение Чэна.",
       "annotation_batch": 9,
@@ -7170,7 +7135,7 @@
         378
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -7278,7 +7243,7 @@
     {
       "id": 434,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко оформить его замечание.",
       "annotation_batch": 9,
@@ -7287,7 +7252,7 @@
         385
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -7310,7 +7275,7 @@
     {
       "id": 436,
       "tags": [
-        "amused"
+        "measured"
       ],
       "direction": "Авторская ремарка: улыбка Чэна перед шутливым признанием.",
       "annotation_batch": 9,
@@ -7319,8 +7284,7 @@
         387
       ],
       "authored_tags": [
-        "amused",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -7479,7 +7443,7 @@
     {
       "id": 446,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить возражение.",
       "annotation_batch": 9,
@@ -7488,7 +7452,7 @@
         397
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -7672,7 +7636,7 @@
     {
       "id": 458,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко оформить возглас Чэна.",
       "annotation_batch": 9,
@@ -7681,7 +7645,7 @@
         409
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -7815,7 +7779,7 @@
     {
       "id": 467,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить ответ Муоки.",
       "annotation_batch": 9,
@@ -7824,7 +7788,7 @@
         418
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -7864,7 +7828,7 @@
     {
       "id": 470,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая связка к его аргументам.",
       "annotation_batch": 9,
@@ -7873,7 +7837,7 @@
         421
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -7981,7 +7945,7 @@
     {
       "id": 477,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её возражение.",
       "annotation_batch": 9,
@@ -7990,7 +7954,7 @@
         428
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -8028,7 +7992,7 @@
     {
       "id": 480,
       "tags": [
-        "shocked"
+        "measured"
       ],
       "direction": "Автор раскрывает, что Митч всё слышал: сначала удивление, затем спокойная детализация.",
       "annotation_batch": 9,
@@ -8037,14 +8001,13 @@
         432
       ],
       "authored_tags": [
-        "descriptive",
-        "surprised"
+        "measured"
       ]
     },
     {
       "id": 481,
       "tags": [
-        "shocked"
+        "measured"
       ],
       "direction": "Автор раскрывает, что Митч всё слышал: сначала удивление, затем спокойная детализация.",
       "annotation_batch": 9,
@@ -8053,8 +8016,7 @@
         432
       ],
       "authored_tags": [
-        "descriptive",
-        "surprised"
+        "measured"
       ]
     },
     {
@@ -8109,7 +8071,7 @@
     {
       "id": 485,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Сухо описать пожатие плеч Митча.",
       "annotation_batch": 9,
@@ -8118,7 +8080,7 @@
         436
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -8209,7 +8171,7 @@
     {
       "id": 491,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная пояснительная связка.",
       "annotation_batch": 9,
@@ -8218,7 +8180,7 @@
         442
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -8275,7 +8237,7 @@
     {
       "id": 495,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить вопрос.",
       "annotation_batch": 9,
@@ -8284,7 +8246,7 @@
         446
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -8307,7 +8269,7 @@
     {
       "id": 497,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Коротко направить внимание вниз, к скрытому объекту.",
       "annotation_batch": 9,
@@ -8316,8 +8278,7 @@
         448
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -8440,7 +8401,7 @@
     {
       "id": 505,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Замедлить жуткое проникновение руки сквозь материалы, как физическое нарушение реальности.",
       "annotation_batch": 9,
@@ -8449,14 +8410,13 @@
         457
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 506,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Замедлить жуткое проникновение руки сквозь материалы, как физическое нарушение реальности.",
       "annotation_batch": 9,
@@ -8465,8 +8425,7 @@
         457
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {

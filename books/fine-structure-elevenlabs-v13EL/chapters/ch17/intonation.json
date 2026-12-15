@@ -537,8 +537,7 @@
     {
       "id": 33,
       "tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ],
       "direction": "Сдержанно описать беспомощный протест учёных и чудовищность эксперимента.",
       "annotation_batch": 7,
@@ -547,15 +546,13 @@
         64
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 34,
       "tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ],
       "direction": "Сдержанно описать беспомощный протест учёных и чудовищность эксперимента.",
       "annotation_batch": 7,
@@ -564,8 +561,7 @@
         64
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -809,8 +805,7 @@
     {
       "id": 49,
       "tags": [
-        "resolute",
-        "ominous"
+        "measured"
       ],
       "direction": "Сухо и неумолимо сообщить о точном исполнении обещания спустя век.",
       "annotation_batch": 7,
@@ -819,8 +814,7 @@
         79
       ],
       "authored_tags": [
-        "resolute",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -1421,7 +1415,7 @@
     {
       "id": 85,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить раздражённое продолжение работы.",
       "annotation_batch": 7,
@@ -1430,7 +1424,7 @@
         115
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1589,7 +1583,7 @@
     {
       "id": 95,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Показать долгий раздражённый взгляд и резкое стирание доски, заканчивая сухой самоиронией.",
       "annotation_batch": 7,
@@ -1598,14 +1592,13 @@
         127
       ],
       "authored_tags": [
-        "descriptive",
-        "irritated"
+        "measured"
       ]
     },
     {
       "id": 96,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Показать долгий раздражённый взгляд и резкое стирание доски, заканчивая сухой самоиронией.",
       "annotation_batch": 7,
@@ -1614,14 +1607,13 @@
         127
       ],
       "authored_tags": [
-        "descriptive",
-        "irritated"
+        "measured"
       ]
     },
     {
       "id": 97,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Показать долгий раздражённый взгляд и резкое стирание доски, заканчивая сухой самоиронией.",
       "annotation_batch": 7,
@@ -1630,8 +1622,7 @@
         127
       ],
       "authored_tags": [
-        "descriptive",
-        "irritated"
+        "measured"
       ]
     },
     {
@@ -1985,7 +1976,7 @@
     {
       "id": 119,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить вопрос Квонда.",
       "annotation_batch": 7,
@@ -1994,7 +1985,7 @@
         149
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2178,7 +2169,7 @@
     {
       "id": 131,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить её ответ.",
       "annotation_batch": 7,
@@ -2187,7 +2178,7 @@
         161
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2735,7 +2726,7 @@
     {
       "id": 164,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Авторски отметить, как Квонд закатывает глаза перед новой теорией.",
       "annotation_batch": 7,
@@ -2744,8 +2735,7 @@
         194
       ],
       "authored_tags": [
-        "dry",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3036,7 +3026,7 @@
     {
       "id": 182,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить его слова.",
       "annotation_batch": 7,
@@ -3045,7 +3035,7 @@
         212
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3085,7 +3075,7 @@
     {
       "id": 185,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая ремарка без эмоционального нажима.",
       "annotation_batch": 7,
@@ -3094,7 +3084,7 @@
         215
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3164,7 +3154,7 @@
     {
       "id": 190,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить ответ Аони Куллы.",
       "annotation_batch": 7,
@@ -3173,7 +3163,7 @@
         220
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3434,7 +3424,7 @@
     {
       "id": 206,
       "tags": [
-        "dismissive"
+        "measured"
       ],
       "direction": "Авторски показать окончательный скепсис Квонда и его грубое выдворение.",
       "annotation_batch": 7,
@@ -3443,14 +3433,13 @@
         237
       ],
       "authored_tags": [
-        "descriptive",
-        "dismissive"
+        "measured"
       ]
     },
     {
       "id": 207,
       "tags": [
-        "dismissive"
+        "measured"
       ],
       "direction": "Авторски показать окончательный скепсис Квонда и его грубое выдворение.",
       "annotation_batch": 7,
@@ -3459,8 +3448,7 @@
         237
       ],
       "authored_tags": [
-        "descriptive",
-        "dismissive"
+        "measured"
       ]
     },
     {
@@ -3585,7 +3573,7 @@
     {
       "id": 215,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить авторство реплики Куллы.",
       "annotation_batch": 7,
@@ -3594,7 +3582,7 @@
         245
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3634,7 +3622,7 @@
     {
       "id": 218,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
       "annotation_batch": 7,
@@ -3643,14 +3631,13 @@
         251
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 219,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
       "annotation_batch": 7,
@@ -3659,14 +3646,13 @@
         251
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 220,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
       "annotation_batch": 7,
@@ -3675,14 +3661,13 @@
         251
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 221,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ровно показать отсутствие охраны и неловкое сопровождение Куллы наружу.",
       "annotation_batch": 7,
@@ -3691,8 +3676,7 @@
         251
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3715,7 +3699,7 @@
     {
       "id": 223,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально завершить сцену закрывающейся дверью и реакцией Куллы.",
       "annotation_batch": 7,
@@ -3724,13 +3708,13 @@
         254
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 224,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально завершить сцену закрывающейся дверью и реакцией Куллы.",
       "annotation_batch": 7,
@@ -3739,7 +3723,7 @@
         254
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3813,7 +3797,7 @@
     {
       "id": 229,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойная ремарка о дороге и разговоре.",
       "annotation_batch": 7,
@@ -3822,7 +3806,7 @@
         259
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3843,7 +3827,7 @@
     {
       "id": 231,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить ответ Акса.",
       "annotation_batch": 7,
@@ -3852,7 +3836,7 @@
         261
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4043,7 +4027,7 @@
     {
       "id": 243,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально описать парковку у магазина.",
       "annotation_batch": 7,
@@ -4052,7 +4036,7 @@
         273
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4073,7 +4057,7 @@
     {
       "id": 245,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко завершить его добавление.",
       "annotation_batch": 7,
@@ -4082,7 +4066,7 @@
         275
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     }
   ]

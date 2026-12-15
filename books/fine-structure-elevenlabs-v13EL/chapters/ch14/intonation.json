@@ -40,8 +40,7 @@
     {
       "id": 3,
       "tags": [
-        "formal",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Заголовок постановки опыта звучит как начало протокола.",
       "annotation_batch": 6,
@@ -50,8 +49,7 @@
         14
       ],
       "authored_tags": [
-        "formal",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -74,7 +72,7 @@
     {
       "id": 5,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор связывает реплику с поворотом Жозефины к входящему Митчу.",
       "annotation_batch": 6,
@@ -83,14 +81,13 @@
         16
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 6,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Митч появляется напряжённым и мокрым; описание рюкзака сохраняет лёгкую иронию.",
       "annotation_batch": 6,
@@ -99,14 +96,13 @@
         18
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 7,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Митч появляется напряжённым и мокрым; описание рюкзака сохраняет лёгкую иронию.",
       "annotation_batch": 6,
@@ -115,8 +111,7 @@
         18
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -224,7 +219,7 @@
     {
       "id": 14,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Авторски описать резкое, но практичное усаживание Митча.",
       "annotation_batch": 6,
@@ -233,8 +228,7 @@
         25
       ],
       "authored_tags": [
-        "observant",
-        "conversational"
+        "measured"
       ]
     },
     {
@@ -393,7 +387,7 @@
     {
       "id": 24,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор отмечает, что Митч уже знает материал и читает не впервые.",
       "annotation_batch": 6,
@@ -402,14 +396,13 @@
         36
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 25,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор отмечает, что Митч уже знает материал и читает не впервые.",
       "annotation_batch": 6,
@@ -418,8 +411,7 @@
         36
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -442,7 +434,7 @@
     {
       "id": 27,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить, что это говорит Жозефина.",
       "annotation_batch": 6,
@@ -451,7 +443,7 @@
         38
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -508,7 +500,7 @@
     {
       "id": 31,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор показывает пойманного с поличным ребёнка и его попытку увеличить дистанцию.",
       "annotation_batch": 6,
@@ -517,14 +509,13 @@
         43
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 32,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор показывает пойманного с поличным ребёнка и его попытку увеличить дистанцию.",
       "annotation_batch": 6,
@@ -533,8 +524,7 @@
         43
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -625,7 +615,7 @@
     {
       "id": 38,
       "tags": [
-        "confident"
+        "measured"
       ],
       "direction": "Автор объясняет, что смущение Митча, а не агрессия, и было её расчётом.",
       "annotation_batch": 6,
@@ -634,14 +624,13 @@
         51
       ],
       "authored_tags": [
-        "observant",
-        "knowing"
+        "measured"
       ]
     },
     {
       "id": 39,
       "tags": [
-        "confident"
+        "measured"
       ],
       "direction": "Автор объясняет, что смущение Митча, а не агрессия, и было её расчётом.",
       "annotation_batch": 6,
@@ -650,14 +639,13 @@
         51
       ],
       "authored_tags": [
-        "observant",
-        "knowing"
+        "measured"
       ]
     },
     {
       "id": 40,
       "tags": [
-        "confident"
+        "measured"
       ],
       "direction": "Автор объясняет, что смущение Митча, а не агрессия, и было её расчётом.",
       "annotation_batch": 6,
@@ -666,8 +654,7 @@
         51
       ],
       "authored_tags": [
-        "observant",
-        "knowing"
+        "measured"
       ]
     },
     {
@@ -928,7 +915,7 @@
     {
       "id": 56,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор подчёркивает ошарашенность Митча перед следующим признанием.",
       "annotation_batch": 6,
@@ -937,8 +924,7 @@
         67
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -1199,8 +1185,7 @@
     {
       "id": 72,
       "tags": [
-        "matter-of-fact",
-        "restrained"
+        "measured"
       ],
       "direction": "Автор сообщает о смертоносной возможности и сознательном умолчании Зеф.",
       "annotation_batch": 6,
@@ -1209,15 +1194,13 @@
         84
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 73,
       "tags": [
-        "matter-of-fact",
-        "restrained"
+        "measured"
       ],
       "direction": "Автор сообщает о смертоносной возможности и сознательном умолчании Зеф.",
       "annotation_batch": 6,
@@ -1226,8 +1209,7 @@
         84
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -1369,7 +1351,7 @@
     {
       "id": 82,
       "tags": [
-        "warm"
+        "measured"
       ],
       "direction": "Автор перечисляет борющиеся на лице Митча вину, негодование и защиту.",
       "annotation_batch": 6,
@@ -1378,8 +1360,7 @@
         93
       ],
       "authored_tags": [
-        "observant",
-        "empathetic"
+        "measured"
       ]
     },
     {
@@ -1504,7 +1485,7 @@
     {
       "id": 90,
       "tags": [
-        "hesitant"
+        "measured"
       ],
       "direction": "Автор подчёркивает, что согласие Зеф вырвано неохотно.",
       "annotation_batch": 6,
@@ -1513,8 +1494,7 @@
         101
       ],
       "authored_tags": [
-        "observant",
-        "reluctant"
+        "measured"
       ]
     },
     {
@@ -1588,7 +1568,7 @@
     {
       "id": 95,
       "tags": [
-        "skeptical"
+        "measured"
       ],
       "direction": "Автор оставляет сомнение: это факт или ещё одна удобная отговорка.",
       "annotation_batch": 6,
@@ -1597,8 +1577,7 @@
         106
       ],
       "authored_tags": [
-        "skeptical",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1638,7 +1617,7 @@
     {
       "id": 98,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Автор показывает, как Митч уходит от неё, а Зеф поднимает руки.",
       "annotation_batch": 6,
@@ -1647,14 +1626,13 @@
         110
       ],
       "authored_tags": [
-        "frustrated",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 99,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Автор показывает, как Митч уходит от неё, а Зеф поднимает руки.",
       "annotation_batch": 6,
@@ -1663,8 +1641,7 @@
         110
       ],
       "authored_tags": [
-        "frustrated",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1755,7 +1732,7 @@
     {
       "id": 105,
       "tags": [
-        "defensive"
+        "measured"
       ],
       "direction": "Авторски отметить закрытую позу Митча со сложенными руками.",
       "annotation_batch": 6,
@@ -1764,8 +1741,7 @@
         116
       ],
       "authored_tags": [
-        "defensive",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1788,7 +1764,7 @@
     {
       "id": 107,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает ответ Зеф.",
       "annotation_batch": 6,
@@ -1797,7 +1773,7 @@
         118
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1990,7 +1966,7 @@
     {
       "id": 119,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Автор отмечает, что Митч уступает лишь с остатком негодования.",
       "annotation_batch": 6,
@@ -1999,8 +1975,7 @@
         130
       ],
       "authored_tags": [
-        "observant",
-        "irritated"
+        "measured"
       ]
     },
     {
@@ -2023,7 +1998,7 @@
     {
       "id": 121,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует его ответ.",
       "annotation_batch": 6,
@@ -2032,7 +2007,7 @@
         132
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2089,7 +2064,7 @@
     {
       "id": 125,
       "tags": [
-        "ironic"
+        "measured"
       ],
       "direction": "Митч уходит ворча, а Зеф весело возвращается к работе и тюремной фантазии.",
       "annotation_batch": 6,
@@ -2098,14 +2073,13 @@
         137
       ],
       "authored_tags": [
-        "observant",
-        "ironic"
+        "measured"
       ]
     },
     {
       "id": 126,
       "tags": [
-        "ironic"
+        "measured"
       ],
       "direction": "Митч уходит ворча, а Зеф весело возвращается к работе и тюремной фантазии.",
       "annotation_batch": 6,
@@ -2114,8 +2088,7 @@
         137
       ],
       "authored_tags": [
-        "observant",
-        "ironic"
+        "measured"
       ]
     }
   ]

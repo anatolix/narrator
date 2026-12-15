@@ -1400,7 +1400,7 @@
     {
       "id": 84,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская ремарка спокойно отмечает его усилие подняться.",
       "annotation_batch": 15,
@@ -1409,7 +1409,7 @@
         221
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1500,7 +1500,7 @@
     {
       "id": 90,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая ремарка фиксирует ответ Чэна.",
       "annotation_batch": 15,
@@ -1509,7 +1509,7 @@
         227
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1566,7 +1566,7 @@
     {
       "id": 94,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Резко описывает захват тяжёлого оборудования.",
       "annotation_batch": 15,
@@ -1575,8 +1575,7 @@
         231
       ],
       "authored_tags": [
-        "urgent",
-        "physical"
+        "measured"
       ]
     },
     {
@@ -1747,8 +1746,7 @@
     {
       "id": 105,
       "tags": [
-        "measured",
-        "reflective"
+        "measured"
       ],
       "direction": "Ремарка возвращает наблюдение к оборудованию и всплывающим воспоминаниям.",
       "annotation_batch": 15,
@@ -1757,15 +1755,13 @@
         243
       ],
       "authored_tags": [
-        "measured",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 106,
       "tags": [
-        "measured",
-        "reflective"
+        "measured"
       ],
       "direction": "Ремарка возвращает наблюдение к оборудованию и всплывающим воспоминаниям.",
       "annotation_batch": 15,
@@ -1774,8 +1770,7 @@
         243
       ],
       "authored_tags": [
-        "measured",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -1949,8 +1944,7 @@
     {
       "id": 117,
       "tags": [
-        "serious",
-        "explaining"
+        "measured"
       ],
       "direction": "Авторская ремарка спокойно вводит его объяснение.",
       "annotation_batch": 15,
@@ -1959,8 +1953,7 @@
         254
       ],
       "authored_tags": [
-        "serious",
-        "explanatory"
+        "measured"
       ]
     },
     {
@@ -2178,8 +2171,7 @@
     {
       "id": 131,
       "tags": [
-        "desperate",
-        "restrained"
+        "measured"
       ],
       "direction": "Неуверенная попытка утешить сменяется бесплодным, мучительным криком.",
       "annotation_batch": 15,
@@ -2188,15 +2180,13 @@
         269
       ],
       "authored_tags": [
-        "desperate",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 132,
       "tags": [
-        "desperate",
-        "restrained"
+        "measured"
       ],
       "direction": "Неуверенная попытка утешить сменяется бесплодным, мучительным криком.",
       "annotation_batch": 15,
@@ -2205,8 +2195,7 @@
         269
       ],
       "authored_tags": [
-        "desperate",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -2229,8 +2218,7 @@
     {
       "id": 134,
       "tags": [
-        "ominous",
-        "uncertain"
+        "measured"
       ],
       "direction": "Абстрактное предупреждение звучит как чужая угроза, пришедшая в сознание.",
       "annotation_batch": 15,
@@ -2239,15 +2227,13 @@
         272
       ],
       "authored_tags": [
-        "ominous",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 135,
       "tags": [
-        "ominous",
-        "uncertain"
+        "measured"
       ],
       "direction": "Абстрактное предупреждение звучит как чужая угроза, пришедшая в сознание.",
       "annotation_batch": 15,
@@ -2256,8 +2242,7 @@
         272
       ],
       "authored_tags": [
-        "ominous",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -2643,7 +2628,7 @@
     {
       "id": 159,
       "tags": [
-        "panicked"
+        "measured"
       ],
       "direction": "Ремарка передаёт звон в ушах и борьбу с судорогами.",
       "annotation_batch": 15,
@@ -2652,14 +2637,13 @@
         297
       ],
       "authored_tags": [
-        "frantic",
-        "physical"
+        "measured"
       ]
     },
     {
       "id": 160,
       "tags": [
-        "panicked"
+        "measured"
       ],
       "direction": "Ремарка передаёт звон в ушах и борьбу с судорогами.",
       "annotation_batch": 15,
@@ -2668,8 +2652,7 @@
         297
       ],
       "authored_tags": [
-        "frantic",
-        "physical"
+        "measured"
       ]
     },
     {
@@ -2811,7 +2794,7 @@
     {
       "id": 169,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Короткая ремарка подчёркивает передачу рации в спешке.",
       "annotation_batch": 15,
@@ -2820,8 +2803,7 @@
         306
       ],
       "authored_tags": [
-        "urgent",
-        "physical"
+        "measured"
       ]
     },
     {
@@ -2861,8 +2843,7 @@
     {
       "id": 172,
       "tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ],
       "direction": "Спокойно очерчивает неизвестное местонахождение Арики и ожидание связи.",
       "annotation_batch": 15,
@@ -2871,15 +2852,13 @@
         313
       ],
       "authored_tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 173,
       "tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ],
       "direction": "Спокойно очерчивает неизвестное местонахождение Арики и ожидание связи.",
       "annotation_batch": 15,
@@ -2888,15 +2867,13 @@
         313
       ],
       "authored_tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 174,
       "tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ],
       "direction": "Спокойно очерчивает неизвестное местонахождение Арики и ожидание связи.",
       "annotation_batch": 15,
@@ -2905,15 +2882,13 @@
         313
       ],
       "authored_tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 175,
       "tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ],
       "direction": "Спокойно очерчивает неизвестное местонахождение Арики и ожидание связи.",
       "annotation_batch": 15,
@@ -2922,8 +2897,7 @@
         313
       ],
       "authored_tags": [
-        "measured",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -3167,7 +3141,7 @@
     {
       "id": 190,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально фиксирует, что вызов связи продолжается.",
       "annotation_batch": 15,
@@ -3176,7 +3150,7 @@
         327
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3230,8 +3204,7 @@
     {
       "id": 194,
       "tags": [
-        "focused",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ремарка удерживает напряжение на терминале и датчиках.",
       "annotation_batch": 15,
@@ -3240,8 +3213,7 @@
         331
       ],
       "authored_tags": [
-        "focused",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3263,7 +3235,7 @@
     {
       "id": 196,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко фиксирует источник реплики Митча.",
       "annotation_batch": 15,
@@ -3272,7 +3244,7 @@
         333
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3363,8 +3335,7 @@
     {
       "id": 202,
       "tags": [
-        "reflective",
-        "tense"
+        "measured"
       ],
       "direction": "Пауза и мысленный расчёт звучат как тяжёлое ожидание.",
       "annotation_batch": 15,
@@ -3373,8 +3344,7 @@
         339
       ],
       "authored_tags": [
-        "reflective",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -3431,8 +3401,7 @@
     {
       "id": 206,
       "tags": [
-        "tense",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская ремарка подчёркивает судороги под поверхностью утешения.",
       "annotation_batch": 15,
@@ -3441,8 +3410,7 @@
         343
       ],
       "authored_tags": [
-        "tense",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3516,7 +3484,6 @@
     {
       "id": 211,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Тиканье часов становится сухим центром ожидания.",
@@ -3526,7 +3493,6 @@
         348
       ],
       "authored_tags": [
-        "suspenseful",
         "measured"
       ]
     },
@@ -3601,8 +3567,7 @@
     {
       "id": 216,
       "tags": [
-        "precise",
-        "focused"
+        "measured"
       ],
       "direction": "Показывает таймер и цифры сухо, как отсчёт до катастрофы.",
       "annotation_batch": 15,
@@ -3611,15 +3576,13 @@
         354
       ],
       "authored_tags": [
-        "technical",
-        "focused"
+        "measured"
       ]
     },
     {
       "id": 217,
       "tags": [
-        "precise",
-        "focused"
+        "measured"
       ],
       "direction": "Показывает таймер и цифры сухо, как отсчёт до катастрофы.",
       "annotation_batch": 15,
@@ -3628,8 +3591,7 @@
         354
       ],
       "authored_tags": [
-        "technical",
-        "focused"
+        "measured"
       ]
     },
     {
@@ -3720,7 +3682,7 @@
     {
       "id": 223,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная ремарка отмечает его замечание.",
       "annotation_batch": 15,
@@ -3729,14 +3691,13 @@
         360
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 224,
       "tags": [
-        "ominous",
-        "horrified"
+        "measured"
       ],
       "direction": "Вопль и безымянность женщины усиливают ощущение обречённости.",
       "annotation_batch": 15,
@@ -3745,15 +3706,13 @@
         362
       ],
       "authored_tags": [
-        "ominous",
-        "horrified"
+        "measured"
       ]
     },
     {
       "id": 225,
       "tags": [
-        "ominous",
-        "horrified"
+        "measured"
       ],
       "direction": "Вопль и безымянность женщины усиливают ощущение обречённости.",
       "annotation_batch": 15,
@@ -3762,8 +3721,7 @@
         362
       ],
       "authored_tags": [
-        "ominous",
-        "horrified"
+        "measured"
       ]
     },
     {
@@ -3786,7 +3744,7 @@
     {
       "id": 227,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторски фиксирует ответ Чэна.",
       "annotation_batch": 15,
@@ -3795,7 +3753,7 @@
         364
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3954,8 +3912,7 @@
     {
       "id": 237,
       "tags": [
-        "insisting",
-        "desperate"
+        "measured"
       ],
       "direction": "Удар кулаком передан как физический срыв отчаяния.",
       "annotation_batch": 15,
@@ -3964,8 +3921,7 @@
         374
       ],
       "authored_tags": [
-        "forceful",
-        "desperate"
+        "measured"
       ]
     },
     {
@@ -4073,8 +4029,7 @@
     {
       "id": 244,
       "tags": [
-        "tense",
-        "focused"
+        "measured"
       ],
       "direction": "Тяжёлое перемещение женщины и подготовка руки поданы предельно собранно.",
       "annotation_batch": 15,
@@ -4083,15 +4038,13 @@
         382
       ],
       "authored_tags": [
-        "tense",
-        "focused"
+        "measured"
       ]
     },
     {
       "id": 245,
       "tags": [
-        "tense",
-        "focused"
+        "measured"
       ],
       "direction": "Тяжёлое перемещение женщины и подготовка руки поданы предельно собранно.",
       "annotation_batch": 15,
@@ -4100,8 +4053,7 @@
         382
       ],
       "authored_tags": [
-        "tense",
-        "focused"
+        "measured"
       ]
     },
     {
@@ -4190,7 +4142,7 @@
     {
       "id": 251,
       "tags": [
-        "horrified"
+        "measured"
       ],
       "direction": "Пауза и взгляд на мечущиеся глаза делают сцену мучительно наглядной.",
       "annotation_batch": 15,
@@ -4199,8 +4151,7 @@
         388
       ],
       "authored_tags": [
-        "horrified",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -4240,7 +4191,7 @@
     {
       "id": 254,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко фиксирует его ответ.",
       "annotation_batch": 15,
@@ -4249,7 +4200,7 @@
         391
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4306,7 +4257,7 @@
     {
       "id": 258,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская ремарка обозначает источник реплики.",
       "annotation_batch": 15,
@@ -4315,7 +4266,7 @@
         395
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4439,7 +4390,7 @@
     {
       "id": 266,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторски фиксирует, что он говорит сквозь шум.",
       "annotation_batch": 15,
@@ -4448,7 +4399,7 @@
         403
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4583,7 +4534,7 @@
     {
       "id": 275,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Темп замедляется в послевзрывной тишине, среди сирен и исчезающих молний.",
       "annotation_batch": 15,
@@ -4592,14 +4543,13 @@
         413
       ],
       "authored_tags": [
-        "aftermath",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 276,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Темп замедляется в послевзрывной тишине, среди сирен и исчезающих молний.",
       "annotation_batch": 15,
@@ -4608,8 +4558,7 @@
         413
       ],
       "authored_tags": [
-        "aftermath",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -4834,7 +4783,7 @@
     {
       "id": 290,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная ремарка сопровождает поворот к девушке.",
       "annotation_batch": 15,
@@ -4843,7 +4792,7 @@
         427
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -5036,8 +4985,7 @@
     {
       "id": 302,
       "tags": [
-        "grave",
-        "weary"
+        "measured"
       ],
       "direction": "Долгая пауза и кофе поданы тихо, с общей усталостью.",
       "annotation_batch": 15,
@@ -5046,15 +4994,13 @@
         440
       ],
       "authored_tags": [
-        "solemn",
-        "weary"
+        "measured"
       ]
     },
     {
       "id": 303,
       "tags": [
-        "grave",
-        "weary"
+        "measured"
       ],
       "direction": "Долгая пауза и кофе поданы тихо, с общей усталостью.",
       "annotation_batch": 15,
@@ -5063,8 +5009,7 @@
         440
       ],
       "authored_tags": [
-        "solemn",
-        "weary"
+        "measured"
       ]
     },
     {
@@ -5086,7 +5031,7 @@
     {
       "id": 305,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ремарка спокойно фиксирует её запоздалый ответ.",
       "annotation_batch": 15,
@@ -5095,7 +5040,7 @@
         442
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -5235,7 +5180,7 @@
     {
       "id": 314,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская ремарка обозначает её ответ.",
       "annotation_batch": 15,
@@ -5244,7 +5189,7 @@
         451
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

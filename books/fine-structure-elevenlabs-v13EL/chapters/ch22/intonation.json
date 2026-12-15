@@ -240,7 +240,7 @@
     {
       "id": 15,
       "tags": [
-        "anxious"
+        "measured"
       ],
       "direction": "Замкнутость Арики и шок Сьюзи.",
       "annotation_batch": 10,
@@ -249,8 +249,7 @@
         254
       ],
       "authored_tags": [
-        "uneasy",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -272,7 +271,7 @@
     {
       "id": 17,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить пояснение.",
       "annotation_batch": 10,
@@ -281,7 +280,7 @@
         256
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -474,7 +473,7 @@
     {
       "id": 29,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить возглас.",
       "annotation_batch": 10,
@@ -483,7 +482,7 @@
         268
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -693,7 +692,7 @@
     {
       "id": 42,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить замечание.",
       "annotation_batch": 10,
@@ -702,7 +701,7 @@
         281
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -742,7 +741,7 @@
     {
       "id": 45,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ.",
       "annotation_batch": 10,
@@ -751,7 +750,7 @@
         284
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1097,7 +1096,7 @@
     {
       "id": 66,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Радио у другого уха, несколько угроз.",
       "annotation_batch": 10,
@@ -1106,8 +1105,7 @@
         305
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -1436,7 +1434,7 @@
     {
       "id": 86,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить признание.",
       "annotation_batch": 10,
@@ -1445,7 +1443,7 @@
         325
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1553,7 +1551,7 @@
     {
       "id": 93,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Оглядка и скрытое наблюдение Арики.",
       "annotation_batch": 10,
@@ -1562,14 +1560,13 @@
         333
       ],
       "authored_tags": [
-        "tense",
-        "observational"
+        "measured"
       ]
     },
     {
       "id": 94,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Оглядка и скрытое наблюдение Арики.",
       "annotation_batch": 10,
@@ -1578,8 +1575,7 @@
         333
       ],
       "authored_tags": [
-        "tense",
-        "observational"
+        "measured"
       ]
     },
     {
@@ -1653,7 +1649,7 @@
     {
       "id": 99,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить объяснение.",
       "annotation_batch": 10,
@@ -1662,7 +1658,7 @@
         338
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1802,7 +1798,7 @@
     {
       "id": 108,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ.",
       "annotation_batch": 10,
@@ -1811,7 +1807,7 @@
         347
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1936,7 +1932,7 @@
     {
       "id": 116,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Вдох и выдох перед решением.",
       "annotation_batch": 10,
@@ -1945,8 +1941,7 @@
         355
       ],
       "authored_tags": [
-        "anticipatory",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -1969,7 +1964,7 @@
     {
       "id": 118,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Эхо «Китай».",
       "annotation_batch": 10,
@@ -1978,7 +1973,7 @@
         357
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2154,7 +2149,7 @@
     {
       "id": 129,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Передача радиостанции.",
       "annotation_batch": 10,
@@ -2163,7 +2158,7 @@
         368
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2186,7 +2181,7 @@
     {
       "id": 131,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить голос Арики.",
       "annotation_batch": 10,
@@ -2195,7 +2190,7 @@
         370
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2218,7 +2213,7 @@
     {
       "id": 133,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить просьбу.",
       "annotation_batch": 10,
@@ -2227,7 +2222,7 @@
         372
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2335,7 +2330,7 @@
     {
       "id": 140,
       "tags": [
-        "anxious"
+        "measured"
       ],
       "direction": "Арика смотрит на нервную Сьюзи.",
       "annotation_batch": 10,
@@ -2344,8 +2339,7 @@
         379
       ],
       "authored_tags": [
-        "descriptive",
-        "uneasy"
+        "measured"
       ]
     },
     {
@@ -2368,7 +2362,7 @@
     {
       "id": 142,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить обещание.",
       "annotation_batch": 10,
@@ -2377,7 +2371,7 @@
         381
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2586,7 +2580,7 @@
     {
       "id": 155,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Связь отключается.",
       "annotation_batch": 10,
@@ -2595,14 +2589,13 @@
         394
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 156,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Митч появляется за спиной.",
       "annotation_batch": 10,
@@ -2611,8 +2604,7 @@
         395
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -2720,7 +2712,7 @@
     {
       "id": 163,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить отказ.",
       "annotation_batch": 10,
@@ -2729,7 +2721,7 @@
         402
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2803,7 +2795,7 @@
     {
       "id": 168,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Чэн отстраняется; загораются звёзды.",
       "annotation_batch": 10,
@@ -2812,14 +2804,13 @@
         408
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 169,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Чэн отстраняется; загораются звёзды.",
       "annotation_batch": 10,
@@ -2828,8 +2819,7 @@
         408
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -2970,7 +2960,7 @@
     {
       "id": 178,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ.",
       "annotation_batch": 10,
@@ -2979,7 +2969,7 @@
         417
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3053,7 +3043,7 @@
     {
       "id": 183,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить признание.",
       "annotation_batch": 10,
@@ -3062,7 +3052,7 @@
         422
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

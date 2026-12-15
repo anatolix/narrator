@@ -361,8 +361,7 @@
     {
       "id": 23,
       "tags": [
-        "weary",
-        "detached"
+        "measured"
       ],
       "direction": "Тихо передать, как Арика садится и смотрит в пустой экран.",
       "annotation_batch": 12,
@@ -371,8 +370,7 @@
         104
       ],
       "authored_tags": [
-        "weary",
-        "empty"
+        "measured"
       ]
     },
     {
@@ -395,8 +393,7 @@
     {
       "id": 25,
       "tags": [
-        "hesitant",
-        "reflective"
+        "measured"
       ],
       "direction": "Авторски подчеркнуть странность разговора через узкую щель двери.",
       "annotation_batch": 12,
@@ -405,15 +402,13 @@
         108
       ],
       "authored_tags": [
-        "awkward",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 26,
       "tags": [
-        "hesitant",
-        "reflective"
+        "measured"
       ],
       "direction": "Авторски подчеркнуть странность разговора через узкую щель двери.",
       "annotation_batch": 12,
@@ -422,15 +417,13 @@
         108
       ],
       "authored_tags": [
-        "awkward",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 27,
       "tags": [
-        "hesitant",
-        "reflective"
+        "measured"
       ],
       "direction": "Авторски подчеркнуть странность разговора через узкую щель двери.",
       "annotation_batch": 12,
@@ -439,8 +432,7 @@
         108
       ],
       "authored_tags": [
-        "awkward",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -514,7 +506,7 @@
     {
       "id": 32,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить её короткий ответ.",
       "annotation_batch": 12,
@@ -523,8 +515,7 @@
         113
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -882,8 +873,7 @@
     {
       "id": 54,
       "tags": [
-        "dry",
-        "ominous"
+        "measured"
       ],
       "direction": "Подчеркнуть абсурд сломанного замка, который Арика принимает за открытый.",
       "annotation_batch": 12,
@@ -892,15 +882,13 @@
         136
       ],
       "authored_tags": [
-        "dry",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 55,
       "tags": [
-        "dry",
-        "ominous"
+        "measured"
       ],
       "direction": "Подчеркнуть абсурд сломанного замка, который Арика принимает за открытый.",
       "annotation_batch": 12,
@@ -909,8 +897,7 @@
         136
       ],
       "authored_tags": [
-        "dry",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -1035,7 +1022,7 @@
     {
       "id": 63,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить её объяснение.",
       "annotation_batch": 12,
@@ -1044,8 +1031,7 @@
         144
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1221,7 +1207,7 @@
     {
       "id": 74,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить реплику Сьюзи.",
       "annotation_batch": 12,
@@ -1230,8 +1216,7 @@
         155
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1815,8 +1800,7 @@
     {
       "id": 109,
       "tags": [
-        "skeptical",
-        "reflective"
+        "measured"
       ],
       "direction": "Повествование задерживается на молчании Сьюзи и её подозрении, что всё было подстроено.",
       "annotation_batch": 12,
@@ -1825,15 +1809,13 @@
         192
       ],
       "authored_tags": [
-        "suspicious",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 110,
       "tags": [
-        "skeptical",
-        "reflective"
+        "measured"
       ],
       "direction": "Повествование задерживается на молчании Сьюзи и её подозрении, что всё было подстроено.",
       "annotation_batch": 12,
@@ -1842,15 +1824,13 @@
         192
       ],
       "authored_tags": [
-        "suspicious",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 111,
       "tags": [
-        "skeptical",
-        "reflective"
+        "measured"
       ],
       "direction": "Повествование задерживается на молчании Сьюзи и её подозрении, что всё было подстроено.",
       "annotation_batch": 12,
@@ -1859,8 +1839,7 @@
         192
       ],
       "authored_tags": [
-        "suspicious",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -1883,7 +1862,7 @@
     {
       "id": 113,
       "tags": [
-        "hesitant"
+        "measured"
       ],
       "direction": "Обе смотрят друг на друга, не сразу находя ответ.",
       "annotation_batch": 12,
@@ -1892,14 +1871,13 @@
         195
       ],
       "authored_tags": [
-        "awkward",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 114,
       "tags": [
-        "hesitant"
+        "measured"
       ],
       "direction": "Обе смотрят друг на друга, не сразу находя ответ.",
       "annotation_batch": 12,
@@ -1908,8 +1886,7 @@
         195
       ],
       "authored_tags": [
-        "awkward",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -1932,7 +1909,7 @@
     {
       "id": 116,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить её ответ.",
       "annotation_batch": 12,
@@ -1941,8 +1918,7 @@
         197
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2218,7 +2194,7 @@
     {
       "id": 133,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Показать, как Сьюзи выходит с двумя тяжёлыми чемоданами.",
       "annotation_batch": 12,
@@ -2227,8 +2203,7 @@
         214
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2251,7 +2226,7 @@
     {
       "id": 135,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Оформить её растерянный вопрос.",
       "annotation_batch": 12,
@@ -2260,8 +2235,7 @@
         216
       ],
       "authored_tags": [
-        "descriptive",
-        "conversational"
+        "measured"
       ]
     },
     {
@@ -2301,7 +2275,7 @@
     {
       "id": 138,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить её ответ.",
       "annotation_batch": 12,
@@ -2310,8 +2284,7 @@
         219
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2368,7 +2341,7 @@
     {
       "id": 142,
       "tags": [
-        "restrained"
+        "measured"
       ],
       "direction": "Оформить осторожное согласие Сьюзи.",
       "annotation_batch": 12,
@@ -2377,8 +2350,7 @@
         223
       ],
       "authored_tags": [
-        "descriptive",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -2435,7 +2407,7 @@
     {
       "id": 146,
       "tags": [
-        "concerned"
+        "measured"
       ],
       "direction": "Показать, как она поворачивается к окну.",
       "annotation_batch": 12,
@@ -2444,8 +2416,7 @@
         227
       ],
       "authored_tags": [
-        "descriptive",
-        "alert"
+        "measured"
       ]
     },
     {

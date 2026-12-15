@@ -154,7 +154,7 @@
     {
       "id": 10,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "С лёгкой комической точностью показать, как Акс выводит историю из удара головой.",
       "annotation_batch": 6,
@@ -163,8 +163,7 @@
         317
       ],
       "authored_tags": [
-        "dry",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -496,7 +495,7 @@
     {
       "id": 31,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает, что Акс говорит это вслух.",
       "annotation_batch": 6,
@@ -505,7 +504,7 @@
         338
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1124,7 +1123,7 @@
     {
       "id": 69,
       "tags": [
-        "formal"
+        "measured"
       ],
       "direction": "Заголовок статьи звучит как официальная формула эпохи.",
       "annotation_batch": 6,
@@ -1133,8 +1132,7 @@
         376
       ],
       "authored_tags": [
-        "formal",
-        "grand"
+        "measured"
       ]
     },
     {
@@ -1341,8 +1339,7 @@
     {
       "id": 82,
       "tags": [
-        "reflective",
-        "ironic"
+        "measured"
       ],
       "direction": "Автор сопоставляет непогрешимый публичный образ Советницы с маленькой рассеянной женщиной перед интервью.",
       "annotation_batch": 6,
@@ -1351,8 +1348,7 @@
         389
       ],
       "authored_tags": [
-        "reflective",
-        "ironic"
+        "measured"
       ]
     },
     {
@@ -1494,8 +1490,7 @@
     {
       "id": 91,
       "tags": [
-        "grave",
-        "reflective"
+        "measured"
       ],
       "direction": "Автор неохотно сводит публичного и частного человека к маскам.",
       "annotation_batch": 6,
@@ -1504,8 +1499,7 @@
         398
       ],
       "authored_tags": [
-        "somber",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -1560,8 +1554,7 @@
     {
       "id": 95,
       "tags": [
-        "explaining",
-        "dry"
+        "measured"
       ],
       "direction": "Автор поясняет образ «пожарной кишки» как внутренний жаргон.",
       "annotation_batch": 6,
@@ -1570,8 +1563,7 @@
         402
       ],
       "authored_tags": [
-        "explanatory",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -1730,7 +1722,7 @@
     {
       "id": 105,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Автор подводит к будущему и отмечает нетерпение Куллы к отставке.",
       "annotation_batch": 6,
@@ -1739,14 +1731,13 @@
         413
       ],
       "authored_tags": [
-        "anticipatory",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 106,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Автор подводит к будущему и отмечает нетерпение Куллы к отставке.",
       "annotation_batch": 6,
@@ -1755,8 +1746,7 @@
         413
       ],
       "authored_tags": [
-        "anticipatory",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1779,7 +1769,6 @@
     {
       "id": 108,
       "tags": [
-        "restrained",
         "measured"
       ],
       "direction": "Автор отмечает отказ от намёков, переход к менее секретной теме и паузу монтажа.",
@@ -1789,14 +1778,12 @@
         417
       ],
       "authored_tags": [
-        "guarded",
         "measured"
       ]
     },
     {
       "id": 109,
       "tags": [
-        "restrained",
         "measured"
       ],
       "direction": "Автор отмечает отказ от намёков, переход к менее секретной теме и паузу монтажа.",
@@ -1806,14 +1793,12 @@
         417
       ],
       "authored_tags": [
-        "guarded",
         "measured"
       ]
     },
     {
       "id": 110,
       "tags": [
-        "restrained",
         "measured"
       ],
       "direction": "Автор отмечает отказ от намёков, переход к менее секретной теме и паузу монтажа.",
@@ -1823,7 +1808,6 @@
         417
       ],
       "authored_tags": [
-        "guarded",
         "measured"
       ]
     },
@@ -1915,8 +1899,7 @@
     {
       "id": 116,
       "tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ],
       "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
       "annotation_batch": 6,
@@ -1925,15 +1908,13 @@
         426
       ],
       "authored_tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 117,
       "tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ],
       "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
       "annotation_batch": 6,
@@ -1942,15 +1923,13 @@
         426
       ],
       "authored_tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 118,
       "tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ],
       "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
       "annotation_batch": 6,
@@ -1959,15 +1938,13 @@
         426
       ],
       "authored_tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 119,
       "tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ],
       "direction": "Рассвет и истекающее время ведут к вопросу о Катаклизме; лицо Куллы превращается в маску.",
       "annotation_batch": 6,
@@ -1976,8 +1953,7 @@
         426
       ],
       "authored_tags": [
-        "reflective",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -2068,7 +2044,7 @@
     {
       "id": 125,
       "tags": [
-        "formal"
+        "measured"
       ],
       "direction": "Стук, слуга, отчёты и макияж переводят сцену в точный хроникальный финал.",
       "annotation_batch": 6,
@@ -2077,14 +2053,13 @@
         434
       ],
       "authored_tags": [
-        "observant",
-        "formal"
+        "measured"
       ]
     },
     {
       "id": 126,
       "tags": [
-        "formal"
+        "measured"
       ],
       "direction": "Стук, слуга, отчёты и макияж переводят сцену в точный хроникальный финал.",
       "annotation_batch": 6,
@@ -2093,8 +2068,7 @@
         434
       ],
       "authored_tags": [
-        "observant",
-        "formal"
+        "measured"
       ]
     },
     {
@@ -2116,8 +2090,7 @@
     {
       "id": 128,
       "tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ],
       "direction": "На следующий день автор возвращает нас к Аксу и показывает, как план встречи рушится из-за Иллу.",
       "annotation_batch": 6,
@@ -2126,15 +2099,13 @@
         437
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 129,
       "tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ],
       "direction": "На следующий день автор возвращает нас к Аксу и показывает, как план встречи рушится из-за Иллу.",
       "annotation_batch": 6,
@@ -2143,15 +2114,13 @@
         437
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 130,
       "tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ],
       "direction": "На следующий день автор возвращает нас к Аксу и показывает, как план встречи рушится из-за Иллу.",
       "annotation_batch": 6,
@@ -2160,8 +2129,7 @@
         437
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -2286,7 +2254,7 @@
     {
       "id": 138,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Автор показывает, как Акс достаёт журнал и открывает портрет Советницы.",
       "annotation_batch": 6,
@@ -2295,8 +2263,7 @@
         445
       ],
       "authored_tags": [
-        "observant",
-        "dramatic"
+        "measured"
       ]
     },
     {
@@ -2319,7 +2286,7 @@
     {
       "id": 140,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально атрибутирует его ответ.",
       "annotation_batch": 6,
@@ -2328,7 +2295,7 @@
         447
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2431,7 +2398,7 @@
     {
       "id": 147,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко и нейтрально сообщить, что это слова из отчёта.",
       "annotation_batch": 7,
@@ -2440,7 +2407,7 @@
         2
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2476,7 +2443,7 @@
     {
       "id": 150,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойлая авторская ремарка, обозначающая говорящего.",
       "annotation_batch": 7,
@@ -2485,7 +2452,7 @@
         5
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2557,7 +2524,7 @@
     {
       "id": 155,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить ответ Иллу перед перечнем.",
       "annotation_batch": 7,
@@ -2566,7 +2533,7 @@
         10
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2657,7 +2624,7 @@
     {
       "id": 161,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойная ремарка о том, что Акс говорит.",
       "annotation_batch": 7,
@@ -2666,7 +2633,7 @@
         16
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2738,7 +2705,7 @@
     {
       "id": 166,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить признание Иллу.",
       "annotation_batch": 7,
@@ -2747,7 +2714,7 @@
         21
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2768,7 +2735,7 @@
     {
       "id": 168,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Краткая авторская ремарка о замечании Акса.",
       "annotation_batch": 7,
@@ -2777,7 +2744,7 @@
         23
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2866,7 +2833,7 @@
     {
       "id": 174,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно описать действие Акса между репликами.",
       "annotation_batch": 7,
@@ -2875,7 +2842,7 @@
         29
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

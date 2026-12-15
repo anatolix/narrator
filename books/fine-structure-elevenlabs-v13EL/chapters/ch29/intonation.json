@@ -6,8 +6,7 @@
     {
       "id": 1,
       "tags": [
-        "measured",
-        "formal"
+        "measured"
       ],
       "direction": "Чётко объявить главу и её космический заголовок.",
       "annotation_batch": 13,
@@ -16,15 +15,13 @@
         400
       ],
       "authored_tags": [
-        "measured",
-        "ceremonial"
+        "measured"
       ]
     },
     {
       "id": 2,
       "tags": [
-        "measured",
-        "formal"
+        "measured"
       ],
       "direction": "Чётко объявить главу и её космический заголовок.",
       "annotation_batch": 13,
@@ -33,8 +30,7 @@
         400
       ],
       "authored_tags": [
-        "measured",
-        "ceremonial"
+        "measured"
       ]
     },
     {
@@ -477,8 +473,7 @@
     {
       "id": 29,
       "tags": [
-        "hushed",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Скрытно и подробно провести подготовку к встрече на борту самолёта.",
       "annotation_batch": 13,
@@ -487,8 +482,7 @@
         434
       ],
       "authored_tags": [
-        "quiet",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -662,8 +656,7 @@
     {
       "id": 40,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить ответ Митча.",
       "annotation_batch": 13,
@@ -672,8 +665,7 @@
         438
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -1515,8 +1507,7 @@
     {
       "id": 91,
       "tags": [
-        "ominous",
-        "concerned"
+        "measured"
       ],
       "direction": "Коротко и тяжело подчеркнуть опасность привлечь внимание бога.",
       "annotation_batch": 13,
@@ -1525,8 +1516,7 @@
         489
       ],
       "authored_tags": [
-        "ominous",
-        "warning"
+        "measured"
       ]
     },
     {
@@ -1681,7 +1671,7 @@
     {
       "id": 101,
       "tags": [
-        "awed"
+        "measured"
       ],
       "direction": "Раскрыть спиральную Вселенную и головокружительный поток копий.",
       "annotation_batch": 14,
@@ -1690,8 +1680,7 @@
         10
       ],
       "authored_tags": [
-        "awing",
-        "disorienting"
+        "measured"
       ]
     },
     {
@@ -1934,7 +1923,7 @@
     {
       "id": 116,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Оживить движение щепки по космической конфигурации и накопление импульса.",
       "annotation_batch": 14,
@@ -1943,8 +1932,7 @@
         28
       ],
       "authored_tags": [
-        "vivid",
-        "accelerating"
+        "measured"
       ]
     },
     {
@@ -2638,8 +2626,7 @@
     {
       "id": 159,
       "tags": [
-        "panicked",
-        "desperate"
+        "measured"
       ],
       "direction": "Передать агонию беспорядочного поиска среди бумаг.",
       "annotation_batch": 14,
@@ -2648,8 +2635,7 @@
         68
       ],
       "authored_tags": [
-        "agitated",
-        "desperate"
+        "measured"
       ]
     },
     {
@@ -2672,8 +2658,7 @@
     {
       "id": 161,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить повторение.",
       "annotation_batch": 14,
@@ -2682,8 +2667,7 @@
         70
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -2705,8 +2689,7 @@
     {
       "id": 163,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить его попытку убедить себя.",
       "annotation_batch": 14,
@@ -2715,8 +2698,7 @@
         72
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -2966,8 +2948,7 @@
     {
       "id": 179,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -2976,15 +2957,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 180,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -2993,15 +2972,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 181,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -3010,15 +2987,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 182,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -3027,15 +3002,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 183,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -3044,15 +3017,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 184,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -3061,15 +3032,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 185,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -3078,15 +3047,13 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 186,
       "tags": [
-        "relieved",
-        "uncertain"
+        "measured"
       ],
       "direction": "Вернуть зрение в реальный мир, сохранив головокружение после спасения.",
       "annotation_batch": 14,
@@ -3095,8 +3062,7 @@
         95
       ],
       "authored_tags": [
-        "relieved",
-        "disoriented"
+        "measured"
       ]
     },
     {
@@ -3136,8 +3102,7 @@
     {
       "id": 189,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его реакцию.",
       "annotation_batch": 14,
@@ -3146,8 +3111,7 @@
         98
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -3170,7 +3134,7 @@
     {
       "id": 191,
       "tags": [
-        "anxious"
+        "measured"
       ],
       "direction": "Передать маниакальный смех вместо ответа.",
       "annotation_batch": 14,
@@ -3179,8 +3143,7 @@
         100
       ],
       "authored_tags": [
-        "uneasy",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -3588,7 +3551,7 @@
     {
       "id": 216,
       "tags": [
-        "resolute"
+        "measured"
       ],
       "direction": "Подчеркнуть, что Арика умеет бежать и уже тянет Митча к самолёту.",
       "annotation_batch": 14,
@@ -3597,8 +3560,7 @@
         125
       ],
       "authored_tags": [
-        "resolute",
-        "dynamic"
+        "measured"
       ]
     },
     {
@@ -4978,7 +4940,7 @@
     {
       "id": 299,
       "tags": [
-        "horrified"
+        "measured"
       ],
       "direction": "Сузить внимание к стрелке скорости, затем погрузить сцену в агонию и темноту.",
       "annotation_batch": 14,
@@ -4987,14 +4949,13 @@
         209
       ],
       "authored_tags": [
-        "horrified",
-        "final"
+        "measured"
       ]
     },
     {
       "id": 300,
       "tags": [
-        "horrified"
+        "measured"
       ],
       "direction": "Сузить внимание к стрелке скорости, затем погрузить сцену в агонию и темноту.",
       "annotation_batch": 14,
@@ -5003,8 +4964,7 @@
         209
       ],
       "authored_tags": [
-        "horrified",
-        "final"
+        "measured"
       ]
     },
     {
@@ -5026,8 +4986,7 @@
     {
       "id": 302,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить голос по телефону.",
       "annotation_batch": 14,
@@ -5036,8 +4995,7 @@
         211
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -5281,8 +5239,7 @@
     {
       "id": 317,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить сообщение Митча.",
       "annotation_batch": 14,
@@ -5291,8 +5248,7 @@
         226
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -5400,8 +5356,7 @@
     {
       "id": 324,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её ответ.",
       "annotation_batch": 14,
@@ -5410,8 +5365,7 @@
         233
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -5611,8 +5565,7 @@
     {
       "id": 337,
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Показать проникновение Арики, слабый сигнал и растерянность Митча.",
       "annotation_batch": 14,
@@ -5621,15 +5574,13 @@
         248
       ],
       "authored_tags": [
-        "practical",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 338,
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Показать проникновение Арики, слабый сигнал и растерянность Митча.",
       "annotation_batch": 14,
@@ -5638,15 +5589,13 @@
         248
       ],
       "authored_tags": [
-        "practical",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 339,
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Показать проникновение Арики, слабый сигнал и растерянность Митча.",
       "annotation_batch": 14,
@@ -5655,8 +5604,7 @@
         248
       ],
       "authored_tags": [
-        "practical",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -5679,8 +5627,7 @@
     {
       "id": 341,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её утверждение.",
       "annotation_batch": 14,
@@ -5689,8 +5636,7 @@
         250
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -5763,8 +5709,7 @@
     {
       "id": 346,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить ответ.",
       "annotation_batch": 14,
@@ -5773,8 +5718,7 @@
         255
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -5984,8 +5928,7 @@
     {
       "id": 359,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её общую мысль.",
       "annotation_batch": 14,
@@ -5994,8 +5937,7 @@
         268
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -6035,8 +5977,7 @@
     {
       "id": 362,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить добавление Митча.",
       "annotation_batch": 14,
@@ -6045,8 +5986,7 @@
         271
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {

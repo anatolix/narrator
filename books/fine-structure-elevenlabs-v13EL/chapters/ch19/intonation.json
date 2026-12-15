@@ -449,7 +449,7 @@
     {
       "id": 28,
       "tags": [
-        "ironic"
+        "measured"
       ],
       "direction": "Сухо назвать её вынужденную жизнерадостность напускной.",
       "annotation_batch": 8,
@@ -458,7 +458,7 @@
         125
       ],
       "authored_tags": [
-        "ironic"
+        "measured"
       ]
     },
     {
@@ -479,7 +479,7 @@
     {
       "id": 30,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить его вопрос.",
       "annotation_batch": 8,
@@ -488,7 +488,7 @@
         127
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -606,7 +606,7 @@
     {
       "id": 38,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Показать, как Эшмор понимает её вывод и пытается перехватить разговор.",
       "annotation_batch": 8,
@@ -615,14 +615,13 @@
         136
       ],
       "authored_tags": [
-        "descriptive",
-        "urgent"
+        "measured"
       ]
     },
     {
       "id": 39,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Показать, как Эшмор понимает её вывод и пытается перехватить разговор.",
       "annotation_batch": 8,
@@ -631,8 +630,7 @@
         136
       ],
       "authored_tags": [
-        "descriptive",
-        "urgent"
+        "measured"
       ]
     },
     {
@@ -672,7 +670,7 @@
     {
       "id": 42,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Коротко обозначить, что прикосновение запускает панику.",
       "annotation_batch": 8,
@@ -681,8 +679,7 @@
         139
       ],
       "authored_tags": [
-        "tense",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -705,7 +702,7 @@
     {
       "id": 44,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Показать её поспешное исчезновение в коридоре.",
       "annotation_batch": 8,
@@ -714,8 +711,7 @@
         141
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -1185,7 +1181,7 @@
     {
       "id": 73,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить реакцию присутствующих на незнакомца.",
       "annotation_batch": 8,
@@ -1194,7 +1190,7 @@
         170
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1336,7 +1332,6 @@
     {
       "id": 82,
       "tags": [
-        "explaining",
         "measured"
       ],
       "direction": "Переход к авторскому объяснению устройства Вселенной произнести ровно.",
@@ -1346,7 +1341,6 @@
         179
       ],
       "authored_tags": [
-        "didactic",
         "measured"
       ]
     },
@@ -2390,7 +2384,7 @@
     {
       "id": 144,
       "tags": [
-        "impatient"
+        "measured"
       ],
       "direction": "Показать, что Эшмору не терпится начать, пока все ждут решения Дрю.",
       "annotation_batch": 8,
@@ -2399,14 +2393,13 @@
         242
       ],
       "authored_tags": [
-        "impatient",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 145,
       "tags": [
-        "impatient"
+        "measured"
       ],
       "direction": "Показать, что Эшмору не терпится начать, пока все ждут решения Дрю.",
       "annotation_batch": 8,
@@ -2415,8 +2408,7 @@
         242
       ],
       "authored_tags": [
-        "impatient",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -2456,7 +2448,7 @@
     {
       "id": 148,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить его слова.",
       "annotation_batch": 8,
@@ -2465,7 +2457,7 @@
         245
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2486,7 +2478,7 @@
     {
       "id": 150,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить встречный вопрос Дрю.",
       "annotation_batch": 8,
@@ -2495,7 +2487,7 @@
         247
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2686,7 +2678,7 @@
     {
       "id": 162,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить согласие Левенберга.",
       "annotation_batch": 8,
@@ -2695,7 +2687,7 @@
         259
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3020,7 +3012,6 @@
     {
       "id": 182,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Обозначить второй день как сухую границу времени.",
@@ -3030,7 +3021,6 @@
         279
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },
@@ -3088,7 +3078,7 @@
     {
       "id": 186,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Эшмор мчится на голос и находит мечущегося мужчину; темп должен быть быстрым.",
       "annotation_batch": 8,
@@ -3097,14 +3087,13 @@
         285
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 187,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Эшмор мчится на голос и находит мечущегося мужчину; темп должен быть быстрым.",
       "annotation_batch": 8,
@@ -3113,14 +3102,13 @@
         285
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 188,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Эшмор мчится на голос и находит мечущегося мужчину; темп должен быть быстрым.",
       "annotation_batch": 8,
@@ -3129,8 +3117,7 @@
         285
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3357,7 +3344,7 @@
     {
       "id": 202,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Описать опасную попытку усмирить мужчину без лишней сенсационности.",
       "annotation_batch": 8,
@@ -3366,8 +3353,7 @@
         299
       ],
       "authored_tags": [
-        "tense",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3762,7 +3748,7 @@
     {
       "id": 226,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
       "annotation_batch": 8,
@@ -3771,14 +3757,13 @@
         327
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 227,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
       "annotation_batch": 8,
@@ -3787,14 +3772,13 @@
         327
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 228,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
       "annotation_batch": 8,
@@ -3803,14 +3787,13 @@
         327
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 229,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
       "annotation_batch": 8,
@@ -3819,14 +3802,13 @@
         327
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 230,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Быстро описать освобождение, удар, бегство и неизбежность будущего разговора.",
       "annotation_batch": 8,
@@ -3835,8 +3817,7 @@
         327
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -4178,8 +4159,7 @@
     {
       "id": 251,
       "tags": [
-        "ominous",
-        "conversational"
+        "measured"
       ],
       "direction": "Авторское послание читателю и новый день звучат как сознательное нарушение дистанции.",
       "annotation_batch": 8,
@@ -4188,15 +4168,13 @@
         349
       ],
       "authored_tags": [
-        "ominous",
-        "direct"
+        "measured"
       ]
     },
     {
       "id": 252,
       "tags": [
-        "ominous",
-        "conversational"
+        "measured"
       ],
       "direction": "Авторское послание читателю и новый день звучат как сознательное нарушение дистанции.",
       "annotation_batch": 8,
@@ -4205,8 +4183,7 @@
         349
       ],
       "authored_tags": [
-        "ominous",
-        "direct"
+        "measured"
       ]
     },
     {
@@ -4548,7 +4525,7 @@
     {
       "id": 273,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Пауза Эшмора должна ощущаться как момент, когда ответ рушится.",
       "annotation_batch": 8,
@@ -4557,7 +4534,7 @@
         370
       ],
       "authored_tags": [
-        "suspenseful"
+        "measured"
       ]
     },
     {
@@ -4964,8 +4941,7 @@
     {
       "id": 298,
       "tags": [
-        "hushed",
-        "tense"
+        "measured"
       ],
       "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
       "annotation_batch": 8,
@@ -4974,15 +4950,13 @@
         400
       ],
       "authored_tags": [
-        "hushed",
-        "suspenseful"
+        "measured"
       ]
     },
     {
       "id": 299,
       "tags": [
-        "hushed",
-        "tense"
+        "measured"
       ],
       "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
       "annotation_batch": 8,
@@ -4991,15 +4965,13 @@
         400
       ],
       "authored_tags": [
-        "hushed",
-        "suspenseful"
+        "measured"
       ]
     },
     {
       "id": 300,
       "tags": [
-        "hushed",
-        "tense"
+        "measured"
       ],
       "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
       "annotation_batch": 8,
@@ -5008,15 +4980,13 @@
         400
       ],
       "authored_tags": [
-        "hushed",
-        "suspenseful"
+        "measured"
       ]
     },
     {
       "id": 301,
       "tags": [
-        "hushed",
-        "tense"
+        "measured"
       ],
       "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
       "annotation_batch": 8,
@@ -5025,15 +4995,13 @@
         400
       ],
       "authored_tags": [
-        "hushed",
-        "suspenseful"
+        "measured"
       ]
     },
     {
       "id": 302,
       "tags": [
-        "hushed",
-        "tense"
+        "measured"
       ],
       "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
       "annotation_batch": 8,
@@ -5042,15 +5010,13 @@
         400
       ],
       "authored_tags": [
-        "hushed",
-        "suspenseful"
+        "measured"
       ]
     },
     {
       "id": 303,
       "tags": [
-        "hushed",
-        "tense"
+        "measured"
       ],
       "direction": "Тишина, обращённые к Эшмору лица и длинная пауза должны давить ожиданием ответа.",
       "annotation_batch": 8,
@@ -5059,8 +5025,7 @@
         400
       ],
       "authored_tags": [
-        "hushed",
-        "suspenseful"
+        "measured"
       ]
     },
     {
@@ -5100,8 +5065,7 @@
     {
       "id": 306,
       "tags": [
-        "grave",
-        "reflective"
+        "measured"
       ],
       "direction": "После нанесённого вреда перейти к мрачной, но упрямой мысли о правилах Вселенной и будущем человечества.",
       "annotation_batch": 8,
@@ -5110,8 +5074,7 @@
         410
       ],
       "authored_tags": [
-        "grave",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -5236,7 +5199,7 @@
     {
       "id": 314,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Обозначить шестой день, адскую жару и единственный источник света.",
       "annotation_batch": 8,
@@ -5245,14 +5208,13 @@
         412
       ],
       "authored_tags": [
-        "bleak",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 315,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Обозначить шестой день, адскую жару и единственный источник света.",
       "annotation_batch": 8,
@@ -5261,8 +5223,7 @@
         412
       ],
       "authored_tags": [
-        "bleak",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -5300,8 +5261,7 @@
     {
       "id": 318,
       "tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ],
       "direction": "Отметить голос, вздрагивание и узнавание Дрю.",
       "annotation_batch": 8,
@@ -5310,15 +5270,13 @@
         416
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 319,
       "tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ],
       "direction": "Отметить голос, вздрагивание и узнавание Дрю.",
       "annotation_batch": 8,
@@ -5327,8 +5285,7 @@
         416
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -5487,7 +5444,7 @@
     {
       "id": 329,
       "tags": [
-        "hushed"
+        "measured"
       ],
       "direction": "Показать абсолютную тишину, отблеск и передачу устройства.",
       "annotation_batch": 8,
@@ -5496,14 +5453,13 @@
         428
       ],
       "authored_tags": [
-        "hushed",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 330,
       "tags": [
-        "hushed"
+        "measured"
       ],
       "direction": "Показать абсолютную тишину, отблеск и передачу устройства.",
       "annotation_batch": 8,
@@ -5512,14 +5468,13 @@
         428
       ],
       "authored_tags": [
-        "hushed",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 331,
       "tags": [
-        "hushed"
+        "measured"
       ],
       "direction": "Показать абсолютную тишину, отблеск и передачу устройства.",
       "annotation_batch": 8,
@@ -5528,8 +5483,7 @@
         428
       ],
       "authored_tags": [
-        "hushed",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -5599,8 +5553,7 @@
     {
       "id": 336,
       "tags": [
-        "sorrowful",
-        "hushed"
+        "measured"
       ],
       "direction": "Ремарка о больном голосе должна оставить паузу после признания.",
       "annotation_batch": 8,
@@ -5609,8 +5562,7 @@
         433
       ],
       "authored_tags": [
-        "sorrowful",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -5880,7 +5832,7 @@
     {
       "id": 353,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Медленно показать прошедшее время, ожидание и возврат КПК.",
       "annotation_batch": 8,
@@ -5889,8 +5841,7 @@
         450
       ],
       "authored_tags": [
-        "descriptive",
-        "weary"
+        "measured"
       ]
     },
     {
@@ -6009,7 +5960,7 @@
     {
       "id": 361,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
       "annotation_batch": 8,
@@ -6018,14 +5969,13 @@
         460
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 362,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
       "annotation_batch": 8,
@@ -6034,14 +5984,13 @@
         460
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 363,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Показать запись, прекращение пота и ясный плохой знак с нарастающей тишиной.",
       "annotation_batch": 8,
@@ -6050,8 +5999,7 @@
         460
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {

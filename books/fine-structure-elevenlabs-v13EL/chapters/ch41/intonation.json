@@ -779,7 +779,7 @@
     {
       "id": 47,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор коротко вводит её предложение.",
       "annotation_batch": 18,
@@ -788,8 +788,7 @@
         303
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1349,8 +1348,7 @@
     {
       "id": 81,
       "tags": [
-        "tense",
-        "awed"
+        "measured"
       ],
       "direction": "Диктор отмечает испуг Марка, но и его собранность в разговоре.",
       "annotation_batch": 18,
@@ -1359,8 +1357,7 @@
         337
       ],
       "authored_tags": [
-        "tense",
-        "admiring"
+        "measured"
       ]
     },
     {
@@ -1468,8 +1465,7 @@
     {
       "id": 88,
       "tags": [
-        "urgent",
-        "resolute"
+        "measured"
       ],
       "direction": "Диктор коротко показывает, как Жаклин нажимает красную кнопку.",
       "annotation_batch": 18,
@@ -1478,8 +1474,7 @@
         344
       ],
       "authored_tags": [
-        "urgent",
-        "decisive"
+        "measured"
       ]
     },
     {
@@ -1502,7 +1497,7 @@
     {
       "id": 90,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Диктор описывает, как Марк выпаливает координаты.",
       "annotation_batch": 18,
@@ -1511,8 +1506,7 @@
         346
       ],
       "authored_tags": [
-        "observant",
-        "urgent"
+        "measured"
       ]
     },
     {
@@ -1736,7 +1730,7 @@
     {
       "id": 104,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор коротко отмечает, что Марк называет имя.",
       "annotation_batch": 18,
@@ -1745,8 +1739,7 @@
         360
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1956,7 +1949,7 @@
     {
       "id": 117,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Короткая авторская ремарка о его причитании, без карикатуры.",
       "annotation_batch": 19,
@@ -1965,8 +1958,7 @@
         8
       ],
       "authored_tags": [
-        "weary",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -2006,8 +1998,7 @@
     {
       "id": 120,
       "tags": [
-        "urgent",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Быстро и уверенно описывать отработанные действия Арики и указание на радио.",
       "annotation_batch": 19,
@@ -2016,15 +2007,13 @@
         13
       ],
       "authored_tags": [
-        "brisk",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 121,
       "tags": [
-        "urgent",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Быстро и уверенно описывать отработанные действия Арики и указание на радио.",
       "annotation_batch": 19,
@@ -2033,15 +2022,13 @@
         13
       ],
       "authored_tags": [
-        "brisk",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 122,
       "tags": [
-        "urgent",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Быстро и уверенно описывать отработанные действия Арики и указание на радио.",
       "annotation_batch": 19,
@@ -2050,8 +2037,7 @@
         13
       ],
       "authored_tags": [
-        "brisk",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2155,8 +2141,7 @@
     {
       "id": 129,
       "tags": [
-        "resolute",
-        "gentle"
+        "measured"
       ],
       "direction": "Импульсивное, но заботливое решение Арики дать Марку обратный отсчёт и шанс ждать.",
       "annotation_batch": 19,
@@ -2165,15 +2150,13 @@
         21
       ],
       "authored_tags": [
-        "decisive",
-        "gentle"
+        "measured"
       ]
     },
     {
       "id": 130,
       "tags": [
-        "resolute",
-        "gentle"
+        "measured"
       ],
       "direction": "Импульсивное, но заботливое решение Арики дать Марку обратный отсчёт и шанс ждать.",
       "annotation_batch": 19,
@@ -2182,8 +2165,7 @@
         21
       ],
       "authored_tags": [
-        "decisive",
-        "gentle"
+        "measured"
       ]
     },
     {
@@ -2257,7 +2239,7 @@
     {
       "id": 135,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Передать стремительный подъём и удаление капсулы, затем короткое исчезновение маячка.",
       "annotation_batch": 19,
@@ -2266,14 +2248,13 @@
         28
       ],
       "authored_tags": [
-        "urgent",
-        "visual"
+        "measured"
       ]
     },
     {
       "id": 136,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Передать стремительный подъём и удаление капсулы, затем короткое исчезновение маячка.",
       "annotation_batch": 19,
@@ -2282,14 +2263,13 @@
         28
       ],
       "authored_tags": [
-        "urgent",
-        "visual"
+        "measured"
       ]
     },
     {
       "id": 137,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Передать стремительный подъём и удаление капсулы, затем короткое исчезновение маячка.",
       "annotation_batch": 19,
@@ -2298,15 +2278,13 @@
         28
       ],
       "authored_tags": [
-        "urgent",
-        "visual"
+        "measured"
       ]
     },
     {
       "id": 138,
       "tags": [
-        "emphatic",
-        "impatient"
+        "measured"
       ],
       "direction": "Резкий, сухой звуковой удар.",
       "annotation_batch": 19,
@@ -2315,8 +2293,7 @@
         29
       ],
       "authored_tags": [
-        "dramatic",
-        "abrupt"
+        "measured"
       ]
     },
     {
@@ -2505,8 +2482,7 @@
     {
       "id": 150,
       "tags": [
-        "weary",
-        "grave"
+        "measured"
       ],
       "direction": "Растянуть ощущение мучительного ожидания.",
       "annotation_batch": 19,
@@ -2515,8 +2491,7 @@
         41
       ],
       "authored_tags": [
-        "weary",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -2571,8 +2546,7 @@
     {
       "id": 154,
       "tags": [
-        "matter-of-fact",
-        "grave"
+        "measured"
       ],
       "direction": "Сухо сообщить о сломанной связи и невозможности быть услышанной.",
       "annotation_batch": 19,
@@ -2581,15 +2555,13 @@
         46
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "bleak"
+        "measured"
       ]
     },
     {
       "id": 155,
       "tags": [
-        "matter-of-fact",
-        "grave"
+        "measured"
       ],
       "direction": "Сухо сообщить о сломанной связи и невозможности быть услышанной.",
       "annotation_batch": 19,
@@ -2598,8 +2570,7 @@
         46
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "bleak"
+        "measured"
       ]
     },
     {
@@ -2622,8 +2593,7 @@
     {
       "id": 157,
       "tags": [
-        "reflective",
-        "restrained"
+        "measured"
       ],
       "direction": "Спокойная авторская помета внутренней мысли.",
       "annotation_batch": 19,
@@ -2632,8 +2602,7 @@
         48
       ],
       "authored_tags": [
-        "reflective",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -4549,7 +4518,7 @@
     {
       "id": 271,
       "tags": [
-        "explaining"
+        "measured"
       ],
       "direction": "Постепенно показать комфортную виртуальную комнату и странность того, что Ксейо не на мостике корабля.",
       "annotation_batch": 19,
@@ -4558,8 +4527,7 @@
         162
       ],
       "authored_tags": [
-        "observant",
-        "explanatory"
+        "measured"
       ]
     },
     {
@@ -4582,8 +4550,7 @@
     {
       "id": 273,
       "tags": [
-        "matter-of-fact",
-        "explaining"
+        "measured"
       ],
       "direction": "Авторская ремарка спокойно уточняет, зачем нужен вопрос, несмотря на уже извлечённые данные.",
       "annotation_batch": 19,
@@ -4592,15 +4559,13 @@
         165
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "explanatory"
+        "measured"
       ]
     },
     {
       "id": 274,
       "tags": [
-        "matter-of-fact",
-        "explaining"
+        "measured"
       ],
       "direction": "Авторская ремарка спокойно уточняет, зачем нужен вопрос, несмотря на уже извлечённые данные.",
       "annotation_batch": 19,
@@ -4609,8 +4574,7 @@
         165
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "explanatory"
+        "measured"
       ]
     },
     {
@@ -4633,7 +4597,7 @@
     {
       "id": 276,
       "tags": [
-        "restrained"
+        "measured"
       ],
       "direction": "Коротко отметить ответ.",
       "annotation_batch": 19,
@@ -4642,8 +4606,7 @@
         167
       ],
       "authored_tags": [
-        "descriptive",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -4666,7 +4629,7 @@
     {
       "id": 278,
       "tags": [
-        "restrained"
+        "measured"
       ],
       "direction": "Нейтральный жест перед объяснением хозяина.",
       "annotation_batch": 19,
@@ -4675,8 +4638,7 @@
         169
       ],
       "authored_tags": [
-        "observant",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -4801,7 +4763,7 @@
     {
       "id": 286,
       "tags": [
-        "uncertain"
+        "measured"
       ],
       "direction": "Авторски отметить вежливое непонимание Ксейо.",
       "annotation_batch": 19,
@@ -4810,8 +4772,7 @@
         177
       ],
       "authored_tags": [
-        "confused",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -4898,8 +4859,7 @@
     {
       "id": 292,
       "tags": [
-        "impatient",
-        "tense"
+        "measured"
       ],
       "direction": "Авторский фокус на его непонимании и нетерпении; темп слегка ускорить, как будто движение остановлено против воли.",
       "annotation_batch": 19,
@@ -4908,15 +4868,13 @@
         185
       ],
       "authored_tags": [
-        "impatient",
-        "restless"
+        "measured"
       ]
     },
     {
       "id": 293,
       "tags": [
-        "impatient",
-        "tense"
+        "measured"
       ],
       "direction": "Авторский фокус на его непонимании и нетерпении; темп слегка ускорить, как будто движение остановлено против воли.",
       "annotation_batch": 19,
@@ -4925,15 +4883,13 @@
         185
       ],
       "authored_tags": [
-        "impatient",
-        "restless"
+        "measured"
       ]
     },
     {
       "id": 294,
       "tags": [
-        "impatient",
-        "tense"
+        "measured"
       ],
       "direction": "Авторский фокус на его непонимании и нетерпении; темп слегка ускорить, как будто движение остановлено против воли.",
       "annotation_batch": 19,
@@ -4942,8 +4898,7 @@
         185
       ],
       "authored_tags": [
-        "impatient",
-        "restless"
+        "measured"
       ]
     },
     {
@@ -5235,8 +5190,7 @@
     {
       "id": 312,
       "tags": [
-        "formal",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Заголовок обозначить как переход к плану на двадцать тысяч лет.",
       "annotation_batch": 19,
@@ -5245,8 +5199,7 @@
         203
       ],
       "authored_tags": [
-        "formal",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -6161,8 +6114,7 @@
     {
       "id": 367,
       "tags": [
-        "concerned",
-        "relieved"
+        "measured"
       ],
       "direction": "Подчеркнуть отсутствие враждебности, но не снимать патологическую настороженность.",
       "annotation_batch": 19,
@@ -6171,8 +6123,7 @@
         258
       ],
       "authored_tags": [
-        "cautious",
-        "relieved"
+        "measured"
       ]
     },
     {
@@ -6195,7 +6146,7 @@
     {
       "id": 369,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор поясняет, что контакт уже складывается через узнанную Амаркаю.",
       "annotation_batch": 19,
@@ -6204,14 +6155,13 @@
         261
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 370,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор поясняет, что контакт уже складывается через узнанную Амаркаю.",
       "annotation_batch": 19,
@@ -6220,8 +6170,7 @@
         261
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -6838,8 +6787,7 @@
     {
       "id": 408,
       "tags": [
-        "desperate",
-        "commanding"
+        "measured"
       ],
       "direction": "Калрус в отчаянии отдаёт пилоту конкретный приказ, цепляясь за последний шанс.",
       "annotation_batch": 19,
@@ -6848,8 +6796,7 @@
         299
       ],
       "authored_tags": [
-        "desperate",
-        "commanding"
+        "measured"
       ]
     },
     {
@@ -7089,8 +7036,7 @@
     {
       "id": 423,
       "tags": [
-        "reflective",
-        "grave"
+        "measured"
       ],
       "direction": "Коротко обозначить поток причин, промелькнувший в голове Калруса.",
       "annotation_batch": 19,
@@ -7099,8 +7045,7 @@
         314
       ],
       "authored_tags": [
-        "reflective",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -7389,8 +7334,7 @@
     {
       "id": 441,
       "tags": [
-        "ominous",
-        "restrained"
+        "measured"
       ],
       "direction": "Короткая ремарка о спокойном отклике.",
       "annotation_batch": 19,
@@ -7399,8 +7343,7 @@
         332
       ],
       "authored_tags": [
-        "mysterious",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -7472,7 +7415,7 @@
     {
       "id": 446,
       "tags": [
-        "impatient"
+        "measured"
       ],
       "direction": "Взрыв и короткий звук подать резко, без предварительной театральности.",
       "annotation_batch": 19,
@@ -7481,14 +7424,13 @@
         338
       ],
       "authored_tags": [
-        "violent",
-        "abrupt"
+        "measured"
       ]
     },
     {
       "id": 447,
       "tags": [
-        "impatient"
+        "measured"
       ],
       "direction": "Взрыв и короткий звук подать резко, без предварительной театральности.",
       "annotation_batch": 19,
@@ -7497,8 +7439,7 @@
         338
       ],
       "authored_tags": [
-        "violent",
-        "abrupt"
+        "measured"
       ]
     },
     {

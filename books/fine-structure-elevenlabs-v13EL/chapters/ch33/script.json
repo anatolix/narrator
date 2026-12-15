@@ -35,9 +35,9 @@
       ],
       "source_fragment": "Глава́ 33. ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Глава́ 33.",
+      "text": "[measured] Глава́ 33.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко объявляет главу, часть и имя Джима Аккера."
     },
@@ -53,9 +53,9 @@
       ],
       "source_fragment": "Ради э́того и жи́зни не жа́лко(ча́сть 3). ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Ради э́того и жи́зни не жа́лко(ча́сть 3).",
+      "text": "[measured] Ради э́того и жи́зни не жа́лко(ча́сть 3).",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко объявляет главу, часть и имя Джима Аккера."
     },
@@ -71,9 +71,9 @@
       ],
       "source_fragment": "Джи́м А́ккер.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] Джи́м А́ккер.",
+      "text": "[measured] Джи́м А́ккер.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко объявляет главу, часть и имя Джима Аккера."
     },

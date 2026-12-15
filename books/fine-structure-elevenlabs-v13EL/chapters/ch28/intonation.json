@@ -40,8 +40,7 @@
     {
       "id": 3,
       "tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Коротко обозначить начало первой части.",
       "annotation_batch": 13,
@@ -50,8 +49,7 @@
         113
       ],
       "authored_tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -346,8 +344,7 @@
     {
       "id": 21,
       "tags": [
-        "warm",
-        "gentle"
+        "measured"
       ],
       "direction": "Коротко сохранить семейную нежность.",
       "annotation_batch": 13,
@@ -356,8 +353,7 @@
         131
       ],
       "authored_tags": [
-        "warm",
-        "gentle"
+        "measured"
       ]
     },
     {
@@ -863,8 +859,7 @@
     {
       "id": 52,
       "tags": [
-        "reflective",
-        "anxious"
+        "measured"
       ],
       "direction": "Мёрфи долго смотреть в бокал, не готовый отвечать.",
       "annotation_batch": 13,
@@ -873,8 +868,7 @@
         162
       ],
       "authored_tags": [
-        "reflective",
-        "uneasy"
+        "measured"
       ]
     },
     {
@@ -897,8 +891,7 @@
     {
       "id": 54,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его запоздалое признание.",
       "annotation_batch": 13,
@@ -907,8 +900,7 @@
         164
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -947,8 +939,7 @@
     {
       "id": 57,
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения.",
       "annotation_batch": 13,
@@ -957,15 +948,13 @@
         169
       ],
       "authored_tags": [
-        "analytical",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 58,
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения.",
       "annotation_batch": 13,
@@ -974,15 +963,13 @@
         169
       ],
       "authored_tags": [
-        "analytical",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 59,
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения.",
       "annotation_batch": 13,
@@ -991,8 +978,7 @@
         169
       ],
       "authored_tags": [
-        "analytical",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -1184,8 +1170,7 @@
     {
       "id": 71,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить ответ Мёрфи.",
       "annotation_batch": 13,
@@ -1194,8 +1179,7 @@
         181
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -1303,7 +1287,7 @@
     {
       "id": 78,
       "tags": [
-        "explaining"
+        "measured"
       ],
       "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности.",
       "annotation_batch": 13,
@@ -1312,8 +1296,7 @@
         192
       ],
       "authored_tags": [
-        "explaining",
-        "demonstrative"
+        "measured"
       ]
     },
     {
@@ -1400,8 +1383,7 @@
     {
       "id": 84,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его ответ.",
       "annotation_batch": 13,
@@ -1410,8 +1392,7 @@
         194
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -1434,8 +1415,7 @@
     {
       "id": 86,
       "tags": [
-        "measured",
-        "explaining"
+        "measured"
       ],
       "direction": "Нейтрально оформить его пояснение.",
       "annotation_batch": 13,
@@ -1444,8 +1424,7 @@
         196
       ],
       "authored_tags": [
-        "measured",
-        "explaining"
+        "measured"
       ]
     },
     {
@@ -1773,8 +1752,7 @@
     {
       "id": 106,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить вопрос Чэна.",
       "annotation_batch": 13,
@@ -1783,8 +1761,7 @@
         216
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -1909,8 +1886,7 @@
     {
       "id": 114,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить начало ответа.",
       "annotation_batch": 13,
@@ -1919,8 +1895,7 @@
         224
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -1960,8 +1935,7 @@
     {
       "id": 117,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить повторение Мёрфи.",
       "annotation_batch": 13,
@@ -1970,8 +1944,7 @@
         227
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -2535,8 +2508,7 @@
     {
       "id": 151,
       "tags": [
-        "measured",
-        "conversational"
+        "measured"
       ],
       "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться.",
       "annotation_batch": 13,
@@ -2545,15 +2517,13 @@
         263
       ],
       "authored_tags": [
-        "measured",
-        "conceding"
+        "measured"
       ]
     },
     {
       "id": 152,
       "tags": [
-        "measured",
-        "conversational"
+        "measured"
       ],
       "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться.",
       "annotation_batch": 13,
@@ -2562,15 +2532,13 @@
         263
       ],
       "authored_tags": [
-        "measured",
-        "conceding"
+        "measured"
       ]
     },
     {
       "id": 153,
       "tags": [
-        "measured",
-        "conversational"
+        "measured"
       ],
       "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться.",
       "annotation_batch": 13,
@@ -2579,8 +2547,7 @@
         263
       ],
       "authored_tags": [
-        "measured",
-        "conceding"
+        "measured"
       ]
     },
     {
@@ -2687,8 +2654,7 @@
     {
       "id": 160,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить замечание Мёрфи.",
       "annotation_batch": 13,
@@ -2697,8 +2663,7 @@
         270
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -3007,8 +2972,7 @@
     {
       "id": 179,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить добавление Чэна.",
       "annotation_batch": 13,
@@ -3017,8 +2981,7 @@
         289
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -3177,8 +3140,7 @@
     {
       "id": 189,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить согласие Мёрфи.",
       "annotation_batch": 13,
@@ -3187,8 +3149,7 @@
         299
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -3890,8 +3851,7 @@
     {
       "id": 231,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её возражение.",
       "annotation_batch": 13,
@@ -3900,8 +3860,7 @@
         341
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -3941,7 +3900,7 @@
     {
       "id": 234,
       "tags": [
-        "shocked"
+        "measured"
       ],
       "direction": "Передать внезапное осознание собственной лжи.",
       "annotation_batch": 13,
@@ -3950,8 +3909,7 @@
         344
       ],
       "authored_tags": [
-        "shocked",
-        "realizing"
+        "measured"
       ]
     },
     {
@@ -3990,8 +3948,7 @@
     {
       "id": 237,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её вопрос.",
       "annotation_batch": 13,
@@ -4000,8 +3957,7 @@
         347
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -4041,7 +3997,7 @@
     {
       "id": 240,
       "tags": [
-        "gentle"
+        "measured"
       ],
       "direction": "Замедлить долгую мыслительную паузу Митча.",
       "annotation_batch": 13,
@@ -4050,8 +4006,7 @@
         350
       ],
       "authored_tags": [
-        "patient",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -4073,8 +4028,7 @@
     {
       "id": 242,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её добавление.",
       "annotation_batch": 13,
@@ -4083,8 +4037,7 @@
         352
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -4291,8 +4244,7 @@
     {
       "id": 255,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его ответ.",
       "annotation_batch": 13,
@@ -4301,8 +4253,7 @@
         365
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {

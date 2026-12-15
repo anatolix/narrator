@@ -6,8 +6,7 @@
     {
       "id": 1,
       "tags": [
-        "measured",
-        "grave"
+        "measured"
       ],
       "direction": "Обозначить новую главу коротко и мрачно.",
       "annotation_batch": 11,
@@ -16,15 +15,13 @@
         280
       ],
       "authored_tags": [
-        "measured",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 2,
       "tags": [
-        "measured",
-        "grave"
+        "measured"
       ],
       "direction": "Обозначить новую главу коротко и мрачно.",
       "annotation_batch": 11,
@@ -33,8 +30,7 @@
         280
       ],
       "authored_tags": [
-        "measured",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -191,7 +187,7 @@
     {
       "id": 12,
       "tags": [
-        "concerned"
+        "measured"
       ],
       "direction": "Показать остановку Пауля и появление медной шкатулки.",
       "annotation_batch": 11,
@@ -200,8 +196,7 @@
         290
       ],
       "authored_tags": [
-        "descriptive",
-        "alert"
+        "measured"
       ]
     },
     {
@@ -224,7 +219,7 @@
     {
       "id": 14,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Спокойно описать шкатулку в солнечном свете и странно проясняющееся небо.",
       "annotation_batch": 11,
@@ -233,14 +228,13 @@
         294
       ],
       "authored_tags": [
-        "descriptive",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 15,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Спокойно описать шкатулку в солнечном свете и странно проясняющееся небо.",
       "annotation_batch": 11,
@@ -249,14 +243,13 @@
         294
       ],
       "authored_tags": [
-        "descriptive",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 16,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Спокойно описать шкатулку в солнечном свете и странно проясняющееся небо.",
       "annotation_batch": 11,
@@ -265,8 +258,7 @@
         294
       ],
       "authored_tags": [
-        "descriptive",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -544,7 +536,7 @@
     {
       "id": 33,
       "tags": [
-        "skeptical"
+        "measured"
       ],
       "direction": "Сухо отметить недоверие Пауля к соболезнованиям.",
       "annotation_batch": 11,
@@ -553,8 +545,7 @@
         311
       ],
       "authored_tags": [
-        "skeptical",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -577,7 +568,7 @@
     {
       "id": 35,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить его вопрос как часть разговора.",
       "annotation_batch": 11,
@@ -586,8 +577,7 @@
         313
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -610,7 +600,7 @@
     {
       "id": 37,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко передать ответ Пауля.",
       "annotation_batch": 11,
@@ -619,8 +609,7 @@
         315
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -779,7 +768,7 @@
     {
       "id": 47,
       "tags": [
-        "restrained"
+        "measured"
       ],
       "direction": "Оформить его рассеянный ответ.",
       "annotation_batch": 11,
@@ -788,14 +777,12 @@
         325
       ],
       "authored_tags": [
-        "descriptive",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 48,
       "tags": [
-        "gentle",
         "measured"
       ],
       "direction": "Мёрфи терпеливо выдерживает паузу.",
@@ -805,7 +792,6 @@
         326
       ],
       "authored_tags": [
-        "patient",
         "measured"
       ]
     },
@@ -948,7 +934,7 @@
     {
       "id": 57,
       "tags": [
-        "confident"
+        "measured"
       ],
       "direction": "Коротко оформить уверенный ответ Мёрфи.",
       "annotation_batch": 11,
@@ -957,8 +943,7 @@
         335
       ],
       "authored_tags": [
-        "descriptive",
-        "certain"
+        "measured"
       ]
     },
     {
@@ -1167,7 +1152,7 @@
     {
       "id": 70,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Пояснить, кто отвечает.",
       "annotation_batch": 11,
@@ -1176,8 +1161,7 @@
         348
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1897,7 +1881,7 @@
     {
       "id": 113,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Дать долгой паузе и двойному шуму города спокойно развернуться.",
       "annotation_batch": 11,
@@ -1906,14 +1890,13 @@
         392
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 114,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Дать долгой паузе и двойному шуму города спокойно развернуться.",
       "annotation_batch": 11,
@@ -1922,8 +1905,7 @@
         392
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -1946,7 +1928,7 @@
     {
       "id": 116,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Показать уставшего Мёрфи, пробирающегося к выходу.",
       "annotation_batch": 11,
@@ -1955,8 +1937,7 @@
         394
       ],
       "authored_tags": [
-        "weary",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -2115,7 +2096,7 @@
     {
       "id": 126,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Передать вздох и тихую сцену скамейки у пруда.",
       "annotation_batch": 11,
@@ -2124,14 +2105,13 @@
         405
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 127,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Передать вздох и тихую сцену скамейки у пруда.",
       "annotation_batch": 11,
@@ -2140,8 +2120,7 @@
         405
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -2198,7 +2177,7 @@
     {
       "id": 131,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос на фоне ухода из аэропорта.",
       "annotation_batch": 11,
@@ -2207,8 +2186,7 @@
         409
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2298,7 +2276,7 @@
     {
       "id": 137,
       "tags": [
-        "shocked"
+        "measured"
       ],
       "direction": "Авторски отметить его вскрик.",
       "annotation_batch": 11,
@@ -2307,8 +2285,7 @@
         415
       ],
       "authored_tags": [
-        "descriptive",
-        "shocked"
+        "measured"
       ]
     },
     {
@@ -2664,7 +2641,7 @@
     {
       "id": 159,
       "tags": [
-        "focused"
+        "measured"
       ],
       "direction": "Показать усилие Мёрфи удержать Пауля в разговоре среди пробки.",
       "annotation_batch": 11,
@@ -2673,14 +2650,13 @@
         438
       ],
       "authored_tags": [
-        "focused",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 160,
       "tags": [
-        "focused"
+        "measured"
       ],
       "direction": "Показать усилие Мёрфи удержать Пауля в разговоре среди пробки.",
       "annotation_batch": 11,
@@ -2689,8 +2665,7 @@
         438
       ],
       "authored_tags": [
-        "focused",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3002,7 +2977,7 @@
     {
       "id": 179,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Образ пустых оболочек звучит холодно и зловеще.",
       "annotation_batch": 11,
@@ -3011,14 +2986,13 @@
         457
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 180,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Мёрфи замечает единственный движущийся объект в пустом небе.",
       "annotation_batch": 11,
@@ -3027,14 +3001,13 @@
         459
       ],
       "authored_tags": [
-        "tense",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 181,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Мёрфи замечает единственный движущийся объект в пустом небе.",
       "annotation_batch": 11,
@@ -3043,8 +3016,7 @@
         459
       ],
       "authored_tags": [
-        "tense",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3101,7 +3073,7 @@
     {
       "id": 185,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить его требование.",
       "annotation_batch": 11,
@@ -3110,8 +3082,7 @@
         463
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3134,7 +3105,7 @@
     {
       "id": 187,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Коротко оформить ответ Пауля.",
       "annotation_batch": 11,
@@ -3143,15 +3114,13 @@
         465
       ],
       "authored_tags": [
-        "descriptive",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 188,
       "tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ],
       "direction": "Наблюдение толпы и пустого города подать почти неподвижно, как перед катастрофой.",
       "annotation_batch": 11,
@@ -3160,15 +3129,13 @@
         467
       ],
       "authored_tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 189,
       "tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ],
       "direction": "Наблюдение толпы и пустого города подать почти неподвижно, как перед катастрофой.",
       "annotation_batch": 11,
@@ -3177,8 +3144,7 @@
         467
       ],
       "authored_tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -3331,7 +3297,7 @@
     {
       "id": 199,
       "tags": [
-        "sorrowful"
+        "measured"
       ],
       "direction": "Авторски передать его надежду остановить ужас и внутренний шок.",
       "annotation_batch": 11,
@@ -3340,8 +3306,7 @@
         477
       ],
       "authored_tags": [
-        "descriptive",
-        "sorrowful"
+        "measured"
       ]
     },
     {
@@ -3364,7 +3329,7 @@
     {
       "id": 201,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить его спокойный ответ.",
       "annotation_batch": 11,
@@ -3373,8 +3338,7 @@
         479
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3975,8 +3939,7 @@
     {
       "id": 237,
       "tags": [
-        "measured",
-        "grave"
+        "measured"
       ],
       "direction": "Сухо оформить последнюю реплику Мёрфи, подтверждая, что он говорит.",
       "annotation_batch": 12,
@@ -3985,8 +3948,7 @@
         1
       ],
       "authored_tags": [
-        "measured",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -4179,7 +4141,7 @@
     {
       "id": 249,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить, что Пауль продолжает возражать.",
       "annotation_batch": 12,
@@ -4188,8 +4150,7 @@
         13
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4481,7 +4442,7 @@
     {
       "id": 267,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ Пауля.",
       "annotation_batch": 12,
@@ -4490,8 +4451,7 @@
         31
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4931,7 +4891,7 @@
     {
       "id": 294,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить сообщение Чэна.",
       "annotation_batch": 12,
@@ -4940,8 +4900,7 @@
         58
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4998,7 +4957,7 @@
     {
       "id": 298,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Спокойно связать рассказ Мёрфи с тем, что он узнал от Клика.",
       "annotation_batch": 12,
@@ -5007,8 +4966,7 @@
         62
       ],
       "authored_tags": [
-        "descriptive",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -5218,7 +5176,7 @@
     {
       "id": 311,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Коротко оформить это наблюдение.",
       "annotation_batch": 12,
@@ -5227,8 +5185,7 @@
         75
       ],
       "authored_tags": [
-        "descriptive",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -5285,7 +5242,7 @@
     {
       "id": 315,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить его согласие.",
       "annotation_batch": 12,
@@ -5294,8 +5251,7 @@
         79
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

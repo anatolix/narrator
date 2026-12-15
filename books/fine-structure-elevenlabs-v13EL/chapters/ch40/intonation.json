@@ -430,8 +430,7 @@
     {
       "id": 26,
       "tags": [
-        "tense",
-        "impatient"
+        "measured"
       ],
       "direction": "Резкая смена сцены — короткая реплика «Она у нас» рвёт повествование.",
       "annotation_batch": 18,
@@ -440,8 +439,7 @@
         118
       ],
       "authored_tags": [
-        "tense",
-        "abrupt"
+        "measured"
       ]
     },
     {
@@ -1406,8 +1404,7 @@
     {
       "id": 85,
       "tags": [
-        "grave",
-        "detached"
+        "measured"
       ],
       "direction": "Диктор констатирует пустоту главной аудитории.",
       "annotation_batch": 18,
@@ -1416,8 +1413,7 @@
         177
       ],
       "authored_tags": [
-        "grave",
-        "hollow"
+        "measured"
       ]
     },
     {
@@ -1472,8 +1468,7 @@
     {
       "id": 89,
       "tags": [
-        "grave",
-        "detached"
+        "measured"
       ],
       "direction": "Диктор сообщает, что его мольба остаётся без ответа, а храм пуст.",
       "annotation_batch": 18,
@@ -1482,15 +1477,13 @@
         182
       ],
       "authored_tags": [
-        "grave",
-        "hollow"
+        "measured"
       ]
     },
     {
       "id": 90,
       "tags": [
-        "grave",
-        "detached"
+        "measured"
       ],
       "direction": "Диктор сообщает, что его мольба остаётся без ответа, а храм пуст.",
       "annotation_batch": 18,
@@ -1499,8 +1492,7 @@
         182
       ],
       "authored_tags": [
-        "grave",
-        "hollow"
+        "measured"
       ]
     },
     {
@@ -1756,7 +1748,7 @@
     {
       "id": 106,
       "tags": [
-        "relieved"
+        "measured"
       ],
       "direction": "Диктор отмечает, что Линисд приходит в себя.",
       "annotation_batch": 18,
@@ -1765,8 +1757,7 @@
         198
       ],
       "authored_tags": [
-        "observant",
-        "relieved"
+        "measured"
       ]
     },
     {
@@ -1789,7 +1780,7 @@
     {
       "id": 108,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально вводит его вопрос.",
       "annotation_batch": 18,
@@ -1798,8 +1789,7 @@
         200
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1822,7 +1812,7 @@
     {
       "id": 110,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор коротко вводит её ответ.",
       "annotation_batch": 18,
@@ -1831,8 +1821,7 @@
         202
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2109,7 +2098,7 @@
     {
       "id": 127,
       "tags": [
-        "uncertain"
+        "measured"
       ],
       "direction": "Диктор отмечает, что Митч не понимает смысла сказанного.",
       "annotation_batch": 18,
@@ -2118,8 +2107,7 @@
         219
       ],
       "authored_tags": [
-        "observant",
-        "puzzled"
+        "measured"
       ]
     },
     {
@@ -2226,7 +2214,7 @@
     {
       "id": 134,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор коротко поясняет, что это добавляет Митч.",
       "annotation_batch": 18,
@@ -2235,8 +2223,7 @@
         226
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2309,7 +2296,7 @@
     {
       "id": 139,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор коротко вводит её резюме.",
       "annotation_batch": 18,
@@ -2318,8 +2305,7 @@
         231
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2359,8 +2345,7 @@
     {
       "id": 142,
       "tags": [
-        "ominous",
-        "questioning"
+        "measured"
       ],
       "direction": "Диктор риторически спрашивает, кто сыграет роль этих сил.",
       "annotation_batch": 18,
@@ -2369,8 +2354,7 @@
         234
       ],
       "authored_tags": [
-        "ominous",
-        "rhetorical"
+        "measured"
       ]
     },
     {

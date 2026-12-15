@@ -35,9 +35,9 @@
       ],
       "source_fragment": "Глава́ 32. ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Глава́ 32.",
+      "text": "[measured] Глава́ 32.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально объявляет следующую часть и имя Майка Мёрфи."
     },
@@ -53,9 +53,9 @@
       ],
       "source_fragment": "Ради э́того и жи́зни не жа́лко(ча́сть 2). ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Ради э́того и жи́зни не жа́лко(ча́сть 2).",
+      "text": "[measured] Ради э́того и жи́зни не жа́лко(ча́сть 2).",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально объявляет следующую часть и имя Майка Мёрфи."
     },
@@ -71,9 +71,9 @@
       ],
       "source_fragment": "Ма́йк Мё́рфи.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] Ма́йк Мё́рфи.",
+      "text": "[measured] Ма́йк Мё́рфи.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально объявляет следующую часть и имя Майка Мёрфи."
     },

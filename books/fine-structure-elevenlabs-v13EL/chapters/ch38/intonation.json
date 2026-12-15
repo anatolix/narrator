@@ -90,7 +90,7 @@
     {
       "id": 6,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально вводит замечание Митча.",
       "annotation_batch": 17,
@@ -99,8 +99,7 @@
         239
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -236,7 +235,7 @@
     {
       "id": 15,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор отмечает, что это сообщение доходит до Чжана.",
       "annotation_batch": 17,
@@ -245,15 +244,13 @@
         248
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 16,
       "tags": [
-        "reflective",
-        "uncertain"
+        "measured"
       ],
       "direction": "Повествование передаёт далёкий хоровод воспоминаний и ощущение смещения.",
       "annotation_batch": 17,
@@ -262,15 +259,13 @@
         250
       ],
       "authored_tags": [
-        "reflective",
-        "disoriented"
+        "measured"
       ]
     },
     {
       "id": 17,
       "tags": [
-        "reflective",
-        "uncertain"
+        "measured"
       ],
       "direction": "Повествование передаёт далёкий хоровод воспоминаний и ощущение смещения.",
       "annotation_batch": 17,
@@ -279,8 +274,7 @@
         250
       ],
       "authored_tags": [
-        "reflective",
-        "disoriented"
+        "measured"
       ]
     },
     {
@@ -422,7 +416,7 @@
     {
       "id": 26,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально передаёт замечание Чжана.",
       "annotation_batch": 17,
@@ -431,8 +425,7 @@
         259
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -758,7 +751,7 @@
     {
       "id": 46,
       "tags": [
-        "skeptical"
+        "measured"
       ],
       "direction": "Диктор описывает недоверчивую реакцию Чжана.",
       "annotation_batch": 17,
@@ -767,8 +760,7 @@
         279
       ],
       "authored_tags": [
-        "observant",
-        "skeptical"
+        "measured"
       ]
     },
     {
@@ -825,7 +817,7 @@
     {
       "id": 50,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Диктор фиксирует раздражение из-за исковерканной фамилии.",
       "annotation_batch": 17,
@@ -834,8 +826,7 @@
         283
       ],
       "authored_tags": [
-        "dry",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -926,7 +917,7 @@
     {
       "id": 56,
       "tags": [
-        "reassuring"
+        "measured"
       ],
       "direction": "Диктор отмечает жест Митча как подтверждение.",
       "annotation_batch": 17,
@@ -935,8 +926,7 @@
         289
       ],
       "authored_tags": [
-        "observant",
-        "reassuring"
+        "measured"
       ]
     },
     {
@@ -1260,7 +1250,7 @@
     {
       "id": 76,
       "tags": [
-        "concerned"
+        "measured"
       ],
       "direction": "Диктор показывает, как он ищет очки вокруг кровати.",
       "annotation_batch": 17,
@@ -1269,8 +1259,7 @@
         309
       ],
       "authored_tags": [
-        "observant",
-        "concerned"
+        "measured"
       ]
     },
     {
@@ -1548,7 +1537,7 @@
     {
       "id": 93,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально вводит прямой вопрос Чжана.",
       "annotation_batch": 17,
@@ -1557,8 +1546,7 @@
         326
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1749,7 +1737,7 @@
     {
       "id": 105,
       "tags": [
-        "concerned"
+        "measured"
       ],
       "direction": "Диктор отмечает, что Калрус замечает взгляд и прекращает давление.",
       "annotation_batch": 17,
@@ -1758,8 +1746,7 @@
         338
       ],
       "authored_tags": [
-        "cautious",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1782,7 +1769,7 @@
     {
       "id": 107,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор спокойно поясняет, что это говорит он.",
       "annotation_batch": 17,
@@ -1791,8 +1778,7 @@
         340
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2698,7 +2684,7 @@
     {
       "id": 161,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально маркирует ответ Чжана.",
       "annotation_batch": 17,
@@ -2707,8 +2693,7 @@
         394
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2748,7 +2733,7 @@
     {
       "id": 164,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Диктор фиксирует, как Митч без слов протягивает решение.",
       "annotation_batch": 17,
@@ -2757,8 +2742,7 @@
         397
       ],
       "authored_tags": [
-        "observant",
-        "anticipatory"
+        "measured"
       ]
     },
     {

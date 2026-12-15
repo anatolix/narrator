@@ -509,8 +509,7 @@
     {
       "id": 31,
       "tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Нейтрально отмечает точное время предстоящей встречи, создавая ожидание.",
       "annotation_batch": 17,
@@ -519,8 +518,7 @@
         37
       ],
       "authored_tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -543,7 +541,7 @@
     {
       "id": 33,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Диктор спокойно описывает внешность и самоуверенную привычку доктора, с лёгкой иронией.",
       "annotation_batch": 17,
@@ -552,14 +550,13 @@
         41
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 34,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Диктор спокойно описывает внешность и самоуверенную привычку доктора, с лёгкой иронией.",
       "annotation_batch": 17,
@@ -568,14 +565,13 @@
         41
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 35,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Диктор спокойно описывает внешность и самоуверенную привычку доктора, с лёгкой иронией.",
       "annotation_batch": 17,
@@ -584,8 +580,7 @@
         41
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -948,7 +943,7 @@
     {
       "id": 57,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально отмечает осторожное отступление доктора от юридической компетенции.",
       "annotation_batch": 17,
@@ -957,8 +952,7 @@
         63
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1723,8 +1717,7 @@
     {
       "id": 103,
       "tags": [
-        "urgent",
-        "commanding"
+        "measured"
       ],
       "direction": "Резко будит Митча, прерывая рассуждение.",
       "annotation_batch": 17,
@@ -1733,8 +1726,7 @@
         109
       ],
       "authored_tags": [
-        "urgent",
-        "commanding"
+        "measured"
       ]
     },
     {
@@ -1774,8 +1766,7 @@
     {
       "id": 106,
       "tags": [
-        "warm",
-        "ironic"
+        "measured"
       ],
       "direction": "Диктор отмечает улыбку и взаимный взгляд с мягкой, слегка ироничной дистанцией.",
       "annotation_batch": 17,
@@ -1784,15 +1775,13 @@
         113
       ],
       "authored_tags": [
-        "warm",
-        "ironic"
+        "measured"
       ]
     },
     {
       "id": 107,
       "tags": [
-        "warm",
-        "ironic"
+        "measured"
       ],
       "direction": "Диктор отмечает улыбку и взаимный взгляд с мягкой, слегка ироничной дистанцией.",
       "annotation_batch": 17,
@@ -1801,8 +1790,7 @@
         113
       ],
       "authored_tags": [
-        "warm",
-        "ironic"
+        "measured"
       ]
     },
     {
@@ -1857,7 +1845,7 @@
     {
       "id": 111,
       "tags": [
-        "skeptical"
+        "measured"
       ],
       "direction": "Тонко отмечает тень скептицизма доктора и его знание контекста.",
       "annotation_batch": 17,
@@ -1866,14 +1854,13 @@
         118
       ],
       "authored_tags": [
-        "observant",
-        "skeptical"
+        "measured"
       ]
     },
     {
       "id": 112,
       "tags": [
-        "skeptical"
+        "measured"
       ],
       "direction": "Тонко отмечает тень скептицизма доктора и его знание контекста.",
       "annotation_batch": 17,
@@ -1882,8 +1869,7 @@
         118
       ],
       "authored_tags": [
-        "observant",
-        "skeptical"
+        "measured"
       ]
     },
     {
@@ -2614,8 +2600,7 @@
     {
       "id": 157,
       "tags": [
-        "matter-of-fact",
-        "explaining"
+        "measured"
       ],
       "direction": "Диктор спокойно вводит её пояснение.",
       "annotation_batch": 17,
@@ -2624,8 +2609,7 @@
         163
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "explaining"
+        "measured"
       ]
     },
     {
@@ -2841,7 +2825,7 @@
     {
       "id": 171,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально вводит его ответ.",
       "annotation_batch": 17,
@@ -2850,8 +2834,7 @@
         177
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -2891,7 +2874,7 @@
     {
       "id": 174,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Диктор с лёгкой иронией уточняет возраст женщины по внешнему впечатлению.",
       "annotation_batch": 17,
@@ -2900,8 +2883,7 @@
         180
       ],
       "authored_tags": [
-        "dry",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -3158,8 +3140,7 @@
     {
       "id": 190,
       "tags": [
-        "concerned",
-        "conversational"
+        "measured"
       ],
       "direction": "Митч спрашивает о судьбе Анны, не скрывая тревоги.",
       "annotation_batch": 17,
@@ -3168,15 +3149,13 @@
         196
       ],
       "authored_tags": [
-        "concerned",
-        "direct"
+        "measured"
       ]
     },
     {
       "id": 191,
       "tags": [
-        "grave",
-        "resolute"
+        "measured"
       ],
       "direction": "Анна сухо сообщает, что враги нашли способ её убить.",
       "annotation_batch": 17,
@@ -3185,15 +3164,13 @@
         197
       ],
       "authored_tags": [
-        "grave",
-        "resolute"
+        "measured"
       ]
     },
     {
       "id": 192,
       "tags": [
-        "tense",
-        "urgent"
+        "measured"
       ],
       "direction": "Диктор ускоряет описание взрыва и падающей чудовищной массы металла.",
       "annotation_batch": 17,
@@ -3202,8 +3179,7 @@
         198
       ],
       "authored_tags": [
-        "tense",
-        "urgent"
+        "measured"
       ]
     },
     {
@@ -3243,8 +3219,7 @@
     {
       "id": 195,
       "tags": [
-        "urgent",
-        "panicked"
+        "measured"
       ],
       "direction": "Диктор стремительно описывает, как Митч бросается к консоли и хватает учёную.",
       "annotation_batch": 17,
@@ -3253,8 +3228,7 @@
         201
       ],
       "authored_tags": [
-        "urgent",
-        "chaotic"
+        "measured"
       ]
     },
     {
@@ -3294,8 +3268,7 @@
     {
       "id": 198,
       "tags": [
-        "urgent",
-        "relieved"
+        "measured"
       ],
       "direction": "После обрушения диктор быстро фиксирует, как Митч вытаскивает женщину и возвращается в обычное пространство.",
       "annotation_batch": 17,
@@ -3304,8 +3277,7 @@
         204
       ],
       "authored_tags": [
-        "urgent",
-        "relieved"
+        "measured"
       ]
     },
     {
@@ -3461,7 +3433,7 @@
     {
       "id": 208,
       "tags": [
-        "relieved"
+        "measured"
       ],
       "direction": "Диктор отмечает её спасение и отключившиеся очки, которые теперь просто висят на шее.",
       "annotation_batch": 17,
@@ -3470,8 +3442,7 @@
         214
       ],
       "authored_tags": [
-        "observant",
-        "relieved"
+        "measured"
       ]
     },
     {

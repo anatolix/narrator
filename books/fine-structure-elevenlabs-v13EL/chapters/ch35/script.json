@@ -35,9 +35,9 @@
       ],
       "source_fragment": "Глава́ 35. ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Глава́ 35.",
+      "text": "[measured] Глава́ 35.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально объявляет главу и её короткое название."
     },
@@ -53,9 +53,9 @@
       ],
       "source_fragment": "Хао́тик.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] Хао́тик.",
+      "text": "[measured] Хао́тик.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально объявляет главу и её короткое название."
     },

@@ -641,7 +641,7 @@
     {
       "id": 39,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить голос и Зеф.",
       "annotation_batch": 10,
@@ -650,13 +650,13 @@
         25
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 40,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить голос и Зеф.",
       "annotation_batch": 10,
@@ -665,7 +665,7 @@
         25
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -824,7 +824,7 @@
     {
       "id": 50,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Отметить заикающееся бормотание.",
       "annotation_batch": 10,
@@ -833,7 +833,7 @@
         35
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -890,7 +890,7 @@
     {
       "id": 54,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос Мёрфи.",
       "annotation_batch": 10,
@@ -899,7 +899,7 @@
         39
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -939,8 +939,7 @@
     {
       "id": 57,
       "tags": [
-        "gentle",
-        "concerned"
+        "measured"
       ],
       "direction": "Тихо позвать Зеф обратно.",
       "annotation_batch": 10,
@@ -949,8 +948,7 @@
         42
       ],
       "authored_tags": [
-        "gentle",
-        "concerned"
+        "measured"
       ]
     },
     {
@@ -1069,8 +1067,7 @@
     {
       "id": 65,
       "tags": [
-        "explaining",
-        "ominous"
+        "measured"
       ],
       "direction": "Исправить счёт на четверых; Митч исчез.",
       "annotation_batch": 10,
@@ -1079,15 +1076,13 @@
         52
       ],
       "authored_tags": [
-        "corrective",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 66,
       "tags": [
-        "explaining",
-        "ominous"
+        "measured"
       ],
       "direction": "Исправить счёт на четверых; Митч исчез.",
       "annotation_batch": 10,
@@ -1096,15 +1091,13 @@
         52
       ],
       "authored_tags": [
-        "corrective",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 67,
       "tags": [
-        "explaining",
-        "ominous"
+        "measured"
       ],
       "direction": "Исправить счёт на четверых; Митч исчез.",
       "annotation_batch": 10,
@@ -1113,8 +1106,7 @@
         52
       ],
       "authored_tags": [
-        "corrective",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -1154,7 +1146,7 @@
     {
       "id": 70,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить требование.",
       "annotation_batch": 10,
@@ -1163,7 +1155,7 @@
         55
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1401,8 +1393,7 @@
     {
       "id": 85,
       "tags": [
-        "grave",
-        "angry"
+        "measured"
       ],
       "direction": "Передать страх Чэна.",
       "annotation_batch": 10,
@@ -1411,8 +1402,7 @@
         70
       ],
       "authored_tags": [
-        "grave",
-        "disgusted"
+        "measured"
       ]
     },
     {
@@ -1486,7 +1476,7 @@
     {
       "id": 90,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос Зеф.",
       "annotation_batch": 10,
@@ -1495,7 +1485,7 @@
         75
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1518,7 +1508,7 @@
     {
       "id": 92,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить его вопрос.",
       "annotation_batch": 10,
@@ -1527,13 +1517,13 @@
         77
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 93,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Митч не синхронизирован с реальностью.",
       "annotation_batch": 10,
@@ -1542,14 +1532,13 @@
         79
       ],
       "authored_tags": [
-        "surreal",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 94,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Митч не синхронизирован с реальностью.",
       "annotation_batch": 10,
@@ -1558,8 +1547,7 @@
         79
       ],
       "authored_tags": [
-        "surreal",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -1581,7 +1569,7 @@
     {
       "id": 96,
       "tags": [
-        "concerned"
+        "measured"
       ],
       "direction": "Зеф заслоняет Митча от света.",
       "annotation_batch": 10,
@@ -1590,8 +1578,7 @@
         81
       ],
       "authored_tags": [
-        "protective",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -1614,8 +1601,7 @@
     {
       "id": 98,
       "tags": [
-        "urgent",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Несколько голосов подхватывают запрет.",
       "annotation_batch": 10,
@@ -1624,8 +1610,7 @@
         83
       ],
       "authored_tags": [
-        "urgent",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1648,7 +1633,7 @@
     {
       "id": 100,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить предложение.",
       "annotation_batch": 10,
@@ -1657,7 +1642,7 @@
         85
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1780,8 +1765,7 @@
     {
       "id": 108,
       "tags": [
-        "matter-of-fact",
-        "gentle"
+        "measured"
       ],
       "direction": "Отметить первое связное слово.",
       "annotation_batch": 10,
@@ -1790,8 +1774,7 @@
         93
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "tender"
+        "measured"
       ]
     },
     {
@@ -2065,7 +2048,7 @@
     {
       "id": 125,
       "tags": [
-        "skeptical"
+        "measured"
       ],
       "direction": "Подчеркнуть подозрительный жест.",
       "annotation_batch": 10,
@@ -2074,8 +2057,7 @@
         110
       ],
       "authored_tags": [
-        "descriptive",
-        "skeptical"
+        "measured"
       ]
     },
     {
@@ -2098,7 +2080,7 @@
     {
       "id": 127,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить добавление.",
       "annotation_batch": 10,
@@ -2107,7 +2089,7 @@
         112
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2215,7 +2197,7 @@
     {
       "id": 134,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вмешательство.",
       "annotation_batch": 10,
@@ -2224,7 +2206,7 @@
         119
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2281,7 +2263,7 @@
     {
       "id": 138,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить замечание.",
       "annotation_batch": 10,
@@ -2290,7 +2272,7 @@
         123
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2313,7 +2295,7 @@
     {
       "id": 140,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ.",
       "annotation_batch": 10,
@@ -2322,7 +2304,7 @@
         125
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2362,7 +2344,7 @@
     {
       "id": 143,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить добавление.",
       "annotation_batch": 10,
@@ -2371,14 +2353,13 @@
         128
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 144,
       "tags": [
-        "reflective",
-        "frustrated"
+        "measured"
       ],
       "direction": "Мысли ускользают при попытке рассказать.",
       "annotation_batch": 10,
@@ -2387,15 +2368,13 @@
         131
       ],
       "authored_tags": [
-        "reflective",
-        "frustrated"
+        "measured"
       ]
     },
     {
       "id": 145,
       "tags": [
-        "reflective",
-        "frustrated"
+        "measured"
       ],
       "direction": "Мысли ускользают при попытке рассказать.",
       "annotation_batch": 10,
@@ -2404,15 +2383,13 @@
         131
       ],
       "authored_tags": [
-        "reflective",
-        "frustrated"
+        "measured"
       ]
     },
     {
       "id": 146,
       "tags": [
-        "reflective",
-        "frustrated"
+        "measured"
       ],
       "direction": "Мысли ускользают при попытке рассказать.",
       "annotation_batch": 10,
@@ -2421,8 +2398,7 @@
         131
       ],
       "authored_tags": [
-        "reflective",
-        "frustrated"
+        "measured"
       ]
     },
     {
@@ -2445,7 +2421,7 @@
     {
       "id": 148,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить признание.",
       "annotation_batch": 10,
@@ -2454,7 +2430,7 @@
         133
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2511,7 +2487,7 @@
     {
       "id": 152,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить возражение.",
       "annotation_batch": 10,
@@ -2520,7 +2496,7 @@
         137
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2560,7 +2536,7 @@
     {
       "id": 155,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить согласие.",
       "annotation_batch": 10,
@@ -2569,7 +2545,7 @@
         140
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2609,7 +2585,7 @@
     {
       "id": 158,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос.",
       "annotation_batch": 10,
@@ -2618,7 +2594,7 @@
         143
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2691,7 +2667,7 @@
     {
       "id": 163,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Картошка временно разряжает разговор.",
       "annotation_batch": 10,
@@ -2700,14 +2676,13 @@
         150
       ],
       "authored_tags": [
-        "casual",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 164,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Картошка временно разряжает разговор.",
       "annotation_batch": 10,
@@ -2716,14 +2691,13 @@
         150
       ],
       "authored_tags": [
-        "casual",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 165,
       "tags": [
-        "conversational"
+        "measured"
       ],
       "direction": "Картошка временно разряжает разговор.",
       "annotation_batch": 10,
@@ -2732,8 +2706,7 @@
         150
       ],
       "authored_tags": [
-        "casual",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -2756,7 +2729,7 @@
     {
       "id": 167,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить обращение.",
       "annotation_batch": 10,
@@ -2765,7 +2738,7 @@
         152
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2839,7 +2812,7 @@
     {
       "id": 172,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ.",
       "annotation_batch": 10,
@@ -2848,7 +2821,7 @@
         157
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2905,7 +2878,7 @@
     {
       "id": 176,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Общее непонимание.",
       "annotation_batch": 10,
@@ -2914,7 +2887,7 @@
         161
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2937,7 +2910,7 @@
     {
       "id": 178,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос.",
       "annotation_batch": 10,
@@ -2946,7 +2919,7 @@
         163
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3405,8 +3378,7 @@
     {
       "id": 206,
       "tags": [
-        "reflective",
-        "hushed"
+        "measured"
       ],
       "direction": "Длинную паузу оставить слышимой.",
       "annotation_batch": 10,
@@ -3415,8 +3387,7 @@
         191
       ],
       "authored_tags": [
-        "reflective",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -3438,7 +3409,7 @@
     {
       "id": 208,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить поздний ответ.",
       "annotation_batch": 10,
@@ -3447,7 +3418,7 @@
         193
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3589,7 +3560,7 @@
     {
       "id": 217,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить возглас.",
       "annotation_batch": 10,
@@ -3598,7 +3569,7 @@
         202
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3910,7 +3881,7 @@
     {
       "id": 236,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коллективное подтверждение.",
       "annotation_batch": 10,
@@ -3919,7 +3890,7 @@
         221
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3942,7 +3913,7 @@
     {
       "id": 238,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить добавление.",
       "annotation_batch": 10,
@@ -3951,7 +3922,7 @@
         223
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4008,7 +3979,7 @@
     {
       "id": 242,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Отметить исчезновение руки.",
       "annotation_batch": 10,
@@ -4017,8 +3988,7 @@
         227
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -4089,7 +4059,7 @@
     {
       "id": 247,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос.",
       "annotation_batch": 10,
@@ -4098,7 +4068,7 @@
         232
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4155,7 +4125,7 @@
     {
       "id": 251,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить вопрос.",
       "annotation_batch": 10,
@@ -4164,13 +4134,13 @@
         236
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 252,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Митч допивает воду.",
       "annotation_batch": 10,
@@ -4179,8 +4149,7 @@
         237
       ],
       "authored_tags": [
-        "descriptive",
-        "weary"
+        "measured"
       ]
     },
     {
@@ -4203,7 +4172,7 @@
     {
       "id": 254,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Оформить ответ.",
       "annotation_batch": 10,
@@ -4212,7 +4181,7 @@
         239
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     }
   ]

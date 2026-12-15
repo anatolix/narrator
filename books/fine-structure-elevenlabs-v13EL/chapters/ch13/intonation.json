@@ -801,7 +801,7 @@
     {
       "id": 48,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Авторски отметить жест Эшмора и оживлённый фон комнаты.",
       "annotation_batch": 5,
@@ -810,8 +810,7 @@
         346
       ],
       "authored_tags": [
-        "observant",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -1002,7 +1001,7 @@
     {
       "id": 60,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Резко отметить, как Эшмор выпрямляется.",
       "annotation_batch": 5,
@@ -1011,8 +1010,7 @@
         358
       ],
       "authored_tags": [
-        "observant",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -1256,7 +1254,7 @@
     {
       "id": 75,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует заявление Эшмора.",
       "annotation_batch": 5,
@@ -1265,7 +1263,7 @@
         373
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1424,7 +1422,7 @@
     {
       "id": 85,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить ответ Муоки.",
       "annotation_batch": 5,
@@ -1433,7 +1431,7 @@
         383
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1626,7 +1624,7 @@
     {
       "id": 97,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная атрибуция наблюдения Муоки.",
       "annotation_batch": 5,
@@ -1635,7 +1633,7 @@
         395
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1709,7 +1707,7 @@
     {
       "id": 102,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует вывод Эшмора.",
       "annotation_batch": 5,
@@ -1718,7 +1716,7 @@
         400
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1826,7 +1824,7 @@
     {
       "id": 109,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует согласие Муоки.",
       "annotation_batch": 5,
@@ -1835,7 +1833,7 @@
         407
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2094,7 +2092,7 @@
     {
       "id": 125,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Авторски отметить быстрый вопрос и продолжение объяснения.",
       "annotation_batch": 5,
@@ -2103,8 +2101,7 @@
         423
       ],
       "authored_tags": [
-        "urgent",
-        "observant"
+        "measured"
       ]
     },
     {

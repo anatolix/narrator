@@ -283,7 +283,7 @@
     {
       "id": 18,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Показать прекращение стрельбы и подготовку к разговору через эксперта-подрывника.",
       "annotation_batch": 2,
@@ -292,8 +292,7 @@
         384
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -450,7 +449,7 @@
     {
       "id": 28,
       "tags": [
-        "ironic"
+        "measured"
       ],
       "direction": "С авторской иронией показать его якобы искренние аплодисменты.",
       "annotation_batch": 2,
@@ -459,8 +458,7 @@
         394
       ],
       "authored_tags": [
-        "descriptive",
-        "ironic"
+        "measured"
       ]
     },
     {
@@ -600,7 +598,7 @@
     {
       "id": 37,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Коротко передать усталый вздох Коменданта.",
       "annotation_batch": 2,
@@ -609,8 +607,7 @@
         403
       ],
       "authored_tags": [
-        "weary",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -820,7 +817,7 @@
     {
       "id": 50,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Сухо показать расслабленную позу Коменданта.",
       "annotation_batch": 2,
@@ -829,8 +826,7 @@
         416
       ],
       "authored_tags": [
-        "descriptive",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -902,7 +898,7 @@
     {
       "id": 55,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
       "annotation_batch": 2,
@@ -911,14 +907,13 @@
         424
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 56,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
       "annotation_batch": 2,
@@ -927,14 +922,13 @@
         424
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 57,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
       "annotation_batch": 2,
@@ -943,14 +937,13 @@
         424
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 58,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Фактически ввести эксперта, его разговор с Брауном и безразличие Коменданта к жаргону.",
       "annotation_batch": 2,
@@ -959,14 +952,13 @@
         424
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 59,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Показать, как эксперт приступает к работе над стеклом.",
       "annotation_batch": 2,
@@ -975,8 +967,7 @@
         425
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -1303,7 +1294,7 @@
     {
       "id": 79,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая спокойная авторская ремарка о его ответе.",
       "annotation_batch": 3,
@@ -1312,7 +1303,7 @@
         2
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1382,7 +1373,7 @@
     {
       "id": 84,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить реплику-атрибуцию.",
       "annotation_batch": 3,
@@ -1391,7 +1382,7 @@
         7
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1697,7 +1688,7 @@
     {
       "id": 103,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойная ремарка о беглом взгляде.",
       "annotation_batch": 3,
@@ -1706,7 +1697,7 @@
         26
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1780,7 +1771,6 @@
     {
       "id": 108,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Нарастить напряжение спокойным описанием подготовки взрыва и укрытия.",
@@ -1790,14 +1780,12 @@
         32
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
     {
       "id": 109,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Нарастить напряжение спокойным описанием подготовки взрыва и укрытия.",
@@ -1807,7 +1795,6 @@
         32
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
@@ -1899,8 +1886,7 @@
     {
       "id": 115,
       "tags": [
-        "tense",
-        "restrained"
+        "measured"
       ],
       "direction": "Сдержанно выдержать паузу перед взрывом.",
       "annotation_batch": 3,
@@ -1909,15 +1895,13 @@
         39
       ],
       "authored_tags": [
-        "tense",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 116,
       "tags": [
-        "tense",
-        "restrained"
+        "measured"
       ],
       "direction": "Сдержанно выдержать паузу перед взрывом.",
       "annotation_batch": 3,
@@ -1926,8 +1910,7 @@
         39
       ],
       "authored_tags": [
-        "tense",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -1950,7 +1933,7 @@
     {
       "id": 118,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Короткая авторская связка без усиления.",
       "annotation_batch": 3,
@@ -1959,7 +1942,7 @@
         41
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2271,7 +2254,7 @@
     {
       "id": 137,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить, кто говорит.",
       "annotation_batch": 3,
@@ -2280,7 +2263,7 @@
         60
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3082,8 +3065,7 @@
     {
       "id": 185,
       "tags": [
-        "urgent",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Читать предупреждения сухо, отчётливо и безошибочно, как опасную инструкцию.",
       "annotation_batch": 3,
@@ -3092,8 +3074,7 @@
         108
       ],
       "authored_tags": [
-        "urgent",
-        "official"
+        "measured"
       ]
     },
     {
@@ -3131,8 +3112,7 @@
     {
       "id": 188,
       "tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Спокойно описать код, открытие двери и вход в огромную камеру.",
       "annotation_batch": 3,
@@ -3141,15 +3121,13 @@
         112
       ],
       "authored_tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 189,
       "tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Спокойно описать код, открытие двери и вход в огромную камеру.",
       "annotation_batch": 3,
@@ -3158,8 +3136,7 @@
         112
       ],
       "authored_tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -3182,7 +3159,7 @@
     {
       "id": 191,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить говорящего.",
       "annotation_batch": 3,
@@ -3191,7 +3168,7 @@
         114
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3291,8 +3268,7 @@
     {
       "id": 198,
       "tags": [
-        "tense",
-        "restrained"
+        "measured"
       ],
       "direction": "Показать нервное вооружённое ожидание перед открытием.",
       "annotation_batch": 3,
@@ -3301,15 +3277,13 @@
         123
       ],
       "authored_tags": [
-        "tense",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 199,
       "tags": [
-        "tense",
-        "restrained"
+        "measured"
       ],
       "direction": "Показать нервное вооружённое ожидание перед открытием.",
       "annotation_batch": 3,
@@ -3318,15 +3292,13 @@
         123
       ],
       "authored_tags": [
-        "tense",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 200,
       "tags": [
-        "tense",
-        "restrained"
+        "measured"
       ],
       "direction": "Показать нервное вооружённое ожидание перед открытием.",
       "annotation_batch": 3,
@@ -3335,8 +3307,7 @@
         123
       ],
       "authored_tags": [
-        "tense",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -3374,7 +3345,6 @@
     {
       "id": 203,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
@@ -3384,14 +3354,12 @@
         130
       ],
       "authored_tags": [
-        "suspenseful",
         "measured"
       ]
     },
     {
       "id": 204,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Постепенно наращивать ожидание открывающейся внешней среды.",
@@ -3401,7 +3369,6 @@
         130
       ],
       "authored_tags": [
-        "suspenseful",
         "measured"
       ]
     },
@@ -3678,7 +3645,7 @@
     {
       "id": 221,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная ремарка о маске и голосе.",
       "annotation_batch": 3,
@@ -3687,7 +3654,7 @@
         144
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3945,7 +3912,7 @@
     {
       "id": 237,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить источник крика.",
       "annotation_batch": 3,
@@ -3954,7 +3921,7 @@
         160
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4164,8 +4131,7 @@
     {
       "id": 250,
       "tags": [
-        "measured",
-        "awed"
+        "measured"
       ],
       "direction": "Передать взгляд Ноты на свободу так, чтобы восхищение сменялось страхом.",
       "annotation_batch": 3,
@@ -4174,15 +4140,13 @@
         175
       ],
       "authored_tags": [
-        "measured",
-        "awed"
+        "measured"
       ]
     },
     {
       "id": 251,
       "tags": [
-        "measured",
-        "awed"
+        "measured"
       ],
       "direction": "Передать взгляд Ноты на свободу так, чтобы восхищение сменялось страхом.",
       "annotation_batch": 3,
@@ -4191,15 +4155,13 @@
         175
       ],
       "authored_tags": [
-        "measured",
-        "awed"
+        "measured"
       ]
     },
     {
       "id": 252,
       "tags": [
-        "measured",
-        "awed"
+        "measured"
       ],
       "direction": "Передать взгляд Ноты на свободу так, чтобы восхищение сменялось страхом.",
       "annotation_batch": 3,
@@ -4208,8 +4170,7 @@
         175
       ],
       "authored_tags": [
-        "measured",
-        "awed"
+        "measured"
       ]
     },
     {
@@ -4351,7 +4312,7 @@
     {
       "id": 261,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко отметить отказ от маски.",
       "annotation_batch": 3,
@@ -4360,7 +4321,7 @@
         184
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4396,7 +4357,7 @@
     {
       "id": 264,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить его вопрос.",
       "annotation_batch": 3,
@@ -4405,7 +4366,7 @@
         187
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4479,7 +4440,6 @@
     {
       "id": 269,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Описать судорожный вдох как знак потрясения.",
@@ -4489,7 +4449,6 @@
         192
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
@@ -4512,8 +4471,7 @@
     {
       "id": 271,
       "tags": [
-        "reflective",
-        "grave"
+        "measured"
       ],
       "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
       "annotation_batch": 3,
@@ -4522,15 +4480,13 @@
         197
       ],
       "authored_tags": [
-        "reflective",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 272,
       "tags": [
-        "reflective",
-        "grave"
+        "measured"
       ],
       "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
       "annotation_batch": 3,
@@ -4539,15 +4495,13 @@
         197
       ],
       "authored_tags": [
-        "reflective",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 273,
       "tags": [
-        "reflective",
-        "grave"
+        "measured"
       ],
       "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
       "annotation_batch": 3,
@@ -4556,15 +4510,13 @@
         197
       ],
       "authored_tags": [
-        "reflective",
-        "grave"
+        "measured"
       ]
     },
     {
       "id": 274,
       "tags": [
-        "reflective",
-        "grave"
+        "measured"
       ],
       "direction": "Холодно и печально обозначить возраст, молчание и уход Калруса.",
       "annotation_batch": 3,
@@ -4573,8 +4525,7 @@
         197
       ],
       "authored_tags": [
-        "reflective",
-        "grave"
+        "measured"
       ]
     },
     {

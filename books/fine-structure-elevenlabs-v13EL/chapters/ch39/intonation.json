@@ -91,8 +91,7 @@
     {
       "id": 6,
       "tags": [
-        "tense",
-        "hushed"
+        "measured"
       ],
       "direction": "Грохот выстрелов затихает, оставляя тревожную паузу.",
       "annotation_batch": 17,
@@ -101,8 +100,7 @@
         422
       ],
       "authored_tags": [
-        "tense",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -125,7 +123,7 @@
     {
       "id": 8,
       "tags": [
-        "sorrowful"
+        "measured"
       ],
       "direction": "Диктор отмечает его непривычку к новой оболочке и болезненно поднимающуюся женщину.",
       "annotation_batch": 17,
@@ -134,14 +132,13 @@
         425
       ],
       "authored_tags": [
-        "observant",
-        "painful"
+        "measured"
       ]
     },
     {
       "id": 9,
       "tags": [
-        "sorrowful"
+        "measured"
       ],
       "direction": "Диктор отмечает его непривычку к новой оболочке и болезненно поднимающуюся женщину.",
       "annotation_batch": 17,
@@ -150,8 +147,7 @@
         425
       ],
       "authored_tags": [
-        "observant",
-        "painful"
+        "measured"
       ]
     },
     {
@@ -529,8 +525,7 @@
     {
       "id": 32,
       "tags": [
-        "tense",
-        "resolute"
+        "measured"
       ],
       "direction": "Диктор показывает, как Митч крепко удерживает её и ведёт вперёд.",
       "annotation_batch": 17,
@@ -539,14 +534,13 @@
         448
       ],
       "authored_tags": [
-        "tense",
-        "determined"
+        "measured"
       ]
     },
     {
       "id": 33,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Спокойная география туннеля сразу сталкивается с тем, что Митч не пускает её в лифт.",
       "annotation_batch": 17,
@@ -555,14 +549,13 @@
         450
       ],
       "authored_tags": [
-        "observant",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 34,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Спокойная география туннеля сразу сталкивается с тем, что Митч не пускает её в лифт.",
       "annotation_batch": 17,
@@ -571,8 +564,7 @@
         450
       ],
       "authored_tags": [
-        "observant",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -646,7 +638,7 @@
     {
       "id": 39,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор нейтрально вводит её ответ.",
       "annotation_batch": 17,
@@ -655,8 +647,7 @@
         455
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -679,8 +670,7 @@
     {
       "id": 41,
       "tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Лифт ускоряется, а Митч следит за этажами — повествование удерживает ожидание следующей угрозы.",
       "annotation_batch": 17,
@@ -689,15 +679,13 @@
         459
       ],
       "authored_tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 42,
       "tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Лифт ускоряется, а Митч следит за этажами — повествование удерживает ожидание следующей угрозы.",
       "annotation_batch": 17,
@@ -706,15 +694,13 @@
         459
       ],
       "authored_tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 43,
       "tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Лифт ускоряется, а Митч следит за этажами — повествование удерживает ожидание следующей угрозы.",
       "annotation_batch": 17,
@@ -723,8 +709,7 @@
         459
       ],
       "authored_tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -747,8 +732,7 @@
     {
       "id": 45,
       "tags": [
-        "dry",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор сухо вводит реплику Митча о слабости комплекса.",
       "annotation_batch": 18,
@@ -757,8 +741,7 @@
         1
       ],
       "authored_tags": [
-        "dry",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -815,7 +798,7 @@
     {
       "id": 49,
       "tags": [
-        "sorrowful"
+        "measured"
       ],
       "direction": "Диктор отмечает, как Линисд снова шикает и сжимает раненую руку.",
       "annotation_batch": 18,
@@ -824,8 +807,7 @@
         5
       ],
       "authored_tags": [
-        "observant",
-        "pained"
+        "measured"
       ]
     },
     {
@@ -882,7 +864,7 @@
     {
       "id": 53,
       "tags": [
-        "frustrated"
+        "measured"
       ],
       "direction": "Диктор отмечает раздражённый взгляд Линисд.",
       "annotation_batch": 18,
@@ -891,8 +873,7 @@
         9
       ],
       "authored_tags": [
-        "observant",
-        "annoyed"
+        "measured"
       ]
     },
     {
@@ -1168,7 +1149,7 @@
     {
       "id": 70,
       "tags": [
-        "gentle"
+        "measured"
       ],
       "direction": "Диктор отмечает, как Митч делает ещё одну попытку объясниться.",
       "annotation_batch": 18,
@@ -1177,8 +1158,7 @@
         26
       ],
       "authored_tags": [
-        "observant",
-        "patient"
+        "measured"
       ]
     },
     {
@@ -1218,7 +1198,7 @@
     {
       "id": 73,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Диктор замечает, как Линисд начинает бледнеть.",
       "annotation_batch": 18,
@@ -1227,8 +1207,7 @@
         29
       ],
       "authored_tags": [
-        "observant",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -1438,8 +1417,7 @@
     {
       "id": 86,
       "tags": [
-        "tense",
-        "resolute"
+        "measured"
       ],
       "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
       "annotation_batch": 18,
@@ -1448,15 +1426,13 @@
         45
       ],
       "authored_tags": [
-        "tense",
-        "determined"
+        "measured"
       ]
     },
     {
       "id": 87,
       "tags": [
-        "tense",
-        "resolute"
+        "measured"
       ],
       "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
       "annotation_batch": 18,
@@ -1465,15 +1441,13 @@
         45
       ],
       "authored_tags": [
-        "tense",
-        "determined"
+        "measured"
       ]
     },
     {
       "id": 88,
       "tags": [
-        "tense",
-        "resolute"
+        "measured"
       ],
       "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
       "annotation_batch": 18,
@@ -1482,15 +1456,13 @@
         45
       ],
       "authored_tags": [
-        "tense",
-        "determined"
+        "measured"
       ]
     },
     {
       "id": 89,
       "tags": [
-        "tense",
-        "resolute"
+        "measured"
       ],
       "direction": "Диктор описывает выход из лифта и помощь ослабевшей Линисд на лестнице.",
       "annotation_batch": 18,
@@ -1499,8 +1471,7 @@
         45
       ],
       "authored_tags": [
-        "tense",
-        "determined"
+        "measured"
       ]
     },
     {
@@ -2208,7 +2179,7 @@
     {
       "id": 132,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Диктор отмечает, с каким трудом она это произносит.",
       "annotation_batch": 18,
@@ -2217,8 +2188,7 @@
         88
       ],
       "authored_tags": [
-        "observant",
-        "strained"
+        "measured"
       ]
     },
     {
@@ -2241,7 +2211,7 @@
     {
       "id": 134,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Диктор резко сообщает, что она теряет сознание.",
       "annotation_batch": 18,
@@ -2250,8 +2220,7 @@
         90
       ],
       "authored_tags": [
-        "grave",
-        "sudden"
+        "measured"
       ]
     },
     {

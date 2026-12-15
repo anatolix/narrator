@@ -176,8 +176,7 @@
     {
       "id": 11,
       "tags": [
-        "questioning",
-        "dry"
+        "measured"
       ],
       "direction": "Мрачный риторический вопрос с циничной нормализацией одной смерти.",
       "annotation_batch": 5,
@@ -186,8 +185,7 @@
         101
       ],
       "authored_tags": [
-        "rhetorical",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -210,7 +208,7 @@
     {
       "id": 13,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная атрибуция реплики Чэна.",
       "annotation_batch": 5,
@@ -219,7 +217,7 @@
         103
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -394,7 +392,7 @@
     {
       "id": 24,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить согласие Чэна.",
       "annotation_batch": 5,
@@ -403,7 +401,7 @@
         114
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -476,7 +474,7 @@
     {
       "id": 29,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует многозначительный взгляд Чэна на Моксона.",
       "annotation_batch": 5,
@@ -485,14 +483,13 @@
         119
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 30,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Кивок Моксона — короткое молчаливое разрешение.",
       "annotation_batch": 5,
@@ -501,7 +498,7 @@
         120
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -540,7 +537,7 @@
     {
       "id": 33,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить добавление Чэна.",
       "annotation_batch": 5,
@@ -549,7 +546,7 @@
         123
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -639,7 +636,7 @@
     {
       "id": 39,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Авторски подчеркнуть свирепый взгляд, резкий подъём и уход Чэна.",
       "annotation_batch": 5,
@@ -648,8 +645,7 @@
         129
       ],
       "authored_tags": [
-        "tense",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1465,8 +1461,7 @@
     {
       "id": 88,
       "tags": [
-        "hushed",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Глубокий вдох и звонок в управление передать как собранную тревогу.",
       "annotation_batch": 5,
@@ -1475,8 +1470,7 @@
         178
       ],
       "authored_tags": [
-        "hushed",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -1514,7 +1508,7 @@
     {
       "id": 91,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Авторски синхронизировать экран с реальностью и внезапное складывание картины в голове.",
       "annotation_batch": 5,
@@ -1523,8 +1517,7 @@
         181
       ],
       "authored_tags": [
-        "dramatic",
-        "realizing"
+        "measured"
       ]
     },
     {
@@ -1690,8 +1683,7 @@
     {
       "id": 102,
       "tags": [
-        "anticipatory",
-        "focused"
+        "measured"
       ],
       "direction": "Мысли ускоряются, но голос ещё собирается для первого вопроса.",
       "annotation_batch": 5,
@@ -1700,8 +1692,7 @@
         192
       ],
       "authored_tags": [
-        "anticipatory",
-        "focused"
+        "measured"
       ]
     },
     {
@@ -1741,7 +1732,7 @@
     {
       "id": 105,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально отмечает источник ответа Моксона.",
       "annotation_batch": 5,
@@ -1750,7 +1741,7 @@
         195
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1807,8 +1798,7 @@
     {
       "id": 109,
       "tags": [
-        "accusing",
-        "restrained"
+        "measured"
       ],
       "direction": "Внутренний монолог Чэна перечисляет обман и похищение, сдерживая вслух обвинение.",
       "annotation_batch": 5,
@@ -1817,15 +1807,13 @@
         201
       ],
       "authored_tags": [
-        "accusatory",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 110,
       "tags": [
-        "accusing",
-        "restrained"
+        "measured"
       ],
       "direction": "Внутренний монолог Чэна перечисляет обман и похищение, сдерживая вслух обвинение.",
       "annotation_batch": 5,
@@ -1834,15 +1822,13 @@
         201
       ],
       "authored_tags": [
-        "accusatory",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 111,
       "tags": [
-        "accusing",
-        "restrained"
+        "measured"
       ],
       "direction": "Внутренний монолог Чэна перечисляет обман и похищение, сдерживая вслух обвинение.",
       "annotation_batch": 5,
@@ -1851,15 +1837,13 @@
         201
       ],
       "authored_tags": [
-        "accusatory",
-        "restrained"
+        "measured"
       ]
     },
     {
       "id": 112,
       "tags": [
-        "hushed",
-        "reflective"
+        "measured"
       ],
       "direction": "Автор чётко отделяет невысказанные мысли Чэна от диалога.",
       "annotation_batch": 5,
@@ -1868,15 +1852,13 @@
         203
       ],
       "authored_tags": [
-        "hushed",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 113,
       "tags": [
-        "hushed",
-        "reflective"
+        "measured"
       ],
       "direction": "Автор чётко отделяет невысказанные мысли Чэна от диалога.",
       "annotation_batch": 5,
@@ -1885,14 +1867,13 @@
         203
       ],
       "authored_tags": [
-        "hushed",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 114,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Время и первые движения Димасаланга создают точное предгрозовое ожидание.",
       "annotation_batch": 5,
@@ -1901,14 +1882,13 @@
         205
       ],
       "authored_tags": [
-        "ominous",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 115,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Время и первые движения Димасаланга создают точное предгрозовое ожидание.",
       "annotation_batch": 5,
@@ -1917,8 +1897,7 @@
         205
       ],
       "authored_tags": [
-        "ominous",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -1941,7 +1920,7 @@
     {
       "id": 117,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает повторный вопрос Моксона.",
       "annotation_batch": 5,
@@ -1950,13 +1929,12 @@
         207
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 118,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Технический сигнал исчезает, а Чэн удерживает крик усилием воли.",
@@ -1966,14 +1944,12 @@
         209
       ],
       "authored_tags": [
-        "tense",
-        "controlled"
+        "measured"
       ]
     },
     {
       "id": 119,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Технический сигнал исчезает, а Чэн удерживает крик усилием воли.",
@@ -1983,8 +1959,7 @@
         209
       ],
       "authored_tags": [
-        "tense",
-        "controlled"
+        "measured"
       ]
     },
     {
@@ -2141,7 +2116,7 @@
     {
       "id": 129,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально фиксирует приказ Моксона.",
       "annotation_batch": 5,
@@ -2150,7 +2125,7 @@
         219
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2190,7 +2165,7 @@
     {
       "id": 132,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторски зафиксировать источник уверенного заявления.",
       "annotation_batch": 5,
@@ -2199,7 +2174,7 @@
         222
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2222,7 +2197,7 @@
     {
       "id": 134,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Повесив трубку, Чэн принимает решение без дальнейших слов.",
       "annotation_batch": 5,
@@ -2231,8 +2206,7 @@
         224
       ],
       "authored_tags": [
-        "final",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -2401,8 +2375,7 @@
     {
       "id": 145,
       "tags": [
-        "panicked",
-        "ominous"
+        "measured"
       ],
       "direction": "После прорыва спокойно, но с тяжёлым эхом описать камеру, сейсмограф и дрожь земли.",
       "annotation_batch": 5,
@@ -2411,8 +2384,7 @@
         235
       ],
       "authored_tags": [
-        "chaotic",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -2434,7 +2406,7 @@
     {
       "id": 147,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально уточнить, что Джейсон говорит в микрофон, оставаясь над бункером.",
       "annotation_batch": 5,
@@ -2443,14 +2415,13 @@
         238
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 148,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально уточнить, что Джейсон говорит в микрофон, оставаясь над бункером.",
       "annotation_batch": 5,
@@ -2459,8 +2430,7 @@
         238
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -2568,7 +2538,7 @@
     {
       "id": 155,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает, что ответ звучит голосом Чэна.",
       "annotation_batch": 5,
@@ -2577,7 +2547,7 @@
         245
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2634,7 +2604,7 @@
     {
       "id": 159,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская атрибуция вопроса Арики.",
       "annotation_batch": 5,
@@ -2643,7 +2613,7 @@
         249
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2732,7 +2702,6 @@
     {
       "id": 165,
       "tags": [
-        "impatient",
         "measured"
       ],
       "direction": "Один процентный показатель звучит как холодный отсчёт.",
@@ -2742,7 +2711,6 @@
         255
       ],
       "authored_tags": [
-        "terse",
         "measured"
       ]
     },
@@ -2834,7 +2802,7 @@
     {
       "id": 171,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Вздох Чэна отмечает усталость и тяжесть ответа.",
       "annotation_batch": 5,
@@ -2843,8 +2811,7 @@
         261
       ],
       "authored_tags": [
-        "weary",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -3054,7 +3021,7 @@
     {
       "id": 184,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально указывает на источник резкого приказа.",
       "annotation_batch": 5,
@@ -3063,7 +3030,7 @@
         274
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3120,7 +3087,7 @@
     {
       "id": 188,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Удар и появление Джейсона подать как громкий, стремительный спасительный вход.",
       "annotation_batch": 5,
@@ -3129,14 +3096,13 @@
         280
       ],
       "authored_tags": [
-        "explosive",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 189,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Удар и появление Джейсона подать как громкий, стремительный спасительный вход.",
       "annotation_batch": 5,
@@ -3145,14 +3111,13 @@
         280
       ],
       "authored_tags": [
-        "explosive",
-        "dramatic"
+        "measured"
       ]
     },
     {
       "id": 190,
       "tags": [
-        "emphatic"
+        "measured"
       ],
       "direction": "Удар и появление Джейсона подать как громкий, стремительный спасительный вход.",
       "annotation_batch": 5,
@@ -3161,8 +3126,7 @@
         280
       ],
       "authored_tags": [
-        "explosive",
-        "dramatic"
+        "measured"
       ]
     },
     {
@@ -3202,7 +3166,7 @@
     {
       "id": 193,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает, что это говорит Чэн.",
       "annotation_batch": 5,
@@ -3211,7 +3175,7 @@
         283
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3268,7 +3232,7 @@
     {
       "id": 197,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор указывает, кто обращается к троим.",
       "annotation_batch": 5,
@@ -3277,7 +3241,7 @@
         287
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3300,7 +3264,7 @@
     {
       "id": 199,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует возражение Чэна.",
       "annotation_batch": 5,
@@ -3309,7 +3273,7 @@
         289
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3349,8 +3313,7 @@
     {
       "id": 202,
       "tags": [
-        "resolute",
-        "precise"
+        "measured"
       ],
       "direction": "Авторски подчеркнуть безжалостное, заранее подготовленное действие Чэна.",
       "annotation_batch": 5,
@@ -3359,8 +3322,7 @@
         292
       ],
       "authored_tags": [
-        "decisive",
-        "technical"
+        "measured"
       ]
     },
     {
@@ -3431,7 +3393,7 @@
     {
       "id": 207,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает, что Чэн обращается к Джейсону и что Арика присоединяется.",
       "annotation_batch": 5,
@@ -3440,7 +3402,7 @@
         297
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

@@ -645,7 +645,7 @@
     {
       "id": 39,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Медленно показать выжатого Эшмора, входящего с непосильными пачками бумаги.",
       "annotation_batch": 4,
@@ -654,14 +654,13 @@
         281
       ],
       "authored_tags": [
-        "weary",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 40,
       "tags": [
-        "weary"
+        "measured"
       ],
       "direction": "Медленно показать выжатого Эшмора, входящего с непосильными пачками бумаги.",
       "annotation_batch": 4,
@@ -670,8 +669,7 @@
         281
       ],
       "authored_tags": [
-        "weary",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -745,7 +743,7 @@
     {
       "id": 45,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Сухо и масштабно подчеркнуть исписанную уравнениями титульную страницу.",
       "annotation_batch": 4,
@@ -754,8 +752,7 @@
         286
       ],
       "authored_tags": [
-        "descriptive",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -795,7 +792,7 @@
     {
       "id": 48,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Показать, как вопрос превращается в лихорадочную доску схем, с лёгкой авторской иронией.",
       "annotation_batch": 4,
@@ -804,14 +801,13 @@
         290
       ],
       "authored_tags": [
-        "descriptive",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 49,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Показать, как вопрос превращается в лихорадочную доску схем, с лёгкой авторской иронией.",
       "annotation_batch": 4,
@@ -820,8 +816,7 @@
         290
       ],
       "authored_tags": [
-        "descriptive",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -1293,7 +1288,7 @@
     {
       "id": 78,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно отметить её согласие.",
       "annotation_batch": 4,
@@ -1302,7 +1297,7 @@
         319
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1421,7 +1416,7 @@
     {
       "id": 86,
       "tags": [
-        "angry"
+        "measured"
       ],
       "direction": "Повествование передаёт вспышку Эшмора и разрывание схем с резким физическим темпом.",
       "annotation_batch": 4,
@@ -1430,8 +1425,7 @@
         327
       ],
       "authored_tags": [
-        "angry",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -1828,7 +1822,7 @@
     {
       "id": 110,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить его переход к аргументу.",
       "annotation_batch": 4,
@@ -1837,7 +1831,7 @@
         351
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2047,7 +2041,7 @@
     {
       "id": 123,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить его реплику.",
       "annotation_batch": 4,
@@ -2056,7 +2050,7 @@
         364
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2079,7 +2073,7 @@
     {
       "id": 125,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить возражение.",
       "annotation_batch": 4,
@@ -2088,7 +2082,7 @@
         366
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2196,8 +2190,7 @@
     {
       "id": 132,
       "tags": [
-        "matter-of-fact",
-        "dry"
+        "measured"
       ],
       "direction": "Ровно отметить риторический вопрос и жест Эшмора, как на лекции.",
       "annotation_batch": 4,
@@ -2206,15 +2199,13 @@
         374
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "wry"
+        "measured"
       ]
     },
     {
       "id": 133,
       "tags": [
-        "matter-of-fact",
-        "dry"
+        "measured"
       ],
       "direction": "Ровно отметить риторический вопрос и жест Эшмора, как на лекции.",
       "annotation_batch": 4,
@@ -2223,8 +2214,7 @@
         374
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "wry"
+        "measured"
       ]
     },
     {
@@ -2315,7 +2305,7 @@
     {
       "id": 139,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить его атрибуцию.",
       "annotation_batch": 4,
@@ -2324,7 +2314,7 @@
         380
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2347,7 +2337,7 @@
     {
       "id": 141,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить его замечание.",
       "annotation_batch": 4,
@@ -2356,7 +2346,7 @@
         382
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2378,7 +2368,7 @@
     {
       "id": 143,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить её ответ.",
       "annotation_batch": 4,
@@ -2387,7 +2377,7 @@
         384
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2460,7 +2450,7 @@
     {
       "id": 148,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить его замечание.",
       "annotation_batch": 4,
@@ -2469,7 +2459,7 @@
         389
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2543,7 +2533,7 @@
     {
       "id": 153,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Замедлить обмен взглядом как безмолвное обвинение.",
       "annotation_batch": 4,
@@ -2552,8 +2542,7 @@
         394
       ],
       "authored_tags": [
-        "tense",
-        "meaningful"
+        "measured"
       ]
     },
     {
@@ -2610,7 +2599,7 @@
     {
       "id": 157,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно отметить его вопрос.",
       "annotation_batch": 4,
@@ -2619,7 +2608,7 @@
         398
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2659,7 +2648,7 @@
     {
       "id": 160,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить ироническое замечание.",
       "annotation_batch": 4,
@@ -2668,7 +2657,7 @@
         401
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2691,7 +2680,7 @@
     {
       "id": 162,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить его вопрос.",
       "annotation_batch": 4,
@@ -2700,7 +2689,7 @@
         403
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2757,7 +2746,7 @@
     {
       "id": 166,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить его уточнение.",
       "annotation_batch": 4,
@@ -2766,7 +2755,7 @@
         407
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2789,7 +2778,6 @@
     {
       "id": 168,
       "tags": [
-        "hesitant",
         "measured"
       ],
       "direction": "Повествование удерживает разрешающий взгляд Эшмора и неопределённое пожатие плеч Муоки.",
@@ -2799,14 +2787,12 @@
         410
       ],
       "authored_tags": [
-        "hesitant",
         "measured"
       ]
     },
     {
       "id": 169,
       "tags": [
-        "hesitant",
         "measured"
       ],
       "direction": "Повествование удерживает разрешающий взгляд Эшмора и неопределённое пожатие плеч Муоки.",
@@ -2816,7 +2802,6 @@
         410
       ],
       "authored_tags": [
-        "hesitant",
         "measured"
       ]
     },
@@ -2840,7 +2825,7 @@
     {
       "id": 171,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить его ответ.",
       "annotation_batch": 4,
@@ -2849,7 +2834,7 @@
         412
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     }
   ]

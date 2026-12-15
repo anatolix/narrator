@@ -85,10 +85,9 @@
       ],
       "source_fragment": "Оди́н",
       "gap_after": 0.5,
-      "text": "[measured] [anticipatory] Оди́н",
+      "text": "[measured] Оди́н",
       "tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Коротко обозначить начало первой части."
     },
@@ -427,10 +426,9 @@
       ],
       "source_fragment": "Он сно́ва целу́ет жену́.",
       "gap_after": 0.5,
-      "text": "[warm] [gentle] Он сно́ва целу́ет жену́.",
+      "text": "[measured] Он сно́ва целу́ет жену́.",
       "tags": [
-        "warm",
-        "gentle"
+        "measured"
       ],
       "direction": "Коротко сохранить семейную нежность."
     },
@@ -1006,10 +1004,9 @@
       ],
       "source_fragment": "Ма́йк Мё́рфи до́лго разгля́дывает сво́й бока́л.",
       "gap_after": 0.5,
-      "text": "[reflective] [anxious] Ма́йк Мё́рфи до́лго разгля́дывает сво́й бока́л.",
+      "text": "[measured] Ма́йк Мё́рфи до́лго разгля́дывает сво́й бока́л.",
       "tags": [
-        "reflective",
-        "anxious"
+        "measured"
       ],
       "direction": "Мёрфи долго смотреть в бокал, не готовый отвечать."
     },
@@ -1044,10 +1041,9 @@
       ],
       "source_fragment": "наконе́ц произно́сит он бо́лее ти́хим го́лосом. ",
       "gap_after": 0.0,
-      "text": "[measured] [matter-of-fact] наконе́ц произно́сит он бо́лее ти́хим го́лосом.",
+      "text": "[measured] наконе́ц произно́сит он бо́лее ти́хим го́лосом.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его запоздалое признание."
     },
@@ -1100,10 +1096,9 @@
       ],
       "source_fragment": "Чэн броса́ет бе́глый взгля́д на фо́рмулы. ",
       "gap_after": 0.0,
-      "text": "[precise] [uncertain] Чэн броса́ет бе́глый взгля́д на фо́рмулы.",
+      "text": "[measured] Чэн броса́ет бе́глый взгля́д на фо́рмулы.",
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения."
     },
@@ -1119,10 +1114,9 @@
       ],
       "source_fragment": "Они́, бе́з сомне́ния, осно́ваны на да́нных Э́ка, но вы́глядят дово́льно сло́жными. ",
       "gap_after": 0.0,
-      "text": "[precise] [uncertain] Они́, бе́з сомне́ния, осно́ваны на да́нных Э́ка, но вы́глядят дово́льно сло́жными.",
+      "text": "[measured] Они́, бе́з сомне́ния, осно́ваны на да́нных Э́ка, но вы́глядят дово́льно сло́жными.",
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения."
     },
@@ -1138,10 +1132,9 @@
       ],
       "source_fragment": "За́просто и́х прочита́ть о́н не смо́жет.",
       "gap_after": 0.5,
-      "text": "[precise] [uncertain] За́просто и́х прочита́ть о́н не смо́жет.",
+      "text": "[measured] За́просто и́х прочита́ть о́н не смо́жет.",
       "tags": [
-        "precise",
-        "uncertain"
+        "measured"
       ],
       "direction": "Чэн быстро оценить сложные формулы и признать трудность чтения."
     },
@@ -1365,10 +1358,9 @@
       ],
       "source_fragment": "отвеча́ет Мёрфи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] отвеча́ет Мёрфи.",
+      "text": "[measured] отвеча́ет Мёрфи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить ответ Мёрфи."
     },
@@ -1498,9 +1490,9 @@
       ],
       "source_fragment": "спра́шивает Чэн.",
       "gap_after": 0.5,
-      "text": "[explaining] спра́шивает Чэн.",
+      "text": "[measured] спра́шивает Чэн.",
       "tags": [
-        "explaining"
+        "measured"
       ],
       "direction": "Спокойно и наглядно развернуть схему чисел, Бога и неизвестности."
     },
@@ -1607,10 +1599,9 @@
       ],
       "source_fragment": "говори́т в отве́т Мёрфи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] говори́т в отве́т Мёрфи.",
+      "text": "[measured] говори́т в отве́т Мёрфи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его ответ."
     },
@@ -1645,10 +1636,9 @@
       ],
       "source_fragment": "объясня́ет Чэн,",
       "gap_after": 0.5,
-      "text": "[measured] [explaining] объясня́ет Чэн,",
+      "text": "[measured] объясня́ет Чэн,",
       "tags": [
-        "measured",
-        "explaining"
+        "measured"
       ],
       "direction": "Нейтрально оформить его пояснение."
     },
@@ -2024,10 +2014,9 @@
       ],
       "source_fragment": "говори́т Чэн.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] говори́т Чэн.",
+      "text": "[measured] говори́т Чэн.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить вопрос Чэна."
     },
@@ -2176,10 +2165,9 @@
       ],
       "source_fragment": "начина́ет Мёрфи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] начина́ет Мёрфи.",
+      "text": "[measured] начина́ет Мёрфи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить начало ответа."
     },
@@ -2233,10 +2221,9 @@
       ],
       "source_fragment": "повторя́ет Мёрфи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] повторя́ет Мёрфи.",
+      "text": "[measured] повторя́ет Мёрфи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить повторение Мёрфи."
     },
@@ -2876,10 +2863,9 @@
       ],
       "source_fragment": "Вполне́ вероя́тно. ",
       "gap_after": 0.0,
-      "text": "[measured] [conversational] Вполне́ вероя́тно.",
+      "text": "[measured] Вполне́ вероя́тно.",
       "tags": [
-        "measured",
-        "conversational"
+        "measured"
       ],
       "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться."
     },
@@ -2895,10 +2881,9 @@
       ],
       "source_fragment": "Бо́лее, чем вероя́тно. ",
       "gap_after": 0.0,
-      "text": "[measured] [conversational] Бо́лее, чем вероя́тно.",
+      "text": "[measured] Бо́лее, чем вероя́тно.",
       "tags": [
-        "measured",
-        "conversational"
+        "measured"
       ],
       "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться."
     },
@@ -2914,10 +2899,9 @@
       ],
       "source_fragment": "Сде́лав ещё́ оди́н глото́к и немно́го обду́мав ска́занное, Чэн вы́нужден согласи́ться с Мё́рфи.",
       "gap_after": 0.5,
-      "text": "[measured] [conversational] Сде́лав ещё́ оди́н глото́к и немно́го обду́мав ска́занное, Чэн вы́нужден согласи́ться с Мё́рфи.",
+      "text": "[measured] Сде́лав ещё́ оди́н глото́к и немно́го обду́мав ска́занное, Чэн вы́нужден согласи́ться с Мё́рфи.",
       "tags": [
-        "measured",
-        "conversational"
+        "measured"
       ],
       "direction": "Повествовательно дать Чэну время обдумать и нехотя согласиться."
     },
@@ -3046,10 +3030,9 @@
       ],
       "source_fragment": "замеча́ет Мёрфи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] замеча́ет Мёрфи.",
+      "text": "[measured] замеча́ет Мёрфи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить замечание Мёрфи."
     },
@@ -3404,10 +3387,9 @@
       ],
       "source_fragment": "добавля́ет Чэн,",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] добавля́ет Чэн,",
+      "text": "[measured] добавля́ет Чэн,",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить добавление Чэна."
     },
@@ -3594,10 +3576,9 @@
       ],
       "source_fragment": "соглаша́ется Ма́йк Мёрфи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] соглаша́ется Ма́йк Мёрфи.",
+      "text": "[measured] соглаша́ется Ма́йк Мёрфи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить согласие Мёрфи."
     },
@@ -4391,10 +4372,9 @@
       ],
       "source_fragment": "возража́ет Сью́зи.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] возража́ет Сью́зи.",
+      "text": "[measured] возража́ет Сью́зи.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её возражение."
     },
@@ -4448,9 +4428,9 @@
       ],
       "source_fragment": "В э́тот моме́нт Чэ́на, как уда́р то́ком, настига́ет мы́сль, что он лжё́т.",
       "gap_after": 0.5,
-      "text": "[shocked] В э́тот моме́нт Чэ́на, как уда́р то́ком, настига́ет мы́сль, что он лжё́т.",
+      "text": "[measured] В э́тот моме́нт Чэ́на, как уда́р то́ком, настига́ет мы́сль, что он лжё́т.",
       "tags": [
-        "shocked"
+        "measured"
       ],
       "direction": "Передать внезапное осознание собственной лжи."
     },
@@ -4503,10 +4483,9 @@
       ],
       "source_fragment": "спра́шивает Зеф Бё́рд одни́м лени́вым, дождли́вым днё́м.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] спра́шивает Зеф Бё́рд одни́м лени́вым, дождли́вым днё́м.",
+      "text": "[measured] спра́шивает Зеф Бё́рд одни́м лени́вым, дождли́вым днё́м.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её вопрос."
     },
@@ -4560,9 +4539,9 @@
       ],
       "source_fragment": "Митч мо́лча размышля́ет над её́ слова́ми, и дли́тся э́то так до́лго, что Зеф вы́нуждена поты́кать его́ па́льцем, про́сто что́бы убеди́ться, что о́н не забы́л про вопро́с.",
       "gap_after": 0.5,
-      "text": "[gentle] Митч мо́лча размышля́ет над её́ слова́ми, и дли́тся э́то так до́лго, что Зеф вы́нуждена поты́кать его́ па́льцем, про́сто что́бы убеди́ться, что о́н не забы́л про вопро́с.",
+      "text": "[measured] Митч мо́лча размышля́ет над её́ слова́ми, и дли́тся э́то так до́лго, что Зеф вы́нуждена поты́кать его́ па́льцем, про́сто что́бы убеди́ться, что о́н не забы́л про вопро́с.",
       "tags": [
-        "gentle"
+        "measured"
       ],
       "direction": "Замедлить долгую мыслительную паузу Митча."
     },
@@ -4596,10 +4575,9 @@
       ],
       "source_fragment": "добавля́ет она́.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] добавля́ет она́.",
+      "text": "[measured] добавля́ет она́.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить её добавление."
     },
@@ -4840,10 +4818,9 @@
       ],
       "source_fragment": "отвеча́ет о́н.",
       "gap_after": 0.5,
-      "text": "[measured] [matter-of-fact] отвеча́ет о́н.",
+      "text": "[measured] отвеча́ет о́н.",
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить его ответ."
     },

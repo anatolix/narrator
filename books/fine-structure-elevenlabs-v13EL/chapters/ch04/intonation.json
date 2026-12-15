@@ -40,8 +40,7 @@
     {
       "id": 3,
       "tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ],
       "direction": "Тихо и многозначительно обозначить временную метку — год шестнадцатый.",
       "annotation_batch": 2,
@@ -50,8 +49,7 @@
         326
       ],
       "authored_tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -74,7 +72,7 @@
     {
       "id": 5,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Обрывочно и напряжённо передать безуспешную борьбу и узнавание культового костюма.",
       "annotation_batch": 2,
@@ -83,14 +81,13 @@
         329
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 6,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Обрывочно и напряжённо передать безуспешную борьбу и узнавание культового костюма.",
       "annotation_batch": 2,
@@ -99,15 +96,13 @@
         329
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 7,
       "tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ],
       "direction": "Приглушённо процитировать предсказание о месте и времени происходящего.",
       "annotation_batch": 2,
@@ -116,15 +111,13 @@
         331
       ],
       "authored_tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ]
     },
     {
       "id": 8,
       "tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ],
       "direction": "Приглушённо процитировать предсказание о месте и времени происходящего.",
       "annotation_batch": 2,
@@ -133,8 +126,7 @@
         331
       ],
       "authored_tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -174,8 +166,7 @@
     {
       "id": 11,
       "tags": [
-        "matter-of-fact",
-        "restrained"
+        "measured"
       ],
       "direction": "Коротко и сдержанно назвать вспышку раздражения.",
       "annotation_batch": 2,
@@ -184,8 +175,7 @@
         334
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -208,8 +198,7 @@
     {
       "id": 13,
       "tags": [
-        "sorrowful",
-        "tense"
+        "measured"
       ],
       "direction": "Физически точно и болезненно описать иглу, входящую через рубашку.",
       "annotation_batch": 2,
@@ -218,8 +207,7 @@
         336
       ],
       "authored_tags": [
-        "pained",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -310,8 +298,7 @@
     {
       "id": 19,
       "tags": [
-        "sorrowful",
-        "hushed"
+        "measured"
       ],
       "direction": "Приглушённо передать, как сознание и чувства обволакивает изоляция.",
       "annotation_batch": 2,
@@ -320,8 +307,7 @@
         342
       ],
       "authored_tags": [
-        "pained",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -361,7 +347,7 @@
     {
       "id": 22,
       "tags": [
-        "hushed"
+        "measured"
       ],
       "direction": "Приглушённо и дезориентированно описать ослепительный свет перед глазами.",
       "annotation_batch": 2,
@@ -370,14 +356,13 @@
         345
       ],
       "authored_tags": [
-        "descriptive",
-        "hushed"
+        "measured"
       ]
     },
     {
       "id": 23,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Коротко назвать Солнце и падение на песок как обрывочные ощущения пробуждения.",
       "annotation_batch": 2,
@@ -386,14 +371,13 @@
         347
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 24,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Коротко назвать Солнце и падение на песок как обрывочные ощущения пробуждения.",
       "annotation_batch": 2,
@@ -402,14 +386,13 @@
         347
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 25,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Нейтрально ввести потрескивающий голос перед новой операцией.",
       "annotation_batch": 2,
@@ -418,8 +401,7 @@
         348
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -476,8 +458,7 @@
     {
       "id": 29,
       "tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ],
       "direction": "Создать гнетущую паузу после далёкого сверхзвукового удара.",
       "annotation_batch": 2,
@@ -486,15 +467,13 @@
         353
       ],
       "authored_tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ]
     },
     {
       "id": 30,
       "tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ],
       "direction": "Создать гнетущую паузу после далёкого сверхзвукового удара.",
       "annotation_batch": 2,
@@ -503,8 +482,7 @@
         353
       ],
       "authored_tags": [
-        "ominous",
-        "hushed"
+        "measured"
       ]
     },
     {

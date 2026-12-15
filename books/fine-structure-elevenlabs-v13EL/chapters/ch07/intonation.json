@@ -6,7 +6,7 @@
     {
       "id": 1,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко объявить номер главы.",
       "annotation_batch": 3,
@@ -15,14 +15,13 @@
         403
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 2,
       "tags": [
-        "grave",
-        "reflective"
+        "measured"
       ],
       "direction": "Название произнести с ощущением лишения и одиночества.",
       "annotation_batch": 3,
@@ -31,8 +30,7 @@
         404
       ],
       "authored_tags": [
-        "grave",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -55,7 +53,7 @@
     {
       "id": 4,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить говорящего.",
       "annotation_batch": 3,
@@ -64,7 +62,7 @@
         406
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -274,7 +272,6 @@
     {
       "id": 17,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Медленно показать чёрное небо и равнодушные огни города.",
@@ -284,14 +281,12 @@
         420
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },
     {
       "id": 18,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Медленно показать чёрное небо и равнодушные огни города.",
@@ -301,7 +296,6 @@
         420
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },
@@ -323,7 +317,7 @@
     {
       "id": 20,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить его ответ.",
       "annotation_batch": 3,
@@ -332,7 +326,7 @@
         422
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -457,7 +451,6 @@
     {
       "id": 28,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Описать дрожь и попытку удержать самообладание.",
@@ -467,7 +460,6 @@
         430
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
@@ -610,7 +602,6 @@
     {
       "id": 37,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Снова дать городским огням контраст и спокойно подвести к голосу.",
@@ -620,14 +611,12 @@
         441
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },
     {
       "id": 38,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Снова дать городским огням контраст и спокойно подвести к голосу.",
@@ -637,14 +626,12 @@
         441
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },
     {
       "id": 39,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Снова дать городским огням контраст и спокойно подвести к голосу.",
@@ -654,7 +641,6 @@
         441
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },

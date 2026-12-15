@@ -895,7 +895,7 @@
     {
       "id": 55,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская ремарка нейтрально вводит его вопрос.",
       "annotation_batch": 16,
@@ -904,7 +904,7 @@
         173
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -942,8 +942,7 @@
     {
       "id": 58,
       "tags": [
-        "matter-of-fact",
-        "ominous"
+        "measured"
       ],
       "direction": "Ремарка передаёт ответ и чужой низкий голос.",
       "annotation_batch": 16,
@@ -952,8 +951,7 @@
         176
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -1040,7 +1038,6 @@
     {
       "id": 64,
       "tags": [
-        "tense",
         "measured"
       ],
       "direction": "Дэвис опирается на раковину, и авторская пауза удерживает неустойчивость сцены.",
@@ -1050,7 +1047,6 @@
         182
       ],
       "authored_tags": [
-        "tense",
         "measured"
       ]
     },
@@ -1242,7 +1238,7 @@
     {
       "id": 76,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Автор фиксирует, как голос и лицо Дэвиса перестают принадлежать ему.",
       "annotation_batch": 16,
@@ -1251,14 +1247,13 @@
         196
       ],
       "authored_tags": [
-        "ominous",
-        "surreal"
+        "measured"
       ]
     },
     {
       "id": 77,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Автор фиксирует, как голос и лицо Дэвиса перестают принадлежать ему.",
       "annotation_batch": 16,
@@ -1267,14 +1262,13 @@
         196
       ],
       "authored_tags": [
-        "ominous",
-        "surreal"
+        "measured"
       ]
     },
     {
       "id": 78,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Автор фиксирует, как голос и лицо Дэвиса перестают принадлежать ему.",
       "annotation_batch": 16,
@@ -1283,8 +1277,7 @@
         196
       ],
       "authored_tags": [
-        "ominous",
-        "surreal"
+        "measured"
       ]
     },
     {
@@ -1408,7 +1401,7 @@
     {
       "id": 86,
       "tags": [
-        "shocked"
+        "measured"
       ],
       "direction": "Митч отступает и теряет привычный контроль над телом.",
       "annotation_batch": 16,
@@ -1417,8 +1410,7 @@
         204
       ],
       "authored_tags": [
-        "shocked",
-        "physical"
+        "measured"
       ]
     },
     {
@@ -1441,7 +1433,7 @@
     {
       "id": 88,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает, что ответ всё равно последует.",
       "annotation_batch": 16,
@@ -1450,7 +1442,7 @@
         206
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1720,8 +1712,7 @@
     {
       "id": 105,
       "tags": [
-        "grave",
-        "explaining"
+        "measured"
       ],
       "direction": "Автор объясняет цену запретных открытий и ужесточение космического наказания.",
       "annotation_batch": 16,
@@ -1730,8 +1721,7 @@
         227
       ],
       "authored_tags": [
-        "grave",
-        "explanatory"
+        "measured"
       ]
     },
     {
@@ -3108,7 +3098,7 @@
     {
       "id": 187,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ремарка нейтрально фиксирует её заявление.",
       "annotation_batch": 16,
@@ -3117,7 +3107,7 @@
         305
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3611,7 +3601,7 @@
     {
       "id": 217,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально переводит действие к связи Митча с Моксоном.",
       "annotation_batch": 16,
@@ -3620,7 +3610,7 @@
         335
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3862,8 +3852,7 @@
     {
       "id": 232,
       "tags": [
-        "matter-of-fact",
-        "ironic"
+        "measured"
       ],
       "direction": "Автор отделяет реальную операцию от официальной фикции.",
       "annotation_batch": 16,
@@ -3872,15 +3861,13 @@
         351
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "ironic"
+        "measured"
       ]
     },
     {
       "id": 233,
       "tags": [
-        "matter-of-fact",
-        "ironic"
+        "measured"
       ],
       "direction": "Автор отделяет реальную операцию от официальной фикции.",
       "annotation_batch": 16,
@@ -3889,15 +3876,13 @@
         351
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "ironic"
+        "measured"
       ]
     },
     {
       "id": 234,
       "tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Голос Зыкова внезапно останавливает продвижение Митча.",
       "annotation_batch": 16,
@@ -3906,8 +3891,7 @@
         352
       ],
       "authored_tags": [
-        "tense",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -4115,8 +4099,7 @@
     {
       "id": 247,
       "tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ],
       "direction": "Эхо голоса и почти полная тишина делают подземный зал угрожающим.",
       "annotation_batch": 16,
@@ -4125,15 +4108,13 @@
         366
       ],
       "authored_tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ]
     },
     {
       "id": 248,
       "tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ],
       "direction": "Эхо голоса и почти полная тишина делают подземный зал угрожающим.",
       "annotation_batch": 16,
@@ -4142,8 +4123,7 @@
         366
       ],
       "authored_tags": [
-        "hushed",
-        "ominous"
+        "measured"
       ]
     },
     {
@@ -4166,7 +4146,7 @@
     {
       "id": 250,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Авторская ремарка фиксирует ответ Калруса.",
       "annotation_batch": 16,
@@ -4175,7 +4155,7 @@
         368
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4266,7 +4246,7 @@
     {
       "id": 256,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ремарка нейтрально сопровождает его слова.",
       "annotation_batch": 16,
@@ -4275,7 +4255,7 @@
         374
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -4562,8 +4542,7 @@
     {
       "id": 274,
       "tags": [
-        "grave",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Диктор сухо фиксирует самоубийственный выстрел без смакования.",
       "annotation_batch": 17,
@@ -4572,8 +4551,7 @@
         6
       ],
       "authored_tags": [
-        "grave",
-        "matter-of-fact"
+        "measured"
       ]
     }
   ]

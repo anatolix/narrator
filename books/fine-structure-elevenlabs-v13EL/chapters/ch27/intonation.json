@@ -409,8 +409,7 @@
     {
       "id": 26,
       "tags": [
-        "hushed",
-        "shocked"
+        "measured"
       ],
       "direction": "Авторски обозначить, что это Сьюзи.",
       "annotation_batch": 12,
@@ -419,8 +418,7 @@
         274
       ],
       "authored_tags": [
-        "hushed",
-        "shocked"
+        "measured"
       ]
     },
     {
@@ -606,7 +604,7 @@
     {
       "id": 38,
       "tags": [
-        "panicked"
+        "measured"
       ],
       "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
       "annotation_batch": 12,
@@ -615,14 +613,13 @@
         289
       ],
       "authored_tags": [
-        "panicked",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 39,
       "tags": [
-        "panicked"
+        "measured"
       ],
       "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
       "annotation_batch": 12,
@@ -631,14 +628,13 @@
         289
       ],
       "authored_tags": [
-        "panicked",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 40,
       "tags": [
-        "panicked"
+        "measured"
       ],
       "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
       "annotation_batch": 12,
@@ -647,14 +643,13 @@
         289
       ],
       "authored_tags": [
-        "panicked",
-        "descriptive"
+        "measured"
       ]
     },
     {
       "id": 41,
       "tags": [
-        "panicked"
+        "measured"
       ],
       "direction": "Фиксаторы, подземелье и похищение Сьюзи сливаются в нарастающее осознание кошмара.",
       "annotation_batch": 12,
@@ -663,8 +658,7 @@
         289
       ],
       "authored_tags": [
-        "panicked",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -687,7 +681,7 @@
     {
       "id": 43,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Оформить обрыв её мысли о защите Сьюзи.",
       "annotation_batch": 12,
@@ -696,8 +690,7 @@
         291
       ],
       "authored_tags": [
-        "descriptive",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -803,8 +796,7 @@
     {
       "id": 50,
       "tags": [
-        "gentle",
-        "conversational"
+        "measured"
       ],
       "direction": "Короткое «Привет» звучит почти обыденно после кошмара.",
       "annotation_batch": 12,
@@ -813,8 +805,7 @@
         298
       ],
       "authored_tags": [
-        "gentle",
-        "conversational"
+        "measured"
       ]
     },
     {
@@ -1539,7 +1530,7 @@
     {
       "id": 95,
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Крик издалека и имя Моксона коротко усиливают хаос.",
       "annotation_batch": 12,
@@ -1548,8 +1539,7 @@
         343
       ],
       "authored_tags": [
-        "urgent",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -3173,8 +3163,7 @@
     {
       "id": 194,
       "tags": [
-        "grave",
-        "weary"
+        "measured"
       ],
       "direction": "Арика роняет оружие и закрывает глаза, ожидая смерти жертв.",
       "annotation_batch": 12,
@@ -3183,8 +3172,7 @@
         442
       ],
       "authored_tags": [
-        "grave",
-        "exhausted"
+        "measured"
       ]
     },
     {
@@ -3562,8 +3550,7 @@
     {
       "id": 217,
       "tags": [
-        "tense",
-        "menacing"
+        "measured"
       ],
       "direction": "Нагнетать появление вооружённых людей и кровавую позицию Арики.",
       "annotation_batch": 13,
@@ -3572,15 +3559,13 @@
         23
       ],
       "authored_tags": [
-        "tense",
-        "threatening"
+        "measured"
       ]
     },
     {
       "id": 218,
       "tags": [
-        "tense",
-        "menacing"
+        "measured"
       ],
       "direction": "Нагнетать появление вооружённых людей и кровавую позицию Арики.",
       "annotation_batch": 13,
@@ -3589,8 +3574,7 @@
         23
       ],
       "authored_tags": [
-        "tense",
-        "threatening"
+        "measured"
       ]
     },
     {
@@ -3713,8 +3697,7 @@
     {
       "id": 226,
       "tags": [
-        "restrained",
-        "tense"
+        "measured"
       ],
       "direction": "Тихо показать попытку Сьюзи не выдать движения.",
       "annotation_batch": 13,
@@ -3723,8 +3706,7 @@
         31
       ],
       "authored_tags": [
-        "restrained",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -3779,8 +3761,7 @@
     {
       "id": 230,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить ответ Моксона.",
       "annotation_batch": 13,
@@ -3789,8 +3770,7 @@
         35
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {
@@ -4252,8 +4232,7 @@
     {
       "id": 258,
       "tags": [
-        "measured",
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить ответ Моксона.",
       "annotation_batch": 13,
@@ -4262,8 +4241,7 @@
         63
       ],
       "authored_tags": [
-        "measured",
-        "reporting"
+        "measured"
       ]
     },
     {

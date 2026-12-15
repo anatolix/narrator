@@ -35,9 +35,9 @@
       ],
       "source_fragment": "Глава́ 31. ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Глава́ 31.",
+      "text": "[measured] Глава́ 31.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко и нейтрально объявляет заголовок главы и имя героя."
     },
@@ -53,9 +53,9 @@
       ],
       "source_fragment": "Ради э́того и жи́зни не жа́лко(ча́сть 1). ",
       "gap_after": 0.0,
-      "text": "[matter-of-fact] Ради э́того и жи́зни не жа́лко(ча́сть 1).",
+      "text": "[measured] Ради э́того и жи́зни не жа́лко(ча́сть 1).",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко и нейтрально объявляет заголовок главы и имя героя."
     },
@@ -71,9 +71,9 @@
       ],
       "source_fragment": "Зеф Бё́рд.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] Зеф Бё́рд.",
+      "text": "[measured] Зеф Бё́рд.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Чётко и нейтрально объявляет заголовок главы и имя героя."
     },

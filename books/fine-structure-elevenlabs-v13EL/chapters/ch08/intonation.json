@@ -36,8 +36,7 @@
     {
       "id": 3,
       "tags": [
-        "dry",
-        "anxious"
+        "measured"
       ],
       "direction": "Иронично, но без карикатуры представить незадачливого Эшмора перед допросом.",
       "annotation_batch": 3,
@@ -46,15 +45,13 @@
         454
       ],
       "authored_tags": [
-        "dry",
-        "anxious"
+        "measured"
       ]
     },
     {
       "id": 4,
       "tags": [
-        "dry",
-        "anxious"
+        "measured"
       ],
       "direction": "Иронично, но без карикатуры представить незадачливого Эшмора перед допросом.",
       "annotation_batch": 3,
@@ -63,15 +60,13 @@
         454
       ],
       "authored_tags": [
-        "dry",
-        "anxious"
+        "measured"
       ]
     },
     {
       "id": 5,
       "tags": [
-        "dry",
-        "anxious"
+        "measured"
       ],
       "direction": "Иронично, но без карикатуры представить незадачливого Эшмора перед допросом.",
       "annotation_batch": 3,
@@ -80,8 +75,7 @@
         454
       ],
       "authored_tags": [
-        "dry",
-        "anxious"
+        "measured"
       ]
     },
     {
@@ -132,8 +126,7 @@
     {
       "id": 9,
       "tags": [
-        "measured",
-        "shocked"
+        "measured"
       ],
       "direction": "Показать удивление Эшмора короткой ремаркой.",
       "annotation_batch": 3,
@@ -142,8 +135,7 @@
         458
       ],
       "authored_tags": [
-        "measured",
-        "surprised"
+        "measured"
       ]
     },
     {
@@ -215,8 +207,7 @@
     {
       "id": 14,
       "tags": [
-        "tense",
-        "hushed"
+        "measured"
       ],
       "direction": "Долгое молчание должно ощутимо повиснуть.",
       "annotation_batch": 3,
@@ -225,8 +216,7 @@
         463
       ],
       "authored_tags": [
-        "tense",
-        "hushed"
+        "measured"
       ]
     },
     {
@@ -296,8 +286,7 @@
     {
       "id": 19,
       "tags": [
-        "measured",
-        "tense"
+        "measured"
       ],
       "direction": "Сначала обозначить ответ, затем снова выдержать тяжёлую паузу.",
       "annotation_batch": 3,
@@ -306,8 +295,7 @@
         468
       ],
       "authored_tags": [
-        "measured",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -330,7 +318,7 @@
     {
       "id": 21,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить его интерес.",
       "annotation_batch": 3,
@@ -339,7 +327,7 @@
         470
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -496,8 +484,7 @@
     {
       "id": 31,
       "tags": [
-        "measured",
-        "tense"
+        "measured"
       ],
       "direction": "Нервный жест Эшмора и пауза перед объяснением.",
       "annotation_batch": 3,
@@ -506,15 +493,13 @@
         481
       ],
       "authored_tags": [
-        "measured",
-        "tense"
+        "measured"
       ]
     },
     {
       "id": 32,
       "tags": [
-        "measured",
-        "tense"
+        "measured"
       ],
       "direction": "Нервный жест Эшмора и пауза перед объяснением.",
       "annotation_batch": 3,
@@ -523,8 +508,7 @@
         481
       ],
       "authored_tags": [
-        "measured",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -715,7 +699,7 @@
     {
       "id": 44,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить вопрос.",
       "annotation_batch": 3,
@@ -724,7 +708,7 @@
         493
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -898,8 +882,7 @@
     {
       "id": 55,
       "tags": [
-        "measured",
-        "tense"
+        "measured"
       ],
       "direction": "Показать, как он физически наклоняется к признанию.",
       "annotation_batch": 3,
@@ -908,8 +891,7 @@
         504
       ],
       "authored_tags": [
-        "measured",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -1136,8 +1118,7 @@
     {
       "id": 69,
       "tags": [
-        "measured",
-        "reflective"
+        "measured"
       ],
       "direction": "Спокойно выдержать время, необходимое Эшмору для осмысления услышанного.",
       "annotation_batch": 4,
@@ -1146,8 +1127,7 @@
         2
       ],
       "authored_tags": [
-        "measured",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -1289,7 +1269,7 @@
     {
       "id": 78,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Хэддон коротко признаёт отсутствие ответа.",
       "annotation_batch": 4,
@@ -1298,7 +1278,7 @@
         11
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1454,8 +1434,7 @@
     {
       "id": 88,
       "tags": [
-        "hushed",
-        "uncertain"
+        "measured"
       ],
       "direction": "Тихо передать осторожное открывание глаза.",
       "annotation_batch": 4,
@@ -1464,14 +1443,12 @@
         21
       ],
       "authored_tags": [
-        "hushed",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 89,
       "tags": [
-        "ominous",
         "measured"
       ],
       "direction": "Постепенно обозначить лицо, появившееся над ней.",
@@ -1481,14 +1458,13 @@
         22
       ],
       "authored_tags": [
-        "ominous",
         "measured"
       ]
     },
     {
       "id": 90,
       "tags": [
-        "hushed"
+        "measured"
       ],
       "direction": "Спокойно отметить смутное совпадение лица с прежним образом.",
       "annotation_batch": 4,
@@ -1497,15 +1473,13 @@
         23
       ],
       "authored_tags": [
-        "recognizing",
-        "hushed"
+        "measured"
       ]
     },
     {
       "id": 91,
       "tags": [
-        "uncertain",
-        "grave"
+        "measured"
       ],
       "direction": "Сдержанно подчеркнуть, что имя заперто в памяти.",
       "annotation_batch": 4,
@@ -1514,8 +1488,7 @@
         24
       ],
       "authored_tags": [
-        "uncertain",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -1570,8 +1543,7 @@
     {
       "id": 95,
       "tags": [
-        "hushed",
-        "sorrowful"
+        "measured"
       ],
       "direction": "Описывать беззвучную попытку речи и беспомощность Анны с тихой печалью.",
       "annotation_batch": 4,
@@ -1580,15 +1552,13 @@
         30
       ],
       "authored_tags": [
-        "hushed",
-        "sorrowful"
+        "measured"
       ]
     },
     {
       "id": 96,
       "tags": [
-        "hushed",
-        "sorrowful"
+        "measured"
       ],
       "direction": "Описывать беззвучную попытку речи и беспомощность Анны с тихой печалью.",
       "annotation_batch": 4,
@@ -1597,15 +1567,13 @@
         30
       ],
       "authored_tags": [
-        "hushed",
-        "sorrowful"
+        "measured"
       ]
     },
     {
       "id": 97,
       "tags": [
-        "hushed",
-        "sorrowful"
+        "measured"
       ],
       "direction": "Описывать беззвучную попытку речи и беспомощность Анны с тихой печалью.",
       "annotation_batch": 4,
@@ -1614,8 +1582,7 @@
         30
       ],
       "authored_tags": [
-        "hushed",
-        "sorrowful"
+        "measured"
       ]
     },
     {
@@ -1908,8 +1875,7 @@
     {
       "id": 115,
       "tags": [
-        "measured",
-        "relieved"
+        "measured"
       ],
       "direction": "Ровно провести затемнение, облегчение Анны и переход к консультации.",
       "annotation_batch": 4,
@@ -1918,8 +1884,7 @@
         48
       ],
       "authored_tags": [
-        "measured",
-        "relieved"
+        "measured"
       ]
     },
     {
@@ -1942,7 +1907,7 @@
     {
       "id": 117,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить объяснение Шапур.",
       "annotation_batch": 4,
@@ -1951,7 +1916,7 @@
         50
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2074,8 +2039,7 @@
     {
       "id": 125,
       "tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ],
       "direction": "Спокойно обозначить атрибуцию и поиск нужного отчёта.",
       "annotation_batch": 4,
@@ -2084,8 +2048,7 @@
         58
       ],
       "authored_tags": [
-        "measured",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -2227,7 +2190,7 @@
     {
       "id": 134,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Коротко обозначить его возражение.",
       "annotation_batch": 4,
@@ -2236,7 +2199,7 @@
         67
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2479,7 +2442,7 @@
     {
       "id": 149,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить его догадку.",
       "annotation_batch": 4,
@@ -2488,7 +2451,7 @@
         82
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2511,7 +2474,7 @@
     {
       "id": 151,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Спокойно обозначить продолжение объяснения.",
       "annotation_batch": 4,
@@ -2520,7 +2483,7 @@
         84
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2594,7 +2557,7 @@
     {
       "id": 156,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить его атрибуцию.",
       "annotation_batch": 4,
@@ -2603,7 +2566,7 @@
         89
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

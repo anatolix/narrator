@@ -57,7 +57,7 @@
     {
       "id": 4,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Пробку и взгляд Акс на окно подать как внезапное начало наблюдения.",
       "annotation_batch": 6,
@@ -66,8 +66,7 @@
         141
       ],
       "authored_tags": [
-        "observant",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -322,7 +321,7 @@
     {
       "id": 20,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор с лёгкой иронией замечает, что пробка уже почти остановила её.",
       "annotation_batch": 6,
@@ -331,8 +330,7 @@
         157
       ],
       "authored_tags": [
-        "dry",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -683,7 +681,7 @@
     {
       "id": 42,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
       "annotation_batch": 6,
@@ -692,14 +690,13 @@
         182
       ],
       "authored_tags": [
-        "observant",
-        "mysterious"
+        "measured"
       ]
     },
     {
       "id": 43,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
       "annotation_batch": 6,
@@ -708,14 +705,13 @@
         182
       ],
       "authored_tags": [
-        "observant",
-        "mysterious"
+        "measured"
       ]
     },
     {
       "id": 44,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
       "annotation_batch": 6,
@@ -724,14 +720,13 @@
         182
       ],
       "authored_tags": [
-        "observant",
-        "mysterious"
+        "measured"
       ]
     },
     {
       "id": 45,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Женщина и огромная дверь появляются как тщательно замеченная загадка.",
       "annotation_batch": 6,
@@ -740,8 +735,7 @@
         182
       ],
       "authored_tags": [
-        "observant",
-        "mysterious"
+        "measured"
       ]
     },
     {
@@ -764,7 +758,7 @@
     {
       "id": 47,
       "tags": [
-        "hesitant"
+        "measured"
       ],
       "direction": "Автор показывает, как Акс осознаёт неподготовленность вопроса.",
       "annotation_batch": 6,
@@ -773,8 +767,7 @@
         184
       ],
       "authored_tags": [
-        "embarrassed",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -797,7 +790,7 @@
     {
       "id": 49,
       "tags": [
-        "hesitant"
+        "measured"
       ],
       "direction": "Автор описывает недоумение женщины и её намеренный уход в дверь.",
       "annotation_batch": 6,
@@ -806,15 +799,13 @@
         186
       ],
       "authored_tags": [
-        "embarrassed",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 50,
       "tags": [
-        "hesitant",
-        "hopeful"
+        "measured"
       ],
       "direction": "Акс направляется к ней, стараясь выглядеть обнадёживающе.",
       "annotation_batch": 6,
@@ -823,8 +814,7 @@
         187
       ],
       "authored_tags": [
-        "hesitant",
-        "hopeful"
+        "measured"
       ]
     },
     {
@@ -847,8 +837,7 @@
     {
       "id": 52,
       "tags": [
-        "hesitant",
-        "dry"
+        "measured"
       ],
       "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
       "annotation_batch": 6,
@@ -857,15 +846,13 @@
         194
       ],
       "authored_tags": [
-        "awkward",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 53,
       "tags": [
-        "hesitant",
-        "dry"
+        "measured"
       ],
       "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
       "annotation_batch": 6,
@@ -874,15 +861,13 @@
         194
       ],
       "authored_tags": [
-        "awkward",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 54,
       "tags": [
-        "hesitant",
-        "dry"
+        "measured"
       ],
       "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
       "annotation_batch": 6,
@@ -891,15 +876,13 @@
         194
       ],
       "authored_tags": [
-        "awkward",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 55,
       "tags": [
-        "hesitant",
-        "dry"
+        "measured"
       ],
       "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
       "annotation_batch": 6,
@@ -908,15 +891,13 @@
         194
       ],
       "authored_tags": [
-        "awkward",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 56,
       "tags": [
-        "hesitant",
-        "dry"
+        "measured"
       ],
       "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
       "annotation_batch": 6,
@@ -925,15 +906,13 @@
         194
       ],
       "authored_tags": [
-        "awkward",
-        "dry"
+        "measured"
       ]
     },
     {
       "id": 57,
       "tags": [
-        "hesitant",
-        "dry"
+        "measured"
       ],
       "direction": "Тяжёлая дверь, дождь и сигнал Иллу превращают попытку знакомства в неловкое поражение.",
       "annotation_batch": 6,
@@ -942,8 +921,7 @@
         194
       ],
       "authored_tags": [
-        "awkward",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -966,7 +944,7 @@
     {
       "id": 59,
       "tags": [
-        "dry"
+        "measured"
       ],
       "direction": "Автор повторяет признание уже в машине, сохраняя комическую неловкость.",
       "annotation_batch": 6,
@@ -975,8 +953,7 @@
         197
       ],
       "authored_tags": [
-        "observant",
-        "dry"
+        "measured"
       ]
     },
     {
@@ -998,8 +975,7 @@
     {
       "id": 61,
       "tags": [
-        "sarcastic",
-        "impatient"
+        "measured"
       ],
       "direction": "Иллу жестом и короткими вопросами требует отчёта, насмешливо подталкивая напарника.",
       "annotation_batch": 6,
@@ -1008,15 +984,13 @@
         200
       ],
       "authored_tags": [
-        "mocking",
-        "impatient"
+        "measured"
       ]
     },
     {
       "id": 62,
       "tags": [
-        "sarcastic",
-        "impatient"
+        "measured"
       ],
       "direction": "Иллу жестом и короткими вопросами требует отчёта, насмешливо подталкивая напарника.",
       "annotation_batch": 6,
@@ -1025,15 +999,13 @@
         200
       ],
       "authored_tags": [
-        "mocking",
-        "impatient"
+        "measured"
       ]
     },
     {
       "id": 63,
       "tags": [
-        "sarcastic",
-        "impatient"
+        "measured"
       ],
       "direction": "Иллу жестом и короткими вопросами требует отчёта, насмешливо подталкивая напарника.",
       "annotation_batch": 6,
@@ -1042,8 +1014,7 @@
         200
       ],
       "authored_tags": [
-        "mocking",
-        "impatient"
+        "measured"
       ]
     },
     {
@@ -1066,7 +1037,7 @@
     {
       "id": 65,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает, что Акс лишь указывает на дорогу.",
       "annotation_batch": 6,
@@ -1075,8 +1046,7 @@
         202
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1167,7 +1137,7 @@
     {
       "id": 71,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально атрибутирует ответ Акса.",
       "annotation_batch": 6,
@@ -1176,7 +1146,7 @@
         208
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1672,7 +1642,7 @@
     {
       "id": 101,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально обозначить ответ профессора.",
       "annotation_batch": 6,
@@ -1681,7 +1651,7 @@
         238
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1840,7 +1810,7 @@
     {
       "id": 111,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает признание Акса.",
       "annotation_batch": 6,
@@ -1849,7 +1819,7 @@
         248
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1872,7 +1842,7 @@
     {
       "id": 113,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально атрибутирует замечание Гилланда.",
       "annotation_batch": 6,
@@ -1881,7 +1851,7 @@
         250
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2193,7 +2163,7 @@
     {
       "id": 132,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Акс мрачно листает рисунки; скрип комнаты и вздрагивание усиливают его тревогу.",
       "annotation_batch": 6,
@@ -2202,14 +2172,13 @@
         271
       ],
       "authored_tags": [
-        "somber",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 133,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Акс мрачно листает рисунки; скрип комнаты и вздрагивание усиливают его тревогу.",
       "annotation_batch": 6,
@@ -2218,14 +2187,13 @@
         271
       ],
       "authored_tags": [
-        "somber",
-        "observant"
+        "measured"
       ]
     },
     {
       "id": 134,
       "tags": [
-        "grave"
+        "measured"
       ],
       "direction": "Акс мрачно листает рисунки; скрип комнаты и вздрагивание усиливают его тревогу.",
       "annotation_batch": 6,
@@ -2234,8 +2202,7 @@
         271
       ],
       "authored_tags": [
-        "somber",
-        "observant"
+        "measured"
       ]
     },
     {
@@ -2275,7 +2242,7 @@
     {
       "id": 137,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально атрибутирует ответ Акса.",
       "annotation_batch": 6,
@@ -2284,7 +2251,7 @@
         274
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2358,7 +2325,7 @@
     {
       "id": 142,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор описывает, как Акс собирается уходить вместе с книгами и пальто.",
       "annotation_batch": 6,
@@ -2367,8 +2334,7 @@
         279
       ],
       "authored_tags": [
-        "observant",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2574,7 +2540,7 @@
     {
       "id": 155,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует сообщение Гилланда.",
       "annotation_batch": 6,
@@ -2583,7 +2549,7 @@
         292
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2604,7 +2570,7 @@
     {
       "id": 157,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает ответ Акса и направление полицейского участка.",
       "annotation_batch": 6,
@@ -2613,13 +2579,13 @@
         295
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
       "id": 158,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор отмечает ответ Акса и направление полицейского участка.",
       "annotation_batch": 6,
@@ -2628,7 +2594,7 @@
         295
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2651,7 +2617,7 @@
     {
       "id": 160,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор нейтрально атрибутирует слова Гилланда.",
       "annotation_batch": 6,
@@ -2660,7 +2626,7 @@
         297
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {

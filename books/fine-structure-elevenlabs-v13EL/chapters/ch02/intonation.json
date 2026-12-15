@@ -57,8 +57,7 @@
     {
       "id": 4,
       "tags": [
-        "explaining",
-        "emphatic"
+        "measured"
       ],
       "direction": "Уверенно подчеркнуть, что такие открытия делают именно учёные.",
       "annotation_batch": 1,
@@ -67,8 +66,7 @@
         75
       ],
       "authored_tags": [
-        "explanatory",
-        "emphatic"
+        "measured"
       ]
     },
     {
@@ -376,7 +374,7 @@
     {
       "id": 23,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально и точно сообщить возраст Майка.",
       "annotation_batch": 1,
@@ -385,7 +383,7 @@
         94
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -476,7 +474,7 @@
     {
       "id": 29,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Кинематографично, но сдержанно описать исчезновение и появление на фоне заката.",
       "annotation_batch": 1,
@@ -485,8 +483,7 @@
         100
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -577,7 +574,7 @@
     {
       "id": 35,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально подтвердить кивок Зеф.",
       "annotation_batch": 1,
@@ -586,7 +583,7 @@
         106
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -906,7 +903,7 @@
     {
       "id": 55,
       "tags": [
-        "focused"
+        "measured"
       ],
       "direction": "Неспешно показать возню с радиостанцией и осторожное приземление, затем встречу у вышки.",
       "annotation_batch": 1,
@@ -915,14 +912,13 @@
         127
       ],
       "authored_tags": [
-        "descriptive",
-        "focused"
+        "measured"
       ]
     },
     {
       "id": 56,
       "tags": [
-        "focused"
+        "measured"
       ],
       "direction": "Неспешно показать возню с радиостанцией и осторожное приземление, затем встречу у вышки.",
       "annotation_batch": 1,
@@ -931,8 +927,7 @@
         127
       ],
       "authored_tags": [
-        "descriptive",
-        "focused"
+        "measured"
       ]
     },
     {
@@ -1053,8 +1048,7 @@
     {
       "id": 64,
       "tags": [
-        "dry",
-        "restrained"
+        "measured"
       ],
       "direction": "Передать безучастный взгляд Майка коротко и сдержанно.",
       "annotation_batch": 1,
@@ -1063,8 +1057,7 @@
         135
       ],
       "authored_tags": [
-        "dry",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -1456,7 +1449,6 @@
     {
       "id": 88,
       "tags": [
-        "weary",
         "measured"
       ],
       "direction": "Нейтрально обозначить, что Майк остаётся у двери.",
@@ -1466,7 +1458,6 @@
         159
       ],
       "authored_tags": [
-        "weary",
         "measured"
       ]
     },
@@ -1555,7 +1546,7 @@
     {
       "id": 94,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально показать погружённого в работу Хью.",
       "annotation_batch": 1,
@@ -1564,8 +1555,7 @@
         165
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1686,7 +1676,7 @@
     {
       "id": 102,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Дэвис протягивает полную распечатку; ремарку подать нейтрально.",
       "annotation_batch": 1,
@@ -1695,8 +1685,7 @@
         173
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -1902,8 +1891,7 @@
     {
       "id": 115,
       "tags": [
-        "weary",
-        "reflective"
+        "measured"
       ],
       "direction": "Ночная усталость и редкое тихое товарищество у термоса; темп замедлить.",
       "annotation_batch": 1,
@@ -1912,15 +1900,13 @@
         187
       ],
       "authored_tags": [
-        "weary",
-        "reflective"
+        "measured"
       ]
     },
     {
       "id": 116,
       "tags": [
-        "weary",
-        "reflective"
+        "measured"
       ],
       "direction": "Ночная усталость и редкое тихое товарищество у термоса; темп замедлить.",
       "annotation_batch": 1,
@@ -1929,8 +1915,7 @@
         187
       ],
       "authored_tags": [
-        "weary",
-        "reflective"
+        "measured"
       ]
     },
     {
@@ -1987,7 +1972,7 @@
     {
       "id": 120,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально оформить атрибуцию ответа.",
       "annotation_batch": 1,
@@ -1996,7 +1981,7 @@
         191
       ],
       "authored_tags": [
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -2314,7 +2299,7 @@
     {
       "id": 140,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Спокойно перейти к следующему дню, но передать срочность махающих коллег и разговор на ходу.",
       "annotation_batch": 1,
@@ -2323,14 +2308,13 @@
         213
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 141,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Спокойно перейти к следующему дню, но передать срочность махающих коллег и разговор на ходу.",
       "annotation_batch": 1,
@@ -2339,14 +2323,13 @@
         213
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 142,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Спокойно перейти к следующему дню, но передать срочность махающих коллег и разговор на ходу.",
       "annotation_batch": 1,
@@ -2355,8 +2338,7 @@
         213
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -2447,7 +2429,7 @@
     {
       "id": 148,
       "tags": [
-        "restrained"
+        "measured"
       ],
       "direction": "Показать молчаливую реакцию Майка перед выходом из машины.",
       "annotation_batch": 1,
@@ -2456,8 +2438,7 @@
         219
       ],
       "authored_tags": [
-        "descriptive",
-        "restrained"
+        "measured"
       ]
     },
     {
@@ -2680,7 +2661,7 @@
     {
       "id": 162,
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Собрать тесную толпу у экрана осциллографа в напряжённую сцену наблюдения.",
       "annotation_batch": 1,
@@ -2689,8 +2670,7 @@
         233
       ],
       "authored_tags": [
-        "descriptive",
-        "tense"
+        "measured"
       ]
     },
     {
@@ -2830,8 +2810,7 @@
     {
       "id": 171,
       "tags": [
-        "matter-of-fact",
-        "uncertain"
+        "measured"
       ],
       "direction": "Передать сухую растерянность Майка перед единицами и нулями.",
       "annotation_batch": 1,
@@ -2840,15 +2819,13 @@
         244
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 172,
       "tags": [
-        "matter-of-fact",
-        "uncertain"
+        "measured"
       ],
       "direction": "Передать сухую растерянность Майка перед единицами и нулями.",
       "annotation_batch": 1,
@@ -2857,15 +2834,13 @@
         244
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "uncertain"
+        "measured"
       ]
     },
     {
       "id": 173,
       "tags": [
-        "matter-of-fact",
-        "uncertain"
+        "measured"
       ],
       "direction": "Передать сухую растерянность Майка перед единицами и нулями.",
       "annotation_batch": 1,
@@ -2874,8 +2849,7 @@
         244
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -2915,7 +2889,7 @@
     {
       "id": 176,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Ремарка спокойно отмечает его компетентность.",
       "annotation_batch": 1,
@@ -2924,8 +2898,7 @@
         247
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3129,7 +3102,7 @@
     {
       "id": 189,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Днём ввести приближающийся лязг и осторожное появление Чэна.",
       "annotation_batch": 1,
@@ -3138,14 +3111,13 @@
         261
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
       "id": 190,
       "tags": [
-        "anticipatory"
+        "measured"
       ],
       "direction": "Днём ввести приближающийся лязг и осторожное появление Чэна.",
       "annotation_batch": 1,
@@ -3154,8 +3126,7 @@
         261
       ],
       "authored_tags": [
-        "descriptive",
-        "anticipatory"
+        "measured"
       ]
     },
     {
@@ -3305,7 +3276,7 @@
     {
       "id": 200,
       "tags": [
-        "uncertain"
+        "measured"
       ],
       "direction": "Коротко отметить покачивание головы.",
       "annotation_batch": 1,
@@ -3314,8 +3285,7 @@
         271
       ],
       "authored_tags": [
-        "descriptive",
-        "uncertain"
+        "measured"
       ]
     },
     {
@@ -3842,7 +3812,7 @@
     {
       "id": 232,
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить, что Майк достаёт камеру.",
       "annotation_batch": 1,
@@ -3851,8 +3821,7 @@
         303
       ],
       "authored_tags": [
-        "descriptive",
-        "matter-of-fact"
+        "measured"
       ]
     },
     {
@@ -3977,7 +3946,7 @@
     {
       "id": 240,
       "tags": [
-        "ominous"
+        "measured"
       ],
       "direction": "Коротко обозначить, что после открытия события приняли сумбурный оборот.",
       "annotation_batch": 1,
@@ -3986,8 +3955,7 @@
         311
       ],
       "authored_tags": [
-        "ominous",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -4076,7 +4044,7 @@
     {
       "id": 246,
       "tags": [
-        "reflective"
+        "measured"
       ],
       "direction": "Спокойно напомнить о давнем разговоре с другом и антиподом.",
       "annotation_batch": 1,
@@ -4085,8 +4053,7 @@
         317
       ],
       "authored_tags": [
-        "reflective",
-        "descriptive"
+        "measured"
       ]
     },
     {
@@ -4771,8 +4738,7 @@
     {
       "id": 288,
       "tags": [
-        "matter-of-fact",
-        "grave"
+        "measured"
       ],
       "direction": "Сжато и безысходно провести годы эксперимента, пустые каналы, взаимное уничтожение и прекращение финансирования.",
       "annotation_batch": 1,
@@ -4781,8 +4747,7 @@
         365
       ],
       "authored_tags": [
-        "matter-of-fact",
-        "grave"
+        "measured"
       ]
     },
     {
@@ -5247,8 +5212,7 @@
     {
       "id": 316,
       "tags": [
-        "dry",
-        "restrained"
+        "measured"
       ],
       "direction": "Ремарку о глухом смехе произнести как короткую паузу в разговоре.",
       "annotation_batch": 1,
@@ -5257,8 +5221,7 @@
         387
       ],
       "authored_tags": [
-        "dry",
-        "restrained"
+        "measured"
       ]
     },
     {

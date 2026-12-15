@@ -927,9 +927,9 @@
       ],
       "source_fragment": "Эшмо́р обво́дит рука́ми оживлё́нную ко́мнату для посети́телей.",
       "gap_after": 0.5,
-      "text": "[tense] Эшмо́р обво́дит рука́ми оживлё́нную ко́мнату для посети́телей.",
+      "text": "[measured] Эшмо́р обво́дит рука́ми оживлё́нную ко́мнату для посети́телей.",
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Авторски отметить жест Эшмора и оживлённый фон комнаты."
     },
@@ -1152,9 +1152,9 @@
       ],
       "source_fragment": "Эшмо́р вытя́гивается в стру́нку.",
       "gap_after": 0.5,
-      "text": "[tense] Эшмо́р вытя́гивается в стру́нку.",
+      "text": "[measured] Эшмо́р вытя́гивается в стру́нку.",
       "tags": [
-        "tense"
+        "measured"
       ],
       "direction": "Резко отметить, как Эшмор выпрямляется."
     },
@@ -1436,9 +1436,9 @@
       ],
       "source_fragment": "заявля́ет Эшмо́р.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] заявля́ет Эшмо́р.",
+      "text": "[measured] заявля́ет Эшмо́р.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует заявление Эшмора."
     },
@@ -1625,9 +1625,9 @@
       ],
       "source_fragment": "отвеча́ет Муо́ка.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] отвеча́ет Муо́ка.",
+      "text": "[measured] отвеча́ет Муо́ка.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтрально отметить ответ Муоки."
     },
@@ -1852,9 +1852,9 @@
       ],
       "source_fragment": "замеча́ет Муо́ка.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] замеча́ет Муо́ка.",
+      "text": "[measured] замеча́ет Муо́ка.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Нейтральная атрибуция наблюдения Муоки."
     },
@@ -1946,9 +1946,9 @@
       ],
       "source_fragment": "заключа́ет Эшмо́р.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] заключа́ет Эшмо́р.",
+      "text": "[measured] заключа́ет Эшмо́р.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует вывод Эшмора."
     },
@@ -2078,9 +2078,9 @@
       ],
       "source_fragment": "соглаша́ется Муо́ка.",
       "gap_after": 0.5,
-      "text": "[matter-of-fact] соглаша́ется Муо́ка.",
+      "text": "[measured] соглаша́ется Муо́ка.",
       "tags": [
-        "matter-of-fact"
+        "measured"
       ],
       "direction": "Автор фиксирует согласие Муоки."
     },
@@ -2380,9 +2380,9 @@
       ],
       "source_fragment": "Муо́ка продолжа́ет.",
       "gap_after": 0.5,
-      "text": "[urgent] Муо́ка продолжа́ет.",
+      "text": "[measured] Муо́ка продолжа́ет.",
       "tags": [
-        "urgent"
+        "measured"
       ],
       "direction": "Авторски отметить быстрый вопрос и продолжение объяснения."
     },
