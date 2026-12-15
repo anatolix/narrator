@@ -4,8 +4,8 @@
 
 Среди проектов:
 
-Сэм Хьюз: **Тонкая Структура** ( Sam huges, Fine Structure ). Статус: готово, возможно будут патчи к озвучке.<br>
-Грег Иган: **Заводная Ракета** (Greg Egan: Clockwork Rocket). Статус: только начато.<br>
+Сэм Хьюз: **Тонкая Структура** ( Sam huges, Fine Structure ). Статус: готово; актуальное аудио — **v14EL** (15 декабря 2026), видео — v13EL/v12EL.<br>
+Грег Иган: **Заводная Ракета** (Greg Egan: Clockwork Rocket). Статус: готово; актуальное аудио — **v4EL**, видео v4EL для глав 1–23 (15 декабря 2026).<br>
 Элиезер Юдковский: **Зомби** — философская комедия, радиопостановка по ролям и фильм-слайдшоу. Актуальная озвучка — ElevenLabs v4.1, видео — V2.1 (1 декабря 2026). [Сценарий и иллюстрации](books/zombies/script-human.md).<br>
 Результаты тут https://disk.yandex.ru/d/I_75thK1xvG_cw
 
@@ -13,6 +13,56 @@
 Для расстановке ударений я использую ruaccent и pylem одновременно, а расхождения между ними разрешаю ручными заданиями LLM на правку, патчи выглядят [**примерно так**](https://github.com/anatolix/narrator/commits/fs-v9/books/fine-structure-roles_full?since=2026-09-26T13:04:00Z)
 
 Если вы хотите порепортить баг в озвучке, или попросить озвучить что-нибудь еще, пишите в issues, примерно вот так https://github.com/anatolix/narrator/issues/1 issues закрывает робот, но пишет от моего имени
+
+## Версии и коммиты
+
+Сводный индекс версий трёх книг. Подробности и состав правок — в разделах ниже; ссылки ведут на коммиты, а для ранних версий Fine Structure — на коммиты соответствующих тегов.
+
+### «Зомби»
+
+| Версия | Дата | Коммит |
+|---|---|---|
+| Ранние пробы: Deepgram → edge-tts v2 → SpeechKit v3 | сентябрь 2026 | отдельного коммита нет |
+| ElevenLabs v1 | 30 ноября 2026 | [e406791](https://github.com/anatolix/narrator/commit/e406791) |
+| ElevenLabs v2 | 30 ноября 2026 | [1a136f9](https://github.com/anatolix/narrator/commit/1a136f9) |
+| ElevenLabs v3 | 30 ноября 2026 | отдельного коммита нет: замены голосов сделаны локально |
+| Видео V1 на аудио v3 | 30 ноября 2026 | [32633f8](https://github.com/anatolix/narrator/commit/32633f8) |
+| ElevenLabs v4 | 30 ноября 2026 | [fa276a9](https://github.com/anatolix/narrator/commit/fa276a9) |
+| Видео V2 на аудио v4 | 30 ноября 2026 | [476a381](https://github.com/anatolix/narrator/commit/476a381) |
+| **V2.1 / аудио v4.1** | 1 декабря 2026 | [0cddf0b](https://github.com/anatolix/narrator/commit/0cddf0b) |
+
+Для «Зомби» коммиты фиксируют сценарии и релизы; MP3/MP4 версий лежат на Яндекс.Диске. Ранние пробы и замена голосов v3 отдельными коммитами не зафиксированы.
+
+### «Заводная ракета» (Clockwork Rocket)
+
+| Версия | Дата | Коммит |
+|---|---|---|
+| SpeechKit cr-v1 | 10 октября 2026 | [f1aa341](https://github.com/anatolix/narrator/commit/f1aa341) |
+| ElevenLabs v1EL | 5 декабря 2026 | [aaacfb1](https://github.com/anatolix/narrator/commit/aaacfb1) |
+| ElevenLabs v2EL | 5–12 декабря 2026 | аудио [70f6abc](https://github.com/anatolix/narrator/commit/70f6abc), видео [794258a](https://github.com/anatolix/narrator/commit/794258a) |
+| ElevenLabs v3EL | 12–13 декабря 2026 | [9e5a325](https://github.com/anatolix/narrator/commit/9e5a325) |
+| ElevenLabs v4EL | 14–15 декабря 2026 | аудио [d2b6e7c](https://github.com/anatolix/narrator/commit/d2b6e7c), видео 1–23 [78244ed](https://github.com/anatolix/narrator/commit/78244ed) |
+
+### «Тонкая структура» (Fine Structure)
+
+| Версия | Дата | Коммит |
+|---|---|---|
+| v1 | 17–18 сентября 2026 | [2adfa0e](https://github.com/anatolix/narrator/commit/2adfa0e) |
+| v2 | 18 сентября 2026 | [70eebcf](https://github.com/anatolix/narrator/commit/70eebcf) |
+| v3 | 19 сентября 2026 | [65cd99e](https://github.com/anatolix/narrator/commit/65cd99e) |
+| v4 | 24 сентября 2026 | [8f8930a](https://github.com/anatolix/narrator/commit/8f8930a) |
+| v5 | 24 сентября 2026 | [4fe9de0](https://github.com/anatolix/narrator/commit/4fe9de0) |
+| v6 | 24 сентября 2026 | [31700a5](https://github.com/anatolix/narrator/commit/31700a5) |
+| v7 | 25 сентября 2026 | [ef1b675](https://github.com/anatolix/narrator/commit/ef1b675) |
+| v8 | 26 сентября 2026 | [6ecc68d](https://github.com/anatolix/narrator/commit/6ecc68d) |
+| v9 | 29 сентября 2026 | [d45e093](https://github.com/anatolix/narrator/commit/d45e093) |
+| v10 | 1 октября 2026 | [fe3105c](https://github.com/anatolix/narrator/commit/fe3105c) |
+| v10.1 | 1 октября 2026 | [07358ef](https://github.com/anatolix/narrator/commit/07358ef) |
+| v11 | 4 октября 2026 | [73e964e](https://github.com/anatolix/narrator/commit/73e964e) |
+| v12EL | 1–4 декабря 2026 | [bc37861](https://github.com/anatolix/narrator/commit/bc37861) |
+| v13EL | 13 декабря 2026 | аудио [ccf65df](https://github.com/anatolix/narrator/commit/ccf65df), видео [eb3a6c1](https://github.com/anatolix/narrator/commit/eb3a6c1) |
+| **v14EL** | 15 декабря 2026 | аудио [f8065c9](https://github.com/anatolix/narrator/commit/f8065c9) |
+
 
 ## «Зомби»: рассказ и версии
 
