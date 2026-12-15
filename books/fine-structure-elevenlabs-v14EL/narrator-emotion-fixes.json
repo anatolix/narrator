@@ -1,0 +1,802 @@
+{
+  "version": "v14EL",
+  "rule": "narrator speech attribution after dialogue: strong tags moved to dialogue when missing; narrator -> measured",
+  "count": 96,
+  "per_chapter": {
+    "2": 2,
+    "3": 1,
+    "5": 3,
+    "6": 2,
+    "8": 5,
+    "10": 3,
+    "12": 3,
+    "13": 1,
+    "17": 1,
+    "18": 2,
+    "19": 4,
+    "20": 4,
+    "21": 1,
+    "22": 1,
+    "24": 15,
+    "26": 1,
+    "27": 4,
+    "29": 5,
+    "30": 2,
+    "34": 5,
+    "36": 4,
+    "37": 6,
+    "40": 1,
+    "41": 8,
+    "42": 12
+  },
+  "changes": [
+    {
+      "chapter": 2,
+      "dialogue_id": 11,
+      "dialogue_role": "ЗЕФ",
+      "moved_tag": null,
+      "narrator_id": 12,
+      "narrator_text": "Отве́тила Жозефи́на Бё́рд, облада́тельница порази́тельно дли́нных воло́с, находи́вшаяся на полпути́ к получе́нию до́кторской сте́пени."
+    },
+    {
+      "chapter": 2,
+      "dialogue_id": 60,
+      "dialogue_role": "ЗЕФ",
+      "moved_tag": null,
+      "narrator_id": 61,
+      "narrator_text": "Ма́йк широко́ улыбну́лся и на́чал что́-то говори́ть в отве́т, но Зеф его́ переби́ла."
+    },
+    {
+      "chapter": 3,
+      "dialogue_id": 50,
+      "dialogue_role": "ЦЕНТР",
+      "moved_tag": "weary",
+      "narrator_id": 51,
+      "narrator_text": "говори́т пе́рвый го́лос."
+    },
+    {
+      "chapter": 5,
+      "dialogue_id": 186,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 187,
+      "narrator_text": "спра́шивает Ка́лрус, вводя́ в насте́нной пане́ли очередно́й ко́д."
+    },
+    {
+      "chapter": 5,
+      "dialogue_id": 196,
+      "dialogue_role": "НОТА",
+      "moved_tag": null,
+      "narrator_id": 197,
+      "narrator_text": "говори́т Браун, отка́зываясь от ма́ски, кото́рую ему́ предлага́ет Ка́лрус."
+    },
+    {
+      "chapter": 5,
+      "dialogue_id": 201,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 202,
+      "narrator_text": "объявля́ет Ка́лрус, дё́ргая исполи́нский рыча́г."
+    },
+    {
+      "chapter": 6,
+      "dialogue_id": 73,
+      "dialogue_role": "ГОЛОС",
+      "moved_tag": "tense",
+      "narrator_id": 74,
+      "narrator_text": "сообща́ет стажё́р, прижима́я телефо́н к у́ху, в то вре́мя ка́к идё́т подгото́вка к тре́тьему за́пуску."
+    },
+    {
+      "chapter": 6,
+      "dialogue_id": 145,
+      "dialogue_role": "АДАМ",
+      "moved_tag": "ominous",
+      "narrator_id": 146,
+      "narrator_text": "замеча́ет Ада́м."
+    },
+    {
+      "chapter": 8,
+      "dialogue_id": 17,
+      "dialogue_role": "ХЭДДОН",
+      "moved_tag": "tense",
+      "narrator_id": 18,
+      "narrator_text": "отвеча́ет Хэ́ддон."
+    },
+    {
+      "chapter": 8,
+      "dialogue_id": 49,
+      "dialogue_role": "ЭШМОР",
+      "moved_tag": null,
+      "narrator_id": 50,
+      "narrator_text": "Сде́лав вы́дох, Эшмо́р нереши́тельно добавля́ет:"
+    },
+    {
+      "chapter": 8,
+      "dialogue_id": 92,
+      "dialogue_role": "ЭШМОР",
+      "moved_tag": "hushed",
+      "narrator_id": 93,
+      "narrator_text": "шё́потом произно́сит о́н."
+    },
+    {
+      "chapter": 8,
+      "dialogue_id": 110,
+      "dialogue_role": "ГОЛОС",
+      "moved_tag": "relieved",
+      "narrator_id": 111,
+      "narrator_text": "говори́т друго́й го́лос."
+    },
+    {
+      "chapter": 8,
+      "dialogue_id": 123,
+      "dialogue_role": "ХЭДДОН",
+      "moved_tag": null,
+      "narrator_id": 124,
+      "narrator_text": "говори́т Хэ́ддон."
+    },
+    {
+      "chapter": 10,
+      "dialogue_id": 80,
+      "dialogue_role": "ХЭДДОН",
+      "moved_tag": "skeptical",
+      "narrator_id": 81,
+      "narrator_text": "говори́т Хэ́ддон."
+    },
+    {
+      "chapter": 10,
+      "dialogue_id": 82,
+      "dialogue_role": "МУОКА",
+      "moved_tag": "angry",
+      "narrator_id": 83,
+      "narrator_text": "возража́ет То́мас Муо́ка."
+    },
+    {
+      "chapter": 10,
+      "dialogue_id": 84,
+      "dialogue_role": "ЭШМОР",
+      "moved_tag": "angry",
+      "narrator_id": 85,
+      "narrator_text": "кричи́т Эшмо́р."
+    },
+    {
+      "chapter": 12,
+      "dialogue_id": 89,
+      "dialogue_role": "МОКСОН",
+      "moved_tag": null,
+      "narrator_id": 90,
+      "narrator_text": "серди́то спра́шивает Мо́ксон, как ра́з в то́т моме́нт, когда́ экра́н Чэ́на нагоня́ет реа́льную действи́тельность."
+    },
+    {
+      "chapter": 12,
+      "dialogue_id": 126,
+      "dialogue_role": "ГОЛОС",
+      "moved_tag": null,
+      "narrator_id": 127,
+      "narrator_text": "едва́ слы́шно говори́т друго́й го́лос, обраща́ясь к Мо́ксону."
+    },
+    {
+      "chapter": 12,
+      "dialogue_id": 163,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 164,
+      "narrator_text": "отвеча́ет Чэн, бы́стро кли́кая по полудю́жине экра́нов и пыта́ясь мы́сленно заста́вить многочи́сленные индика́торы загру́зки дви́гаться быстре́е."
+    },
+    {
+      "chapter": 13,
+      "dialogue_id": 123,
+      "dialogue_role": "ЭШМОР",
+      "moved_tag": null,
+      "narrator_id": 124,
+      "narrator_text": "бы́стро спра́шивает Эшмо́р."
+    },
+    {
+      "chapter": 17,
+      "dialogue_id": 28,
+      "dialogue_role": "КОМЕНДАНТ",
+      "moved_tag": null,
+      "narrator_id": 29,
+      "narrator_text": "кричи́т разъярё́нный коменда́нт, обраща́ясь к находя́щимся у него́ в подчине́нии учё́ным."
+    },
+    {
+      "chapter": 18,
+      "dialogue_id": 40,
+      "dialogue_role": "АКС",
+      "moved_tag": "tense",
+      "narrator_id": 41,
+      "narrator_text": "говори́т ей Акс, вруча́я фотоста́т."
+    },
+    {
+      "chapter": 18,
+      "dialogue_id": 310,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 311,
+      "narrator_text": "спра́шивает Митч."
+    },
+    {
+      "chapter": 19,
+      "dialogue_id": 316,
+      "dialogue_role": "ДРЮ",
+      "moved_tag": null,
+      "narrator_id": 317,
+      "narrator_text": "спра́шивает че́й-то го́лос."
+    },
+    {
+      "chapter": 19,
+      "dialogue_id": 334,
+      "dialogue_role": "ЭШМОР",
+      "moved_tag": null,
+      "narrator_id": 335,
+      "narrator_text": "отвеча́ет Э́дриан."
+    },
+    {
+      "chapter": 19,
+      "dialogue_id": 349,
+      "dialogue_role": "ДРЮ",
+      "moved_tag": null,
+      "narrator_id": 350,
+      "narrator_text": "Э́дриан замеча́ет, что Дрю́ говори́т в проше́дшем вре́мени."
+    },
+    {
+      "chapter": 19,
+      "dialogue_id": 359,
+      "dialogue_role": "ЭШМОР",
+      "moved_tag": null,
+      "narrator_id": 360,
+      "narrator_text": "соглаша́ется Эшмо́р."
+    },
+    {
+      "chapter": 20,
+      "dialogue_id": 251,
+      "dialogue_role": "МУОКА",
+      "moved_tag": null,
+      "narrator_id": 252,
+      "narrator_text": "спра́шивает че́й-то го́лос, когда́ о́н уже́ нахо́дится на полпути́ к це́ли."
+    },
+    {
+      "chapter": 20,
+      "dialogue_id": 478,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": "shocked",
+      "narrator_id": 479,
+      "narrator_text": "замеча́ет оказа́вшийся позади́ них Митч."
+    },
+    {
+      "chapter": 20,
+      "dialogue_id": 483,
+      "dialogue_role": "МЁРФИ",
+      "moved_tag": null,
+      "narrator_id": 484,
+      "narrator_text": "спра́шивает Мё́рфи, сверля́ Ми́тча серди́тым взгля́дом."
+    },
+    {
+      "chapter": 20,
+      "dialogue_id": 503,
+      "dialogue_role": "ЗЕФ",
+      "moved_tag": null,
+      "narrator_id": 504,
+      "narrator_text": "говори́т Зеф."
+    },
+    {
+      "chapter": 21,
+      "dialogue_id": 101,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 102,
+      "narrator_text": "отвеча́ет Чэн."
+    },
+    {
+      "chapter": 22,
+      "dialogue_id": 102,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": "ironic",
+      "narrator_id": 103,
+      "narrator_text": "Чэн не добавля́ет: и тогда́ она́, возмо́жно, не ста́нет мни́ть себя́ бо́гом."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 60,
+      "dialogue_role": "РУЛА",
+      "moved_tag": null,
+      "narrator_id": 61,
+      "narrator_text": "сообща́ет Ру́ла."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 67,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": "excited",
+      "narrator_id": 68,
+      "narrator_text": "лука́во отвеча́ет о́н."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 71,
+      "dialogue_role": "РУЛА",
+      "moved_tag": "ominous",
+      "narrator_id": 72,
+      "narrator_text": "замеча́ет Ру́ла."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 84,
+      "dialogue_role": "РУЛА",
+      "moved_tag": "frustrated",
+      "narrator_id": 85,
+      "narrator_text": "спра́шивает Ру́ла."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 89,
+      "dialogue_role": "РУЛА",
+      "moved_tag": null,
+      "narrator_id": 90,
+      "narrator_text": "отвеча́ет Ру́ла."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 100,
+      "dialogue_role": "РУЛА",
+      "moved_tag": null,
+      "narrator_id": 101,
+      "narrator_text": "спра́шивает Ру́ла."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 109,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 110,
+      "narrator_text": "Ру́ла продолжа́ет идти́ вперё́д и вско́ре исчеза́ет из ви́да."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 123,
+      "dialogue_role": "РУЛА",
+      "moved_tag": null,
+      "narrator_id": 124,
+      "narrator_text": "кричи́т Ру́ла."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 137,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 138,
+      "narrator_text": "спра́шивает Алекса́ндр."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 207,
+      "dialogue_role": "РУЛА",
+      "moved_tag": null,
+      "narrator_id": 208,
+      "narrator_text": "спра́шивает Ру́ла, зачаро́ванная со́бственным отраже́нием."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 212,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 213,
+      "narrator_text": "замеча́ет Алекса́ндр."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 229,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 230,
+      "narrator_text": "неожи́данно замеча́ет Алекса́ндр."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 251,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 252,
+      "narrator_text": "отвеча́ет Алекса́ндр."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 257,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 258,
+      "narrator_text": "говори́т Алекса́ндр."
+    },
+    {
+      "chapter": 24,
+      "dialogue_id": 264,
+      "dialogue_role": "АЛЕКСАНДР",
+      "moved_tag": null,
+      "narrator_id": 265,
+      "narrator_text": "говори́т он, пока́зывая ей инструме́нт как ра́з в тот моме́нт, когда́ она́ уже́ собира́ется нырну́ть в тунне́ль и приступи́ть к подъё́му."
+    },
+    {
+      "chapter": 26,
+      "dialogue_id": 130,
+      "dialogue_role": "СЬЮЗИ",
+      "moved_tag": "playful",
+      "narrator_id": 131,
+      "narrator_text": "замеча́ет Сью́зи,"
+    },
+    {
+      "chapter": 27,
+      "dialogue_id": 93,
+      "dialogue_role": "МОКСОН",
+      "moved_tag": null,
+      "narrator_id": 94,
+      "narrator_text": "кричи́т кто-то впереди́."
+    },
+    {
+      "chapter": 27,
+      "dialogue_id": 219,
+      "dialogue_role": "МОКСОН",
+      "moved_tag": null,
+      "narrator_id": 220,
+      "narrator_text": "кричи́т Мо́ксон, в этот ра́з со́бственным го́лосом."
+    },
+    {
+      "chapter": 27,
+      "dialogue_id": 227,
+      "dialogue_role": "АРИКА",
+      "moved_tag": null,
+      "narrator_id": 228,
+      "narrator_text": "кричи́т А́рика, то́же не дви́гаясь с ме́ста."
+    },
+    {
+      "chapter": 27,
+      "dialogue_id": 241,
+      "dialogue_role": "МОКСОН",
+      "moved_tag": null,
+      "narrator_id": 242,
+      "narrator_text": "кричи́т Мо́ксон."
+    },
+    {
+      "chapter": 29,
+      "dialogue_id": 27,
+      "dialogue_role": "ЗЕФ",
+      "moved_tag": null,
+      "narrator_id": 28,
+      "narrator_text": "На пятна́дцатой мину́те ре́йса в Ду́блин Ма́йк Мё́рфи тайко́м выгля́дывает из иллюмина́тора и замеча́ет про́блеск зелё́ного цве́та."
+    },
+    {
+      "chapter": 29,
+      "dialogue_id": 37,
+      "dialogue_role": "МЁРФИ",
+      "moved_tag": null,
+      "narrator_id": 38,
+      "narrator_text": "шё́потом спра́шивает Мёрфи."
+    },
+    {
+      "chapter": 29,
+      "dialogue_id": 137,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 138,
+      "narrator_text": "произно́сит Митч, кре́пко сжима́я чё́рный предме́т, кото́рый, как ему ка́жется, лишь наполови́ну нахо́дится в его́ рука́х."
+    },
+    {
+      "chapter": 29,
+      "dialogue_id": 143,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 144,
+      "narrator_text": "кричи́т он."
+    },
+    {
+      "chapter": 29,
+      "dialogue_id": 174,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 175,
+      "narrator_text": "А́рика Макклю́р, кото́рая, остава́ясь позади́ Ми́тча, всё э́то вре́мя, ка́к в заме́дленной съё́мке, ныря́ла ла́сточкой у него́ над голово́й, замеча́ет миниатю́рный взры́в."
+    },
+    {
+      "chapter": 30,
+      "dialogue_id": 146,
+      "dialogue_role": "АНУ",
+      "moved_tag": null,
+      "narrator_id": 147,
+      "narrator_text": "произно́сит А́ну, отстраня́ясь о́т него́ и чу́вствуя, ка́к её́ охва́тывает па́ника."
+    },
+    {
+      "chapter": 30,
+      "dialogue_id": 212,
+      "dialogue_role": "АНУ",
+      "moved_tag": null,
+      "narrator_id": 213,
+      "narrator_text": "произно́сит она́."
+    },
+    {
+      "chapter": 34,
+      "dialogue_id": 112,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 113,
+      "narrator_text": "кричи́т Чэн, пыта́ясь заглуши́ть какофо́нию; у него́ на глаза́х экра́н ноутбу́ка заполня́ют во́семь коло́нок с показа́ниями да́тчиков."
+    },
+    {
+      "chapter": 34,
+      "dialogue_id": 129,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 130,
+      "narrator_text": "говори́т Чэн, и Митч сно́ва и сно́ва нереши́тельно повторя́ет э́ту фра́зу на италья́нском."
+    },
+    {
+      "chapter": 34,
+      "dialogue_id": 249,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 250,
+      "narrator_text": "возража́ет Чэн."
+    },
+    {
+      "chapter": 34,
+      "dialogue_id": 277,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": "weary",
+      "narrator_id": 278,
+      "narrator_text": "говори́т Ми́тчу Чэн, когда́ они́, спустя́ не́сколько часо́в, ока́зываются в освещё́нном флюоресце́нтными ла́мпами у́личном кафе́, ё́жась и дрожа́ над ча́шками ко́фе, пока́ над го́родом занима́ется рассве́т."
+    },
+    {
+      "chapter": 34,
+      "dialogue_id": 306,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 307,
+      "narrator_text": "говори́т в отве́т Чэн, хоть и зна́ет, что́ разозли́вшись, А́рика могла́ бы прико́нчить его́ за оди́н уда́р се́рдца."
+    },
+    {
+      "chapter": 36,
+      "dialogue_id": 56,
+      "dialogue_role": "ДЭВИС",
+      "moved_tag": null,
+      "narrator_id": 57,
+      "narrator_text": "отвеча́ет Дэ́вис."
+    },
+    {
+      "chapter": 36,
+      "dialogue_id": 230,
+      "dialogue_role": "МОКСОН",
+      "moved_tag": null,
+      "narrator_id": 231,
+      "narrator_text": "сообща́ет го́лос Мо́ксона в его́ нау́шнике."
+    },
+    {
+      "chapter": 36,
+      "dialogue_id": 245,
+      "dialogue_role": "ЗЫКОВ",
+      "moved_tag": null,
+      "narrator_id": 246,
+      "narrator_text": "замеча́ет Зы́ков."
+    },
+    {
+      "chapter": 36,
+      "dialogue_id": 261,
+      "dialogue_role": "ЗЫКОВ",
+      "moved_tag": null,
+      "narrator_id": 262,
+      "narrator_text": "Обходя́ анте́нну по кру́гу, Ка́лрус замеча́ет, что́ в рука́х у Зы́кова то́же е́сть ору́жие — масси́вный чё́рный пистоле́т."
+    },
+    {
+      "chapter": 37,
+      "dialogue_id": 108,
+      "dialogue_role": "АННА",
+      "moved_tag": null,
+      "narrator_id": 109,
+      "narrator_text": "отвеча́ет она́."
+    },
+    {
+      "chapter": 37,
+      "dialogue_id": 113,
+      "dialogue_role": "ДОКТОР",
+      "moved_tag": null,
+      "narrator_id": 114,
+      "narrator_text": "замеча́ет о́н."
+    },
+    {
+      "chapter": 37,
+      "dialogue_id": 175,
+      "dialogue_role": "АННА",
+      "moved_tag": null,
+      "narrator_id": 176,
+      "narrator_text": "отвеча́ет А́нна."
+    },
+    {
+      "chapter": 37,
+      "dialogue_id": 199,
+      "dialogue_role": "АННА",
+      "moved_tag": null,
+      "narrator_id": 200,
+      "narrator_text": "что есть мо́чи кричи́т А́нна."
+    },
+    {
+      "chapter": 37,
+      "dialogue_id": 211,
+      "dialogue_role": "АННА",
+      "moved_tag": null,
+      "narrator_id": 212,
+      "narrator_text": "кричи́т она́ в отве́т."
+    },
+    {
+      "chapter": 37,
+      "dialogue_id": 225,
+      "dialogue_role": "УЧЁНАЯ",
+      "moved_tag": null,
+      "narrator_id": 226,
+      "narrator_text": "кричи́т стоя́щая ря́дом с ним же́нщина."
+    },
+    {
+      "chapter": 40,
+      "dialogue_id": 86,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 87,
+      "narrator_text": "кричи́т Митч, чу́вствуя, как начина́ют устава́ть его́ ру́ки."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 151,
+      "dialogue_role": "АРИКА",
+      "moved_tag": null,
+      "narrator_id": 152,
+      "narrator_text": "со сто́ном произно́сит А́рика."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 290,
+      "dialogue_role": "КСЕЙО",
+      "moved_tag": null,
+      "narrator_id": 291,
+      "narrator_text": "практи́чески машина́льно отвеча́ет Ксе́йо."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 410,
+      "dialogue_role": "АДЕПТ",
+      "moved_tag": null,
+      "narrator_id": 411,
+      "narrator_text": "кричи́т кто́-то, пыта́ясь переси́лить гул вертолё́тных ро́торов."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 412,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 413,
+      "narrator_text": "кричи́т в отве́т Ка́лрус."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 428,
+      "dialogue_role": "АДЕПТ",
+      "moved_tag": null,
+      "narrator_id": 429,
+      "narrator_text": "спра́шивает тре́тий го́лос."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 430,
+      "dialogue_role": "ГОЛОС",
+      "moved_tag": null,
+      "narrator_id": 431,
+      "narrator_text": "продолжа́ет пе́рвый."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 438,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 439,
+      "narrator_text": "кричи́т Ка́лрус, повора́чиваясь лицо́м к трём лю́дям в вертолё́те."
+    },
+    {
+      "chapter": 41,
+      "dialogue_id": 443,
+      "dialogue_role": "ГОЛОС",
+      "moved_tag": null,
+      "narrator_id": 444,
+      "narrator_text": "произно́сит пе́рвый го́лос, кото́рый каки́м-то о́бразом сно́ва оказа́лся у него́ за спино́й."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 110,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 111,
+      "narrator_text": "замеча́ет Митч."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 171,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 172,
+      "narrator_text": "возража́ет о́н."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 238,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 239,
+      "narrator_text": "кричи́т в отве́т Митч."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 262,
+      "dialogue_role": "ЧЭН",
+      "moved_tag": null,
+      "narrator_id": 263,
+      "narrator_text": "отвеча́ет Чэн, го́лос кото́рого с лё́гкостью прореза́ет нараста́ющий во́пль."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 879,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 880,
+      "narrator_text": "повторя́ет мужчи́на."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 887,
+      "dialogue_role": "МИТЧ",
+      "moved_tag": null,
+      "narrator_id": 888,
+      "narrator_text": "отвеча́ет мужчи́на."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 899,
+      "dialogue_role": "АННА",
+      "moved_tag": null,
+      "narrator_id": 900,
+      "narrator_text": "кричи́т вы́мокшая, покры́тая синяка́ми и кочене́ющая А́нна, когда́ они́ вылета́ют и́з подво́дного тунне́ля и начина́ют уходи́ть из зо́ны досяга́емости велика́на."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 970,
+      "dialogue_role": "ИНЬ",
+      "moved_tag": "playful",
+      "narrator_id": 971,
+      "narrator_text": "произно́сит де́вушка…"
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 1027,
+      "dialogue_role": "ЭЛЛИ",
+      "moved_tag": "tense",
+      "narrator_id": 1028,
+      "narrator_text": "говори́т Э́лли."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 1196,
+      "dialogue_role": "ГОЛОС2",
+      "moved_tag": null,
+      "narrator_id": 1197,
+      "narrator_text": "добавля́ет второ́й го́лос."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 1265,
+      "dialogue_role": "ГЭРИ",
+      "moved_tag": null,
+      "narrator_id": 1266,
+      "narrator_text": "произно́сит о́н и нетвё́рдым ша́гом направля́ется в ва́нную."
+    },
+    {
+      "chapter": 42,
+      "dialogue_id": 1632,
+      "dialogue_role": "ДИАНА",
+      "moved_tag": null,
+      "narrator_id": 1633,
+      "narrator_text": "сказа́ла Диа́на, нажима́я после́днюю кла́вишу и запуска́я коро́ткую програ́мму измене́ний, кото́рую то́лько что́ написа́ла; в то́ же са́мый моме́нт то́чно таку́ю же кла́вишу нажима́ет и Диа́на на экра́не, и Диа́на на экра́не Диа́ны на экра́не, и так да́лее до́ бесконе́чности."
+    }
+  ]
+}
