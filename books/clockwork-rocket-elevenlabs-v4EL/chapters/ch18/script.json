@@ -4898,16 +4898,16 @@
     {
       "id": 259,
       "role": "ФРИДО",
-      "spoken_text": "К реше́нию о закла́дке бомб по всей горе́ ну́жно отнести́сь о́чень серьё́зно.",
+      "spoken_text": "К реше́нию о закла́дке бомб по всей горЕ́ ну́жно отнести́сь о́чень серьё́зно.",
       "source_block": 174,
       "source_line": 373,
       "source_span": [
         44,
         121
       ],
-      "source_fragment": "К реше́нию о закла́дке бомб по всей горе́ ну́жно отнести́сь о́чень серьё́зно.",
+      "source_fragment": "К реше́нию о закла́дке бомб по всей горЕ́ ну́жно отнести́сь о́чень серьё́зно.",
       "gap_after": 0.5,
-      "text": "[grave] [insisting] К реше́нию о закла́дке бомб по всей горе́ ну́жно отнести́сь о́чень серьё́зно.",
+      "text": "[grave] [insisting] К реше́нию о закла́дке бомб по всей горЕ́ ну́жно отнести́сь о́чень серьё́зно.",
       "tags": [
         "grave",
         "insisting"
@@ -9470,9 +9470,9 @@
   ],
   "audio_receipt": {
     "file": "clockwork-rocket-v4EL-ch18.mp3",
-    "duration_seconds": 3315.40898,
-    "bytes": 79570574,
-    "sha256": "f22fb20700e95c1bf265095b0d68a01c233a0dd8c4789531b48733d1e4798fd9",
+    "duration_seconds": 3315.565714,
+    "bytes": 79574336,
+    "sha256": "e8a178f708e6e69f38e2c16e33b9bd334e4969bdd6ea306c5445b3035174a389",
     "chunks": 328,
     "srt_cues": 500,
     "disk_path": "disk:/Juno/clockwork rocket v4EL/clockwork-rocket-v4EL-ch18.mp3"

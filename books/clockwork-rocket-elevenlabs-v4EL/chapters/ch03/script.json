@@ -4142,16 +4142,16 @@
     {
       "id": 219,
       "role": "ЯЛДА",
-      "spoken_text": "На горе́ Бесподо́бная у университе́та есть прекра́сная обсервато́рия.",
+      "spoken_text": "На горЕ́ Бесподо́бная у университе́та есть прекра́сная обсервато́рия.",
       "source_block": 142,
       "source_line": 309,
       "source_span": [
         0,
         70
       ],
-      "source_fragment": "На горе́ Бесподо́бная у университе́та есть прекра́сная обсервато́рия. ",
+      "source_fragment": "На горЕ́ Бесподо́бная у университе́та есть прекра́сная обсервато́рия. ",
       "gap_after": 0.0,
-      "text": "[hopeful] [persuasive] На горе́ Бесподо́бная у университе́та есть прекра́сная обсервато́рия.",
+      "text": "[hopeful] [persuasive] На горЕ́ Бесподо́бная у университе́та есть прекра́сная обсервато́рия.",
       "tags": [
         "hopeful",
         "persuasive"
@@ -11488,7 +11488,7 @@
     "file": "clockwork-rocket-v4EL-ch03.mp3",
     "duration_seconds": 4228.466939,
     "bytes": 101483964,
-    "sha256": "88ab04b2fd53843d6a39dbb41c58daf85389453a35800b6b777079eb9d4287e1",
+    "sha256": "b65dc01091dea56425174f85863f3120da736076a2a51092ffb63429c269abc0",
     "chunks": 382,
     "srt_cues": 607,
     "disk_path": "disk:/Juno/clockwork rocket v4EL/clockwork-rocket-v4EL-ch03.mp3"

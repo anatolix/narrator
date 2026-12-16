@@ -2,10 +2,10 @@
   "version": "v4EL",
   "folder": "disk:/Juno/clockwork rocket v4EL",
   "files": 48,
-  "total_bytes": 1455598184,
-  "total_mp3_bytes": 1453800818,
-  "total_duration_seconds": 60574.276,
-  "total_duration": "16:49:34",
+  "total_bytes": 1455531103,
+  "total_mp3_bytes": 1453733737,
+  "total_duration_seconds": 60571.481,
+  "total_duration": "16:49:31",
   "chapters": [
     {
       "chapter": 1,
@@ -27,7 +27,7 @@
       "chapter": 3,
       "duration_seconds": 4228.466939,
       "bytes": 101483964,
-      "sha256": "88ab04b2fd53843d6a39dbb41c58daf85389453a35800b6b777079eb9d4287e1",
+      "sha256": "b65dc01091dea56425174f85863f3120da736076a2a51092ffb63429c269abc0",
       "mp3": "clockwork-rocket-v4EL-ch03.mp3",
       "srt": "clockwork-rocket-v4EL-ch03.srt"
     },
@@ -81,9 +81,9 @@
     },
     {
       "chapter": 10,
-      "duration_seconds": 3327.79102,
-      "bytes": 79867743,
-      "sha256": "e6a846562d3fe7d043d3e2179240ccb5599d0da612296a513d44f01195c072af",
+      "duration_seconds": 3327.555918,
+      "bytes": 79862101,
+      "sha256": "eaacc2991a2bc48c0f820599ca2e26c1527bd3fee555b8ce23095fc0fc071cb6",
       "mp3": "clockwork-rocket-v4EL-ch10.mp3",
       "srt": "clockwork-rocket-v4EL-ch10.srt"
     },
@@ -97,25 +97,25 @@
     },
     {
       "chapter": 12,
-      "duration_seconds": 4454.948571,
-      "bytes": 106919524,
-      "sha256": "c52b1abecf2ba4ec3e8466b021a083866c946a77338d12232f6e8a0e59ea645f",
+      "duration_seconds": 4453.041633,
+      "bytes": 106873758,
+      "sha256": "9bf2caed9f4c4d8dab2bcd79c38b3962fb9ea7805396aec68a968d1b4a59c602",
       "mp3": "clockwork-rocket-v4EL-ch12.mp3",
       "srt": "clockwork-rocket-v4EL-ch12.srt"
     },
     {
       "chapter": 13,
-      "duration_seconds": 2679.875918,
-      "bytes": 64317781,
-      "sha256": "f0faefdb1efc2fde3db6e7783ccd6454b61a756d0e7b54953d84230a7504b761",
+      "duration_seconds": 2680.999184,
+      "bytes": 64344739,
+      "sha256": "2ff0b2bbc4e2d06335ba40b66e42728eb44017685bb00e5271e70608b261f2c2",
       "mp3": "clockwork-rocket-v4EL-ch13.mp3",
       "srt": "clockwork-rocket-v4EL-ch13.srt"
     },
     {
       "chapter": 14,
-      "duration_seconds": 3735.614694,
-      "bytes": 89655511,
-      "sha256": "062108f37f7561494c5eba263d3734aed688f68cc1672d30bb1b938ed33b3c69",
+      "duration_seconds": 3735.301224,
+      "bytes": 89647988,
+      "sha256": "999e0712e7d82b018cacf856b7e8607239839068cdff9c5ef6287d256c443166",
       "mp3": "clockwork-rocket-v4EL-ch14.mp3",
       "srt": "clockwork-rocket-v4EL-ch14.srt"
     },
@@ -137,17 +137,17 @@
     },
     {
       "chapter": 17,
-      "duration_seconds": 2047.007347,
-      "bytes": 49128935,
-      "sha256": "04e983f6508616bc2f6e6195543193e02ce347a2128c1ac6aafde62cc33ee6e1",
+      "duration_seconds": 2046.119184,
+      "bytes": 49107619,
+      "sha256": "bf61ed67a8c96c1c45fbed6a6b442bbafb513209becd79b5e75d16ed8cf43659",
       "mp3": "clockwork-rocket-v4EL-ch17.mp3",
       "srt": "clockwork-rocket-v4EL-ch17.srt"
     },
     {
       "chapter": 18,
-      "duration_seconds": 3315.40898,
-      "bytes": 79570574,
-      "sha256": "f22fb20700e95c1bf265095b0d68a01c233a0dd8c4789531b48733d1e4798fd9",
+      "duration_seconds": 3315.565714,
+      "bytes": 79574336,
+      "sha256": "e8a178f708e6e69f38e2c16e33b9bd334e4969bdd6ea306c5445b3035174a389",
       "mp3": "clockwork-rocket-v4EL-ch18.mp3",
       "srt": "clockwork-rocket-v4EL-ch18.srt"
     },
@@ -155,7 +155,7 @@
       "chapter": 19,
       "duration_seconds": 2396.029388,
       "bytes": 57505464,
-      "sha256": "83c68ef6b645be0c7e873b8c7eb536f917f616ab3c9e39965a88642b9eaa0686",
+      "sha256": "34aaa1b9477e13efbec8f285e3f254ee8e5c49574d7e5086c9a9a5e22cf413ae",
       "mp3": "clockwork-rocket-v4EL-ch19.mp3",
       "srt": "clockwork-rocket-v4EL-ch19.srt"
     },
@@ -163,7 +163,7 @@
       "chapter": 20,
       "duration_seconds": 808.097959,
       "bytes": 19395110,
-      "sha256": "4e19ab50894d2a782ad431883fe6c4186f0aa3568d87bc2f51fd5a14f3a9c0d6",
+      "sha256": "3c7ec99171f08742c8774526908244cd8cbaf2f57cb6454d2c6fdadfcb5a4ffd",
       "mp3": "clockwork-rocket-v4EL-ch20.mp3",
       "srt": "clockwork-rocket-v4EL-ch20.srt"
     },
@@ -177,9 +177,9 @@
     },
     {
       "chapter": 22,
-      "duration_seconds": 525.844898,
-      "bytes": 12621036,
-      "sha256": "9b9b08760494cdad50faab9d7bf6559618390ff34883b49dc1a9eda70b1ba0c0",
+      "duration_seconds": 525.113469,
+      "bytes": 12603482,
+      "sha256": "346fe148e5236b253560ec2c3bd1af289e18ea70f36d77c36e818dfdd3ab9a66",
       "mp3": "clockwork-rocket-v4EL-ch22.mp3",
       "srt": "clockwork-rocket-v4EL-ch22.srt"
     },
