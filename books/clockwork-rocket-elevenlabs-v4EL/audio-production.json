@@ -2,10 +2,10 @@
   "version": "v4EL",
   "folder": "disk:/Juno/clockwork rocket v4EL",
   "files": 48,
-  "total_bytes": 1455531103,
-  "total_mp3_bytes": 1453733737,
-  "total_duration_seconds": 60571.481,
-  "total_duration": "16:49:31",
+  "total_bytes": 1455548657,
+  "total_mp3_bytes": 1453751291,
+  "total_duration_seconds": 60572.212,
+  "total_duration": "16:49:32",
   "chapters": [
     {
       "chapter": 1,
@@ -137,9 +137,9 @@
     },
     {
       "chapter": 17,
-      "duration_seconds": 2046.119184,
-      "bytes": 49107619,
-      "sha256": "bf61ed67a8c96c1c45fbed6a6b442bbafb513209becd79b5e75d16ed8cf43659",
+      "duration_seconds": 2046.850612,
+      "bytes": 49125173,
+      "sha256": "72e7dd814a1eed076d115a3af1e0f1f13e94e0031fbd405f73694b1f49485744",
       "mp3": "clockwork-rocket-v4EL-ch17.mp3",
       "srt": "clockwork-rocket-v4EL-ch17.srt"
     },
