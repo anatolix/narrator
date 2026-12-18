@@ -37,9 +37,7 @@
     21,
     22,
     23,
-    1
-  ],
-  "remaining": [
+    1,
     2,
     3,
     4,
@@ -49,7 +47,9 @@
     8,
     9,
     10,
-    11,
+    11
+  ],
+  "remaining": [
     12,
     13,
     14
@@ -64,9 +64,19 @@
     "21": "1-kGDPuaRJg",
     "22": "ArTgMhFIEUA",
     "23": "cl2HPeMmC9M",
-    "1": "gVSV0kiamxQ"
+    "1": "gVSV0kiamxQ",
+    "2": "Zb-SGn4oT1g",
+    "3": "m36ZABBNUqs",
+    "4": "esJqNdgxM48",
+    "5": "zkM_OdK5K_Q",
+    "6": "u2PD9yJck1I",
+    "7": "Wb8Aj0x4u0w",
+    "8": "hCpeO4oDvKQ",
+    "9": "6qrgKdgnBZ0",
+    "10": "xD0c3oT0ZcM",
+    "11": "QYRBFjA1cmU"
   },
   "status": "partial",
-  "error": "uploadLimitExceeded at chapter 02",
+  "error": "uploadLimitExceeded at chapter 12",
   "note": "v4EL video 24 not rebuilt; chapter 24 remains v3EL. Playlist order 01-24 preserved."
 }
